@@ -1,5 +1,17 @@
 # Wiki Log
 
+
+## [2026-11-28 18:05 UTC] health-fix | wiki health auto-fix — verify-clean pass, commit straggler ingest artifacts
+
+### Changes
+- Verified index.md clean: 0 pipe-prefix, 0 line-number, 0 triple-bracket, 0 space-prefix; validate_index.py exit 0 (3587 lines).
+- wiki_health.py --json: 0 errors, 0 orphans, 1 slug-length warn (concepts/evals-how-to-know-whether-an-ai-system-works, 9 words).
+- No-frontmatter scan (entities/concepts/comparisons/queries/events): 0. L2 pipe-prefix scan: 0. Triple-bracket hits only inside log.md/log-2026-05-13.md prose (not corruption).
+- Committed 22 straggler files from today's ingest batches (7 enriched pages + archive_index.json, then 5 untracked concept pages + 9 raw articles); all were already indexed, wikilink targets verified present.
+- Pushed commits 9287e9bd9, b48f1f62b.
+
+---
+
 ## [2026-11-28 17:35 UTC] watchdog | auto-fix — index text-splice repair, pipeline triage (503 + truncation)
 
 ### Auto-fixed
