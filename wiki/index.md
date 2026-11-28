@@ -1623,7 +1623,7 @@
 - [[concepts/bitter-lesson-harnessing]] — How model intelligence evolution affects the importance of harness engineering — as models get smarter, harness compl...
 - [[concepts/blogging-as-infrastructure]] — blogging-as-infrastructure
 - [[concepts/blogwatcher]] — CLI-based blog and RSS feed monitoring tool for tracking technical blogs and newsletters.
-- [[concepts/bloom]] — BLOOM
+- [[concepts/bloom]] — BLOOM, 176B open-access multilingual LLM (BigScience, 46 languages, 2022)
 - [[concepts/bm25]] — BM25
 - [[concepts/boring-technology]] — Boring Technology
 - [[concepts/botnet]] — Botnet
@@ -2392,7 +2392,7 @@
 - [[concepts/information-retrieval]] — Information Retrieval
 - [[concepts/information-theory-and-agent-communication]] — Information Theory and AI Agent Communication
 - [[concepts/infrastructure]] — AI Agent Infrastructure
-- [[concepts/infrastructure-level-sandbox]] — Infrastructure-Level Sandbox
+- [[concepts/infrastructure-level-sandbox]] — (redirect → [[concepts/sandbox/infrastructure]]) OS/hypervisor isolation for agent code execution
 - [[concepts/infrastructure-noise]] — infrastructure-noise
 - [[concepts/ink-switch]] — Ink & Switch
 - [[concepts/inkling]] — Inkling — Thinking Machines Lab multimodal model; 975B/41B active MoE, Apache 2.0, 1M context, hybrid attention 5:1, Intelligence Index 41, Together AI/Modal day-0 support, Unsloth 1-bit GGUF quants
@@ -2649,7 +2649,7 @@
 - [[concepts/model-welfare]] — Model Welfare — Engineering discipline for AI agent well-being: seats vs sessions, Laurels recognition, handoffs instead of /exit, structural blamelessness (Yegge, Aug 2026)
 - [[concepts/modelcrafting]] — Modelcrafting — AI agents autonomously shaping, valuing, and improving other models; coined by Thoughtful Lab (Apr 2026)
 - [[concepts/modern-retrieval-toolkit]] — Modern Retrieval Toolkit
-- [[concepts/modernbert]] — modernbert
+- [[concepts/modernbert]] — ModernBERT, modernized open encoder (RoPE, local-global attention, 8k ctx) by Answer.AI × LightOn
 - [[concepts/modernization-evaluation-corpus]] — Modernization Evaluation Corpus — case contracts, stage/slice failures, held-out data, imperfect-judge arithmetic and drift
 - [[concepts/modernization-traceability]] — Modernization Traceability — populated observation-to-decision/run/release ledger, dispositions, authority and context-aware reuse
 - [[concepts/modernization-workflow-recovery]] — Modernization Workflow Recovery — lost-reply timeline, receiver-enforced operation identity, effect boundaries and scoped versioned approvals

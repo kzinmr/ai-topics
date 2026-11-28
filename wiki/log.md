@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-28] skeleton-enrich-daily: enriched ModernBERT + BLOOM, redirected infra-sandbox stub
+
+`status: skeleton` backlog remains **empty** (streak since 2026-10-17). Pivoted to the `status: stub` backlog and cleared 3 high-inbound AI/ML concepts misplaced under `concepts/`:
+
+- **Enriched [[concepts/modernbert]]** (stub → active, ~6.3KB): ModernBERT, the Answer.AI × LightOn modernized encoder (2024). Documented RoPE + local-global alternating attention + Flash Attention + GeGLU/Pre-LN, 2T-token English+code pretraining, 8k native context, base (22L/149M) and large (28L/395M) variants, Apache-2.0. Cross-linked [[entities/ibm-granite-embedding]], [[entities/lighton]], [[concepts/colbert]], [[concepts/gte-moderncolbert]], [[concepts/positional-embeddings]], [[concepts/mteb]]. Sources: HF model cards, HF blog, arXiv 2412.13663.
+- **Enriched [[concepts/bloom]]** (stub → active, 97 inbound refs): BLOOM, BigScience's 176B open-access multilingual LLM (July 2022, 1000+ researchers, 46 natural + 13 programming languages, Jean Zay A100s, RAIL license, The BigScience ROOTS corpus). Cross-linked [[concepts/open-data]], [[concepts/transformer-architecture]], [[entities/llama-3]], [[concepts/modernbert]]. Sources: HF, arXiv 2211.05102, BigScience site.
+- **Redirected orphan stub [[concepts/infrastructure-level-sandbox]]** → canonical [[concepts/sandbox/infrastructure]] (261-line complete page). Avoided duplicating content; added reciprocal pointer in the canonical page's note.
+
+Verified no richer git-history versions existed (all 3 stubs were 24-25 lines at creation). Updated index.md descriptions for all 3. Sources verified live via HF API (ModernBERT-base 2.7M downloads; BLOOM 5096 likes).
+
 
 ## [2026-11-28 18:35 UTC] dreaming wiki-ingest | Pattern E saturation + 1 reference enrichment (upstream dreaming-group truncated)
 

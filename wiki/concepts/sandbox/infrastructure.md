@@ -25,7 +25,7 @@ Infrastructure-level sandboxing refers to OS/hypervisor-level isolation technolo
 
 A Reddit discussion in early 2026 — *"A fair comparison of sandboxing options"* — crystallized the community's understanding that **the "Containers vs. VMs" debate has evolved into a much richer landscape** of isolation strategies, each suited to different threat models and operational constraints.
 
-> **Note**: This page covers infrastructure-level isolation (containers, microVMs, gVisor). For in-process sandboxing, see [[concepts/sandbox/in-process]].
+> **Note**: This page covers infrastructure-level isolation (containers, microVMs, gVisor). For in-process sandboxing, see [[concepts/sandbox/in-process]]. This is the canonical page; the orphan stub [[concepts/infrastructure-level-sandbox]] redirects here.
 
 ## Why Sandboxing Matters for AI Agents
 
