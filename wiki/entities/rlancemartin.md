@@ -1,7 +1,7 @@
 ---
 title: "Lance Martin (@rlancemartin)"
 created: 2026-05-23
-updated: 2026-11-13
+updated: 2026-11-28
 type: entity
 tags:
   - person
@@ -138,6 +138,10 @@ with his ongoing agent-memory/context-engineering DevRel thread.
 
 Raw: [[raw/articles/anthropic.com--the-components-of-agent-memory-anthropic--90b9a347]],
 [[raw/articles/claude.dev--safely-scaling-multi-agent-teams-with-claude-fable--5b21667c]]
+
+## Anthropic Messages API Python → Rust migration (Nov 28, 2026)
+
+On 2026-11-28 Martin shared a new Anthropic engineering post he contributed to, **"Migrating our Messages API to Rust"** (`raw/articles/2026-11-28_anthropic_migrating-messages-api-to-rust.md`): the production Messages API — the primary path to Claude for customers, Claude Code and Cowork, with traffic up ~1,800× from early 2024 to fall 2026 — was rewritten from Python to Rust for CPU efficiency. Claude wrote a first version of the core request path in about a week, but the hard part was the *inverse* of the usual generator–verifier gap: in a live system there is no reliable pre-existing definition of "correct" that covers the edge cases customers depend on. Their answer was to **turn the production Python API itself into the oracle/verifier**: set up verification loops that diffed Rust against production's observable behavior and let a team of agents fix diffs until parity (complicated by a moving-target Python API, Claude's nondeterministic outputs, and unreadable customer requests). This is the live-systems counterpart to the FLT formalization work — both rely on a *reliable verifier* as the load-bearing primitive. See [[concepts/formal-verification-llm-agents]] ("generator–verifier gap" framing).
 
 ## X Activity Themes
 

@@ -2,7 +2,7 @@
 title: "Fable 5.2 1,000-Agent Team FLT Formalization"
 type: concept
 created: 2026-11-13
-updated: 2026-11-27
+updated: 2026-11-28
 tags:
   - ai-agents
   - multi-agent
@@ -81,6 +81,10 @@ possible misalignment.
 ## Lance Martin's AI Engineer talk elaboration (Nov 25, 2026)
 
 Lance Martin ([[entities/lance-martin]]) presented the result live at AI Engineer with additional detail (transcript: `raw/articles/2026-11-25_ai-engineer_lance-martin-1000-claude-agents-fermat.md`): each of the 1,000 agents ran in its own sandbox with restricted network access to exactly **two endpoints — Git and the SQL database**; real-time monitoring inspected every tool call for escapes, offline monitoring re-examined all runs every 10 minutes. Prompting was minimal: one lead + 999 helpers, awareness of Git/DB, and the problem statement. Within ~5 minutes the lead had created the orchestration schema itself — an *announcements* table (global broadcasts), *roles* (worker assignment across the proof's 60 statements), *notes/subtasks* (progress sharing), and *landed* (merged Lean code) — none of it specified. Runs lasted ~30 hours; on hard sub-problems (e.g., a Lagrange-related task tree) agents **invented their own abstractions** and reallocated themselves as statements closed. One agent note read: "total freeze of the origin, effective now, magnificent work all 999 of you."
+
+## Reception
+
+- **2026-11-28** — [[entities/rlancemartin]] promoted the claude.dev blog and his AI Engineer talk together, framing the run as "*scaling 1,000 Fable 5.2 agents to formalize Fermat's Last Theorem*" with "general tools, a shared database, and layered safety controls."
 
 ## See Also
 

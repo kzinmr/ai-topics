@@ -3,7 +3,7 @@ title: Lance Martin
 type: entity
 handle: "@RLanceMartin"
 created: 2026-04-10
-updated: 2026-11-27
+updated: 2026-11-28
 tags:
   - person
   - model
@@ -201,4 +201,9 @@ Martin's AI Engineer conference talk told two frontier-capability stories (trans
    - **CL Bench** (open-source continual-learning benchmark; 40 DB questions, fresh session between each, free memory directory): the *same* minimal "a memory directory is available" instruction yields monotonically better memory use from Sonnet 4.6 → Sonnet 5 → Opus 5.5. Weak models neither reliably write nor read memory; strong models write verified, predictive statements.
    - **Pokémon salience test**: Claude 3.7 writes an indiscriminate, bloated memory directory and plays poorly; Fable 5 keeps a tight directory of strategic/tactical insights and progresses much further — better models have better **salience instincts**.
    - **"Dreaming"** = offline reflection over transcripts + notes that fixes poisoned memories (a wrong landmark note trapped Claude in a fall-down-the-trapdoor loop until dreaming corrected it), fills wiki gaps/placeholders, builds indices, and promotes memories to injected context. On an anonymized **Stainless acquisition corpus** (25 questions answerable only from docs + Slack), raw semantic search scores ~53%; a **Claude-built wiki improves with more dreaming tokens**, and wiki+search beats either alone.
+
+## Recent X Activity
+
+- **2026-11-28** — Announced the AI Engineer talk is online (https://youtu.be/wrfbI5eyLAI) and pointed to the two source posts: the [[concepts/components-of-agent-memory]] research post and the Fable 5.2 multi-agent FLT blog ([[concepts/fable-5-2-1000-agent-flt-formalization]]).
+- **2026-11-28** — Shared the new Anthropic engineering post on migrating the Messages API from Python to Rust (see the Rust migration section on [[entities/rlancemartin]]).
 

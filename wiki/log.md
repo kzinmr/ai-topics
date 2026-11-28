@@ -2,6 +2,13 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-28 22:30 UTC] x-accounts-scan | 4 new posts / 11 accounts scanned — Anthropic Rust migration + Lance Martin talk amplification
+
+Scanned 11 of 84 tracked accounts (request budget 12, cursor 4→15; remaining 73 covered in later runs). 4 new posts, 0 errors, dedup cache 273.
+
+- **@rlancemartin (3 posts)** — new Anthropic eng blog "Migrating our Messages API to Rust" (production Python API as oracle + agent verification loops; traffic ~1,800x since early 2024). Raw saved: `raw/articles/2026-11-28_anthropic_migrating-messages-api-to-rust.md`. AI Engineer talk video online (1,000-agent FLT + dreaming) — both articles already covered (raw predates tweets), so reaction layer only: NEW section in `entities/rlancemartin.md`, `## Recent X Activity` in `entities/lance-martin.md`, `## Reception` bullet in `concepts/components-of-agent-memory.md`, `## Reception` in `concepts/fable-5-2-1000-agent-flt-formalization.md`.
+- **@dejavucoder (1 post)** — weekend reading list (sankalp.bearblog.dev/featured/) → `## Recent X Activity` in `entities/sankalp-sinha.md`. Reference/list page: no scrape.
+
 ## [2026-11-28] skeleton-enrich-daily: enriched ModernBERT + BLOOM, redirected infra-sandbox stub
 
 `status: skeleton` backlog remains **empty** (streak since 2026-10-17). Pivoted to the `status: stub` backlog and cleared 3 high-inbound AI/ML concepts misplaced under `concepts/`:

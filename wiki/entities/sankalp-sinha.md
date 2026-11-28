@@ -3,7 +3,7 @@ title: "Sankalp Sinha (dejavucoder)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-11-28
 type: entity
 ---
 
@@ -133,3 +133,7 @@ Sankalp's approach to AI engineering can be summarized as:
 - **Substack**: [dejavucoder.substack.com](https://dejavucoder.substack.com/)
 - **Hugging Face**: [huggingface.co/dejavucoder](https://huggingface.co/dejavucoder)
 - **agentOS**: [github.com/rivet-dev/agent-os](https://github.com/rivet-dev/agent-os)
+
+## Recent X Activity
+
+- **2026-11-28** — Shared his **"featured" reading list** (https://sankalp.bearblog.dev/featured/) as a "weekend reading reminder", a curated split of technical and non-technical picks. Notable technical pick highlighted there: *"SWE-bench Multimodal v2 is not multimodal"*, which he notes drew praise from several people working around evals.
