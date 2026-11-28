@@ -1,7 +1,7 @@
 ---
 title: "Recursive Self-Improvement (RSI)"
 created: 2026-07-07
-updated: 2026-11-25
+updated: 2026-11-28
 type: concept
 tags:
   - concept
@@ -465,6 +465,25 @@ Ten days after the Nov 14 essay, Patel and GM **Max Farrens** published a paired
 Cross-references: the Hugging Face incident coverage in [[concepts/ai-agent-safety-incidents]], OpenAI's monitoring-stack response on the same page, and [[concepts/ai-progress-dynamics]]. This post is opinion/forecast, not evidence — read the concessions (intuition-pump admission, 2028 median re-statement) as the most reliable parts.
 
 Source: [[raw/articles/dwarkesh.com--p-rsiobjections--5cc573df.md]]
+
+## RSI-adjacent datapoint: autonomous discovery outside mathematics (Nov 28, 2026)
+
+The strongest Nov 2026 case for "research automation generalises beyond maths" is not a benchmark but a
+single archival result: GPT-6.2 Astra, on a minimal prompt in goal mode, **identified in 22 minutes the
+creator of an anonymous 1808 Beinecke Library sketchbook** that had resisted historians for 200 years,
+then proposed the specific archival test (a microfilmed diary at Cleveland State University) that
+confirmed it — including a same-day "I took a sketch" entry at Fort St. Joseph (HN 459 pts, item
+50643158; see [[entities/openai]] and
+`raw/articles/2026-11-28_generativehistory_gpt-62-astra-sketchbook-attribution.md`).
+
+Relevance to this page: the post explicitly frames itself as the non-deterministic-domain test of the
+process that produced the November maths wave (Navier-Stokes, the Lean-verifiable Riemann proof,
+VP-vs-VNP), and the author is a domain expert whose own judgement was the ground truth — the same
+"expert-in-the-loop still required" position that Kavukcuoglu's CoT-monitoring remarks and the METR
+acceleration posts above support. It is one anecdote, authored by the beneficiary of the discovery, with
+the key provenance ("how the model learned of the diary") unresolved; it is evidence about the
+*shape* of autonomous research (hypothesis + self-designed falsification test), not about its
+reliability at scale.
 
 ## Related Concepts
 

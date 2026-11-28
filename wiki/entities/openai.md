@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-11-27
+updated: 2026-11-28
 tags:
   - company
   - model
@@ -609,6 +609,35 @@ Source: [[raw/articles/openai.com--index-introducing-gpt-6-cyber--8a77616c.md]] 
 
 **National Community Compact + Compute Campus Policy Blueprint (2026-11-05).** OpenAI published commitments for communities hosting its data-center ("compute campus") buildouts: residents get a say in campus development, developers cover the cost of powering them (no new costs to families), and local jobs/business sharing. The Blueprint extends this into policy proposals for broad benefit-sharing. Counter-narrative packaging against the AI-bubble/data-center-backlash discourse (cf. Gary Marcus's same-week "Mayhem in the market" post on hyperscaler capex revolt).
 Source: [[raw/articles/openai.com--index-setting-new-standard-responsible-ai-infrastructure--e1307179.md]] (Wayback; direct fetch 403)
+
+## 2026-11-28: GPT-6.2 Astra makes a verified historical attribution (non-maths discovery)
+
+Mark Humphries (*Generative History*, 24 Nov 2026; HN 459 pts on the original thread, item 50643158)
+reports that with a near-throwaway prompt in goal mode / Ultra effort, **GPT-6.2 Astra identified in
+22 minutes the creator of an anonymous 1808 travel sketchbook held at Yale's Beinecke Library** — a
+question that had stood for 200+ years because the Montreal-to-Fort William route was routine
+(hundreds of canoes a year) and the surviving sources are handwritten, un-indexed and scattered.
+
+Astra returned *Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot (1780-1875)*, a minor
+French aristocrat in British service as Deputy Adjutant General in Canada — unknown to fur-trade
+historians, mentioned in exactly one edited journal (George Nelson, ed. Duckworth 2019) — and proposed
+a falsification test: order the microfilmed Upper Country diary held at Cleveland State University
+(Library of Congress Lafayette microfilm). The author ordered it: handwriting matched, itinerary
+matched the dated drawings day-for-day, and on **18 June 1808 at Fort St. Joseph Chabot wrote "I took a
+sketch"** followed by the exact view in the matching drawing. The journal (162 pages) plus attached
+excerpts from destroyed North West Company papers are themselves a significant find.
+
+Why it matters for the Astra line above: this is the first widely-discussed **autonomous discovery in a
+non-deterministic domain**, i.e. outside the Nov 2026 maths wave (Navier-Stokes, Riemann via Lean,
+VP-vs-VNP) that the same post cites as its context. Astra also corrected an 8,002-row CSV transcription
+of the *Shipboy & Henry* daybook against 353 images in hours, beating GPT-6 Astra and Fable 5 on the
+same task.
+
+Also recorded (contested, low confidence): TestingCatalog reports testers believe they are being served
+an unannounced **Claude Opus 5.6 behind an "Opus 5.5 Extra" route** — behavioural A/B evidence only, no
+Anthropic confirmation; HN was sceptical that A/B testing and marketing leaks are being conflated
+(item 50655798, 47 pts). Raw:
+`raw/articles/2026-11-28_testingcatalog_claude-opus-5-6-ab-route.md`.
 
 ## Related Concepts
 - [[concepts/openai/agents-sdk]] — OpenAI's agent development framework

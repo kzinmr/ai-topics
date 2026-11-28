@@ -1,7 +1,7 @@
 ---
 title: "Complexity-Theory AI Breakthrough Wave (November 2026)"
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-28
 type: concept
 tags:
   - mathematics
@@ -133,6 +133,34 @@ an unfalsifiable rumor with a credentialed amplifier.
 - Aaronson's closing hope — that this is "merely" a singularity "for our little corner of the world
   that involves hard math problems" — is the load-bearing assumption, and nothing in the thread tests
   it.
+
+## The crypto-break rumour gets a mainstream vehicle (Nov 27, 2026)
+
+The Times published mathematicians' fear that AI is close to making public-key cryptography useless —
+not via quantum computing but via AI-driven progress on the underlying number-theory problems. The
+quotable line (article paywalled; recovered from HN item 50665488, 119 pts / 162 comments):
+
+> "In my estimation of raw mathematical difficulty, breaking public-key-cryptography is not harder than
+> solving Riemann," — Peter Scholze.
+
+The thread is almost entirely about **whether such an estimate is meaningful**, which is the same
+epistemic problem this page documents for the labs' unverified crypto-break rumour: "How does one
+estimate the relative difficulty of two things nobody knows how to do? [...] They don't estimate
+anything, they troll. It's the old FUD game" (bigbadfeline) versus "professional mathematicians end up
+developing an intuition about the machinery of math in the same way a good mechanic develops a sense of
+whether a car problem is easy or hard to fix" (xelxebar). Two substantive replies: the asymmetry between
+the two problems is itself informative — one involves proving something numerically validated out to the
+trillions, the other demonstrating something widely believed false **for ECC, not RSA** (octoberfranklin);
+and since RSA and ECC both rest on number-theoretic hardness, hedging means **combining structurally
+different schemes (e.g. ECC + ML-KEM)** and accepting the latency cost (steinwinde).
+
+Same-day, unrelated feed to the anxiety: an IACR preprint, "A Deterministic Subexponential-Time Algorithm
+for the Discrete Logarithm Problem" (eprint 2026/3020, HN 50665968, 212 pts) — no AI involvement claimed.
+
+Assessment: an expert opinion quoted by a mainstream outlet, with no attack, no preprint, and no method.
+Record it as the public-facing half of the rumour, and treat the **ECC + ML-KEM defence recommendation**
+as the durable, actionable content. Raw:
+`raw/articles/2026-11-28_thetimes_ai-breaks-public-key-crypto-fear.md`.
 
 ## Related
 

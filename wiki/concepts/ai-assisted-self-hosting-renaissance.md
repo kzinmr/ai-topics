@@ -1,7 +1,7 @@
 ---
 title: "AI-Assisted Self-Hosting Renaissance"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-28
 type: concept
 tags:
   - self-hosted
@@ -41,6 +41,37 @@ The thread splits almost evenly, and the objection is not about capability but a
 ## Assessment
 
 The article is anecdotal (single user, no benchmarks), so the *capability* claim is uncontroversial; the interesting durable content is the **disagreement structure** — AI lowers the build barrier while the AI-accelerated attack surface raises the operate barrier. That trade-off, not the tooling, determines whether self-hosting is "fun again." Compare the enterprise version of the same dynamic in `concepts/revolut-self-hosted-glm` (self-hosting for cost/sovereignty at scale) versus the hobbyist version here.
+
+## The attack-surface side, one week later: the Black Friday WebRTC skimmer
+
+The HN "operate barrier" objection to the self-hosting renaissance got a concrete referent on 27 Nov
+2026. InfoHawk found a **card-skimming script on Lascana, Samsonite, American Tourister, Revolve and
+FWRD** in the week before Black Friday, exfiltrating card number, expiry, CVC and PII **as the user
+typed, before the store authorised the payment** — so nothing looked wrong even on a declined order.
+The delivery vectors were not the merchants' own code but **third-party supply chain: an altered Quorum
+marketing pixel and an edited Seers cookie-banner setting** — i.e. the consent-management tool itself
+became the injection point (HN 542 pts, item 50668145).
+
+Two thread points are the ones the self-hosting debate should absorb:
+
+- **WebRTC is the exit channel, not the vulnerability.** "WebRTC is just the exfiltration mechanism. The
+  attack could have used a JSON/AJAX call, or even an img tag" ([deathanatos]); it was chosen because it
+  is "less frequently monitored for nefarious behavior" ([afavour]). WebRTC is also nearly invisible to
+  standard tooling — "Chrome DevTools just doesn't surface WebRTC connections or data transfer at all"
+  ([sufianrhazi]).
+- **The mitigation is boring and host-level**: a `connect-src` CSP allowlist on every payment page, and
+  "really a `default-src` that only lists `self`".
+
+This is the consumer-web version of the same trust question this wiki tracks on the agent side
+([[concepts/vendor-skill-safeguard-evasion]], [[concepts/vendor-agent-context-injection]]): in both
+cases the compromise arrives through a component the operator did not write and cannot audit, and in
+both cases the defence is to minimise what you let run and observe what actually leaves. For a
+self-hoster, the relevant transfer is that "AI made it easy to build" says nothing about the third-party
+tags you then inherit — the build barrier fell, the audit barrier did not.
+
+Related: `raw/articles/2026-11-28_infohawk_black-friday-webrtc-card-skimmer.md`;
+prior art the report cites is the Optimizely compromise (178 orgs, incl. Zoom/BBC/CNN, delivered from
+Optimizely's own servers) and the 2020 CISA/FBI E-Skimming fact sheet.
 
 ## Related
 

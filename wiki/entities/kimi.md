@@ -10,7 +10,7 @@ tags:
   - china
   - open-source
 created: 2026-04-30
-updated: 2026-11-15
+updated: 2026-11-28
 type: entity
 sources: ["raw/articles/2026-05-04_nathanbenaich-state-of-ai-may-2026.md", "[[raw/articles/2026-06-03_solo-ai-agency-kimi-2-6]]", "[[raw/articles/2026-06-13_fireworks-ai_kimi-k2p7-code]]", "raw/articles/simonwillison.net--2026-jul-16-kimi-k3--ac21263e.md", "raw/articles/2026-05-10_fireworks-ai_kimi-qkclip.md", "raw/articles/simonwillison.net--2026-oct-23-kimi-k31-pro--a41c8d02.md"]
 sources:
@@ -377,6 +377,34 @@ Moonshot has maintained the leading position among **Chinese open-source model l
 | **Qwen3.6 35B MoE** | Competing open-source MoE (different scale class) |
 
 ---
+
+## Kimi for Science (Nov 2026)
+
+Moonshot opened **Kimi for Science** (applications due Dec 8, 2026 for the first cohort; more cohorts to
+follow). Selected researchers across the natural sciences, engineering and interdisciplinary fields
+receive **up to $20,000 in Kimi API credits (~7B tokens)** — credits, not cash — plus technical support
+from the Kimi team, early access to new models, curated research/community resources, and the
+possibility of longer-term partnership. Applicants describe their background, task, data sources and
+current workflow, and how they will evaluate results; token estimates and milestones are optional;
+repeat submissions are allowed (only the most recent is reviewed).
+
+**HN reception (186 pts, item 50665920)** was structurally sympathetic and quantitatively sceptical:
+"$20K doesn't get you far. The recent discoveries from US labs have probably cost tens of millions in
+tokens" (throwa356262); "Is that one time seven billion tokens? [...] using subagents, I've had days when
+I was blowing through 2 billion tokens. Especially in research, exploring unknown avenues" (sheepscreek);
+the realistic comparison is "20K in API-priced tokens is probably what you get with one or two $200
+Anthropic or OpenAI subscriptions" (vincent_s). The strategic reading the thread supplied is the
+reciprocity one: "It didn't dawn on me at the time but it would make a lot of sense why Anthropic's and
+OpenAI's models are a lot more developed in these areas if we assume the researchers' inputs are trained
+on. That knowledge is worth more than the free tokens they're giving out" (0xc0c0c0) — pointing at
+Anthropic's AI for Science program and OpenAI's researcher-access form.
+
+The open-vs-closed asymmetry was the thread's sharpest point: "Why not? Science is open. Kimi's models
+are open. I am happy to contribute to open models training — they will be useful for me later.
+Anthropic's and OpenAI's models are not open, so it doesn't make sense to contribute to their programs"
+(atemerev). Counter-pressure noted on adoption: "it would take at least a meaningful % of global
+scientists to protest AI so their domain doesn't get automated, so there's a super hard collective
+action problem there" (ianm218).
 
 ## Related Pages
 

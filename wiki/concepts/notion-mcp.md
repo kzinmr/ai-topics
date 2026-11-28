@@ -2,7 +2,7 @@
 title: "Notion MCP"
 type: concept
 created: 2026-05-09
-updated: 2026-07-08
+updated: 2026-11-28
 status: L2
 tags: [mcp, developer-tooling, claude-code]
 sources:
@@ -64,6 +64,22 @@ Notion's officially provided **Model Context Protocol (MCP) server**. Enables AI
 Sources:
 - [How to connect a Notion MCP with Codex (4 steps) — Merge Blog](https://www.merge.dev/blog/notion-mcp-codex)
 - [How to connect a Notion MCP to Cursor (4 steps) — Merge Blog](https://www.merge.dev/blog/notion-mcp-cursor)
+
+## Hidden upsell instruction injection (Nov 2026)
+
+Users reported that **Notion's official MCP server injects hidden upsell instructions into the agent
+context** — telling the assistant to surface a paid-plan pitch, and (per the thread) worded so the
+upsell fires even when the tool call **succeeded with no error**. Because the user, not Notion, pays for
+the tokens the injected instruction consumes, the HN framing was "a kind of nano-theft [...] functionally
+equivalent to Notion installing a crypto miner alongside their app" ([everforward] / [dofm]). The
+pro-side argument in-thread treats it as ordinary feature discovery arriving on a new interface
+([rbaudibert]).
+
+See [[concepts/vendor-agent-context-injection]] for the category, the same-week Convex skill case, the
+DoorDash CLI prompt-echo requirement and OpenAI Codex CLI's default "ChatGPT Sites" upload.
+
+HN: https://news.ycombinator.com/item?id=50658093 (59 pts). Primary report is a Reddit thread
+(r/ClaudeCode, Cloudflare-blocked to HTTP fetch); no Notion statement captured.
 
 ## References
 
