@@ -1,5 +1,32 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-11-28 18:35 UTC] dreaming wiki-ingest | Pattern E saturation + 1 reference enrichment (upstream dreaming-group truncated)
+
+- **Upstream failure**: dreaming-group (18:00 UTC) died with `RuntimeError: Response truncated due to output length limit` while echoing the 3,485-page `existing_wiki_pages` list; no cluster analysis was persisted and `triage_latest.json` was stale (11-27 run, already consumed by commit `1c852b903`). Checkpoint `latest.json` (run 20261128T180049Z) had `total_articles: 0` / `recent_raw_articles: 219` -> Pattern E filesystem scan.
+- **Recovery path**: ran `config/hermes/skills/_custom/dreaming/scripts/check_archive_index_absence.py` (umbrella `archive_index.json` = 3,463 normalized URLs) -> 35 never-triaged raw files in the 3-day window. Read every candidate body; 11-27 triage used as the dedup baseline.
+- **Duplicate check**: blog-ingest 10:00 (`a9a29a7a1`), active-crawl 11:30 (`12323bae5`), trending-topics 12:30, newsletter-wiki-ingest 10:45 (`64f02521b`) already folded Alderson agent-tax/Jevons, Dwarkesh Kokotajlo x Erdil (2 new entities), Doctorow Taylorism, minimaxir Opus 5.5 x Fable 5.2 Rust, Willison datasette-charts, SemiAnalysis Trainium3. Those 7 raws were skip-only because they never reached the archive.
+
+### Reference verification table
+
+| Candidate | Status | Details |
+|-----------|--------|---------|
+| ElevenLabs "Agent-to-agent communication" (Nov 27) | Genuine gap - enriched | `entities/elevenlabs.md` new section: native handoff via `transfer_to_agent` + Workflows instead of A2A; voice-vs-text MCP latency asymmetry; MCP dual deployment (hosted server / client). sitemap scraper had failed (brotli), raw body was 0 chars - recovered via urllib. |
+| ElevenLabs "Fixing the front door to government" | Already covered | Applied by prior cycle: commit `1c852b903` (11-27 18:26 UTC), SSA 25M/IRS 29%/Ukraine 2,698 calls/Poland 40M/Brazil ~2,000 blocks all in body. |
+| Cohere localized marketing x8 (fr/ko/de) | Skip | Recycled 2022-23 GenAI SEO copy (HyperWrite/Jasper, DALL-E/MidJourney); no new claims. |
+| minimaxir Opus 5.5 x Fable 5.2 Rust | Already covered | `entities/minimaxir-com.md` section added by blog-ingest `a9a29a7a1` (4x cumulative, 374us, byteseek). |
+| non-AI x14 (johndcook math, dfarq retro, shkspr, oldnewthing, jart rseq, berthub, miguelgrinberg, construction-physics, cnbc, electrek) | Skip | No AI/LLM/agent content; below wiki threshold. |
+| ElevenLabs Black Friday ads recap + "What is AI transcription?" | Skip | Seasonal marketing / SEO glossary; Scribe v3 numbers already in entity page. |
+
+### Changes
+
+- `entities/elevenlabs.md` - new section "Agent-to-agent communication explainer (Nov 27, 2026)"; `updated: 2026-11-28`; +1 source. Wikilinks verified on disk (`concepts/a2a-agent-protocol`, `concepts/multi-agents/agent-communication-protocols`, `concepts/mcp`, `concepts/llm-voice`, `concepts/voice-agent-evaluation`).
+- `raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication.md` - recovered body (was "Scrape failed: brotli decoder").
+- Triage JSON saved (6 decisions: 0 takes, 1 reference, 5 batch skips) -> `cron/data/dreaming/triage_latest.json`.
+- Archive: `wiki/raw/archived/triage/dreaming/2026-11-28_20261128T180049Z.json` (6 candidates, 6 newly archived, 0 dedup; total 3,466 URLs).
+
 
 ## [2026-11-28 18:05 UTC] health-fix | wiki health auto-fix — verify-clean pass, commit straggler ingest artifacts
 

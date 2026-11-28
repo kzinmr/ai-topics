@@ -1,0 +1,80 @@
+{
+  "archived_at": "2026-11-28T18:29:38.729462+00:00",
+  "triage_run_id": "20261128T180049Z",
+  "source": "dreaming",
+  "summary_ja": "チェックポイントの候補プールは空(total_articles=0, recent_raw_articles=219)で dreaming-group が応答レンダリング前に truncation 失敗したため、archive_index URL不在プローブ(35件)で独自に未triageを抽出し全件本文確認。take 0件、reference 1件(ElevenLabs A2A/MCP エントリ: ElevenAgents が A2A を使わず transfer_to_agent + Workflows でネイティブハンドオフする開陳と、音声における MCP レイテンシ制約が entities/elevenlabs.md の実質ギャップ。sitemap scraper の brotli 失敗で本文 0 文字だった raw を urllib で復元)、skip 5バッチ(Cohere 多言語 SEO マーケティング x8、非AI x14、同日 blog-ingest/active-crawl/trending-topics 消費済み x7、ElevenLabs 季節マーケ/glossary x2)。前サイクル(11-27)triage の reference 1件(ElevenLabs 政府音声)は 1c852b903 で適用済みであることを git log で確認。",
+  "decisions": [
+    {
+      "item_id": "dreaming-ref-elevenlabs-a2a",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "ElevenLabs: Agent-to-agent communication: How AI agents work together",
+      "url": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/elevenlabs.md に未収録の技術的開陳が2つ: (1) ElevenAgents は A2A を経由せず transfer_to_agent システムツール(自然言語ルール+会話コンテキスト引継ぎ)と Workflows でネイティブにハンドオフする = 主要音声エージェントベンダーが A2A を自前オーケストレーションに採用していないという negative disclosure。(2) MCP レイテンシの非対称性: テキストチャットでは許容される MCP tool call の遅延が、会話エージェントでは顧客体験を破壊するため enterprise scale の音声は near-real-time のバックエンド MCP 統合が必須。さらに MCP 二重デプロイ(hosted MCP server で Claude/Cursor/ChatGPT からワークスペースを自然言語操作 / MCP client で CRM・カレンダー接続)。sitemap scraper が brotli 復号に失敗して本文 0 文字だったので urllib で本文を復元済み。",
+      "candidate_wiki_path": "entities/elevenlabs.md",
+      "body_excerpt": "# Agent-to-agent communication: How AI agents work together\n**Source**: [https://elevenlabs.io/blog/what-is-agent-to-agent-communication](https://elevenlabs.io/blog/what-is-agent-to-agent-communication)\nWritten by Jack Limebear. Published Nov 27, 2026. (Body recovered via urllib on 2026-11-28 after "
+    },
+    {
+      "item_id": "dreaming-skip-cohere-translated-marketing",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: Cohere localized marketing/SEO blog x8 (fr/ko/de)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* sitemap-monitor 06:00 バッチの Cohere 記事 8 件(search-cohere-langchain, ai-readiness-assessment, generative-ai-future-or-present, game-on-retailers, commonly-asked-questions-about-search, llm-use-cases-p2, how-to-choose-the-right-ai-model, llm-university-deployment)。fr/ko/de へローカライズされた再利用 SEO マーケティングで、本文は 2022-2023 年期の汎用 GenAI 解説(HyperWrite/Jasper/Writer, DALL-E/MidJourney/Stable Diffusion 言及)。新規の技術的主張・ベンチマーク・モデルリリースなし。entities/cohere.md の既存カバリングで十分。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(8 記事バッチ) Partie 1 de « L'IA generative est-elle... insuffisante ? » ... Les recents progres de l'IA sont epoustouflants et promettent de transformer le monde. Mais quand ? ... des entreprises comme HyperWrite, Jasper, Writer, copy.ai"
+    },
+    {
+      "item_id": "dreaming-skip-nonai-2026-11-28",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: non-AI essays/retro-computing/math/personal blogs (14 files)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 2026-11-27/28 の blog-ingest 分で AI/LLM/エージェントと無関係な 14 件: johndcook 数学 x5 (counterexample-to-proof-by-example, triangles-without-pentagons, las-vegas-monte-carlo, polynomials-and-planets, hadwiger-covering), dfarq レトロコン x3 (Tandy 2000, Microsoft trademark 1976, Babbage), shkspr WiFi 一酸化炭素警報器ガジェットレビュー, devblogs.oldnewthing Windows エントリ, jart.dev rseq(カーネル API), berthub.eu 米国 IT 部門論説, blog.miguelgrinberg.com スパムボット対策, construction-physics.com The Invention Algorithm, cnbc Trump/Huang NVIDIA 面談, electrek Trump/Musk。AI 実装内容はなく wiki 閾値未満。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(14 記事バッチ) jart.dev/rseq: RSEQ (restartable sequences) ... construction-physics.com: The Invention Algorithm ... shkspr.mobi: Gadget Review - WiFi carbon monoxide alarm"
+    },
+    {
+      "item_id": "dreaming-skip-already-processed-2026-11-28",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: items already ingested by today's pipelines (7 files)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** 同日のパイプラインが既に本文を wiki に織り込み済みで、archive 漏れだけの 7 件: martinalderson agent-tax + Jevons-paradox (blog-ingest 10:00 / entities/martin-alderson.md), dwarkesh Kokotajlo x Erdil (blog-ingest で entities/daniel-kokotajlo.md, entities/ege-erdil.md を新規作成), pluralistic Taylor-made (blog-ingest で entities/pluralistic-net.md 更新), simonwillison datasette-charts (blog-ingest) / datasette-mcp (beat 記事として本文 10 行、Willison 側で記録済み), minimaxir Opus 5.5 x Fable 5.2 Rust (blog-ingest で entities/minimaxir-com.md に新セクション、累計 4 倍・374us・byteseek OSS まで収録)。active-crawl 11:30 と trending-topics 12:30 も本日分を網羅。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(7 記事バッチ) The agent tax has arrived ... Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized ... Datasette MCP"
+    },
+    {
+      "item_id": "dreaming-skip-elevenlabs-blackfriday-ads",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "ElevenLabs: Refresh your Black Friday ads with ElevenCreative (webinar recap)",
+      "url": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-11-28_elevenlabs_webinar-recap-refresh-your-black-friday-ads-with-elevencreative.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 季節限定のプロダクトマーケ(ブラックフライデー向け広告素材生成 Webinar recap)。agents ではなく ElevenCreative 画像/音声素材生成の訴求で、entities/elevenlabs.md の既存プロダクト記述に対し新規の永続的事実なし。",
+      "candidate_wiki_path": "entities/elevenlabs.md",
+      "body_excerpt": "# Refresh Your Black Friday ads With ElevenCreative\n**Source**: [https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative](https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative)\nBlog\nProduct\nWebinar recap: Refresh your Black Frid"
+    },
+    {
+      "item_id": "dreaming-skip-elevenlabs-transcription-seo",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "ElevenLabs: What is AI transcription? (SEO glossary)",
+      "url": "https://elevenlabs.io/blog/what-is-ai-transcription",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-11-27_elevenlabs_what-is-ai-transcription.md",
+      "recommended_action": "skip",
+      "reason_ja": "* what-is- 系 SEO 用語解説ページ。STT の一般解説で、Scribe v3 / Scribe v3 Live の具体数値(WER -27% / semantic WER -43%, 102 语言, Eneco  postcode +40%)は既に entities/elevenlabs.md の 2026-11-10 セクションに収録済み。追加情報なし。",
+      "candidate_wiki_path": "entities/elevenlabs.md",
+      "body_excerpt": "# What Is AI Transcription: How It Works and Use Cases\n**Source**: [https://elevenlabs.io/blog/what-is-ai-transcription](https://elevenlabs.io/blog/what-is-ai-transcription)\nBlog\nResources\nWhat is AI transcription: The complete guide\nWritten by\nJack\nLimebear\nPublished\nNov 26, 2026\nListen\nListen to t"
+    }
+  ]
+}

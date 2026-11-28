@@ -2,7 +2,7 @@
 title: "ElevenLabs"
 type: entity
 created: 2026-05-08
-updated: 2026-11-27
+updated: 2026-11-28
 tags:
   - company
   - voice-ai
@@ -38,6 +38,7 @@ sources:
   - raw/articles/2026-11-17_elevenlabs_postnord.md
   - raw/articles/2026-11-17_elevenlabs_autotorino-agents.md
   - raw/articles/2026-11-26_elevenlabs_fixing-front-door-government.md
+  - raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication.md
 ---
 
 # ElevenLabs
@@ -616,6 +617,24 @@ Ben Supple (Global Public Policy lead, ex-OpenAI/Meta/WhatsApp policy; Harvard M
 Strategic read: this is a policy-led GTM post (author leads Global Policy & Public Sector Partnerships) rather than a product launch, but it consolidates ElevenLabs' public-sector evidence base — Ukraine/Poland/Brazil metrics are the hardest public numbers the company has published for government deployments, and the No Go Voices ~2,000-block statistic is its first quantified anti-impersonation claim. Related: [[concepts/llm-voice]], [[concepts/voice-agent-evaluation]], [[concepts/ai-for-customer-and-voice-work]].
 
 **Source:** [[raw/articles/2026-11-26_elevenlabs_fixing-front-door-government]]
+
+## Agent-to-agent communication explainer (Nov 27, 2026)
+
+ElevenLabs published a definitions/orientation post (Jack Limebear, Nov 27, 2026) positioning ElevenAgents inside the agent-interoperability stack. It is marketing-adjacent but contributes two non-obvious architectural claims the wiki did not record.
+
+**A2A vs MCP division of labour, stated by a voice-agent vendor**: A2A (Agent2Agent, Google/Linux Foundation) is named as *the* primary agent-to-agent standard - a client agent reads a remote agent's **agent card** to learn its skills, sends a task, and receives results plus artifacts in a message. MCP is positioned as complementary, not competing: A2A connects agents to agents, MCP connects agents to tools/data. Both are framed as the remedy for the **M x N integration bottleneck** (M agents each needing point-to-point APIs to N external resources) plus resource siloing.
+
+**Four required capabilities of an agent-to-agent network** (the post's checklist): agent discovery (published capability descriptions or a registry), task delegation (a *coordinator* decomposes goals into atomic tasks), state and context control, and inter-agent messaging.
+
+**Latency asymmetry between text and voice MCP** - the post's sharpest technical point: an MCP tool call's latency is tolerable in a text chat UI, but even a short delay breaks the experience for a conversational agent, so enterprise voice requires backend MCP integration operating in near real time. ElevenAgents treats MCP as one of several connection mechanisms alongside webhook tools, client tools, code tools, and system tools, and fetches context mid-conversation without interrupting conversational flow.
+
+**ElevenAgents deliberately does NOT implement A2A for its own multi-agent orchestration.** Handoffs are native: the `transfer_to_agent` system tool routes on natural-language rules (e.g. "send billing questions to the billing agent") while passing conversation context forward, and **Workflows** chain steps - subagent conversation, tool call, call transfer - in the dashboard or via the SDK. Vendor-side rationale is focus: specialist agents stay inside better-defined context windows, which cuts hallucination risk and improves operational performance. Reference customer-service flow: front-line agent verifies identity via a CRM MCP integration, parses intent and sentiment, warm-transfers to a scheduling agent that books via MCP and returns a summary for the record update.
+
+**MCP dual deployment model**: ElevenLabs ships an **ElevenAgents hosted MCP server** - a natural-language interface to the whole ElevenAgents workspace from Claude, Cursor, or ChatGPT (example given: ask Claude to clone a production agent with a new voice model and deploy it to a test environment) - and supports **ElevenAgents as an MCP client** against external MCP servers (CRM lookups during live calls, technician calendaring).
+
+Strategic read: a definitions post, so low novelty on A2A/MCP themselves - its wiki value is the *negative* disclosure that a leading voice-agent vendor routes multi-agent coordination through proprietary transfer/Workflows primitives instead of A2A, plus the voice-specific latency constraint on MCP backends. Related: [[concepts/a2a-agent-protocol]], [[concepts/multi-agents/agent-communication-protocols]], [[concepts/mcp]], [[concepts/llm-voice]], [[concepts/voice-agent-evaluation]].
+
+**Source:** [[raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication]]
 
 ## Related
 - [[entities/openai]] — Competitor via GPT-4o voice and TTS capabilities
