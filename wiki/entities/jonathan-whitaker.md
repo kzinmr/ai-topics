@@ -3,7 +3,7 @@ title: Jonathan Whitaker
 type: entity
 handle: "@johnowhitaker"
 created: 2026-04-10
-updated: 2026-08-19
+updated: 2026-11-29
 tags:
   - person
   - model
@@ -176,3 +176,11 @@ Jonathan's X activity (@johnowhitaker) centers on:
 5. **Open Source ML** — Promoting open-source models, tools, and frameworks for generative AI.
 6. **Evaluation & Benchmarking** — Discussing creative approaches to evaluating multimodal models and the importance of domain-specific benchmarks.
 7. **fastai Ecosystem** — Contributing to and promoting the fastai curriculum and community.
+
+## Recent X Activity
+
+### Nov 25, 2026 — cell-culture media tasting (reply)
+
+In a reply (@malikules) Jonathan jokes that *"humans yelled at me too when I raised this exact topic in a tissue culture Discord"* and points to the r/labrats series that beat him to it —
+["Tasting and rating different cell culture media #7: G-MEM BKH-21"](https://www.reddit.com/r/labrats/comments/1rnie86/tasting_and_rating_different_cell_culture_media_7/).
+Consistent with his recurring wet-lab/bio-experiment thread (see "Spectral Shifts with Pyoverdine pH", Feb 2026) — the crossover between ML experimentation habits and bench culture is a running motif in his creative-experiments output. No AI claim; recorded for activity-theme continuity only.

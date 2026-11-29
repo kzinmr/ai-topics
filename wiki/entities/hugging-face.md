@@ -197,6 +197,19 @@ validation at upload). Analysis: [[concepts/gguf-chat-template-poisoning]].
 Report: Malspark, 27 Nov 2026 · HN [50676752](https://news.ycombinator.com/item?id=50676752) (308 pts).
 Scale caveat: 5 repos, and HF counts downloads not people.
 
+## Container Images registry (`cr.hf.co`) — early signal (Nov 2026)
+
+HF's **Container Images** registry at `cr.hf.co` was still in *private beta* as of 2026-11-26, and is
+already being used for a build-and-serve loop that never leaves Jobs: Daniel van Strien built a 14.7 KB
+static x86-64-assembly Qwen3-0.6B inference binary (`alesha-pro/llm.asm`) **inside a HF Job**, exported the
+614 MiB Q8_0 weights, and pushed the image to `cr.hf.co` with `crane` — no Docker daemon, image is busybox
+plus one layer. See `raw/articles/2026-11-26_huggingface.co_davanstrien-asm-llm-qwen3-container.md`.
+
+Operational constraints reported alongside it, useful as the beta matures: Jobs have **no KVM** (so
+bare-metal/hypervisor-targeted builds are out), Jobs can only pull **public** `cr.hf.co` images, and CPU
+flavors throttle naive thread counts (the binary defaulted to 32 threads; pass `-t $CPU_CORES`). Decode
+variance on `cpu-upgrade` was 40–68 tok/s vs 5 tok/s across runs on the same command — noisy hosts.
+
 ## Related Entities
 - [[concepts/coding-agents/hf-cli]] — Agent-optimized CLI for the Hub
 - [[concepts/huggingface-skills]] — Standardized agent skill definitions for ML tasks

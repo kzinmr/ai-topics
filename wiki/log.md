@@ -2,6 +2,22 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-29 22:30 UTC] x-accounts-scan | 2 new posts (11/84 scanned, budget 12) — asm-llm-qwen3 container + Whitaker labrats reply
+
+Scan summary: 84 tracked, 11 scanned (request budget 12; 73 skipped = budget, not dead handles; cursor 15 -> 26, rotation continues), 2 new posts, 0 errors, dedup cache 277 entries (TTL 90d).
+
+### Ingest
+
+| Op | File | Content |
+|---|---|---|
+| NEW | `raw/articles/2026-11-26_huggingface.co_davanstrien-asm-llm-qwen3-container.md` | Scraped HF Container Image page + Storage Bucket README: Qwen3-0.6B in pure x86-64 assembly (`alesha-pro/llm.asm`), 14.7 KB static binary, built inside an HF Job and pushed to `cr.hf.co` with crane; Jobs-as-build-env constraints. |
+| UPDATE | `entities/daniel-van-strien.md` | New `## Recent X Activity` entry (Nov 26, 2026) for asm-llm-qwen3; frontmatter `updated` -> 2026-11-29. |
+| UPDATE | `entities/hugging-face.md` | New `## Container Images registry (cr.hf.co) — early signal (Nov 2026)` section: private-beta status, no-KVM, public-image-only pull, CPU-quota throttling, decode variance. |
+| UPDATE | `entities/jonathan-whitaker.md` | Reaction-layer-only `## Recent X Activity` entry (Nov 25, 2026 cell-culture media tasting reply, r/labrats link, no AI claim -> no scrape); `updated` -> 2026-11-29. |
+| UPDATE | `index.md` · `log.md` | Reflect above. |
+
+Skipped: nothing else. The Whitaker link is a Reddit community post, non-AI — recorded as an activity-theme data point only, no raw file.
+
 ## [2026-11-29 19:2x UTC] skeleton-enrich-daily | 2 stubs enriched (SRA follow-up papers, AI Consulting Playbook Parts 6-7) + microsoft-arbor flagged unverifiable
 
 Backlog scan: **0** `status: skeleton` pages (streak since 2026-10-17). Worked the `status: stub` backlog instead — selected the top genuine-content pages below the previously-enriched pair (ai-consulting-playbook, skill-retrieval-augmentation had TODO sections; microsoft-arbor reviewed but held, see below).

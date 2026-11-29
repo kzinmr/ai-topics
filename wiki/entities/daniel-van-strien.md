@@ -3,7 +3,7 @@ title: Daniel van Strien
 type: entity
 handle: "@vanstriendaniel"
 created: 2026-04-10
-updated: 2026-11-21
+updated: 2026-11-29
 tags:
   - person
   - model
@@ -210,6 +210,26 @@ searches 1,864 public-domain Prelinger films by VLM caption, then answers a yes/
 (e.g. "anyone wearing a mask?"). Related: [[entities/liquid-ai-lfm3]].
 
 ## Recent X Activity
+
+### Nov 26, 2026 — asm-llm-qwen3: Qwen3-0.6B in pure x86-64 assembly, built & served via HF Jobs
+
+Published a container image `cr.hf.co/davanstrien/asm-llm-qwen3:latest` (638 MB, linux/amd64) plus the
+build script in a Storage Bucket ([image](https://huggingface.co/containers/davanstrien/asm-llm-qwen3),
+[bucket](https://huggingface.co/buckets/davanstrien/gists/tree/asm-llm-jobs-image-2026-11-26)).
+
+- Upstream: `alesha-pro/llm.asm` — Qwen3-0.6B inference written in pure x86-64 assembly; the Linux build
+  is a **14.7 KB static binary** with 614 MiB Q8_0 weights.
+- `build-asm-llm-image.sh` builds that binary *inside a Hugging Face Job*, exports the weights, and pushes
+  to the Hub registry `cr.hf.co` with `crane`. **No Docker daemon** — the image is busybox + one layer.
+  Run it back as a Job: `hf jobs run --flavor cpu-upgrade -- timeout 5m cr.hf.co/davanstrien/asm-llm-qwen3:latest sh -c 'asm-llm -m /models/qwen3-0.6b-q8_0.asmbin -p "..." -n 128 -t $CPU_CORES'`
+- Field notes on Jobs as a build/serve environment: no KVM (Linux build only, not the repo's bare-metal OS);
+  decode 40–68 tok/s at 8 threads on `cpu-upgrade` but 5 tok/s on one run — host-dependent; the binary defaults
+  to 32 threads so you must pass `-t $CPU_CORES` or the CPU quota throttles it; Jobs can only pull **public**
+  `cr.hf.co` images; Container Images are in **private beta**. Code MIT, weights Apache-2.0.
+- Extends his "cost-efficient ML on HF Jobs" series into the Container Images registry, and pairs with
+  [[concepts/model-quantization]] (Q8_0 weights bundled into the image layer).
+
+Raw: `raw/articles/2026-11-26_huggingface.co_davanstrien-asm-llm-qwen3-container.md`
 
 ### Nov 13, 2026 — saturate + ocr-bench: batch inference & per-collection OCR leaderboards
 

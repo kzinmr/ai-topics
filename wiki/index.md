@@ -218,7 +218,7 @@
 - [[entities/daniel-miessler]] — Daniel Miessler
 - [[entities/daniel-kokotajlo]] — Daniel Kokotajlo — AI Futures Project (*AI 2027*); >50% for human-expert-surpassing AI before 2029, expects superintelligence in 2027; argues for industry-wide pause then international treaty (Nov 2026)
 - [[entities/daniel-tunkelang]] — Daniel Tunkelang
-- [[entities/daniel-van-strien]] — Daniel van Strien; ML Librarian at HF — weak-label GLAM pipelines, UV scripts for agents; Nov 2026: saturate (congestion-aware batch inference) + ocr-bench (per-collection OCR leaderboards via VLM-as-judge); Oct 2026: HF "Train Models on Jobs" docs, curation decision model
+- [[entities/daniel-van-strien]] — Daniel van Strien; ML Librarian at HF — weak-label GLAM pipelines, UV scripts for agents; Nov 26 2026: asm-llm-qwen3 (Qwen3-0.6B in pure x86-64 assembly, built inside a HF Job and pushed to the cr.hf.co Container Images beta registry); Nov 2026: saturate (congestion-aware batch inference) + ocr-bench (per-collection OCR leaderboards via VLM-as-judge); Oct 2026: HF "Train Models on Jobs" docs, curation decision model
 - [[entities/danlark-org]] — Daniel Kutenin (danlark) — Search infrastructure engineer (ex-Yandex, Google); C++ performance, algorithms, and large-scale systems blog; Telegram Data Clustering Contest 3rd place write-up (fastText/CLD2/HNSW news aggregator)
 - [[entities/daringfireball-net]] — Daring Fireball (John Gruber); Anthropic Text Watermarking Criticism (Aug 2026: "a perversion of writing", semantic word choice degradation, EU regulation overreach, Declaude circumvention)
 - [[entities/dario-amodei]] — Dario Amodei — Co-founder and CEO of Anthropic; Machines of Loving Grace, The Adolescence of Technology, Policy on the AI Exponential (June 24)
