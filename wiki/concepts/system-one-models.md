@@ -1,7 +1,7 @@
 ---
 title: "System One Models (Fast Structured-Decision LLMs)"
 created: 2026-09-20
-updated: 2026-11-12
+updated: 2026-11-29
 type: concept
 tags: [model, structured-outputs, inference-speed, classifiers, model-routing, token-economics, small-models, decision-centric, probabilistic, real-time, sgnt, jev, ai-industry-economics, evaluation]
 sources:
@@ -14,6 +14,8 @@ sources:
   - raw/articles/2026-09-21_github_ekzhang-openjev-sglang.md
   - raw/articles/2026-10-06_omarsar0_jev-as-a-judge-for-agent-evaluations.md
   - raw/articles/2026-10-19_cloudflare-clairic-extraction-model.md
+  - raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-your-llm-judge-is-hallucinating-too--DQwcuXgA.md
+  - raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-autocomplete-for-actions-system-one--5hhlNHRV.md
 confidence: medium
 ---
 
@@ -99,6 +101,30 @@ Goedecke's September prediction — that labs would ship official fast-decision 
 
 Two open questions partially resolve: the class **is** now a lab SKU (two of the three major labs), and input-only/free-output pricing has become the category standard. Google's multimodal coverage (video/audio/PDF decisions) is a capability axis no launch-era System One model had; its non-saturated probabilities may also matter for confidence-banded routing ([[concepts/calibrated-escalation]]), pending independent eval. Source: https://simonwillison.net/2026/Nov/11/gemini-decisions-api/
 
+## Production deployment: ZoomInfo Agent Teams (2026-11-28)
+
+The first detailed *production* case study for the class — and the strongest evidence yet that the
+decision model's payoff is in **agent verification**, not generation. Brian Kennedy (ZoomInfo, AI
+Engineer, [video](https://www.youtube.com/watch?v=DQwcuXgAIA0)) replaced his team's LLM-as-judge step
+with Jev across **ZoomInfo Agent Teams** (multi-agent orchestration in GTM Studio; specialist agents over
+Salesforce/HubSpot/Slack running GTM workflows). Full analysis: [[concepts/evaluation/llm-as-judge#Judge hallucination as a named failure (AI Engineer, Nov 2026)]].
+
+Why the decision-model interface fit: customers compose **any agent × any tool × any order**, so a
+generative judge would need a bespoke rubric per workflow. Instead every step gets the *same* typed
+battery — one accept/redo/stop choice plus seven receipt-answerable yes/no questions — which is exactly
+the "fixed output space, all questions in one pass" contract above.
+
+Numbers that matter for the category: the incumbent LLM judge measured **65% correct** on 500 labelled
+production steps; Jev caught **74 of the 82** fabricated-success steps it passed, and in 37,000-decision
+shadow mode caught **623 vs 294** of clearly-failed-tool-call steps. Confidence-band routing
+(accept ≥30%, redo/stop ≤5%, escalate the middle to the LLM) means the decision model is a **filter, not
+a replacement** — the same accept-when-confident / escalate-when-unsure policy as
+[[concepts/calibrated-escalation]]. Cost/latency at judge scale: **~10× faster, ~40× cheaper**, with
+every step blocked on its judge.
+
+Also relevant: Scott Roberts (**Workday**, same AI Engineer talk track) uses Jev as *"autocomplete for
+actions"* — see [[#Workday: Jev as autocomplete for actions (2026-11-28)]].
+
 ## Open questions
 
 - Did the Kev/dQwen3.5 fine-tune lineage generalize System One beyond TypeSafe's training recipe (RLCD-free distillation)?
@@ -120,8 +146,34 @@ The HN thread on Google's Decisions API announcement (453 pts / 142 c) is a usef
 - **Portfolio skepticism**: [florkbork] warns Google is simultaneously killing Jules (killedbygoogle.com) with no migration path, doubting the product's longevity; [Catloafdev] counters that a model release with benchmarks is not an app — "it won't simply be 'killed' like apps might." Benchmarks reportedly show Google's model ahead of both OpenAI's and Jev's on the same evals ([iamdelirium]).
 
 Taken together: the category's competitive differentiation is settling on (a) modality coverage, (b) calibration quality, (c) per-unit price, in roughly that order of practitioner weight — not headline accuracy.
+## Workday: Jev as autocomplete for actions (2026-11-28)
+
+Scott Roberts (Workday, AI Engineer, [video](https://www.youtube.com/watch?v=5hhlNHRVxB4)) reports
+experimenting with Jev inside HR and finance workflows at Workday's **11,000+ customer organizations**
+scale, under the framing **"autocomplete for actions: System One from the UI to the DB."**
+
+His diagnosis of the naive agentic loop (user request → decide → run tools → judge → repeat) is that
+**each step is an LLM call, and that's both too much and the wrong tool**:
+
+- **Too much intelligence.** Every hop pays for slow, deliberate, expensive System-2 thought, when most
+  hops in a well-understood workflow are instantaneous recognitions — Kahneman System 1.
+- **Wrong tool.** "LLMs are a hammer looking for a nail." What the loop actually needs is something
+  *fast, smart, easy to use, generalized, and very cheap*.
+
+His reduction is the same one the class is built on, stated from the product side: from a code
+perspective a Jev-like model is **"really just a conditional — if this happens, this should happen"** —
+and the interesting engineering question is *which* of those conditionals are worth exploring. The
+Workday split he works from maps onto that: quick transactional actions (see my payslip, request a day
+off) are System-One territory, while "dive into a ton of data and work out what's going on" stays
+System-Two. This is a useful counterweight to the "no moat" skepticism above — for a vendor shipping
+agentic workflows into 11k orgs, the binding constraint is *per-step latency and unit cost across millions
+of routine actions*, where a single-pass decision model beats any prefill trick wrapped in bespoke
+serving code.
+
 ## Related
 - [[entities/typesafe-ai|TypeSafe AI]] — the lab behind Jev
+- [[concepts/evaluation/llm-as-judge|LLM-as-Judge]] — the agent-verification use case ZoomInfo shipped in production
+- [[entities/workday]] / ZoomInfo — the two Nov 2026 AI Engineer production deployments above
 - [[entities/sgnt-jev-article|SGNT — You Could Have Built Jev]] — first-principles reproduction
 - [[entities/parallel-web-systems|Parallel Web Systems]] — independent eval against production fine-tuned rerankers/classifiers (NDCG@10 0.7 on search reranking; large-label-set and OOD tasks favored internal models; cost-per-document materially higher but likely competitive for teams without own inference infra)
 - [[concepts/structured-outputs|Structured Outputs]] — the schema-validation substrate this class hardens

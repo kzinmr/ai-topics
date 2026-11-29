@@ -2,7 +2,7 @@
 title: "Sean Goedecke"
 tags: [person]
 created: 2026-04-24
-updated: 2026-11-27
+updated: 2026-11-29
 type: entity
 sources:
   - raw/articles/seangoedecke.com--what-requirements-dont-you-have--b9347116.md
@@ -303,6 +303,8 @@ His book is self-published at cost, with the raw PDF freely available on GitHub.
 - Regular podcast guest on engineering and AI topics
 
 ## Recent Articles
+
+- **Just pick the smarter model** (2026-11-28): "in almost all cases, you should just pick the smartest model you can afford" — you pay per token not per solution, so a 5x-pricier model using 1/10 the tokens is 2x cheaper; you don't know your real problems (a signup bug hides an under-provisioned DB and accidentally-working code); intelligence is a quality not quantity difference, mirroring why tech firms hire small elite teams. Full analysis at [[#Just Pick the Smarter Model (Nov 2026)]]. ^[raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md]
 
 - **Getting good at AI takes time and practice** (2026-10-28): direct rebuttal to the (mostly anti-AI) claim that using AI has no learning curve — "just tell the model what you want". Four durable, learnable skills: (1) **supplying the right context** — novices expect the agent to read their mind ("solve my issue" without saying what the issue is, or asking about a Slack problem without connecting the agent to Slack); skilled users notice the agent is missing context and backtrack, and **reflexively include *why*** they want the goal so the agent can make decisions; (2) **knowing what the model can/can't do** — capabilities are weird and hard to predict (he'll ask for architectural ideas but not new feature ideas), and there's a third category of things models are bad at *but can be prompted into being good at* (PR descriptions). Durability argument: **new models get much better at what old models were already good at and only a little better at what they sucked at**, so capability intuition is a surprisingly durable skill — but internalizing it is hard (it took him a while to realize he could ask Copilot to install its own MCP servers, or ask agents to stand up servers and hammer them with curls); (3) **knowing what mistakes models make** — AI code review is a *different skillset* from human code review: off-by-one errors are a human failure class AI code mostly lacks, while AI's common errors are **misalignment** failures (over-engineering unimportant areas, trading off real requirements for made-up ones). Superficial fluency dazzles reviewers — exhaustively commented/tested, sophisticated features — so "you ought to be very suspicious about new mutexes, which are often introduced to satisfy completely insignificant edge cases"; (4) **rapidly skim-reading AI slop** — a "silly" but practically critical skill: letting the eyes flow over verbiage until the specific claims and evidence appear, rather than burning time and emotional energy cutting through the foliage. Obsolescence question answered with the **centaur age** analogy: as in chess, human+machine pairing beating either alone "may last decades", so these skills are worth building just as React was worth learning despite likely obsolescence. Balanced conclusion: he calls it "a mistake to go *fully* into AI, because **LLMs reward expertise**, which is best gained by hand" — but never practicing means never getting good, and advising others to avoid AI entirely "is doing them no favors". Frame: working with AI is "like working with a really weird person: a savant with mad skills in some areas and huge gaps in others, a prolific but inexpert communicator, a workaholic with no long-term memory". Skills he lists as omitted: when to abandon/steer a session, splitting work between agents, when to trust vs verify, cost-minimizing with smaller models. Direct companion to [[concepts/llm-expertise-amplification]] and [[concepts/agentic-engineering]]. ^[raw/articles/seangoedecke.com--getting-good-at-ai-takes-time-and-practice--73bdae48.md]
 
@@ -619,11 +621,50 @@ Wiki relevance: the strongest "detection as power struggle" framing to date; com
 
 Source: [[raw/articles/seangoedecke.com--who-gets-to-decide-if-something-is-written-by-ai--11be4583.md]]
 
+### Just Pick the Smarter Model (Nov 2026)
+
+His clearest statement of the anti-cost-optimization position, and a direct counterweight to the
+cheapest-viable-model orthodoxy (and to his own System-One/cheaper-model writings — the two coexist
+because they operate at different layers, see below). Targets two pieties: "existing models are already
+smart enough for any task" and "choosing the smallest possible model is a core AI skill." His verdict:
+**"in almost all cases, you should just pick the smartest model you can afford."**
+
+Four arguments:
+
+1. **More expensive models are often cheaper.** You pay per token, not per solution. A model 5× the price
+   that solves the problem in 1/10 the tokens is 2× more cost-efficient. Cost-per-token comparisons are
+   therefore the wrong unit — cf. [[concepts/token-economics]].
+2. **You don't know what problems you really have.** "Reality has a surprising amount of detail." A
+   signup bug conceals an under-provisioned database, code that works only accidentally, silently dropped
+   attempts. A model just smart enough for the *stated* problem can't see the stack underneath; the
+   valuable one tackles the stack.
+3. **Almost all problems are soluble with sufficient intelligence.** Modern products are more complex than
+   any individual human, yet teams of intelligent humans operate them for years — so the right resource to
+   throw at the problem is intelligence, not clever economizing.
+4. **Intelligence is a difference in quality, not quantity.** The durable advantage of tech firms over
+   traditional ones is hiring the smartest people they can afford rather than an army of just-smart-enough
+   ones; small strong teams find solutions "those other engineers would never see, no matter how much time
+   they had." He extends the analogy directly to model choice.
+
+Phenomenological claim: he "can feel the difference between a smart model and a dumb model almost
+minute-by-minute as I work, in how it talks to me, what kinds of problems it raises, what areas it
+considers important" — which is why he invests in tracking the current best model or model combination.
+Prescription for managers: hire the smartest humans and **rent the smartest LLMs you can afford**.
+
+**How this squares with his System-One writing** ([[concepts/system-one-models]]): Goedecke's Jev pieces
+advocate cheap fast models *for typed decisions* (classify, route, score, extract). This post governs
+*open-ended problem solving*, where token efficiency follows from raw intelligence. Read together the two
+positions give a policy: pay for intelligence on reasoning steps, drive routine decisions with cheap typed
+models. See also [[concepts/token-economics]], [[concepts/model-routing]], [[concepts/oracle-model-routing]].
+
+Source: [[raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md]]
+
 ---
 
 ## Sources
 
 - raw/articles/seangoedecke.com--when-in-doubt-flail-about--d1a2a175.md
+- raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md
 - raw/articles/seangoedecke.com--notes-on-openais-perplexity-reveal--a2eebf0c.md
 - raw/articles/seangoedecke.com--the-o3-geoguessr-prompt-did-not-work--c4335530.md
 - raw/articles/seangoedecke.com--why-output-caching-doesnt-work--a8a0b7c4.md

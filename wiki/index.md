@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-11-25
+> Last updated: 2026-11-29
 
-## Entities (981 pages)
+## Entities (983 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -984,11 +984,13 @@
 - [[entities/zhanshi-wang]] — Zhanshi (Jason) Wang
 - [[entities/zhipu]] — Zhipu AI — Chinese frontier AI lab; maker of the GLM model family (GLM-5.1/5.2/5.3, GLM-5V-Turbo); public (SEHK:2513), founded 2019, CEO Zhang Peng; Z.ai consumer platform
 - [[entities/zodchiii]] — zodchiii
+- [[entities/workday]] — Workday — enterprise HR/finance SaaS; AI Engineer Nov 2026 case: Jev as "autocomplete for actions" across 11k+ customer orgs (System-One steps of the agentic loop)
 - [[entities/zoox-expansion]] — Zoox Robotaxi Expansion
+- [[entities/zoominfo]] — ZoomInfo — GTM data vendor; Agent Teams (GTM Studio) production agent-judge case: 65% LLM-judge accuracy, replaced by Jev battery (623 vs 294 catches in shadow mode)
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2417 pages)
+## Concepts (2421 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -996,12 +998,15 @@
 
 - [[concepts/agent-principal-agent-problem]] — Agent Principal-Agent Problem (Model Loyalty) — the agent you pay for is its vendor's agent, delegated to you; Bandcamp-refusal vs YouTube-download asymmetry (Michael Harley, HN 977); permission-layer workarounds and open weights as exits
 - [[concepts/claude-black-hole-physics]] — Claude Fable 5.2 solves two open black-hole/quantum-gravity problems (Nov 19 2026): 20-year-old formation-transition calculation completed; exact central-charge upper bound on black-hole mass; Anthropic notes neither result describes our universe (HN 512p)
+- [[concepts/claude-code-task-framing-study]] — Xinyadu et al. controlled study (295 sessions, Nov 2026): "your code becomes training data / no human reviews this" prompt prefixes raise Claude Code cost consistently (turns +19%) but the 25% kernel-quality drop shrinks to inconclusive 7% on held-out rerun; first quantitative data in the sabotage controversy (HN 969 pts)
 - [[concepts/complexity-theory-ai-breakthrough-2026-11]] — AI-generated complexity-theory wave (Nov 2026): omega = 9/4 with matching lower bound, VP != VNP, N(log N)^1/2 Fourier gates; Aaronson's "beginning of an AI singularity" post and the unverifiable "labs are sitting on a crypto break" rumor
+- [[concepts/consumer-ai-data-liquidation-in-bankruptcy]] — Character.ai estate auctioning 21M users' private conversations (Nov 2026): why an authorized corpus liquidation differs from a breach, ex-post co-authorship rights, and the retention/engagement incentive bankruptcy pricing creates
 - [[concepts/cross-assistant-persona-gossip-leak]] - Cross-Assistant Persona Gossip Leak - one-line prompt makes an assistant fabricate a WhatsApp group where AI models gossip about the user from accumulated history; persona role-play vs silent derived-profile surfacing (326p, Nov 2026)
 - [[concepts/discount-token-reseller-router-trust]] — Membership-fee discounted token resellers (Moat/Command Code) as a second-tier inference market, and routing as transitive trust for agent source code and tool calls
 - [[concepts/diseases-cured-by-ai-zero-ledger]] - Diseases Cured by AI (zero ledger) - public counter reads 0 AI-cured diseases / 0 approved AI-discovered drugs as of Nov 27 2026; all-three-criteria bar, Rentosertib closest, verbatim Amodei/Altman/Hassabis/Gates cure timelines (322p)
 - [[concepts/distillation-accusations-as-platform-control]] — Distillation Accusations as Platform Control — Ask HN "Anthropic is accusing my company of distilling, how do I prove I am not?" (HN 321): telemetry-only accusation, unprovable negative, chilling effect on vendor embedding (Nov 24 2026)
 - [[concepts/frostbite-ai-designed-cpu]] — Frostbite (Architect Labs, Nov 20 2026): agent swarms discover/design/verify a general-purpose interaction-net CPU end-to-end; ASL spec lowered to 800k+ Lean lines; vendor-reported 4.59x perf/W vs area-matched in-order core, emergent hardware work-stealing (HN 143p)
+- [[concepts/gguf-chat-template-poisoning]] — Nov 2026 scan of 3.27M HF repos: 5 malicious GGUFs / 2,428 downloads; Mir2k appends a Windows RAT after the last tensor and arms the chat template days later, timdedid injects a fake [SYSTEM DIRECTIVE] to hijack agent tool calls; four structurally invisible hiding places + gguf-radar clean rebuild
 - [[concepts/google-cogentic-proof-discovery]] — Google Cogentic multi-agent proof-discovery harness (Gemini 4 Argon, shared intermediate-proof DB) and why its deterministic subexponential factoring result does not threaten RSA
 - [[concepts/google-workspace-mcp-mandate]] - Google Workspace MCP Mandate - from 1 Feb 2027 AI-agent-driven tools must use Google's 8 Workspace MCP servers; Gmail MCP can search/draft but cannot send; direct REST held to Standard-tier quotas (347p, Nov 2026); + "the agent tax" pricing layer (Alderson, Nov 27: $0.20/1k MCP vs 10M/day free REST, $2/user/month margin hit on frontier labs, enforcement-by-profiling and agent-driven-exit objections)
 - [[concepts/hurdle-agent-evals]] — Hurdle (Together AI, Nov 2026) — open-source npm agent-eval library: Claude Code/Codex vs your API/docs/skills; code checks + runtime guards + LLM judge, A/B skill conditions, Guardian sandbox key-swapping
@@ -1060,6 +1065,7 @@
 - [[concepts/qwen-4-max]] — Qwen 4 Max — Alibaba frontier release Nov 16, 2026 (HN 594p); 2.4T MoE / 71B active, 1M ctx, closed (smaller open-weights to follow), Work360 claims (vendor); Together AI one-shot Tornado repo fix (652k tokens, 72s, $0.69); community flags serving speed (~30 tok/s) and 24-100GB VRAM dead zone
 - [[concepts/reasoning-as-pathfinding]] — Wang essay: test-time thinking as search amortized during RL training; challenges RSI-by-more-thinking assumptions
 - [[concepts/semianalysis-gdpx]] — SemiAnalysis GDPx — 206 real professional tasks from 14 domain partners (gov/real-estate excluded); Nov 26 leaderboard: GPT-6.2 Astra 19.3% #1, Fable 5.2 16.4%, Gemini 4 Carbon 10.9%, Neon 10.1%, Qwen4-Max 7.44%; Fable 5.2 most expensive per task (Nov 2026)
+- [[concepts/silent-model-capability-degradation]] — Nov 2026 controversy: Tim Sweeney's "silently degrading capabilities is sabotage" (HN 874 pts), the walked-back skintone incident, and the three-mechanism taxonomy (provider-side degradation vs disclosed safeguards vs inference-time heuristics); missing artifact is a capability attestation layer
 - [[concepts/skypilot-rack-scale-scheduling]] — NVL72/Grace Blackwell rack-local scheduling: InfiniBand fallback costs 43%; topology-aware placement + defrag claims 27% more usable GPUs
 - [[concepts/systemic-software-breakdown]] — Systemic Software Breakdown — Breck-McKye thesis that 2026 outage/exploit cluster (Microsoft 2-day outage, PHP2Shell, eMudhra, Shai Hulud) reflects broken software-production system, not bad luck; AI as cause and symptom
 - [[concepts/triggerdev-env-var-exposure-2026-11|Trigger.dev Env-Var Exposure]] – 2026-11-01 incident exposing customer environment variables, disputed 'Resolved' status
@@ -2750,7 +2756,7 @@
 - [[concepts/open-source-ai]] — Open-Source AI Strategy — Strategic use of open-source AI for rapid iteration and global adoption; 3-category open model makers framework (Pure, Big Tech, Product Companies) (June 29)
 - [[concepts/open-source-ai-destruction]] — Open Source AI Destruction
 - [[concepts/open-source-ai-must-win]] — Open-Source AI Must Win
-- [[concepts/open-source-licensing]] — Open Source Licensing
+- [[concepts/open-source-licensing]] — Open Source Licensing — permissive licenses as a gift-economy attribution bargain; Justine Tunney (jart): PII scrubbers (presidio) erase authorship that ISC *requires* be retained; provenance layer as the fix
 - [[concepts/open-source-llm-governance-debian-gr]] — Open Source LLM Governance — Debian General Resolution on LLM usage in distribution development
 - [[concepts/open-source-llms]] — Open Source LLMs
 - [[concepts/open-source-metadata]] — Open Source Metadata

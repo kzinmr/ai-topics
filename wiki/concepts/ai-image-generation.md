@@ -6,15 +6,17 @@ aliases:
   - text-to-image
   - image-synthesis
 created: 2026-04-25
-updated: 2026-08-11
+updated: 2026-11-29
 tags:
   - concept
   - image-generation
   - model
   - multimodal
+  - code-driven-imagery
 status: complete
 sources:
   - raw/articles/minimaxir.com--2025-11-nano-banana-prompts--a1691cff.md
+  - raw/articles/simonwillison.net--2026-nov-28-code-driven-ai-illustrations--a1b87781.md
   - url: "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
     title: "The Ultimate Nano Banana Prompting Guide (Google Cloud)"
   - url: "https://arxiv.org/abs/2204.06125"
@@ -82,12 +84,58 @@ Negative prompt: distorted hands, 6 fingers, deformed face, low quality, blurry
 | **Text Rendering** | Text in images becomes garbled | Specialized models, character recognition loss |
 | **Copyright/Ethics** | Training data rights issues | SynthID watermarking, regulation |
 
+## Code-Driven Images vs Dedicated Image Models (Simon Willison, Nov 2026)
+
+Willison's **strongest argument for code-driven images over dedicated image models** — a frontier-model
+capability claim rather than a tooling claim. Frontier text-output LLMs released in H2 2026 became good
+enough at *visual reasoning* that you can get a useful (often aesthetically impressive) image by having
+the model **write the image as code** instead of sampling pixels.
+
+**Demonstration.** In AI Studio, `Gemini 4 Neon` produced a 1970s-style SVG poster promoting the Kakapo
+recovery project from a single prompt, iterating through visible mistakes ("Make the kakapo a bit more
+realistic, especially the face", "The text here doesn't fit the pill") and running Google searches to
+fill in research facts, which Willison checked and found correct.
+
+**Why code beats pixels for non-photoreal work:**
+
+| Property | Dedicated image model (bitmap output) | Code-driven image |
+|---|---|---|
+| Editability | Re-prompt / annotate; whole image regenerates | Edit the SVG/HTML/script directly, or open in Inkscape/Illustrator/Boxy SVG |
+| Layer control | Inherently **flat** — no per-element access | Every element addressable |
+| Typography | Text drawn as shapes → no font consistency | Real font-based typography |
+| Failure mode | Zoom-in glitches/artifacts | Deterministic output, reviewable source |
+
+The mechanism generalizes past SVG: a model in a **coding-agent environment** can target *any* image
+mechanism expressible as a file or script — generated image files, HTML/CSS, 2D canvas, Blender scripts,
+WebGPU shaders, PDF. Willison ties this to the **vibe game development** explosion: Claude Opus 5.5,
+GPT-6 Astra and Gemini 4 Neon produce good-enough game assets (3D models, textures, sprites) entirely by
+writing code, which makes reuse/remixing "a case of the model writing even more code."
+
+**Where bitmap models still win**: photorealism. Also notes a counter-innovation he'd missed —
+**Ideogram 4.0** claims bounding-box layout control via structured JSON prompting, partially closing the
+element-control gap.
+
+**The Anthropic product-gap reversal (bitter-lesson framing).** Willison had predicted Anthropic was at a
+"serious product gap" for lacking an image model while OpenAI and Google shipped ChatGPT Images / Nano
+Banana (plus Veo/Omni and the now-sunset Sora) — material because "the business world still runs on
+PowerPoint." His reversal: Claude now produces compelling presentations and website designs, and
+**Claude Design** is a full design-system platform, all built around code-driven images. He reads it as
+"another variant of the [[concepts/rich-suttons-bitter-lesson|bitter lesson]]": a specialist image model
+looked necessary for design work, but general text-output LLMs kept getting capable enough to do visual
+design by writing code.
+
+Sources: [simonwillison.net](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) ·
+`raw/articles/simonwillison.net--2026-nov-28-code-driven-ai-illustrations--a1b87781.md`
+
 ## Related Concepts
 
 - [[concepts/nano-banana-2]] — Google's latest image generation model (successor to Nano Banana)
 - [[entities/minimaxir-com]] — Max Woolf's Nano Banana prompt-engineering methodology (Nov 2025)
 - [[concepts/reverse-engineering]] — Image generation model analysis
 - [[concepts/inference/sglang]] — Inference optimization (also applied to image generation)
+- [[concepts/rich-suttons-bitter-lesson]] — Willison's explicit frame for the code-driven-image reversal
+- [[concepts/vibe-coding]] — vibe game development as the same code-driven-asset mechanism
+- [[entities/simon-willison]] — author of the code-driven-images argument
 
 ## Sources
 

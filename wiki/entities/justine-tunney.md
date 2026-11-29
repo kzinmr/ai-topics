@@ -2,7 +2,7 @@
 title: "Justine Tunney"
 type: entity
 created: 2026-05-04
-updated: 2026-08-04
+updated: 2026-11-29
 tags:
   - entity
   - person
@@ -18,6 +18,7 @@ sources:
   - https://justine.lol/matmul/
   - raw/articles/justine.lol--matmul--95d4772b.md
   - raw/articles/justine.lol--rseq--3947646a.md
+  - raw/articles/jart.dev--history--cca3e6be.md
 ---
 
 # Justine Tunney
@@ -78,6 +79,36 @@ Tunney received a job offer from Google's Gradient Canopy team to improve TPU pe
 ### Llamafile
 
 Created a zero-dependency, single-file executable for running LLMs locally by bundling weights and `llama.cpp` into a Cosmopolitan Libc binary. Democratized local LLM access. 32% organizational adoption reported.
+
+## Positions & Writings
+
+### AI Training Shouldn't Erase Authorship (Aug 2024, jart.dev)
+
+Tunney's most direct statement about AI training data, and the ethical complement to her technical
+open-source work. She quit Google in 2018 to work as an open-source hobbyist (Cosmopolitan, published under
+the permissive **ISC license**), explicitly as a **gift economy** bet: BSD-style licenses forfeit
+monetization, so the compensation is attribution — "Folks see my name at the top of each source code file,
+and they remember that I was someone who helped them."
+
+Her grievance is that frontier models trained on that code **return the substance but not the credit**.
+Asking Claude "what sort of code has Justin Tunney wrote?" yields "the faintest idea" — it instead
+misattributes her to a 13-year-old Wall Street protest, so the only surviving trace of her public identity
+is the least flattering one. **Mechanism she identifies**: data builders treat authorship metadata as PII;
+she names Microsoft's **presidio** as representative of the GitHub-scraping scrubbers that strip names, git
+metadata and copyright comments, keeping "the wisdom and alpha my code contains, and not the story of the
+people who wrote it."
+
+Her normative claim is a *licensing* claim, not merely a courtesy: "if these AIs like Claude are learning
+from my code, then what I want is for Claude to know and remember that I helped it. **This is actually
+required by the ISC license.**" Full analysis: [[concepts/open-source-licensing]].
+
+Stakes framing: "Imagine if Isaac Newton's name was erased, but the calculus textbooks remained" —
+attributed publication being the pillar that made science work for 500 years, and role models (Linus
+Torvalds for her) the mechanism by which children enter programming. She contrasts early Google, which
+"didn't just provide knowledge, but also connected visitors with webmasters" via PageRank, against today's
+de-attribution, and predicts the robots.txt-style trust collapse that follows when the sharing contract
+breaks. Her constructive ask is provenance infrastructure, not scrubbing: "AI can help us discover the
+provenance of ideas. It can illuminate who the unsung heroes are."
 
 ## Cross-References
 

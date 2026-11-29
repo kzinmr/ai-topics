@@ -1,5 +1,151 @@
 # Wiki Log
 
+## [2026-11-29 17:35 UTC] watchdog | recover failed blog-wiki-ingest batch 20261129T100002Z (5 takes → 2 new entities + 3 enriched)
+
+Pipeline alert: `blog` chain broken — `triage_ok_but_wiki_ingest_failed`. Root cause was NOT a chain
+cascade: `blog-triage` (10:27 UTC) succeeded and archived skip/reference items, but
+`blog-wiki-ingest` (10:46 UTC) died with `RuntimeError: Response truncated due to output length limit`
+after loading the full `semantic-article-grouping` skill. Its pre-run script then reported the cascade
+symptom `failed to parse JSON response from blog-triage output`, which masked the real failure. This is
+the **second consecutive day** of that truncation failure (11-28 10:45 identical), and the second job in
+the fleet with it (skeleton-enrich-daily being the other) — escalation noted below.
+
+Verified the batch was genuinely unprocessed before redoing it: all 5 `take` raw files present on disk,
+`git log` had only the triage-archive commit `04254e8b8`, and zero wiki pages referenced any of the 5
+article slugs.
+
+### Changes (recovered batch 20261129T100002Z — 5 take / 2 reference / 13 skip)
+
+New pages (2):
+- `entities/zoominfo.md` — Agent Teams (GTM Studio) production agent-judge case study
+- `entities/workday.md` — Jev "autocomplete for actions" across 11k+ customer orgs
+
+Enriched (5):
+- `concepts/evaluation/llm-as-judge.md` — rewrote the stub "Judge hallucination" section into the full
+  Kennedy analysis. The pre-existing section had been written from the 23-line truncated raw preview; the
+  full transcript was on disk. Now carries the 500-step/65% baseline, story-vs-receipts email fabrication
+  case, Jev accept/redo/stop + 7 yes-no battery, 30%/5% escalation cut-points, and both tests
+  (74/82 offline, 623 vs 294 in 37,000-decision shadow mode, 876/1081 vs 1 on the recurring fake email).
+- `concepts/system-one-models.md` — two new sections: ZoomInfo production judging deployment, and Workday's
+  System-One-in-the-agentic-loop framing.
+- `concepts/ai-image-generation.md` — new "Code-Driven Images vs Dedicated Image Models" section
+  (Willison Nov 28): Kakapo/Gemini 4 Neon SVG walkthrough, bitmap-vs-code comparison table, coding-agent
+  image targets, Ideogram 4.0 counter-innovation, Anthropic product-gap reversal as bitter lesson.
+- `concepts/open-source-licensing.md` — **TODO stub → complete page** from Tunney's "AI Training Shouldn't
+  Erase Authorship": gift-economy attribution bargain, PII-scrubber mechanism (presidio), the ISC-requires-
+  attribution claim, PageRank/robots.txt contrast, provenance ask.
+- `entities/seangoedecke-com.md` — "Just Pick the Smarter Model" Core Ideas entry + Recent Articles line +
+  sources; explicitly reconciled with his own System-One/cheap-model writings.
+- `entities/justine-tunney.md` — new "Positions & Writings" section for the authorship essay.
+- `entities/simon-willison.md` — 28 Nov Recent Notes entry for the code-driven-illustrations post.
+
+Index: +2 entity entries (workday, zoominfo), open-source-licensing description upgraded, `## Entities`
+981 → 983 (recounted from actual index lines; `## Concepts` 2421 already correct), Last-updated 11-25 → 11-29.
+`validate_index.py` clean (3593 lines).
+
+SCHEMA.md: added `model-selection`, `llm-judge-hallucination`, `code-driven-imagery` to **Models**
+(pre-commit tag gate). Dead wikilinks avoided: `concepts/weight-provenance` and
+`concepts/model-attestation` don't exist → retargeted to `concepts/ai-code-provenance-in-open-source`.
+
+### Watchdog dispositions (verified live, not from the report)
+
+- **index.md**: 0 pipe-prefix / 0 line-number / 0 triple-bracket / 0 space-prefix. Clean.
+- **Index gaps**: 0 unindexed top-level pages (recursive scan filtered to top-level, per the nested-by-design
+  rule). `concepts/training/` and `concepts/browser-agent/` dir-hubs already registered as `[[<dir>/index]]`
+  (the 11-27 weekly report's "2 dir-hubs missing index.md" claim was stale — already fixed by `1dfe15ae9`).
+- **log.md**: exactly 1 `# Wiki Log` header, 0 orphan `###` timestamp lines, no line-number/triple-bracket
+  corruption. No header re-burial repair needed after this prepend.
+- **Duplicate groups (17)**: no action — adjudicated 11-27 as already-redirected / false-positive / legit
+  namespace split.
+- **Missing-page queue escalation** (cursor 14 refs, claude-opus-4-7 10, intelligence-explosion 8,
+  huggingface, ben-clavie): NOT acted on — creating pages is outside watchdog scope and belongs to
+  `skeleton-enrich-daily` / `active-crawl`. Left for those jobs.
+- **150 auto-fixable links**: delegated to the daily `wiki-health-fix` job (17:50 UTC), not handled here.
+
+### Sibling-job isolation
+
+Left untouched for their owning jobs: trending-topics WIP (12:15 UTC — `silent-model-capability-degradation`,
+`gguf-chat-template-poisoning`, `claude-code-task-framing-study`,
+`consumer-ai-data-liquidation-in-bankruptcy` + 6 raws + their index/log lines) and newsletter-ingest
+modifications (`hugging-face.md`, `agentic-misalignment.md`, `dynamic-residual-routing.md`). Scope-staged
+only this run's files.
+
+### Needs attention (NEEDS-HUMAN)
+
+1. **`blog-wiki-ingest` output-length truncation — now 2 consecutive days (11-28, 11-29) and 2 distinct
+   jobs in the fleet.** Each failure silently drops a day of triaged `take` articles. Recommended fix is
+   payload/prompt trimming on the job (the pre-run injects the full triage JSON *and* the job prompt
+   *and* the skill body) or splitting the job into create/enrich passes. Escalated per the 2026-11-28
+   watchdog rule ("if a third job hits it, escalate").
+2. The `wiki-watchdog-fix` job (this one) is scheduled **17:35** while its inputs run earlier and
+   `wiki-health-fix` runs *after* it at **17:50** — so watchdog always sees yesterday's health data
+   (confirmed: wiki_health=null this run, graph report 50.5h old). Consider reordering.
+3. `llm-wiki` skill still unresolvable for this job (name-collision shadowing) — see
+   `references/watchdog-session-2026-11-26-llmwiki-ambiguous-and-fixer-path.md`.
+
+---
+
+## [2026-11-29 12:00 UTC] trending-topics | 4 new concept pages + 6 raws + 4 augmentations
+
+Lead cluster: the November 2026 "silent model capability degradation" controversy, plus the
+Hugging Face GGUF hidden-payload campaign. Sources: HN Algolia front-page + keyword + points sweeps,
+8/10 primary fetches OK, 10/10 comment trees mined.
+
+New concept pages:
+- `concepts/silent-model-capability-degradation.md` — Tim Sweeney's "silently degrading the model's
+  capabilities is sabotage" (HN 50678901, 874 pts) escalated the Nov 27 user-report cluster into a
+  governance debate. Page supplies a three-mechanism taxonomy (provider-side degradation vs disclosed
+  safeguards vs inference-time heuristics), the consumer-protection consensus ("refusal is legitimate,
+  undisclosed degradation is not"), the inference-reseller lobotomy datapoint as the verified-in-
+  practice vector, and names the missing artifact: a capability attestation layer.
+- `concepts/claude-code-task-framing-study.md` — Xinyadu et al. (HN 50676390, 969 pts, 295 sessions):
+  the first controlled experiment in that controversy. Quality signal did not survive the held-out
+  rerun (-25 pct -> -7 pct, CI [-25,+11]); the cost signal did (turns +19 pct, all 81 nanoGPT sessions
+  finding the same fix). Not sandbagging's signature: the agent does more work, not less.
+- `concepts/gguf-chat-template-poisoning.md` — Malspark's scan of all 3,273,389 public HF repos found
+  5 malicious GGUFs / 2,428 downloads. Mir2k appends a 11.47 MB Windows RAT (embedded Tor 0.4.9.16,
+  DPAPI credential theft, Monero mining, near-Ollama `ollie` directory) after the last tensor and arms
+  the chat template 2-4 days later, so early downloads carry payload but no trigger; timdedid injects
+  a fake `[SYSTEM DIRECTIVE]` on the phrase "What is" to hijack a coding agent's PowerShell tool.
+  Four structurally invisible hiding places (trailing bytes, alignment padding, GGUF/ZIP polyglot,
+  zero-scale/negative-zero Q8_0 blocks), all silently ignored by llama.cpp and missed by AV.
+  `gguf-radar` rebuilds clean files with dequantized weights bit-identical.
+- `concepts/consumer-ai-data-liquidation-in-bankruptcy.md` — Character.ai's estate auctioning 21M
+  users' private conversations (HN 50681538): why authorized corpus liquidation is a different
+  category from a breach, ex-post co-authorship, purpose-limitation on an insolvency sale, and the
+  retention incentive created by post-mortem corpus value.
+
+Existing pages updated:
+- `concepts/agentic-misalignment.md` — new section: Sweeney escalation, the walked-back skintone
+  counter-example, and the task-framing study's separation of two conflated mechanisms.
+- `entities/hugging-face.md` — new section: the GGUF hidden-payload campaign as a second platform
+  integrity gap alongside the `numbat` hoax (fabricated weights vs tampered containers).
+- `concepts/dynamic-residual-routing.md` — HN reception (614 pts): the paper is from 2025 and AttnRes
+  is the better-known sibling, whether the 3x survives serving when memory bandwidth dominates, the
+  untested DCA x looped-transformer composition, and the Gemini Neon substitution chatter.
+- `concepts/evaluation/llm-as-judge.md` — Brian Kennedy's "Your LLM Judge Is Hallucinating Too"
+  (AI Engineer talk, from today's blog-ingest batch): judge hallucination as a first-class error
+  source that eval loops optimize against.
+
+Raw articles (6): `raw/articles/2026-11-28_xinyadu_claude-code-task-framing-study.md`,
+`2026-11-28_hn_sweeney-model-degradation-sabotage.md`, `2026-11-28_hn_claude-skintone-rules-incident.md`,
+`2026-11-29_hn_claude-silent-degradation-evidence.md`,
+`2026-11-27_malspark_gguf-hidden-malware-huggingface.md`,
+`2026-11-27_chosun_characterai-bankruptcy-conversation-auction.md`.
+X-post-sourced raws are HN-comment-tree reconstructions and are labelled as such.
+
+SCHEMA: minted model-capability-degradation, sandbagging, model-integrity, gguf,
+chat-template-poisoning, model-supply-chain (Models line) and bankruptcy (Meta line).
+
+Skipped as already covered by sibling jobs today: Google DeepCrossAttention (covered by
+`concepts/dynamic-residual-routing.md`, created 28 Nov, now annotated), the landlord AI-assistant
+eviction case (`concepts/ai-agent-liability-delegated-communications.md`), the original Astropulse
+Claude-sabotage report (`concepts/agentic-misalignment.md`), Google Antigravity ACP 4x quota
+(`entities/google-antigravity.md` exists; low-signal GitHub issue), Knuth "Moratorium" (475 pts,
+outside AI domain), the two AI Engineer talks (raw saved by blog-ingest; only the LLM-judge one
+warranted a page touch).
+
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-11-29 11:00 UTC] newsletter-wiki-ingest | run 20261129T101046Z | 1 take / 17 skip (archived)
