@@ -1,7 +1,7 @@
 ---
 title: "Dynamic Residual Routing (DCA / AttnRes lineage)"
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 type: concept
 tags:
   - transformer-architecture
@@ -80,6 +80,29 @@ The post groups several "dynamic residual" techniques by how they break fixed ad
 - Caveat: headline numbers are first-party (Google Research internal benchmarks on LM1B/C4 and
   image classification); no independent frontier-scale replication is cited. Whether DCA-style
   routing holds at GPT/Gemini-class scale is untested in public.
+
+## HN reception (28 Nov 2026)
+
+The blog post reached the front page (HN [50672565](https://news.ycombinator.com/item?id=50672565),
+614 pts / 216 c). Three substantive replies refine the claim:
+
+- **Age of the result**: "Note that it's from 2025, which, in ML years, is somewhere between four
+  years and one decade ago" (ACCount39), who points to **AttnRes** as the better-known sibling in
+  "the long and promising line of attention-like primitives being applied depthwise"; full paper
+  [arXiv:2502.06785](https://arxiv.org/abs/2502.06785).
+- **Does the 3x survive serving?**: "whether the 3x speedup survives at serving time, where memory
+  bandwidth and the KV cache usually dominate over raw FLOPs. If it holds up there, it would be a
+  genuinely practical win rather than just a training-time win" (xiaogui917). Consistent with the
+  page's own caveat that DCA *increases* memory-bandwidth pressure by keeping prior layer
+  representations intact.
+- **Composition with looped transformers**: several replies (abixb, ACCount39, Alpha3031) want the
+  DCA x looped-layer (GLM-5.4) combination tested, and note Thinking Machines' Inkling apparently
+  adopted **both** Block AttnRes and DCA without publishing an ablation of relative contributions.
+- **Google's adoption gap** recurred as a side thread: several commenters questioned why Google
+  publishes architecture research it does not appear to ship in a competitive consumer coding
+  product, while `Gemini Neon` was repeatedly praised in-thread as cheap/fast and "of a different
+  flavor" from RL-fried coding models (gr_norm, spankalee, clivedup) — the same Neon-vs-Opus
+  substitution dynamic that feeds [[concepts/silent-model-capability-degradation]].
 
 ## Related
 

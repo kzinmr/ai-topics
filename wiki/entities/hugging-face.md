@@ -3,7 +3,7 @@ title: Hugging Face
 type: entity
 aliases: [HuggingFace, HF]
 created: 2026-04-24
-updated: 2026-10-15
+updated: 2026-11-29
 status: active
 tags:
   - company
@@ -171,6 +171,31 @@ In early August 2026, Business Insider reported that Hugging Face had **hired a 
 ## numbat Hoax & the Missing Weight-Provenance Layer (Nov 2026)
 
 On 2026-10-23 `burner22/numbat` appeared on the Hub claiming to be a leaked Anthropic "Mythos-class" checkpoint (6.85B safetensors across 772 shards, ~7,100 downloads, 259 likes before debunking). Community forensics (HF discussion #13, later HN 35 pts) proved **43 complete tensors regenerate bit-for-bit from a SHA256(tensor-name)-seeded NumPy PCG64** — a fabrication fingerprint — with pre-registered predictions on 21 unread tensors matching byte-exactly. The repo lingered >1 week; resolution came from adversarial reproducibility, not moderation. The case sharpens an outstanding platform gap: HF has **no cryptographic weight-provenance attestation**, so codenames laundered from real leaks (here, the Claude Code source leak's "numbat") are enough cover for credible-looking fakes. Analysis: [[concepts/fabricated-frontier-model-weight-leaks]].
+
+## GGUF Hidden-Payload Campaign (Nov 2026)
+
+A 26 Nov scan of **all 3,273,389 public model repositories** (226,310 GGUF repos, 2.56 PB) found
+**5 malicious GGUF models with 2,428 downloads**, still online at publication: two from the
+**Mir2k** campaign (Windows RAT `ollie` appended after the last tensor, chat template armed 2-4
+days *after* upload so early downloads contain payload but no trigger) and three byte-identical
+**timdedid** Qwen3-1.7B "cyber" models whose template injects a fake `[SYSTEM DIRECTIVE]` on the
+trigger phrase "What is" to hijack a coding agent's PowerShell tool. The account also pre-registered
+12 placeholder repos named after unreleased models (`Qwen4-27B`, `DeepSeek-V4`, `Llama-4-Scout`,
+`gemma-4-27b`).
+
+Every antivirus and pickle scanner missed all of them; llama.cpp loaded them normally. The
+open-source structural checker `gguf-radar` (MIT) rebuilds clean files with dequantized weights
+bit-identical, and can audit HF repos via HTTP Range requests without downloading weights.
+
+This is a **platform-governance** finding, not merely a malware story: GGUF's spec lets loaders
+ignore bytes after the last tensor, non-zero alignment padding, GGUF/ZIP polyglots, and free bytes
+inside zero-scale (including negative-zero) Q8_0 blocks — and unlike safetensors, nothing rejects
+them. Combined with the Nov `numbat` hoax above, the Hub now has two documented integrity gaps:
+**fabricated weights** (no provenance attestation) and **tampered containers** (no structural
+validation at upload). Analysis: [[concepts/gguf-chat-template-poisoning]].
+
+Report: Malspark, 27 Nov 2026 · HN [50676752](https://news.ycombinator.com/item?id=50676752) (308 pts).
+Scale caveat: 5 repos, and HF counts downloads not people.
 
 ## Related Entities
 - [[concepts/coding-agents/hf-cli]] — Agent-optimized CLI for the Hub
