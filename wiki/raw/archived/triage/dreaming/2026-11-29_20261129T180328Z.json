@@ -1,0 +1,68 @@
+{
+  "archived_at": "2026-11-29T18:26:41.279144+00:00",
+  "triage_run_id": "20261129T180328Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming-group 上流(truncated)は 10 RSS/0 newsletter/224 raw を 8 cluster に束ね 0 take/3 reference/5 skip。3 reference(llm-judge hallucination, Workday System One, Goedecke smarter-model)はいずれも同日 blog-wiki-ingest(commit 539a07476)が専有 section で収録済み→追加 gap 無し。Pattern E で 41 never-archived を probe したが、AI 系は dwarkesh/martinalderson/minimaxir/the-decoder の 4 件が rich coverage 既存、残りは非 AI・Cohere ローカライズ版マーケ。Takes=0 / reference 0(既存)/ skip 全件。",
+  "decisions": [
+    {
+      "item_id": "dreaming-ref-c1-llm-judge-halluc",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Your LLM Judge Is Hallucinating Too - Brian Kennedy, ZoomInfo",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-your-llm-judge-is-hallucinating-too--DQwcuXgA.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ 既に blog-wiki-ingest (commit 539a07476, 2026-11-29 11:00) が concepts/evaluation/llm-as-judge.md に dedicated section 'Judge hallucination as a named failure' を追加済み（raw hash DQwcuXgA, L244-）。judge 自身の hallucination を第一級の誤差源として扱う論旨・ZoomInfo Agent Teams の coin-flip baseline も本文収録済み。追加の genuine gap なし。",
+      "candidate_wiki_path": "concepts/evaluation/llm-as-judge.md",
+      "body_excerpt": "Good afternoon, everybody. I am Brian Kennedy. I'm an engineer on ZoomInfo's agentic platform. Now, I want to start with showing you something one of our agents wrote. This is a real output from our product. The agent's job was to schedule an email for a customer. And this is what it reported back. "
+    },
+    {
+      "item_id": "dreaming-ref-c2-autocomplete-actions",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Autocomplete for Actions: System One UI to DB - Scott Roberts, Workday",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-autocomplete-for-actions-system-one--5hhlNHRV.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ 既に blog-wiki-ingest (539a07476) が entities/workday.md + concepts/system-one-models.md を更新済み（raw hash 5hhlNHRV）。11,000+ 顧客組織、System One/System Two 分割、UI-to-DB autocomplete の論旨は本文収録済み。追加 gap なし。",
+      "candidate_wiki_path": "entities/workday.md",
+      "body_excerpt": "Hey everyone. I promise I'm the last person on the hype train for Jev. I'm Scott. I'm from I'm from Workday and I'm going to go through how we're experimenting with Jev to drive new innovations in HR and finance tasks. Exciting stuff. So at Workday, we have over 11,000 different organizations that u"
+    },
+    {
+      "item_id": "dreaming-ref-c3-pick-smarter-model",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Just pick the smarter model - seangoedecke.com",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ 既に blog-wiki-ingest (539a07476) が entities/seangoedecke-com.md に 'Just Pick the Smarter Model (Nov 2026)' section を追加済み（raw hash 8798b1ad, L624）。per-token でなく per-solution 課金、5x高モデルが1/10トークンで2x安い論旨は収録済み。追加 gap なし。",
+      "candidate_wiki_path": "entities/seangoedecke-com.md",
+      "body_excerpt": "# Just pick the smarter model\nSource: https://seangoedecke.com/just-pick-the-smarter-model/\nEvery time a new model comes out, the same group of people say something like “I don’t see the point, existing models\n1\nare already smart enough for any task you might want.” Choosing the smallest possible mo"
+    },
+    {
+      "item_id": "dreaming-skip-ai-relevant-covered",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: AI-relevant backlog already covered (dwarkesh Kokotajlo/Erdil, martinalderson agent-tax, minimaxir opus-fable, the-decoder Noam Brown)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ archive-index-absence で未アーカイブ判定の AI 系 4 件はいずれも rich coverage 既存: dwarkesh Kokotajlo+Ege Erdil → entities/daniel-kokotajlo.md, entities/ege-erdil.md 専有ページあり。martinalderson 'The Agent Tax Has Arrived' → concepts/cline.md, google-workspace-mcp-mandate.md, runtime-oversight-knobs.md, entities/yohei-nakajima.md に散在。minimaxir opus-fable → concepts/claude/fable-5.md ほか多数。the-decoder Noam Brown → entities/noam-brown.md あり。genuine gap なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(4 記事バッチ) dwarkesh.com/p/daniel-kokotajlo-ege-erdil; martinalderson/posts/the-agent-tax-has-arrived; minimaxir.com/2026/11/opus-fable; the-decoder noam-brown-drop-out-ai-progress"
+    },
+    {
+      "item_id": "dreaming-skip-nonai-2026-11-29",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: non-AI essays/reviews/math/retro-computing (2026-11-29 RSS + sitemap)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ AI/LLM/エージェントと無関係: nesbitt package-management 週次ダイジェスト, gilesthomas yak-shaving 汎用SE随筆, pluralistic Doctorow 随筆, construction-physics reading list リンク集約, shkspr 演劇レビュー/デバイスレビュー, dfarq booter PC ゲーム/レトロ計算機, berthub Raspberry Pi 温度計測, johndcook 数学 (graph robustness / equiangular lines / counterexample / triangles / monte carlo / ETH 反論), jart.dev (mutex/lex/history/rseq システムズ), miguelgrinberg spam-bot 対策, devblogs Old New Thing, databasearchitects VLDB/SIGMOD HTML。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(20+ 記事バッチ) nesbitt.io/2026-11-28-this-week-in-package-management; gilesthomas yak-shaving; pluralistic Stop hitting yourself; construction-physics Reading List 11/28; shkspr Angels in America; dfarq booter PC game; berthub Raspberry Pi thermometer; johndcook graph robustness; jart.dev mutex/lex; miguelgrinberg spam bots"
+    }
+  ]
+}

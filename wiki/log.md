@@ -3,6 +3,31 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-11-29 18:25 UTC] dreaming wiki-ingest | upstream-truncated recovery — Takes=0, 3 references confirmed already covered
+
+Upstream dreaming-group (18:10) completed analysis but failed the JSON response render (pre-run reported `failed to parse JSON response from dreaming-group output`). Recovered the triage from the 5,578-line cron output file tail (`## Response`, line 5544): **0 takes / 3 references / 5 skips** across 8 clusters from a 10-RSS / 0-newsletter / 224-raw checkpoint (`20261129T180328Z`).
+
+### Duplicate-check: 3 references already ingested by blog-wiki-ingest
+All three P1/P2 references are **takes in today's blog-triage 20261129T100002Z (07:30 UTC)**, already committed by the 11:00 watchdog recovery (`539a07476`). Independent verification (raw-hash grep + section headings) confirms substantive body content, not source-only mentions:
+
+| Cluster | Verification |
+|---------|--------------|
+| c1 LLM Judge Hallucinating (Brian Kennedy, ZoomInfo) | ✅ already covered — `concepts/evaluation/llm-as-judge.md` L244 "Judge hallucination as a named failure" + raw hash `DQwcuXgA`. Judge-self-hallucination as first-class error source, ZoomInfo Agent Teams coin-flip baseline present. |
+| c2 Autocomplete for Actions (Scott Roberts, Workday) | ✅ already covered — `entities/workday.md` (raw hash `5hhlNHRV`) + `concepts/system-one-models.md`. 11,000+ orgs, System One/Two partition, UI-to-DB framing present. |
+| c3 Just pick the smarter model (Sean Goedecke) | ✅ already covered — `entities/seangoedecke-com.md` L624 (raw hash `8798b1ad`). per-solution vs per-token cost, 5x-price/1/10-token argument present. |
+
+### Pattern E archive-index-absence probe (41 never-archived)
+Ran `check_archive_index_absence.py` over the sitemap backlog per the 2026-08-11/08-27 protocol. The 41 breaks down as:
+- **AI-relevant (4)** — all rich-coverage existing: dwarkesh Kokotajlo/Ege Erdil (`entities/daniel-kokotajlo.md`, `entities/ege-erdil.md`); martinalderson "The Agent Tax Has Arrived" (`concepts/cline.md`, `google-workspace-mcp-mandate.md`, `runtime-oversight-knobs.md`, `entities/yohei-nakajima.md`); minimaxir opus-fable (`concepts/claude/fable-5.md` cluster); the-decoder Noam Brown (`entities/noam-brown.md`). No gap.
+- **Cohere ×8 (11-28 06:00 sitemap)** — localized fr/ko/de enterprise marketing & SEO tutorials (LangChain semantic-search how-to, AI-readiness maturity, model-selection guide). The `entities/cohere.md` page (35 KB) already covers Command/Embed/Rerank 5/North/Compass/Aya/Model Vault/DSD; these localized variants add zero durable facts. Batch-skip.
+- **Non-AI ×28** — johndcook math (5), jart.dev systems (4), dfarq retro (4), shkspr (2), pluralistic, berthub, miguelgrinberg spam bots, devblogs Old New Thing, nesbitt package-mgmt digest, gilesthomas yak-shaving, construction-physics reading list, databasearchitects VLDB/SIGMOD, minimaxir. Batch-skip.
+
+### Outcome
+- **Pages created: 0 — Pages updated: 0** (all candidates verified as already-covered or non-AI)
+- Triage JSON persisted at `cron/data/dreaming/triage_latest.json` (run `20261129T180328Z`): 3 reference + 2 batch-skip entries
+- Archive: `raw/archived/triage/dreaming/2026-11-29_20261129T180328Z.json` (5 candidates, 5 newly archived, 0 dedup-skipped) — confirms today's 11-29 pool was genuinely never-triaged before this cycle
+
+
 ## [2026-11-29] health-fix | Wiki health auto-fix (clean index, straggler recovery)
 
 ### Changes
@@ -158,7 +183,6 @@ Claude-sabotage report (`concepts/agentic-misalignment.md`), Google Antigravity 
 (`entities/google-antigravity.md` exists; low-signal GitHub issue), Knuth "Moratorium" (475 pts,
 outside AI domain), the two AI Engineer talks (raw saved by blog-ingest; only the LLM-judge one
 warranted a page touch).
-
 
 
 ## [2026-11-29 11:00 UTC] newsletter-wiki-ingest | run 20261129T101046Z | 1 take / 17 skip (archived)
