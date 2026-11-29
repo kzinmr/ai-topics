@@ -2,14 +2,16 @@
 title: "AI Consulting Playbook"
 type: concept
 created: 2026-04-30
-updated: 2026-04-30
+updated: 2026-11-29
 tags:
   - company
   - economics
 aliases: ["ai-consulting-playbook", "content-flywheel", "value-based-pricing-ai"]
 sources:
   - https://567-labs.github.io/consulting/
-status: stub
+  - https://567-labs.github.io/consulting/guide/16-engagement-models/
+  - https://567-labs.github.io/consulting/guide/19-legal-foundations/
+  - https://567-labs.github.io/consulting/appendix/templates/
 ---
 
 # The AI Consulting Playbook
@@ -130,11 +132,33 @@ Flywheel workflow: **Record → Extract → Test → Expand → Scale**
 
 ### Part 6: Engagement & Scaling
 
-Engagement models, client retention strategies, and scaling beyond yourself. Covers how to structure ongoing relationships, expand within accounts, and build systems that don't require your direct involvement for every engagement.
+Engagement models, client retention strategies, and scaling beyond yourself. The playbook's central warning is the **fractional employee trap** — being invited into the client's Slack, given a company email, put on standups and Jira, and treated as "the laziest employee." Jason Liu's own cautionary quote: *"$250/hour but only up to 10 hours a week on average" → you get invited to the Slack and treated as an employee, just one who isn't pushing much code.*
+
+**Advisory retainer model** (the recommended alternative): sell *access and guidance*, not deliverables — e.g. $60,000 for 4 hours/month of meetings plus async Slack access and ad-hoc pair programming. Pricing logic: *"I'm not going to charge you for how long I'm interviewing my friends. If I know the answer, I should get rewarded the same as if I had to make a bunch of calls."*
+
+**Boundary mechanics:**
+
+| Tactic | Effect |
+|---|---|
+| Own Slack org, single **Slack Connect** channel | Everyone knows you're external; no accidental work assignment; you control notifications |
+| Deliverables in an **isolated private repo** on the client's org | Self-contained, referenceable work product; you keep control of time and perception |
+| Warning signs to exit | All-hands invites, company email, days-long waits for environment access, moving Jira tickets |
 
 ### Part 7: Business Operations
 
-Legal foundations, financial infrastructure, and practical getting-started guidance for establishing a consulting practice.
+**Business structure:** start with a **single-member LLC** (liability protection, DIY setup, pass-through taxation); consider S-Corp election for self-employment-tax savings at higher income, and C-Corp only when raising capital, retaining profits, planning a sale, or targeting QSBS exclusions. Anti-rule of thumb: *"If you ever hear somebody talking about a bright line rule like 'above this amount you should be an S-Corp,' I'd be cautious. Everything is bespoke."*
+
+**Consulting while employed:** review the employment agreement for "devote all business time," moonlighting bans, IP-assignment, and non-compete clauses; get **written** manager approval by email; document pre-existing IP before starting.
+
+**IP protection via open source (signature tactic):** *"In my contracts, I specify that I will use open-source tooling and reference documentation of open-source tools. This creates a situation where all of it is pre-existing IP since I'm working through my open-source project."* Timestamp work (commits, blog posts) and include pre-existing-IP clauses in every contract.
+
+**Templates Library (Appendix A)** ships ready-to-use email scripts: same-day follow-up (recap the specific outcome + commit to a proposal date + book the review meeting), the **24-hour value add** (send a relevant case study/framework within a day of the call to stay top-of-mind), and proposal-delivery framing — all built around specificity ("[specific outcome discussed]") rather than generic courtesy.
+
+## Guiding Quote
+
+> "The easiest thing to do is just do good work. Everything follows from there."
+
+...but good work alone isn't enough — the playbook's purpose is the *systems* that make good work visible, turn conversations into opportunities, price on value, and scale beyond time-for-money.
 
 ## Related Concepts
 
@@ -143,9 +167,12 @@ Legal foundations, financial infrastructure, and practical getting-started guida
 - [[concepts/ai-organization/ai-org-context-as-moat]] — Context as competitive moat aligns with the consulting positioning framework
 - [[concepts/multi-agents/agentic-workflow-patterns]] — Structural patterns that complement the consulting playbook's systematization approach
 
+## Sources
+
+- [The AI Consulting Playbook](https://567-labs.github.io/consulting/) — 567 Labs, Jason Liu (scraped 2026-11-29). Parts 6-7 content from [Engagement Models](https://567-labs.github.io/consulting/guide/16-engagement-models/), [Legal Foundations](https://567-labs.github.io/consulting/guide/19-legal-foundations/), and the [Templates Library](https://567-labs.github.io/consulting/appendix/templates/).
+
 ## TODO: Enrichment Items
 
 - [ ] Add specific case studies from Jason Liu's consulting work
 - [ ] Cross-reference with MilksandMatcha's "Back of House" multi-agent patterns for team scaling
 - [ ] Add pricing evolution data points from other AI consultants (Hamel Husain, Chip Huyen)
-- [ ] Template examples from the Appendix (proposal templates, discovery call scripts)

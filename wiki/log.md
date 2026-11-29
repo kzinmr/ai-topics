@@ -2,6 +2,26 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-29 19:2x UTC] skeleton-enrich-daily | 2 stubs enriched (SRA follow-up papers, AI Consulting Playbook Parts 6-7) + microsoft-arbor flagged unverifiable
+
+Backlog scan: **0** `status: skeleton` pages (streak since 2026-10-17). Worked the `status: stub` backlog instead — selected the top genuine-content pages below the previously-enriched pair (ai-consulting-playbook, skill-retrieval-augmentation had TODO sections; microsoft-arbor reviewed but held, see below).
+
+### Enriched this run
+
+| Page | Before | After | Sources |
+|---|---|---|---|
+| [[concepts/skill-retrieval-augmentation]] | 7.7 KB | 11.6 KB | Filled the TODO: full abstracts of both follow-up papers fetched from arXiv API — SkillFlow (arXiv:2504.06188, 4-stage IR funnel, SkillsBench Pass@1 9.2→16.4% = 84.1% of oracle; Terminal-Bench 70.1% use rate / no gain) and Skill-RAG (arXiv:2604.15771, hidden-state failure prober + 4-skill router, typed failure-state-space finding). Added 3-paper convergent-picture table + Sources section. |
+| [[concepts/ai-consulting-playbook]] | 7.9 KB | 10.6 KB | Scraped live playbook via Jina Reader: Part 6 (fractional employee trap, advisory retainer model w/ quotes, Slack Connect / isolated-repo boundary mechanics), Part 7 (LLC/S-Corp/C-Corp guidance, consulting-while-employed checklist, open-source-as-pre-existing-IP tactic), Appendix Templates Library, guiding quote. |
+
+### Flagged: microsoft-arbor (NOT enriched — contested provenance)
+
+`concepts/microsoft-arbor.md` (1.9 KB, created 2026-06-12 by newsletter ingest from AINews "Loopcraft" digest, source `huggingface.co/papers`) claims a Microsoft Research agent beating Codex/Claude Code. **Could not independently verify** (2026-11-29): Microsoft Research site search returns no Arbor project; arXiv API has no match; X full-archive search returns zero relevant tweets; smol.ai archive copy is 404 and the raw newsletter digest retains only redirect links. The original AINews article is unrecoverable from stored raw. Left as `status: stub` — enrichment would mean fabricating corroboration. Action for future runs / watchdog: re-check if the AINews 2026-06-12 (Loopcraft) edition becomes reachable, or if a Microsoft Arbor paper/announcement surfaces; otherwise consider marking contested.
+
+### Hygiene
+
+- No index.md description changes needed (both entries still accurate).
+- Verified linked concept pages exist (skill-architecture-patterns, agentic-search, harness-engineering subpages).
+
 
 ## [2026-11-29 18:25 UTC] dreaming wiki-ingest | upstream-truncated recovery — Takes=0, 3 references confirmed already covered
 
