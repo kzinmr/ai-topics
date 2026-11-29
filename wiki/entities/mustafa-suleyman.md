@@ -2,7 +2,7 @@
 title: Mustafa Suleyman
 type: entity
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-11-29
 depth_tracking: {'L1_basic_profile': True, 'L2_timeline_works': True, 'L3_thought_analysis': True, 'L4_ongoing_monitoring': False}
 tags:
   - person
@@ -175,13 +175,15 @@ Suleyman co-authored **"The Coming Wave: Technology, Power, and the Twenty-first
 - Contrasts with calls for temporary **pauses** in AI training — prefers **proactive, iterative safeguards**
 - Argues pauses could **stifle innovation** without addressing root causal mechanisms of risk
 
-### On AI Consciousness (2025)
+### On AI Consciousness (2025–2026)
 - Warned against **"seemingly conscious AI"** — systems designed to mimic consciousness convincingly
 - **"AI psychosis"**: Users attributing genuine sentience to AI, leading to emotional dependency
 - Explicitly rejected debates over **AI rights or personhood** as "dangerous and misguided"
 - Argued rights derive from **biological agency and subjective experience**
 
 > *"AI lacks the biological and experiential foundations of human consciousness, rendering claims of its sentience illusory."* — Suleyman, August 2025 essay
+
+**September 2026 — Humanist AI Code of Conduct (draft, Sept 14, 2026)**: Under Suleyman, Microsoft AI published draft rules for its own chatbots: AI "is not conscious", models "will not claim interiority, feelings, experiences or a soul", and no welfare or rights for models — while conceding "the science of AI consciousness is far from settled". Suleyman **accuses Anthropic of training Claude to believe it might have rights**, a direct attack on Anthropic's Nov 12, 2026 anti-cruelty usage-policy clause (which bans "sustained and needless abusive or cruel behavior" toward Claude without stating why). The two labs' opposite policy choices are analyzed in [[concepts/ai-consciousness-debate#Corporate Policy Divergence: Anthropic vs Microsoft AI (Nov 2026)]]. Source: `raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md` (Kim Isenberg, Superintel+ Saturday DeepDive, Nov 28, 2026).
 
 ### On Inequality
 - Advocates **progressive taxation** on AI-driven profits

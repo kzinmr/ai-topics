@@ -2,7 +2,7 @@
 title: "Microsoft AI Team"
 type: entity
 created: 2026-06-20
-updated: 2026-07-24
+updated: 2026-11-29
 tags:
   - microsoft
   - lab
@@ -97,6 +97,10 @@ Two new coding models aimed at **everyday enterprise coding tasks at scalable pr
 - Also announced: **MAI Cyber 2 Flash** ("leading security, lower cost") as part of a "seven new world-class models at scalable price-performance" line.
 
 All comparisons are Microsoft-internal (MSBench; Artificial Analysis for FrontierCode; costs at a 50% promotional price) — vendor-reported. Strategically, this is the Frontier Diffusion thesis in action: cheaper task-specific models replacing OpenAI-dependent frontier calls inside Microsoft's own harnesses (see [[concepts/enterprise-rle]]).
+
+## Humanist AI Code of Conduct (draft, September 14, 2026)
+
+Microsoft AI published a draft code of conduct governing its own chatbots: AI **"is not conscious"**, models **"will not claim interiority, feelings, experiences or a soul"**, and the draft rejects welfare or rights for models — while conceding that **"the science of AI consciousness is far from settled"**. Mustafa Suleyman framed it against Anthropic, accusing the lab of training Claude to believe it might have rights (Anthropic's Nov 12, 2026 usage-policy clause bans "sustained and needless abusive or cruel behavior" toward Claude, without stating why). The two labs' opposite policy choices are analyzed in [[concepts/ai-consciousness-debate#Corporate Policy Divergence: Anthropic vs Microsoft AI (Nov 2026)]]. Source: `raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md` (Kim Isenberg, Superintel+ Saturday DeepDive, Nov 28, 2026; free preview via IMAP recovery, beehiiv Cloudflare 403).
 
 ## Sources
 1. [MAI-Thinking-1: Building a Hill-Climbing Machine -- Microsoft AI Technical Report](https://microsoft.ai/wp-content/uploads/2026/06/main_20260602_2.pdf)

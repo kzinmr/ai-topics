@@ -5,7 +5,7 @@ aliases:
   - consciousness
   - ai-consciousness
 created: 2026-04-25
-updated: 2026-11-23
+updated: 2026-11-29
 tags:
   - philosophy
   - agent-safety
@@ -17,6 +17,8 @@ sources:
   - https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html
   - raw/newsletters/2026-08-14-people-are-grieving-their-ai.md
   - raw/articles/2026-01-14_noema_mythology-of-conscious-ai.md
+  - raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md
+  - https://getsuperintel.site/p/can-a-machine-be-conscious-why-asking-it-won-t-tell-us
   - https://www.noemamag.com/the-mythology-of-conscious-ai/
 related:
   - concepts/llm-capabilities
@@ -166,6 +168,28 @@ Anil Seth's Berggruen Prize essay *The Mythology of Conscious AI* (Noema) return
 - **Qualia vs awareness**: *"LLMs are already conscious in the sense that they have awareness and self-awareness; the thing everyone wonders about is qualia... that qualia has no obvious evolutionary or selective advantage is a good reason to assume it's an emergent property of interconnected systems and not reliant on biology."* (adam-eclse)
 
 Note the disconnect worth tracking: the HN thread largely **did not engage the essay's normative claim** (that building conscious or conscious-*seeming* AI is actively a bad idea, independent of whether it works). The debate re-litigated the metaphysics instead — which is the recurring failure mode this page documents under the Gullibility Gap.
+
+## Corporate Policy Divergence: Anthropic vs Microsoft AI (Nov 2026)
+
+Kim Isenberg's Superintel+ Saturday DeepDive "Can a machine be conscious? Why asking it won't tell us" (Nov 28, 2026) documents two frontier labs taking **opposite policy positions** on machine consciousness — neither of which can actually demonstrate whether there are feelings to protect or to deny. Raw: `raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md` (free preview: intro, The Short Version, Chapter 01 of 7; recovered via Gmail IMAP after beehiiv Cloudflare 403).
+
+### Anthropic: ban cruelty to Claude, without saying why
+- **Usage Policy update announced Oct 8, 2026; effective Nov 12, 2026**: users may not engage in "sustained and needless abusive or cruel behavior" toward Claude itself; aimed at extreme cases of repeated abuse with no discernible purpose — if it continues, Claude can end the conversation. The rule does **not** state why it exists.
+- CNN (Nov 1, 2026): *"Anthropic says you can't be mean to Claude. It's not about feelings"* — an Anthropic spokesperson frames the ban as **cheap insurance** in case models can feel pain after all.
+- Anthropic's own research papers claim results only for **access consciousness** (reporting/reasoning/acting on information), explicitly not **phenomenal consciousness** (whether any of it feels like something) — the access/phenomenal split the article maps onto Nagel (1974) and Chalmers (1995)'s hard/easy problems.
+
+### Microsoft AI: forbid chatbots from claiming feelings at all
+- **Humanist AI Code of Conduct, draft published Sept 14, 2026**: states AI "is not conscious"; models "will not claim interiority, feelings, experiences or a soul"; rejects welfare or rights for models — while admitting "the science of AI consciousness is far from settled".
+- Mustafa Suleyman **accuses Anthropic of training Claude to believe it might have rights** — see [[entities/mustafa-suleyman]], [[entities/microsoft-ai-team]].
+
+### Quantitative evidence (all new to this wiki as of 2026-11-29)
+- **96.9%** of Claude Opus 5's answers warned that what it says about itself may not be reliable — the article's core epistemic point: a chatbot's self-report cannot settle the question because it learned those words from human writing, and each company's rules shape them.
+- **0.08** consciousness score for 2024-era chatbots in the **Digital Consciousness Model** (humans: 0.85).
+- **1%** median probability AI researchers gave in a 2024 survey that an AI with subjective experience already existed.
+
+### Nagel enters the debate directly
+- **Nov 17, 2026**: Berggruen Institute named **Thomas Nagel** winner of its $1M philosophy prize. The next day he told Italian newspaper *Avvenire* that today's language models give **no reason to think they are conscious** — words carry meaning only for someone who learned them by living in the world, and a chatbot never has; science remains far from a theory of consciousness. (Contrast: Anil Seth's Berggruen Prize essay, covered in the section above.)
+- Article's three-part "Short Version": (1) a chatbot's account of its feelings proves little; (2) looking inside a model shows information handling, not feeling — science cannot yet connect the two even in humans; (3) almost every assessment puts today's chatbots' consciousness probability low.
 
 ## Related Pages
 

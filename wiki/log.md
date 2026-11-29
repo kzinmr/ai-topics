@@ -2,6 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-29 11:00 UTC] newsletter-wiki-ingest | run 20261129T101046Z | 1 take / 17 skip (archived)
+
+Source: Superintelligence (Superintel+) Saturday DeepDive, Kim Isenberg, "Can a machine be conscious? Why asking it won't tell us" (Nov 28, 2026; beehiiv uid=949, all tracking URLs Cloudflare 403; free preview recovered via Gmail IMAP).
+
+- Updated `concepts/ai-consciousness-debate.md`: new section "Corporate Policy Divergence: Anthropic vs Microsoft AI (Nov 2026)" — Anthropic anti-cruelty Usage Policy clause (announced Oct 8, effective Nov 12, 2026; CNN "cheap insurance" framing), Microsoft AI draft Humanist AI Code of Conduct (Sept 14, 2026; AI "is not conscious" / "will not claim interiority... or a soul" while science "far from settled"), Suleyman's accusation that Anthropic trained Claude to believe it might have rights, quantitative data (96.9% of Claude Opus 5 answers warn self-reports unreliable; Digital Consciousness Model 0.08 vs human 0.85; 2024 researcher-survey median 1%), Nagel's Nov 17 Berggruen $1M prize + Nov 18 Avvenire statement, access vs phenomenal consciousness.
+- Updated `entities/anthropic.md`: "Anti-Cruelty Usage Policy Clause" section with cross-link to the concept page.
+- Updated `entities/mustafa-suleyman.md`: Sept 2026 Humanist AI Code of Conduct added to "On AI Consciousness" (was 2025-only).
+- Updated `entities/microsoft-ai-team.md`: Humanist AI Code of Conduct (draft, Sept 14, 2026) section.
+- 17 skip items archived: `raw/archived/triage/newsletter/2026-11-29_20261129T101046Z.json`.
+
+Raw: `raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md`
+
 ## [2026-11-28 22:30 UTC] x-accounts-scan | 4 new posts / 11 accounts scanned — Anthropic Rust migration + Lance Martin talk amplification
 
 Scanned 11 of 84 tracked accounts (request budget 12, cursor 4→15; remaining 73 covered in later runs). 4 new posts, 0 errors, dedup cache 273.
