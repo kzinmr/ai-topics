@@ -1,0 +1,56 @@
+{
+  "archived_at": "2026-11-29T10:25:51.849804+00:00",
+  "triage_run_id": "20261129T100002Z",
+  "source": "blog",
+  "summary_ja": "2026-11-29 blog-ingest バッチ（20 candidates / unsaved 0）を triage。take 5件: AI Engineer 動画2本（ZoomInfo の LLM judge 本番監査 500ステップ65%正答・shadow mode 37,000件で Jev 623 vs LLM 294検出 = 新規コンセプト候補 / Workday の System One を UI から DB までの実装）、Sean Goedecke 'Just pick the smarter model'（System One 論と対立する smartest model 論）、Simon Willison の code-driven illustration 論（concepts/ai-image-generation.md に code→image 分岐が皆無）、Justine Tunney 'AI Training Shouldn't Erase Authorship'（Presidio による作者性除去の告発、作者ページに立場の記録ゼロ）。reference 2件（datasette-charts-pie 小リリース、Giles Thomas の weight-tied 訓練 yak-shaving）。skip 13件: johndcook 数学4本、nesbitt supply-chain 週報、construction-physics 週次リンク、Doctorow 政治エッセイ、劇場批評・Raspberry Pi・booter ゲーム等非AI、および jart.dev 過去記事（matmul 2024年は justine-tunney.md に既収録）。同一日の blog-wiki-ingest 実行履歴は log.md になし（triage_latest.json は 2026-11-27 バッチで失効）。",
+  "decisions": [
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-nov-28-datasette-charts-pie--71681292.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ entities/simon-willison.md の Recent Notes に 1行追記のみの小リリース（grep 'datasette-charts-pie' は log.md / ページ本文とも 0 ヒットなので未収録ではある）。datasette-charts 0.4a0（Nov 27、Opus 5.5 を敵対的第一次消費者にする話）の直系サブモジュールで、パイチャート追加の alpha 版。単独では wiki 価値は低く、既存の datasette-charts ノートへの連なりで十分。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# datasette-charts-pie 0.1a0\nSource: https://simonwillison.net/2026/Nov/28/datasette-charts-pie/\nI don't like pie charts or donut charts, so I left them out of\ndatasette-charts\n- but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demo"
+    },
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "gilesthomas.com",
+      "title": "The Shaving of Yaks is a difficult matter",
+      "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/gilesthomas.com--2026-11-yak-shaving--01b0ab96.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ 2,019バイトの近況ポストだが、筆者 Giles Thomas の未収録の技術作業過程を3点記録している: (1) logit lens（LLM 解釈可能性手法）を検証するため weight tying あり/なしの2モデルを用意する必要があった、(2) 3月以来訓練していない weight-tied モデルを再訓練したが、独立出力ヘッド付きモデルより訓練が難しいことが分かり調査に切り替えた、(3) AMP を使っているのに単一ステップで全 weight が non-finite になるという、AMP の非有限勾配フィルタの理解と矛盾する失敗を切り分け中（yaks all the way down）。解釈可能性・小規模事前学習の実務落とし穴として entities/gilesthomas-com.md の作業ログに1行残す価値はあるが、単独ページにはならない。",
+      "candidate_wiki_path": "entities/gilesthomas-com.md",
+      "body_excerpt": "# The Shaving of Yaks is a difficult matter\nSource: https://www.gilesthomas.com/2026/11/yak-shaving\nWriting the post that I wished I'd found when I started learning whatever it was...\nArchives\nCategories\nBlogroll\nIf you read many blogs, you'll have seen the pattern before.  The author proudly\nposts "
+    },
+    {
+      "item_id": "blog-16",
+      "source": "blog",
+      "source_name": "Justine Tunney",
+      "title": "LLaMA Now Goes Faster on CPUs",
+      "url": "https://jart.dev/matmul/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/jart.dev--matmul--c4829b9a.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ 2024年3月31日付の過去記事の再取得（frontmatter に Mar 31st, 2024）。内容（84個の matmul kernel、F16/Q8_0 で 30-500% 高速化、L2 に収まる行列で MKL の2倍）は entities/justine-tunney.md の '### CPU Matrix Multiplication (84 Kernels)' セクションと Key Projects 表に既に詳細収録済み（同ページの sources に justine.lol--matmul--95d4772b.md が登録済み）。jart.dev へドメイン移転した同一記事の重複取得であり、wiki 側は jart.dev URL に張り替える程度の価値しかない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# LLaMA Now Goes Faster on CPUs\nSource: https://jart.dev/matmul/\nMar 31\nst\n, 2024 @\njustin's web page\nLLaMA Now Goes Faster on CPUs\nI just wrote 84 new matrix multiplication kernels for\nllamafile\nwhich\nenable it to read prompts / images faster. Compared to llama.cpp, prompt\neval time with llamafile "
+    },
+    {
+      "item_id": "blog-batch-nonai",
+      "source": "blog",
+      "source_name": "batch (non-AI)",
+      "title": "非AI記事バッチ（11件）",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★ 以下11件は AI/LLM と無関係、または wiki 閾値に達しない一般テック・数学・生活・ゴシップ記事で、いずれも本文を確認済み: (1) johndcook.com 4本は純数学（ETH の初等的反証＝暗号資産ではなく楕円曲線論、グラフ頑健性指標、等角線の集合、および AI 言及は暗号論文生成への一般論のみで具体データ無し Cryptography in the Age of AI）; (2) nesbitt.io 'This Week in Package Management' は Hex.pm の CVE-2026-129514（application/vnd.hex+erlang デコーダがルーティング・認証前に実行され __struct__ キーから任意の module/function/arguments を適用、69リクエスト/13分、6台全サーバ差替。メール・bcryptハッシュ・2FAシークレットが読まれた可能性）等の supply-chain セキュリティ週報で AI 要素ゼロ; (3) construction-physics.com Reading List は建物・.prefab・宇宙・電力の週次リンク集（2/3が有料）; (4) pluralistic.net 'Stop hitting yourself' は保守主義の权力 blindness・マシュマロテストの再現失敗・強制仲裁条項（Disney/Plus 死亡裁判例、Meta の Wynn-Williams 非開示命令）を論じる政治・労働法エッセイで AI 言及なし; (5) shkspr.mobi の劇場批評（Angels in America Part Two）、dfarq.homeip.net の booter PC ゲーム解説、berthub.eu の Raspberry Pi 温度測定チュートリアルは完全非対象。datasette-charts-pie を除く simonwillison / jart.dev の残り2本（mutex, lex）も2024年前後の過去システムの再取得。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（バッチエントリ: 個別 body_excerpt は各 raw ファイルに保存済み。johndcook はグラフ理論・等角線・楕円曲線の数式中心、nesbitt は Hex.pm CVE-2026-129514 の認証前デコーダ脆弱性、pluralistic は強制仲裁条項と Meta の仲裁による非開示命令が本文の中心。）"
+    }
+  ]
+}
