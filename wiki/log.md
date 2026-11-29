@@ -1,5 +1,19 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-11-29] health-fix | Wiki health auto-fix (clean index, straggler recovery)
+
+### Changes
+- wiki_health.py --json: index corruption 0, orphans 0, skeleton 0; 1 page-name warn (9-word slug, no action)
+- validate_index.py: clean (3593 lines)
+- Recovered 4 sibling-pipeline wiki stragglers (agentic-misalignment, dynamic-residual-routing, hugging-face, oracle-routing query) per clean-index straggler recovery recipe
+- Fixed non-SCHEMA tag `personality` -> `psychology` in concepts/consumer-ai-data-liquidation-in-bankruptcy.md (was blocking commit)
+- Committed + pushed as 8c5cf0278
+
+---
+
 ## [2026-11-29 17:35 UTC] watchdog | recover failed blog-wiki-ingest batch 20261129T100002Z (5 takes → 2 new entities + 3 enriched)
 
 Pipeline alert: `blog` chain broken — `triage_ok_but_wiki_ingest_failed`. Root cause was NOT a chain
@@ -146,7 +160,6 @@ outside AI domain), the two AI Engineer talks (raw saved by blog-ingest; only th
 warranted a page touch).
 
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-11-29 11:00 UTC] newsletter-wiki-ingest | run 20261129T101046Z | 1 take / 17 skip (archived)
 
