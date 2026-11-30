@@ -14,7 +14,7 @@ website: https://omarkhattab.com/
 status: complete
 depth_tracking:
   created: 2026-04-13
-  last_updated: 2026-06-03
+  last_updated: 2026-11-30
   target_depth: antirez/simon-willison quality
   key_works: [ColBERT, DSPy, GEPA, RLM, PLAID, Baleen]
   quote_sources:
@@ -302,6 +302,10 @@ Khattab's decomposition philosophy aligns with Anthropic's Harness Engineering p
 With Jacob Xiaochen Li and Rick Battle, Khattab introduced the **[[concepts/machine-studying|Machine Studying]]** framework — the problem of agents autonomously developing *expertise* from a corpus. This extends his decomposition philosophy: rather than treating knowledge internalization as a monolithic "train on data" or "retrieve from vector DB" problem, machine studying decomposes it into three paradigms (self-supervised objectives, synthetic data, context management) and measures *expertise efficiency*.
 
 Key contribution: **StudyBench** benchmark with DSPy as a test domain — using his own library as a probe for whether agents can develop genuine understanding of a codebase beyond stale memorization.
+
+## Pedagogical RL (May 2026)
+
+Khattab is the senior author on **[[concepts/pedagogical-rl|Pedagogical RL]]** (Chakraborty, Ziems, Huang, Jiang, Bedi, Khattab — MIT/UMD/ND/UCF), a critique of the on-policy orthodoxy: RL and on-policy distillation use privileged information to *score* rollouts but not to *find* them, so they stall when the model can't already stumble onto successes. The fix — a spike-aware pedagogy reward + surprisal-gated assimilation — trains a privileged self-teacher to sample "nearest successes" the student can actually learn from (up to ~40% relative gains on AIME, 2–3× fewer rollouts). Shared May 14, 2026; amplified on X by the [[entities/late-interaction|Late Interaction]] account, which teased follow-up work: *"Most of all, Pedagogical RL. But, stay tuned."*
 
 ---
 

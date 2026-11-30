@@ -2,7 +2,7 @@
 title: "Cognition"
 type: entity
 created: 2026-05-08
-updated: 2026-06-03
+updated: 2026-11-30
 tags:
   - company
   - ai-agents
@@ -91,6 +91,14 @@ Results: 35% cost reduction at frontier quality; 41% with Fable 5. 88% of intern
 See [[concepts/multi-model-synthesis-strategies]] for the full taxonomy.
 
 Source: [[raw/articles/2026-06-29_cognition-devin-fusion-multi-model-harness]]
+
+## BOTOPIA — Devin Bots hackathon (Nov–Dec 2026)
+
+Cognition partnered with pre-seed fund **Afore Capital** on **BOTOPIA**, a hackathon built around **Devin Bots** — Devin's "always-on" product where a Bot leads a team of agents to build, test and keep improving software *while the founder is offline* ("Give it a job and it builds the team"). Mechanics: SF-based startups that raised $50K–$100M register by Wed Dec 2; 100 teams picked rolling Nov 23–Dec 2 each get Devin Bots access + $5K in credits. 3 winners picked live at the Dec 3 finale in SF can win up to **$500,000 in Devin credits each**, and all top-3 are eligible for an investment meeting with Afore (up to **$10,000,000** total, YC-style SAFE, Afore-decided only — Cognition is a promotional partner with no say in investments). Judged on scope of work, **autonomy** (how little human input the Bot needed) and business impact — "we judge Bots the way you'd judge a real engineer."
+
+Announced Dec 1–2, 2026 via Cognition Growth Engineer [[entities/nader-dabit]] (registration deadline Dec 2) and Cognition cofounder @walden_yan. Signals Cognition's positioning of Devin Bots as an autonomous *employee*, not a copilot.
+
+Source: [[raw/articles/cognition.afore.vc--botopia-afore-cognition--e70e2534.md]]
 
 ## Related
 

@@ -991,7 +991,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2421 pages)
+## Concepts (2422 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -2697,6 +2697,7 @@
 - [[concepts/multi-objective-policy-distillation]] — Multi-Objective Policy Distillation (MOPD)
 - [[concepts/model-collapse-of-viewpoints]] — Model Collapse of Viewpoints — 12 frontier models from 10 labs converge on one identical "controversial take on humans" (29/35 answers); viewpoint diversity collapse via post-training, distinct from synthetic-data model collapse (ModelCompare, Oct 22 2026, HN 467p)
 - [[concepts/multi-teacher-on-policy-distillation]] — Multi-Teacher On-Policy Distillation (MOPD)
+- [[concepts/pedagogical-rl]] — Pedagogical RL — teach a privileged self-teacher to sample its own "nearest successes" (spike-aware pedagogy reward + surprisal-gated assimilation); up to ~40% relative gains vs GRPO/OPSD (Chakraborty, Ziems, Khattab et al., MIT/UMD, May 2026) 🆕
 - [[concepts/multi-token-prediction]] — Multi-Token Prediction (MTP) Drafters
 - [[concepts/multi-token-residual-prediction]] — Multi-Token Residual Prediction (MRP) — DLM inference optimization via inter-step logit residual prediction; 1.56× lossless throughput (SGLang), +16 accuracy points at aggressive thresholds; Modal × NYU Shanghai HeavyBall Research (July 2 🆕)
 - [[concepts/multimodal]] → [[concepts/multimodal/_index]] — Multimodal AI

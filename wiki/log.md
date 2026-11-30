@@ -2,6 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-30 22:30 UTC] x-accounts-scan | 11/84 accounts, 4 new posts (3 covered, 1 skipped)
+
+- 🆕 [[concepts/pedagogical-rl]] — Chakraborty/Ziems/Huang/Jiang/Bedi/Khattab (MIT/UMD/ND/UCF, May 2026): privileged self-teacher trained with a **spike-aware pedagogy reward** (`R · G_spike`) + **surprisal-gated assimilation** to sample the student's own "nearest successes"; up to ~40% rel. gain on AIME, 2-3x fewer rollouts vs GRPO/OPSD. Raw: `noahziems.com--pedagogical-rl--4d49d100.md`. Amplified on X by @lateinteraction.
+- ✏️ [[entities/cognition]] — new **BOTOPIA** section: Afore x Cognition Devin Bots hackathon ($500K credits/team, $10M Afore fund, Dec 3 SF finale). Raw: `cognition.afore.vc--botopia-afore-cognition--e70e2534.md`.
+- ✏️ [[entities/nader-dabit]] — Recent X Activity: @dabit3 promoting BOTOPIA (reg closes Dec 2).
+- ✏️ [[entities/omar-khattab]] — Pedagogical RL (May 2026) section, senior author.
+- ✏️ [[entities/spike]] — Recent X Activity: shared Dan R. Ghica "A Structured Approach to VLSI Design" (Geometry of Synthesis PDF, Nov 26) — reaction-layer only (niche academic PL-to-hardware paper, not scraped).
+- ⏭️ Skipped: @ctatedev "Applications open until Dec 4" -> vercel.com/x (Vercel X AI accelerator — thin promo, no substantive content).
+- index.md: Concepts 2421->2422. No failed scrapes.
+
+---
+
 ## [2026-11-30 19:15 UTC] skeleton-enrich-daily | 4 stub pages enriched (AI/agent-relevant), 1 stub flagged
 
 - [[concepts/thinking-tokens]] 296B → ~5.8KB: reasoning tokens as priced currency of [[concepts/test-time-scaling]]; control-technique table (budget caps, trained restraint via [[concepts/thinkingcap]], per-task allocation, early exit, thought compression); skeptic counterweight [[concepts/illusion-of-thinking]]. Backlink added to illusion-of-thinking.

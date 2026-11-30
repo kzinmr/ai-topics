@@ -93,6 +93,7 @@ Standard RL recovery causes **length bias** (short completions finish, long ones
 - **Future:** **Black-box distillation** (API-only teachers) and **Teacher-student co-evolution** (iterative loops where student becomes next generation's teacher)
 
 ## Related Concepts
+- [[concepts/pedagogical-rl]] — spike-aware pedagogy reward that replaces blind on-policy sampling with "nearest-success" self-teaching
 - [[concepts/post-training/grpo-rl-training]] — the RL framework OPD evolved from
 - [[concepts/model-distillation]] — broader category of distillation techniques
 - [[reinforcement-fine-tuning]] — alternative post-training approach using production traces

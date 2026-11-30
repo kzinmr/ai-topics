@@ -1,7 +1,7 @@
 ---
 title: "Nader Dabit"
 created: 2026-04-24
-updated: 2026-10-19
+updated: 2026-11-30
 type: entity
 tags:
   - person
@@ -155,6 +155,10 @@ Vision piece on the future of automated engineering:
 ## Current Tech Interests
 
 Per nader.codes: React Native AI, Eliza (ai16z), CDK, fal.ai, Layer (layer.xyz), Next.js, Bun, CrewAI, GraphQL, Aave
+
+## Recent X Activity
+
+- **2026-11-30** — Promoted **BOTOPIA**, the Afore × Cognition Devin Bots hackathon (registration open through Wed Dec 2): *"Win up to $500,000 in Devin credits, $10,000,000 in funding and a 1:1 with Cognition cofounder @walden_yan... All you need to bring is an idea, you'll get $5K in Devin credits to build it!"* 🔗 [cognition.afore.vc](https://cognition.afore.vc/). See [[entities/cognition#BOTOPIA — Devin Bots hackathon (Nov–Dec 2026)]].
 
 ## Related
 

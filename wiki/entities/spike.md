@@ -9,7 +9,7 @@ tags:
   - inference
 sources: []
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-11-30
 type: entity
 ---
 
@@ -134,6 +134,11 @@ Spike's "spikisms" are aphoristic technical insights that blend computational th
 - [[concepts/brainchop]] — His portable brain segmentation tool
 - [[concepts/work-depth-analysis]] — The computational complexity model Spike advocates for parallel systems
 - [[concepts/software-minimalism]] — The philosophical commitment to small, readable code
+
+## Recent X Activity
+
+- **2026-11-26** — Shared **Dan R. Ghica, "A Structured Approach to VLSI Design"** (the *Geometry of Synthesis* paper), on hardware synthesis from higher-order functional languages with imperative features via Reynolds's *Syntactic Control of Interference* (the contraction restriction gives locality/interference analysis). 🔗 [PDF (irif.fr)](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/ghica-geometry-of-synthesis.pdf). Fits Spike's PL→hardware, low-level-correctness thread of interests (see [[concepts/work-depth-analysis]]).
+
 ## Influence Metrics
 
 - BrainChop (dingllm.nvim): 865+ GitHub stars, active PyPI package with WebGPU export
