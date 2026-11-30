@@ -358,3 +358,8 @@ The workshop covered deployment to Modal with sandboxed execution — critical f
 - The agent can write tools, hot-reload them, and execute them — all within the sandbox
 
 This addresses the key safety concern of self-extending agents: the agent's code modifications don't escape the sandbox.
+
+## Related
+
+- [[concepts/agents-self-improvement-learning]] — the 4-layer self-improvement spectrum this page's RSI thesis crowns (L4)
+- [[concepts/karpathy-rl-agents]] — the L2 training-signal layer (Karpathy Loop, system-prompt-as-reward)

@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-30 19:15 UTC] skeleton-enrich-daily | 4 stub pages enriched (AI/agent-relevant), 1 stub flagged
+
+- [[concepts/thinking-tokens]] 296B → ~5.8KB: reasoning tokens as priced currency of [[concepts/test-time-scaling]]; control-technique table (budget caps, trained restraint via [[concepts/thinkingcap]], per-task allocation, early exit, thought compression); skeptic counterweight [[concepts/illusion-of-thinking]]. Backlink added to illusion-of-thinking.
+- [[concepts/karpathy-rl-agents]] 308B → ~5.5KB: hub for Karpathy RL-for-agents threads — Agentic Research Loop (canonical: harness-engineering/agentic-workflows/karpathy-rl-agents) + "system prompt learning" (system prompt as reward signal; RLHF→RLVR→RULER lineage table; sourcing caveat preserved from raw article). Backlink added to [[concepts/system-prompt-learning]].
+- [[concepts/ai-programming-as-theory-building]] 304B → ~7.1KB: Naur 1985 + Goedecke 2026 (80/20/10 agent-review workflow, theory-retention gap) + Jyn Nelson counterpoint (theory recovery from code+docs is a teachable skill; Cunningham consolidation). Raw: seangoedecke b672de74, jyn.dev ea96bbb6. Backlink added to [[concepts/agentic-theory]].
+- [[concepts/agents-self-improvement-learning]] 370B → ~6.4KB: 4-layer self-improvement spectrum (L1 harness → L2 training signal → L3 weights → L4 full RSI) + Anthropic Institute June 2026 evidence (8x code, >80% Claude-authored, task-horizon doubling 4mo, SWE-bench 2%→93.9%) + skeptic/accelerationist counterparts (Hebbia). Backlinks appended to [[concepts/agents-that-build-themselves]].
+- [[concepts/five-tier-skill-precedence]] 340B → ~2.5KB redirect/hub to canonical [[concepts/openclaw/five-tier-precedence]] (full 2.6KB page already existed). Backlink added there.
+- SCHEMA.md: new tags `test-time-compute`, `cognitive-debt`. index.md: 5 descriptions updated. No status:skeleton pages remain (streak since 2026-10-17).
+
 ## [2026-11-30 18:10 UTC] dreaming-group | Pattern A saturation triage — 0 takes, 1 low-priority reference, 5 skips
 
 **Checkpoint**: run `20261130T180043Z` — 10 RSS articles / 0 newsletters / 235 recent raw files (range 2026-11-23 → 11-30, all dated 11-29).

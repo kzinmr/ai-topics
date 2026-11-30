@@ -94,6 +94,7 @@ RLVR solved the reward problem for **verifiable tasks** (math, code, logic) but 
 
 ## Related
 
+- [[concepts/karpathy-rl-agents]] — hub page situating this idea within Karpathy's broader RL-for-agents theses
 - [[concepts/ruler-openpipe-art]] — Concrete implementation via OpenPipe ART
 - [[concepts/post-training/grpo]] — The RL algorithm that system prompt learning builds upon
 - [[concepts/post-training/rlvr]] — RLVR handles verifiable tasks; system prompt learning extends to non-verifiable

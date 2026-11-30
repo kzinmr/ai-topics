@@ -95,3 +95,4 @@ Academic analysis showing that reasoning models excel at certain complexity clas
 - [[concepts/neurosymbolic-ai]] — The broader architectural paradigm
 - [[entities/gary-marcus]] — Primary advocate and analyst
 - [[concepts/scaling-without-slop]] — Complementary critique of pure scaling
+- [[concepts/thinking-tokens]] — the cost side: thinking-token budgets vs thinking quality

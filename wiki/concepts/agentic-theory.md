@@ -47,6 +47,7 @@ Sean Goedecke's analysis applying Peter Naur's 1985 "theory building" concept to
 
 ## Related Concepts
 
+- [[concepts/ai-programming-as-theory-building]]: full treatment of this analysis incl. Jyn Nelson's theory-recovery counterpoint
 - [[concepts/cognitive-cost-of-agents]]: Developers losing deep understanding of their codebase
 - : Humans as orchestrators of AI agents
 - [[concepts/harness-engineering]]: Designing environments for agents

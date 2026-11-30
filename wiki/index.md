@@ -1210,7 +1210,7 @@
 - [[concepts/agents-scaffolding-composition-inference-scaling-hypothesis]] — Agents Scaffolding Composition Inference Scaling Hypothesis
 - [[concepts/generative-ui-harness]] — Generative UI Harness (GenOps) — data-aware runtime control plane deriving agent UIs from tool schema + value lineage; 100% value-propagation, 8.7x interaction efficiency
 - [[concepts/harness-learning]] — Train a proposer to revise a solver's harness via RL; harness revision ≈ weight update, adapting at test time without parameter updates (arXiv:2609.35738)
-- [[concepts/agents-self-improvement-learning]] — Agents Self Improvement Learning
+- [[concepts/agents-self-improvement-learning]] — Hub: 4-layer agent self-improvement spectrum (harness → training signal → weights → full RSI) with Anthropic's 2026 evidence base
 - [[concepts/agents-that-build-themselves]] — Agents That Build Themselves
 - [[concepts/agi-economics]] — AGI Economics
 - [[concepts/weight-space-programming]] — Weight-Space Programming (MIT CSAIL, Nov 2 2026): GPT-6 Astra natively reads/writes/repairs NN weights without tools or gradients; MATH-500 7.9%->48.1% on Qwen3.5-0.8B via 0.016% weight edits; RSI + interpretability implications; HN ~2750 pts
@@ -1508,7 +1508,7 @@
 - [[concepts/ai-pre-release-testing]] — AI Pre-Release Government Testing
 - [[concepts/ai-privacy-tools]] — AI Privacy Tools
 - [[concepts/ai-productivity-gap]] — AI Productivity Gap — The disconnect between AI capability improvements and measured developer productivity; Björn Roche time allocation analysis (July 2026, HN 56 pts)
-- [[concepts/ai-programming-as-theory-building]] — AI Programming as Theory Building
+- [[concepts/ai-programming-as-theory-building]] — Naur's theory-building applied to AI coding agents (Goedecke 80/20/10 workflow; Jyn Nelson's theory-recovery counterpoint)
 - [[concepts/ai-progress-dynamics]] — AI Progress Dynamics — Why Training Efficiency Defies Horizon-Length Predictions
 - [[concepts/ai-ready-apis]] — AI-Ready APIs (API Design for AI Agents)
 - [[concepts/ai-red-teaming-careers]] — AI Red Teaming Careers
@@ -2115,7 +2115,7 @@
 - [[concepts/fineweb]] — FineWeb
 - [[concepts/firecracker]] — Firecracker
 - [[concepts/first-run-the-tests]] — First Run the Tests
-- [[concepts/five-tier-skill-precedence]] — Five-Tier Skill Precedence
+- [[concepts/five-tier-skill-precedence]] — Alias/hub → canonical [[concepts/openclaw/five-tier-precedence]] (OpenClaw hierarchical skill-loading model)
 - [[concepts/flash-attention-4]] — FlashAttention-4 — CUDA kernel for Transformer attention on Blackwell B200; 1605 TFLOPs/s, 71% utilization, 1.3× faster than cuDNN; FA4 inference optimizations by Modal (June 29)
 - [[concepts/flashattention-pytorch-educational]] — FlashAttention PyTorch Educational Implementation
 - [[concepts/flashattention-pytorch-educational-implementation]] — Redirect to [[concepts/flashattention-pytorch-educational]]
@@ -2435,7 +2435,7 @@
 - [[concepts/just-in-time-agent-memory]] — Just-In-Time Agent Memory (JAM) — constructs relevant context at runtime conditioned on the query instead of Ahead-of-Time memory, avoiding silent loss of fine-grained info; Memory-Gym training env (arXiv:2609.34385, Sept 2026)
 - [[concepts/karpathy]] — Karpathy (Andrej Karpathy) — AI researcher, educator, and OpenAI/DirectX co-founder. Entity: entities/andrej-karpathy.md
 - [[concepts/karpathy-loop]] — The Karpathy Loop — Autonomous Experiment Design
-- [[concepts/karpathy-rl-agents]] — karpathy-rl-agents
+- [[concepts/karpathy-rl-agents]] — Hub: Karpathy's RL-for-agents theses — Agentic Research Loop + "system prompt learning" (system prompt as reward signal)
 - [[concepts/karpathy-rl-agents-agentic-research-loop]] — Karpathy RL Agents — Agentic Research Loop
 - [[concepts/katerra]] — Katerra
 - [[concepts/keller-jordan]] — keller-jordan
@@ -3278,7 +3278,7 @@
 - [[concepts/the-silicon-underground-archives]] — The Silicon Underground Archives
 - [[concepts/the-untrainable]] — The Untrainable
 - [[concepts/thin-bi]] — Thin BI
-- [[concepts/thinking-tokens]] — thinking-tokens
+- [[concepts/thinking-tokens]] — Reasoning tokens as the priced currency of test-time compute; budget caps, trained restraint (ThinkingCap), overthinking
 - [[concepts/thinkingcap]] — ThinkingCap — BottleCap AI token-efficient reasoning fine-tunes; 39% avg / 69% peak fewer thinking tokens at −0.15pp accuracy on Gemma-4-26B-A4B, drop-in vLLM (Oct 2026)
 - [[concepts/time-incremental-continued-pretraining]] — Time-Incremental Continued Pretraining — Refreshing knowledge on overlapping crawl data without catastrophic forgetting (arXiv:2609.23916)
 - [[concepts/timestral]] — Timestral (Mistral) — first family of time-series foundation models (5M-209M params); #1 on GIFT-Eval/TIME/fev-bench zero-shot; probabilistic multivariate; CPU-only inference (10-140 ms); beats Chronos-2/TimesFM-3/Falcon-2.0 with fewer params

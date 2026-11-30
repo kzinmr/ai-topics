@@ -104,3 +104,4 @@ Analogy to Linux/Kubernetes: the OS provides minimal primitives, and users assem
 - [[entities/openclaw]] — OpenClaw framework
 - [[concepts/anthropic/openclaw-conflict]] — Platform risk context
 - [[entities/peter-steinberger]] — Designer
+- [[concepts/five-tier-skill-precedence]] — top-level alias/hub entry pointing here
