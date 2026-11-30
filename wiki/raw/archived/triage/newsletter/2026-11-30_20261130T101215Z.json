@@ -1,0 +1,152 @@
+{
+  "archived_at": "2026-11-30T10:39:30.239811+00:00",
+  "triage_run_id": "20261130T101215Z",
+  "source": "newsletter",
+  "summary_ja": "3ニュースレター（Lenny's Podcast Simon Willison 回 / The Signal 11-29 号 / Irrational Analysis 半導体金融）を本文解決して triage。The Signal の第2-6節から新規 take 5件（Claude Ship、Artifacts デスクトップアプリ化、Meta AI 会話の広告流入、FCC による SpaceX  orbital data center 100万基承認の space-gpus 状態更新、OpenAI science lab 数値群）+ reference 5件、Lenny's 側から Simon Willison エンティティ更新 take 1件。Jensen 復帰事件・VP≠VNP・ω=9/4・Alpöge-Riemann は既存ページで詳細カバー済みのため skip/reference。Irrational Analysis は技術情報ゼロの投資家論評として全件 batch skip。",
+  "decisions": [
+    {
+      "item_id": "ref-alphoge-riemann",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Alexandr Wang article opens with AI-assisted Riemann Hypothesis proof",
+      "url": "https://www.inc.com/victoria-watters/meta-bought-muse-a-national-tv-campaign-alexandr-wang-is-selling-something-money-cant-buy/91412097",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ Alpöge–Claude による Riemann 仮説証明の主張は concepts/ai-mathematics-theorem-proving.md と events/2026-11-20-alpoge-riemann-hypothesis-claude で peer-review 留保つきで詳細カバー済み。新規性は Alexandr Wang が Meta の新記事の冒頭でこの証明を引用し「superintelligence 到来・1000x 賢い AI の制御は困難」と述べた点のみ。既存の Riemann ページへの1行追記で足りるため reference。entities/alexandr-wang は未作成（作成は下流判断）。",
+      "candidate_wiki_path": "concepts/ai-mathematics-theorem-proving.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "ref-vertical-app-acquisition",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Prediction: labs will acquire vertical AI apps (Harvey, Hebbia) in 2027",
+      "url": "https://www.harvey.ai/legal",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ X 発の「labs が vertical AI アプリを買収する」という2027年予測は未検証の予告であり take 不可。しかし SpaceX-xAI による Cursor $60B 買収、Anthropic の Claude 法務ツール追加、Latham & Watkins の自社 Nvidia サーバー導入という周辺事実と合わせ、 labs のアプリ層垂直統合という構造的論点（「モデルの上に.build する側は顧客関係とデータを所有せよ」）を裏付ける参考事例として entities/harvey.md・entities/hebbia.md の関連項目に追記価値あり。",
+      "candidate_wiki_path": "entities/harvey.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "ref-coderabbit",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "CodeRabbit: application-layer code-review startup undercut by Claude Ship",
+      "url": "https://www.coderabbit.ai/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★ Banks の指摘では Claude Ship は CodeRabbit（まさに同じ製品を売っていたスタートアップ）の商売を labs が内蔵化した事例。CodeRabbit の wiki entity は未作成だが一次情報（自社ブログ・docs）が本ニュースレターに無く、単独ページ作成の根拠が弱い。take 側の Claude Ship 追記に1文含めるのが適切。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "ref-trump-nvidia-market",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Trump-CNBC: convinced Nvidia board to reinstate Huang; $1.16T loss / $952B gain",
+      "url": "https://www.cnbc.com/2026-11-23/trump-nvidia-jensen-huang.html",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★ 11日間の退任・復帰の全体像は events/nvidia-ceo-transition-2026.md（updated 11-25）が Zitrón の Defective Accelerationism を含む一次資料で詳細カバー済みで、新規 take は不要。Trump の CNBC 発言と7営業日 -1.16Tドル / 復帰当日 +952Bドルという数値のみ既存ページへの補足参考。",
+      "candidate_wiki_path": "events/nvidia-ceo-transition-2026.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "ref-alex-banks-in-ai-show",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Alex Banks launches 'IN AI' video show in partnership with Anthropic",
+      "url": "https://thesignal.substack.com/p/jensen-huang-returns-elon-musk-goes",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★ The Signal 著者 Alex Banks が Anthropic との提携で新映像番組 IN AI を 11/29 開始。単発のメディア発表であり単独ページは不要だが、entities/alex-banks.md と entities/the-signal.md の最新状況（updated 10-26 で旧い）に反映すべき経歴更新。Anthropic が個人ニュースレターと提携するマーケティング動向としても参考。",
+      "candidate_wiki_path": "entities/alex-banks.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "skip-lenny-audio-noise",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast (Simon Willison)",
+      "title": "Audio player chrome links (Links 1-17)",
+      "url": "https://substack.com/app-link/post?publication_id=10845&post_id=225548309",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ checkpoint の Link 1〜17 はすべて substack オーディオプレイヤー UI（play_card, play_button, progress_bar, duration, listen_now）、著者プロフィール（@lenny）、like/comment/share、app-store 誘導、OAuth/UUID リダイレクト。pure-podcast publications の既知パターンどおり内容価値ゼロ。実体リンクは本文解決済みで、上の take/reference に反映済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Coding is solved—now what do we do? | Simon Willison\n**Collected:** 2026-11-30T10:12:09.523030+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaWJlP3V0bV9zb3V"
+    },
+    {
+      "item_id": "skip-musk-solar-quote",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Musk: millionth of sun's energy would make SpaceX worth 1M x global economy",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ Musk の太陽エネルギー規模の誇張発言（100万分の1＝人類使用量の約2000万倍）は編集的引用であり検証可能な新事実ではない。FCC 承認・Bastrop・Starmind という concrete な事実は上の take-fcc-starmind で回収済み。space-gpus への追記時に一言添えれば足りる。",
+      "candidate_wiki_path": "concepts/space-gpus.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "skip-hf-incident-road-ahead",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "OpenAI 'Hugging Face incident and the road ahead' link",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ July 2026 の OpenAI–Hugging Face インシデントは events/openai-huggingface-incident-july-2026.md が一次資料で詳細カバー済み。リンク先の road-ahead 記事は Lenny's エピソードの参考リンクとして出現しただけで新規内容の検証ができず、既存イベントページで十分。",
+      "candidate_wiki_path": "events/openai-huggingface-incident-july-2026.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Coding is solved—now what do we do? | Simon Willison\n**Collected:** 2026-11-30T10:12:09.523030+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaWJlP3V0bV9zb3V"
+    },
+    {
+      "item_id": "skip-anthropic-ipo-roadshow",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Anthropic IPO roadshow video link",
+      "url": "https://ipo.anthropic.com/us/#roadshow-video",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ Anthropic IPO は entities/anthropic.md に S-1 提出（2026-06-01）・10月目標・バリュエーション推移まで詳細記載済み。roadshow 動画という参考リンクのみで新事実なし。",
+      "candidate_wiki_path": "entities/anthropic.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Coding is solved—now what do we do? | Simon Willison\n**Collected:** 2026-11-30T10:12:09.523030+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaWJlP3V0bV9zb3V"
+    },
+    {
+      "item_id": "batch-skip-signal-links",
+      "source": "newsletter",
+      "source_name": "The Signal (Alex Banks)",
+      "title": "Batch skip: The Signal already-covered links",
+      "url": null,
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 以下は sitemap-monitor / blog-ingest / 既存 concept・event ページでカバー済み、または編集的論評で新事実なし。NVIDIA SEC 8-K・WIRED 記者会見記事・stockanalysis 株価履歴（events/nvidia-ceo-transition-2026.md）、Inc. の Amodei 癌治療記事（entities/dario-amodei.md の政策記述で代替）、a16z ポッドキャスト、OpenAI perplexity-and-intelligence（concepts/scaling-laws.md に Sean Goedecke 分析として記載済み）、github.com/anthropics/formal-math と github.com/openai/math（concepts/openai-math-preprint-race.md）、about.fb.com レコメンド改善、Meta 3Q26 決算（IR プレスリリース）、Bloomberg Law の Cursor $60B 買収と Latham 自社サーバー、claude.com/blog/introducing-artifacts-for-legal-work（法務テンプレート自体は参考）、Google Drive チャートフォルダ、NASA 太陽ファクトシート。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up\n**Collected:** 2026-11-30T10:12:11.261007+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVzaWduYWwuc3Vic3RhY2suY29tL3N1YnNjcml"
+    },
+    {
+      "item_id": "batch-skip-lenny-links",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast (Simon Willison)",
+      "title": "Batch skip: Lenny's Podcast reference/book/sponsor links",
+      "url": null,
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ エピソード show notes の参考リンク群で単独 wiki 価値なし: 過去エピソード再リンク（An AI state of the union — entities/simon-willison.md の April 2026 節に記載済み、The Godmother of AI / Fei-Fei Li、State of the tech job market late 2026）、YouTube/Spotify/Apple ポッドキャスト配布リンク、WorkOS・DX スポンサー広告、Penname プロダクション表記、LinkedIn プロフィール、Greg LeMond 引喩・xkcd 303・Goodreads/Amazon 本リンク・カカポ繁殖シーズン・PSF 寄付などの雑談参照、threejs.org / xkcd のみの言及。prompt injection・AI mania・2027年予測の実体は上の take で回収済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-11-29\n**Subject:** Coding is solved—now what do we do? | Simon Willison\n**Collected:** 2026-11-30T10:12:09.523030+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaWJlP3V0bV9zb3V"
+    },
+    {
+      "item_id": "batch-skip-irrational",
+      "source": "newsletter",
+      "source_name": "Irrational Analysis",
+      "title": "Batch skip: Irrational Analysis (semiconductor finance newsletter) — all 20 links",
+      "url": null,
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-30-tomorrowx-irrational-recap-smtc-earnings-updated-market-thoughts.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 半導体金融ニュースレター Irrational Analysis の 11/30 号は自己申告の low-effort filler（12/31 の 2027 megapost のためのつなぎ）。本文 202 段落は Gavin Baker iConnections 会議の回顧、Micron (Sanjay Mehrotra) の LTA/SCA 契約耐久性への懐疑、Cerebras (Andrew Feldman) の決算電話批判と disaggregated inference への反論、Samsung thesis 支持といった投資家視点の論評で構成され、具体的な新技術・製品・モデル情報は皆無（外部リンクは Wikipedia の Moral patienthood と Jonestown の2本のみ、どちらも比喩）。HBM/3D stacking/LTA/ディスアグリゲーションは concepts/cerebras-disaggregated-inference.md・concepts/inference/ でカバー済み。SCM/SMTC 決算も AI 技術的含意なし。20 個の checkpoint リンクは全文 OAuth リダイレクト（redirect/2/eyJ...）と UUID リダイレクトで解決不可かつ内容価値ゼロ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-11-30\n**Subject:** TomorrowX Irrational Recap + SMTC Earnings + Updated Market Thoughts\n**Collected:** 2026-11-30T10:12:13.386513+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pcnJhdGlvbmFsYW5hbHlzaXMuc3Vic3RhY2suY29"
+    }
+  ]
+}
