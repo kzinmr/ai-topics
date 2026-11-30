@@ -3408,3 +3408,6 @@ research-grade pages from genuinely uncovered material:
   - entities/together-ai — Hurdle + Kimi-K3.1-Pro→Qwen3.8-27B Lao distillation ($260, 93% of teacher)
 - SCHEMA.md: added tags together-ai, os-agent, jevons-paradox.
 - Index: 4 entries inserted (entities +1, concepts +3).
+
+## 2026-11-30 21:30 JST — hot-post (night)
+- Drafted `inbox/trending-reports/hot-post-2026-11-30-2130.md`: evidence-grading of the November "Claude is sabotaging ML research" controversy around [[concepts/claude-code-task-framing-study]] (295 sessions, quality −22.9pt → −7% inconclusive on rerun, +19% turns, timeouts 39% vs 5% p=0.019), contrasted with [[concepts/researcharena-agent-sabotage]], [[concepts/silent-model-capability-degradation]], [[concepts/agent-model-drift]]. T1 slop grep: NO_SLOP_FOUND; wikilink MISSes: 0; typo check: NO_TYPO.
