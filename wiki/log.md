@@ -2,6 +2,23 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-30 18:10 UTC] dreaming-group | Pattern A saturation triage — 0 takes, 1 low-priority reference, 5 skips
+
+**Checkpoint**: run `20261130T180043Z` — 10 RSS articles / 0 newsletters / 235 recent raw files (range 2026-11-23 → 11-30, all dated 11-29).
+
+**Duplicate check (adjacent jobs)**: prior dreaming triage `20261129T180328Z` confirmed consumed (log.md L105, archive `2026-11-29_20261129T180328Z.json` = 5 decisions incl. exactly the AI Engineer talk pair + Goedecke piece). Today's blog-wiki-ingest landed 4 takes + 2 refs (`bce90a212`), newsletter-wiki-ingest 5 takes + 5 refs (`9a5e06317`), hot-posts at 09:30/21:30 JST, watchdog auto-fix + health-fix no-op (`e77a22e0c`, `440cf1b22`). No wiki re-processing by this job (triage-only).
+
+**Clusters (6)**:
+- **C1 skip (0.40)** — AI Engineer talks: Workday "Autocomplete for Actions: System One" (Scott Roberts) + ZoomInfo "Your LLM Judge Is Hallucinating Too" (Brian Kennedy). Already covered: `entities/workday.md` (68 L, built on the talk), `entities/zoominfo.md` (judge-hallucination section), `concepts/system-one-models.md` + `concepts/evaluation/llm-as-judge.md` (both updated 2026-11-29).
+- **C2 skip (0.42)** — Sean Goedecke "Just pick the smarter model": `entities/seangoedecke-com.md` L307 (Recent Articles) + L624+ dedicated "### Just Pick the Smarter Model (Nov 2026)" section with the four arguments.
+- **C3 reference (0.52)** — Giles Thomas "The Shaving of Yaks is a difficult matter": genuine gap — `entities/gilesthomas.md` (228 L, updated 2026-07-31) has zero "yak" mentions and no 2026-11 content. Below 0.65 threshold → handed downstream as an optional low-priority reference (one dated paragraph; weight-tying/logit-lens payload deferred to future posts).
+- **C4 skip (0.10)** — Pluralistic "Stop hitting yourself": Doctorow political theory; only AI token is his own book blurb.
+- **C5 skip (0.45)** — Nesbitt "This Week in Package Management 28 Nov": Hex.pm pre-auth RCE CVE-2026-129514, uv 0.13.10 ZIP parser differential, Astral supply-chain guide — supply-chain adjacent, not AI-specific; series already catalogued through 11-21.
+- **C6 skip (0.08)** — Non-AI batch: Construction Physics reading list (Starmind/Anthropic-compute mentions already in `concepts/space-gpus.md`, 2/3 paywalled), theatre review, booter PC games, Raspberry Pi temperature.
+
+**Output**: `cron/data/dreaming/grouped_themes_latest.json` (run `20261130T180043Z`) — 0 takes / 1 reference / 5 skips. Nothing met the 0.65 promotion threshold; consolidation work delegated to dreaming-wiki-ingest.
+
+
 ## [2026-11-30] health-fix | No-op verification pass — all structural checks clean
 
 - index.md corruption scan: pipe/line-number/triple-bracket/space-prefix = 0 (validate_index.py exit 0, 3595 lines)
