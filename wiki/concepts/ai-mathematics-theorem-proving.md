@@ -1,7 +1,7 @@
 ---
 title: "AI for Mathematical Theorem Proving and Theoretical Computer Science"
 created: 2026-08-01
-updated: 2026-11-26
+updated: 2026-11-30
 type: concept
 tags:
   - model
@@ -70,6 +70,8 @@ Several open questions remain about the role of AI in mathematical research. How
 ## The Alpöge–Claude Riemann Hypothesis Claim (Nov 2026)
 
 In November 2026, mathematician **Levent Alpöge** reportedly proved the **Riemann Hypothesis** with Anthropic's Claude over several months of collaboration — the highest-profile AI-math claim since the Astra ten-advance batch. Gary Marcus's analysis treats it as a cautionary case against over-reading AI-for-math results, and it sharpens the page's core theme: **formal verifiability is the asset**, not model autonomy. See [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] for the full event account.
+
+The claim has since been adopted as a **marketing proof point** by industry leaders even while it awaits peer review: in November 2026 Meta's AI chief **Alexandr Wang opened a new Meta article with the AI-assisted Riemann Hypothesis proof** — described as "possibly humanity's hardest problem, which is still awaiting peer review" — and used it to argue that superintelligence is arriving and that humans keeping control of an AI *"1,000 times smarter than us is hard to imagine."* The reception pattern is worth noting: an unverified proof is being cited as evidence for a superintelligence thesis, which is precisely the over-reading Marcus's analysis warns against (via The Signal, Alex Banks, 2026-11-29; Inc. profile of Wang). ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 
 Key points relevant to this concept:
 

@@ -2,7 +2,7 @@
 title: "Harvey"
 type: entity
 created: 2026-05-08
-updated: 2026-11-17
+updated: 2026-11-30
 tags:
   - security
   - company
@@ -1129,4 +1129,8 @@ Harvey published a budget-planning guide for law firms preparing 2027 technology
 Context: this lands two days after the Ethical Wall deep-dive (above) and extends the legal-ops content line ([[entities/harvey]] legal ops / optimization guides, June 2026) — Harvey is building an authority position in legal *budget and operations* discourse, not only product marketing. Related: [[concepts/enterprise-agents]], [[concepts/ai-adoption-failures-and-enterprise-psychosis]].
 
 **Source:** [[raw/articles/2026-11-17_harvey_law-firm-technology-budget]]
+
+## Vertical-AI-apps acquisition prediction — labs moving up the stack (Nov 2026)
+
+A post circulating on X in late November 2026 predicted that **Anthropic and OpenAI will start buying vertical AI applications such as Harvey (AI for lawyers) and Hebbia (AI for finance) in 2027** — i.e. frontier labs vertically integrating into the application layer built on their models. This is an unverified prediction, not an announced deal, so it is recorded here as a *structural thesis* rather than a fact, but the surrounding facts reported alongside it in The Signal (2026-11-29) make the direction plausible: **Anthropic added ready-made legal tools to Claude in October** (see [[entities/anthropic]]), **SpaceX–xAI acquired Cursor for ~$60B**, and **Latham & Watkins bought its own Nvidia servers to run open models in-house** — the labs moving in while some firms go local. The durable takeaway for a company like Harvey is Banks's framing: whoever *builds on top of* the models must own the **customer relationship and the data** to stay acquirable rather than commoditized. Same theme as Claude Ship undercutting CodeRabbit at the developer-tools layer. See [[concepts/agent-generated-software]]. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 

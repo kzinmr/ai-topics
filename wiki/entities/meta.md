@@ -2,12 +2,14 @@
 title: Meta
 type: entity
 created: 2026-04-09
-updated: 2026-11-11
+updated: 2026-11-30
 tags:
   - company
   - model
   - active
   - personal-ai
+  - privacy
+  - platform-policy
 aliases:
   - Meta Platforms Inc
   - Facebook
@@ -236,6 +238,10 @@ On 2026-11-09 Superintelligence Labs shipped **Muse Ember**, the family's smalle
 Same-day context: Anthropic upgraded the flagship tier to Claude Fable 5.2 / Mythos 5.2 on the same date, at **80x Ember's price** ($8/$40 per M). Meta is competing at the volume layer while Anthropic restructures its own line into a tiered agent topology. See [[concepts/muse-ember]].
 
 **Sources:** [[raw/articles/research.meta.ai--blog-muse-ember--muse-ember]], [[raw/articles/simonwillison.net--2026-nov-10-muse-ember--7579b7c0]]
+
+## Meta AI Conversations Feed Ad Targeting (November 2026)
+
+Per The Signal (Alex Banks, 2026-11-29), **what people tell Meta AI now shapes the ads they see, with no opt-out outside the EU, UK and South Korea** (official Meta announcement at `about.fb.com/news/2025/10/improving-your-recommendations-apps-ai/`). Banks's framing turns this into a data-moat argument: *"ChatGPT might know what you asked it, Meta knows what you asked it, who you message… That is Meta's moat, because it's the one thing a rival lab cannot train its way into."* The privacy-relevant point is the **asymmetry of consent** — the conversational data flows into the ad-targeting graph by default everywhere except three regions — while the strategic point is that Meta's conversational corpus is differentiated by *relationship and messaging* context that a model lab cannot reproduce from public training data alone. Same context as Alexandr Wang's warning that controlling a "1000× smarter" AI is hard; see [[concepts/ai-mathematics-theorem-proving]]. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 
 ## Related
 

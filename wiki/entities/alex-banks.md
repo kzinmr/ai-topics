@@ -2,7 +2,7 @@
 title: "Alex Banks"
 tags: [person]
 created: 2026-04-24
-updated: 2026-10-26
+updated: 2026-11-30
 type: entity
 sources:
   - raw/newsletters/2026-10-25-the-signal-old-holes-new-helpers-and-ai-in-a-box.md
@@ -163,6 +163,18 @@ that adds a first-hand or contrarian angle rather than a summary. Notable in thi
   round, his estimate) against Musk's "shares directly to every kid" counter-proposal
   and Norway's oil-fund model; Banks argues explicitly for direct ownership over
   fund-managed distribution.
+
+## IN AI — video show in partnership with Anthropic (Nov 29, 2026)
+
+On 2026-11-29 Banks launched **IN AI**, a new video show *"in partnership with Anthropic"* that
+covers *"the week's biggest stories in AI — broken down simply"* with his *"honest take,"* and with
+**Claude integrated throughout the show to provide insights**. Two things are worth recording beyond
+the announcement itself: (1) it is a career extension of The Signal from text newsletter into video,
+and (2) it is a concrete instance of a **frontier lab (Anthropic) partnering with an individual
+AI newsletter** for distribution/marketing — a lab-marketing pattern also visible in the
+Claude Ship and Artifacts coverage above (via The Signal, 2026-11-29; [[entities/anthropic]]).
+Note the disclosure context: Banks's partnership with Anthropic is relevant when reading his
+Claude-focused commentary as potentially non-neutral.
 
 ## Related
 

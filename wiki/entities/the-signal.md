@@ -2,7 +2,7 @@
 title: "The Signal (Alex Banks)"
 type: entity
 created: 2026-07-26
-updated: 2026-11-09
+updated: 2026-11-30
 tags:
   - ai-commentary
   - content-moderation
@@ -101,6 +101,10 @@ Full body recovered via direct HTTP fetch (`thesignal.substack.com` bypasses the
 
 Full body recovered via `thesignal.substack.com` direct fetch: `raw/newsletters/2026-11-20_the-signal_anthropic-ipo-explained-full.md`. Banks's plain-English read of the three S-1 filings and the 57-slide roadshow, published the day after the Nasdaq debut. Key framings: the Nov 2 → Nov 10 amendment flip from "may imminently meet" to **"we have met"** the RSP "dramatically accelerated progress attributable to AI" threshold in eight days (with his caveat that it rests on *expected* future models, not demonstrated capability); the convertible-note accounting-charge decomposition of the $104B headline loss; NRR ~900% and gross margin 29%→85%+ as the real health signals; the **$120.5B SpaceX compute exposure** and the "Anthropic Direct" shift from infra-light to owned data centres; his honest verdict "close to breaking even but not quite there yet" against the roadshow's 12% adjusted margin. Full numbers integrated into [[events/anthropic-nasdaq-debut-2026]].
 
+### "Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up" (2026-11-29)
+
+Issue notable for three durable product/industry facts and one career development: Anthropic's **Claude Ship** beta (policy-scoped code-review auto-approval) and **Artifacts installable as Mac/Windows desktop apps**; **Meta feeding Meta AI conversations into ad targeting** with no opt-out outside the EU/UK/Korea; and the **FCC's approval of up to 1 million SpaceX orbital data-centre satellites** (network named "Starmind", Bastrop TX production from late 2027). In the same issue Banks disclosed the launch of his new **IN AI** video show in partnership with Anthropic — a lab×individual-newsletter marketing tie-up that shades his Claude-focused commentary. Full coverage: [[entities/anthropic]], [[entities/meta]], [[concepts/space-gpus]], [[entities/alex-banks]]. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
+
 ## Growth & Audience
 
 | Metric | Value |
@@ -130,6 +134,7 @@ While [[entities/alex-banks|Alex Banks]] is the sole writer and creator of The S
 - `raw/newsletters/2026-07-25-the-good-the-bad-and-the-ugly-of-ai-writing.md` — Article on AI content detection, Claudefishing, Substack moderation
 - `raw/newsletters/2026-06-26-you-re-underestimating-ai-on-purpose.md` — AI Perception Paradox essay
 - `raw/newsletters/2026-07-10-ai-is-quietly-thinking-for-us.md` — Cognitive Atrophy Paradox essay
+- `raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md` — Claude Ship / Artifacts apps / Meta ad targeting / SpaceX Starmind / IN AI launch
 
 ## Sources
 

@@ -2,6 +2,24 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-30] newsletter-wiki-ingest | 5 takes applied, 5 references (batch 20261130T101215Z)
+
+Processed the 2026-11-30 newsletter-triage checkpoint (3 newsletters: The Signal 11-29 issue, Lenny's Podcast Simon Willison episode, Irrational Analysis). Note: the pre-run script reported a JSON parse failure for the newsletter-triage output, but the pipeline checkpoint `triage_latest.json` was valid and used directly (pre-run false alarm). Triage had been committed earlier but its content was never applied, so ingest was run now.
+
+Takes applied:
+- entities/anthropic.md: new "Claude Ship" section (policy-scoped code-review auto-approval beta; CodeRabbit-undercut framing) + "Artifacts installable as desktop apps" (Mac/Windows). updated -> 2026-11-30.
+- entities/meta.md: new "Meta AI Conversations Feed Ad Targeting" section (conversations shape ads, no opt-out outside EU/UK/Korea; data-moat framing). Tags +privacy, +platform-policy. updated -> 2026-11-30.
+- concepts/space-gpus.md: FCC November-2026 approval status block (up to 1M orbital data-centre satellites, network named "Starmind", Bastrop TX production late 2027, Musk 1-millionth-of-sun quote). updated 2026-04-10 -> 2026-11-30.
+- concepts/openai/formal-math-publication-2026.md: new "science lab" section (9 papers/day, 35/322 GPT-6 proteins bound, METR ~7x pretraining acceleration, Pachocki credit-attribution caveat). updated -> 2026-11-30.
+- entities/simon-willison.md: Lenny's Podcast #2 "Coding is solved" take SKIPPED as dedup -- already applied by same-day blog-wiki-ingest (20261130T100930Z) via simonwillison.net raw nov-29-lennys-podcast.
+
+References applied:
+- concepts/ai-mathematics-theorem-proving.md: Alexandr Wang cites Alpoge-Claude Riemann proof as marketing proof point (superintelligence/control warning).
+- entities/harvey.md: 2027 "labs acquire vertical AI apps (Harvey, Hebbia)" X prediction + supporting structural facts, recorded as contested thesis.
+- events/nvidia-ceo-transition-2026.md: Trump-CNBC reinstatement claim + $1.16T loss / $952B gain market swing.
+- entities/alex-banks.md + entities/the-signal.md: "IN AI" video show launch in Anthropic partnership (lab x individual-newsletter marketing; disclosure note).
+
+
 ## [2026-11-30] blog-wiki-ingest | 4 takes, 2 references (batch 20261130T100930Z)
 
 Processed the 2026-11-30 blog-triage checkpoint (15 candidates + 3 unsaved). Note: the pre-run script reported a JSON parse failure for the blog-triage output file, but the pipeline checkpoint `triage_latest.json` was valid and was used directly (pre-run false alarm). 11 skips archived by the triage stage.

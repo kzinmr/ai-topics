@@ -2,7 +2,7 @@
 title: "Space GPUs"
 type: concept
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-11-30
 tags:
   - concept
   - infrastructure
@@ -44,6 +44,8 @@ In February 2026, SpaceX completed its merger with xAI at a combined valuation o
 Musk unveiled the **"AI Sat Mini"** spacecraft — with solar arrays spanning roughly 180 meters — and proposed placing satellites in polar orbits. The stated goal: **1 TW of annual compute throughput by 2030**.
 
 The strategic logic is vertical integration: xAI provides the AI models and compute requirements; SpaceX provides launch infrastructure, satellite manufacturing, and orbital operations. SpaceX completed 165 missions in 2025 alone — no competitor comes close.
+
+> **Status update — November 2026: FCC approves up to 1 million data-center satellites.** The FCC **approved** SpaceX's request for up to **one million satellites that work as data centres in space** (each a satellite carrying AI chips, powered by its own solar panels) — moving the project from the January 2026 *application* stage to an authorized deployment. SpaceX said its factory in **Bastrop, Texas** could start building them **as soon as late 2027**, and the network has been named **Starmind**; in orbit, Starmind gets near-constant sunlight. Musk's framing: capturing a millionth of the sun's energy would make SpaceX worth a million times the global economy. Source: [FCC authorization](https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0), via The Signal (Alex Banks, 2026-11-29). ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 
 ### NVIDIA — Vera Rubin Space-1 Module
 

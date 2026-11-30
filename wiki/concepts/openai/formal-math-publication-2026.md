@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Formal Mathematics Publication Program (722 Papers)"
 created: 2026-10-08
-updated: 2026-11-25
+updated: 2026-11-30
 type: concept
 tags:
   - openai
@@ -88,6 +88,24 @@ whose October cohort lost 3 papers and required 14 repairs inside 24 hours. See
 
 Source: raw/articles/2026-11-25_openai_openai-math-matrix-multiplication-exponent.md,
 raw/articles/2026-11-25_openai_openai-math-vp-vnp-preprint.md (HN 50637220, 50632756).
+
+## The "science lab" framing: 9 papers/day, protein design, METR 7× (The Signal, 2026-11-29)
+
+Beyond the complexity-theory preprints, The Signal (Alex Banks, 2026-11-29) aggregates OpenAI's
+publication program under a **"science lab"** frame and supplies three concrete numbers not
+recorded elsewhere on this page or in [[concepts/openai-math-preprint-race]]:
+
+1. **Nine papers in a day** — one day's `openai/math` cohort included a paper claiming to prove
+   that a core calculation behind AI chips cannot get any faster in theory.
+2. **35 of 322 GPT-6-designed proteins bound their targets in the lab** — a wet-lab hit rate for
+   proteins designed by GPT-6 models ([openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/)), extending the program from formal math into experimental biology.
+3. **METR: OpenAI's pre-training scores improving ~7× faster since early 2026** — an independent
+   capability-side acceleration measurement from METR (see [[concepts/anthropic-metr-regulatory-capture]]).
+
+The credit-attribution caveat is the load-bearing nuance: **Pachocki said most of that jump comes
+from years of research and computing power**, with the part where *"AI helped AI"* being relatively
+small — a useful counterweight to recursive-self-improvement readings of the same acceleration
+curve (cf. [[concepts/recursive-self-improvement]]). ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 
 ## Related
 

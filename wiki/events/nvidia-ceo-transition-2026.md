@@ -1,7 +1,7 @@
 ---
 title: "NVIDIA CEO Transition (November 2026)"
 created: 2026-11-13
-updated: 2026-11-25
+updated: 2026-11-30
 type: event
 tags:
   - nvidia
@@ -149,6 +149,7 @@ On **November 23, 2026** — eleven days after his resignation and five days aft
 - **Reactions were immediate and sceptical.** Zechner's entire endorsement of the story was the single word *"haha"*, consistent with his standing anti-hype posture and with the fact that the reinstatement vindicates none of the concerns raised during the transition (see the Zitron revenue-integrity and Treasury-external-CEO sections above).
 - **Corroboration + mechanism (Nov 24, Ed Zitrón, "Defective Accelerationism")**: Zitrón confirms the reinstatement as fact and supplies details the 404'd CNBC scrape lacked — NVIDIA's board reinstated Huang **without consulting any of the company's executives, not even interim CEO Colette Kress**, as a direct result of a **Trump campaign**: Trump provided "assurance" by declaring Huang "not a national security threat" ("we believe he's fine, he's absolutely fine," CNBC). Zitrón additionally cites NYT reporting (Sunday Nov 22) that **Alice Huang and her husband Kang Wei appeared to have been in regular contact with Chinese intelligence services** during her affair with Jensen Huang, and condemns the board as exhibiting "stunning cowardice and total fealty to two empires — those of Huang and Trump." Gary Marcus's same-day follow-up adds the market read: Monday's post-return bounce had faded by Tuesday ([[entities/gary-marcus]]). ^[raw/articles/wheresyoured.at--defective-accelerationism--7c627ecc.md]
 - **Unresolved tension the reinstatement does not settle:** the Board's independent investigation that Huang acknowledged on Nov 18, the congressional testimony commitment, the GPU-smuggling probe, and Treasury's stated demand for an *external* CEO are all still live. A reinstatement eleven days in — with no reported successor search outcome — is therefore a *reversal*, not a resolution, of the November 12 resignation.
+- **Market swing + Trump's role (The Signal / CNBC, 2026-11-29):** over the eleven-day gap **Nvidia lost $1.16 trillion across seven trading days without Huang, then added $952 billion the day he returned** (board voted unanimously to bring him back on 23 November after input from senior US-government levels). **Trump told CNBC** he had spoken to Nvidia's board and personally convinced them to reinstate Huang — corroborating the Trump-campaign mechanism Zitrón reported above, and quantifying the market's dependence on a single founder-CEO (cf. [[concepts/ai-bubble-economics]]). ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
 
 See [[entities/jensen-huang]], [[entities/nvidia]].
 

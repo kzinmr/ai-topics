@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-11-29
+updated: 2026-11-30
 sources:
   - "raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md"
   - "https://x.com/RLanceMartin/status/2041927992986009773"
@@ -976,6 +976,7 @@ Reported by [[entities/the-signal|The Signal]] (2026-11-08). Neither appears els
 
 ## Log
 
+- 2026-11-30: Added "Claude Ship — Policy-Scoped Code-Review Approval (November 2026, beta)" + "Artifacts installable as desktop apps" — Claude reviews/auto-approves code changes per team policy (CodeRabbit-undercut framing via Alex Banks), and artifacts now installable as Mac/Windows desktop apps. Source: The Signal 2026-11-29.
 - 2026-11-01: Added "Usage-Policy Enforcement Backlash (October 30-31, 2026)" section — Claude blocks on training-larger-models topics (HN 367) + video-game RE refusals (HN 149/124); analysis in [[concepts/frontier-model-usage-policy-enforcement-2026-10]]. Sources: HN item 50319358, Mashable/GameDeveloper (secondary).
 - 2026-10-22: Added "Claude Duet — Proactive Personal Agent (October 21, 2026)" section — Opus 5.5-powered proactive personal agent (research preview, Pro/Max, US), morning-brief cadence, explicit approve/not-now gates on payments and irreversible actions, continuity of Claude memory/skills/apps, 6,000+ connectors, user-built "Marlo Pulse" daily health dashboard. Source: claude.com/product/claude-duet, HN 427p.
 
@@ -1016,3 +1017,15 @@ Second-hand analyst read of the S-1 numbers (⚠️ secondary source, newsletter
 - **Growth trajectory**: Dario planned 10x for the year; growth "ran closer to 80x annualized in Q1." Current run rate ~**$65B**.
 - **Valuation frame**: last private round $965B (May 2026); IPO expected at $1.5–2T. Damodaran's framing: it will be "priced rather than valued." $1.5T ≈ 23x run rate — still a lower multiple than Palantir's; Gupta benchmarks two pricing paths against ASML (14.5x) and NVIDIA (16.1x) and concludes he'd buy at $1.5–2T.
 - These figures complement (and partially reconcile) the contested valuation threads above: the $2tn "investor speculation" figure and the $1.5–2T IPO expectation are consistent ranges; the run-rate ($65B) sits below the FT/Superintel+ "annualized $100–120bn by year-end" projection but on a growth trajectory that makes them compatible.
+
+## Claude Ship — Policy-Scoped Code-Review Approval (November 2026, beta)
+
+Anthropic released **Claude Ship** in beta: a tool in which Claude **reviews code changes and auto-approves the ones the team's policy allows** — pushing the agent from *generating* code into *gating* merges against a team-defined policy. Alex Banks (The Signal, 2026-11-29) frames this as the concrete case of labs eating the application layer: *"Claude's doing essentially almost all coding work autonomously now… tools on the application layer that have existed to do exactly this, such as CodeRabbit, which is a startup that sells exactly this."* If that framing holds, Claude Ship is evidence for the broader thesis that frontier labs are vertically integrating upward into the developer tools built on top of their models — see the CodeRabbit-as-undercut-startup argument and [[concepts/agent-generated-software]]. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
+
+### Artifacts installable as desktop apps (November 2026)
+
+Alongside Claude Ship, The Signal reports that **Claude artifacts can now be installed as native desktop apps on Mac and Windows** — a distribution-form shift from web-delivered artifacts toward locally-installed applications, comparable in kind to the Web-tool → native-app migration seen elsewhere in the ecosystem. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
+
+## Sources
+
+- The Signal (Alex Banks), "Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up" (2026-11-29) — https://thesignal.substack.com/p/jensen-huang-returns-elon-musk-goes (Claude Ship beta, Artifacts-as-desktop-apps; raw: `raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md`)
