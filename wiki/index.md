@@ -3585,6 +3585,7 @@
 - [[queries/2026-11-13-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-13)
 - [[queries/2026-11-25-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-25: 4 keyword/concept stubs enriched (signal, formal-methods, founder-mode, overture-maps-foundation); recommends dedup-first triage for the 374-page keyword-stub queue
 - [[queries/2026-11-26-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-26: 5 stubs enriched (tim-kraska, zjit, yourbench, max-irwin, minijinja) + clefourrier/frontier-swe link fixes; gaia redirect restored after accidental overwrite
+- [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs
 - [[queries/wiki-graph-analysis-weekly-2026-11-27]] — Weekly Wiki Graph Analysis (2026-11-27) — 3,541 pages; 493 orphans (+33, tracks creation), 3,574 raw broken links (inflated by generator counting), 17 dup groups (0 merges), 335 oversized, 2,566 stale, 0 tag violations
