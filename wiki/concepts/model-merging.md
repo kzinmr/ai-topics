@@ -15,7 +15,7 @@ sources:
 
 # Model Merging
 
-**Model merging** is the technique of combining the weights of multiple neural network models into a single model without additional training. It has emerged as a significant trend in open-source AI, with over 1,000 merged models on [[entities/huggingface|Hugging Face]].
+**Model merging** is the technique of combining the weights of multiple neural network models into a single model without additional training. It has emerged as a significant trend in open-source AI, with over 1,000 merged models on [[entities/hugging-face|Hugging Face]].
 
 ## Why Model Merging?
 

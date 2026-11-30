@@ -1,7 +1,7 @@
 ---
 title: Hugging Face
 type: entity
-aliases: [HuggingFace, HF]
+aliases: [HuggingFace, HF, entities/huggingface, concepts/huggingface]
 created: 2026-04-24
 updated: 2026-11-29
 status: active

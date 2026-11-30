@@ -104,7 +104,7 @@ The Messages API now accepts **system entries inside the messages array**. This 
 
 ## Related
 
-- [[concepts/claude-opus-4-7]] — predecessor model
+- [[concepts/claude/opus-4-7]] — predecessor model
 - [[entities/anthropic]] — developer
 - [[concepts/dynamic-workflows]] — new architectural pattern introduced with Opus 4.8
 - [[concepts/claude/effort-control]] — user-controllable compute scaling

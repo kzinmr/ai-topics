@@ -20,7 +20,7 @@ status: active
 
 # Modern Retrieval Toolkit
 
-The argument that naive single-vector RAG is dead, but retrieval itself is more essential than ever. Introduced by [[entities/ben-clavie|Benjamin Clavié]] in Part 1 of the [[concepts/rag-not-dead-series|RAG Is Not Dead series]] (hosted by [[entities/hamel-husain|Hamel Husain]]).
+The argument that naive single-vector RAG is dead, but retrieval itself is more essential than ever. Introduced by [[entities/benjamin-clavie|Benjamin Clavié]] in Part 1 of the [[concepts/rag-not-dead-series|RAG Is Not Dead series]] (hosted by [[entities/hamel-husain|Hamel Husain]]).
 
 ## The Core Argument
 

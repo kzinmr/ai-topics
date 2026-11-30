@@ -236,7 +236,7 @@ For model-specific details, see sub-pages: [[claude-opus-4-7]], [[claude-sonnet-
 | Team | $25/seat/month | Teams |
 | Enterprise | Custom | Large enterprises (SSO, audit logs, separate API billing for usage) |
 
-> See [Anthropic Console](https://console.anthropic.com) or [[concepts/claude-opus-4-7]] for API pricing.
+> See [Anthropic Console](https://console.anthropic.com) or [[concepts/claude/opus-4-7]] for API pricing.
 
 ---
 

@@ -320,7 +320,7 @@ The series tracks the evolution from interchangeable API endpoints to differenti
 - [[entities/ben-vinegar]] — Co-host, Modem co-founder
 - [[entities/openclaw]] — Personal agent phenomenon (ep #3)
 - [[entities/pi]] — Armin's coding agent, branching feature (ep #2), acquired by Earendil (ep #6)
-- [[entities/cursor]] — Acquired by xAI for ~$10B (ep #6)
+- [[entities/cursor-ai]] — Acquired by xAI for ~$10B (ep #6)
 - [[entities/cloudflare]] — Slop fork kings (ep #5)
 - [[entities/antirez-com]] — DwarfStar 4 creator (ep #7)
 - [[concepts/ds4-deepseek-flash-metal]] — Local inference breakthrough (ep #7)

@@ -52,7 +52,7 @@ Fast variant has same intelligence at lower cost than other frontier models' fas
 Cursor and SpaceXAI jointly training a significantly larger model from scratch using **10× more total compute** on **Colossus 2's million H100-equivalents**. Expected to be a major capability leap.
 
 ## Relationships
-- [[entities/cursor]] — Cursor IDE and company
+- [[entities/cursor-ai]] — Cursor IDE and company
 - [[entities/moonshot]] — Moonshot AI, creator of Kimi K2.5 base model
 - [[concepts/post-training/reinforcement-learning]] — RL foundations for coding agent training
 - [[concepts/gemini]] — Google's Antigravity harness (competing agent platform pattern)

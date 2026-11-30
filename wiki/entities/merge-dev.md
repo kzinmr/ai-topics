@@ -102,7 +102,7 @@ Merge published how its own engineering org embeds AI, a useful first-party data
 - [[concepts/model-context-protocol-mcp]] — MCP protocol standard
 - [[entities/codex]] — Codex MCP dual support
 - [[entities/claude-code]] — Claude Code MCP integration
-- [[entities/cursor]] — Cursor IDE
+- [[entities/cursor-ai]] — Cursor IDE
 
 ## References
 

@@ -454,7 +454,7 @@ Sources: [AINews — Codex 7M Users](https://open.substack.com/pub/swyx/p/ainews
 
 ## Competitive Comparison
 
-| Item | Codex | [[entities/claude-code]] | [[entities/cursor]] |
+| Item | Codex | [[entities/claude-code]] | [[entities/cursor-ai]] |
 |------|-------|--------------------------|---------------------|
 | Model | gpt-5.3-codex | Opus 4.7 / Sonnet 4.6 | Multi-model |
 | OSS | ✅ Fully OSS | ❌ Proprietary | ❌ |

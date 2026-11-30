@@ -29,7 +29,7 @@ Mixedbread (mixedbread ai inc.) is an AI company focused on search and retrieval
 
 ## Key People
 
-- [[entities/ben-clavie|Ben Clavie]] — Researcher, lead author of Latent Terms paper
+- [[entities/benjamin-clavie|Ben Clavie]] — Researcher, lead author of Latent Terms paper
 - Sean Lee — Co-author on Latent Terms
 - Aamir Shakir — Co-author on Latent Terms
 - Makoto P. Kato — Co-author on Latent Terms

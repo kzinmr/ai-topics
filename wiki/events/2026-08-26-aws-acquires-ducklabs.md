@@ -23,7 +23,7 @@ On August 26, 2026, **DuckLabs** — the company and core team behind the **Duck
 - **DuckDB is the embedded, in-process "SQLite of analytics."** It is the de-facto engine for local/edge and AI data workloads — pandas/polars interop, vectorized OLAP in a single-process, and a common substrate for AI/ML pipelines, RAG data prep, and local LLM tooling that needs fast local SQL.
 - **Open-source commitment is the headline.** Unlike most infrastructure acquisitions, DuckLabs explicitly frames the move as *"Projects to Remain Open Source"* — mirroring the pattern (e.g., Stripe/OpenRouter, Qualcomm/Modular) where a hyperscaler buys a category-defining OSS team to secure and accelerate the stack while keeping the license open.
 - **AWS angle:** DuckDB strengthens AWS's story for serverless/local analytics that pairs with S3/Parquet and AI workloads (DuckLake is a lakehouse format; Quack is the Python API). Expect tighter integration with AWS data services (Athena, S3, Bedrock) over time.
-- **Consolidation theme:** Pairs with the day's other infrastructure story — [[entities/huggingface|NVIDIA's $13B acquisition of Hugging Face]] — reinforcing a 2026 pattern of hyperscalers buying the open-source *distribution + data* rails of the AI ecosystem rather than just building models.
+- **Consolidation theme:** Pairs with the day's other infrastructure story — [[entities/hugging-face|NVIDIA's $13B acquisition of Hugging Face]] — reinforcing a 2026 pattern of hyperscalers buying the open-source *distribution + data* rails of the AI ecosystem rather than just building models.
 
 ## Key facts
 - **What DuckLabs builds:** DuckDB (embedded OLAP engine), DuckLake (lakehouse format), Quack (in-process Python client) — the "Duck Stack."

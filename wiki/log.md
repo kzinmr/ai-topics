@@ -2,6 +2,22 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+
+## [2026-11-30 17:35 UTC] watchdog | auto-fix — resolved 5-item missing-page escalation queue (34 link rewrites) + committed 14 stray raw articles
+- Escalation queue from weekly graph analysis 2026-11-27 closed WITHOUT stub creation (per wiki-graph-health hub-aliasing rule):
+  - `[[entities/cursor]]` (16 bare + 3 display refs) -> `[[entities/cursor-ai]]`; alias `entities/cursor` added
+  - `[[entities/huggingface]]` / `[[concepts/huggingface]]` (9 refs) -> `[[entities/hugging-face]]`; aliases added
+  - `[[entities/ben-clavie]]` (9 refs) -> `[[entities/benjamin-clavie]]`; alias added
+  - `[[concepts/claude-opus-4-7]]` (10 refs) -> `[[concepts/claude/opus-4-7]]` (file already existed, flat-path drift); alias added
+  - `[[concepts/intelligence-explosion]]` (8 refs) -> `[[concepts/recursive-self-improvement]]`; aliases `intelligence explosion` + `concepts/intelligence-explosion` added
+- Rewrote 34 files (entities/concepts/events; raw/ and queries/ intentionally untouched as historical records)
+- Committed 14 untracked `raw/articles/2026-11-30_*` files left uncommitted by today's ingest pipelines
+- Independent verification: index corruption 0 (pipe/line-number/triple-bracket/space-prefix), validate_index.py PASS, 0 no-frontmatter pages, 0 tiny(<150B) pages, 0 L2 `|- [[` pipe prefixes, log.md H1 intact + 0 orphan `###` timestamps
+- 11-27 dir-hub recommendation (browser-agent / training index.md) already completed upstream in 1dfe15ae9 — no action
+- Pipeline watchdog: 0 alerts (report 5.6h old, fresh)
+
+---
+
 ## [2026-11-30] newsletter-wiki-ingest | 5 takes applied, 5 references (batch 20261130T101215Z)
 
 Processed the 2026-11-30 newsletter-triage checkpoint (3 newsletters: The Signal 11-29 issue, Lenny's Podcast Simon Willison episode, Irrational Analysis). Note: the pre-run script reported a JSON parse failure for the newsletter-triage output, but the pipeline checkpoint `triage_latest.json` was valid and used directly (pre-run false alarm). Triage had been committed earlier but its content was never applied, so ingest was run now.

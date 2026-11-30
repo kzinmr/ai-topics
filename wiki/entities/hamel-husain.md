@@ -62,8 +62,8 @@ His career spans **GitHub** (where he contributed to the precursors of Copilot a
 | 2025 | Published **"A Field Guide to Rapidly Improving AI Products"** |
 | 2025 | Released **evals-skills** (OSS plugins for coding agents) |
 | Sep 2025 | **Lenny's Podcast** (w/ Shreya Shankar): "Why AI evals are the hottest new skill" (100K+ views) |
-|| 2025 | Launched **"RAG Is Not Dead"** open 7-part series with [[entities/ben-clavie|Ben Clavié]] — arguing the future of RAG lies in better retrieval, not bigger context windows |
-|| 2025 | Hosted **Part 1: "I don't use RAG, I just retrieve documents"** — featuring [[entities/ben-clavie|Ben Clavié]] on the modern retrieval toolkit |
+|| 2025 | Launched **"RAG Is Not Dead"** open 7-part series with [[entities/benjamin-clavie|Ben Clavié]] — arguing the future of RAG lies in better retrieval, not bigger context windows |
+|| 2025 | Hosted **Part 1: "I don't use RAG, I just retrieve documents"** — featuring [[entities/benjamin-clavie|Ben Clavié]] on the modern retrieval toolkit |
 || 2026 | Published **"P7: You Don't Need a Graph DB (Probably)"** — with Jo Kristian Bergum on avoiding over-engineering in RAG systems |
 || 2026 | Published **"P6: Context Rot"** — featuring Kelly Hong (Chroma) on LLM performance degradation with long contexts |
 

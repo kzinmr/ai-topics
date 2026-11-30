@@ -35,7 +35,7 @@ sources:
 
 - Raised **$250M Series C at $2.2B valuation** (May 2026)
 - Positions as **search lab for AI agents** — search infrastructure purpose-built for agentic workloads
-- Powers search for [[entities/cursor]], [[entities/cognition]], HubSpot, OpenRouter, Monday.com
+- Powers search for [[entities/cursor-ai]], [[entities/cognition]], HubSpot, OpenRouter, Monday.com
 - Trains SOTA embedding models on custom **H200 cluster** (exa-cluster)
 - Advisors include **Tal Broda** (former VP of Compute, OpenAI) and key Google/Bing researchers
 - Competes alongside turbopuffer and Weaviate in AI-native search infrastructure
@@ -83,6 +83,6 @@ Access leading data providers through a unified API, expanding Exa from search i
 
 - [[entities/turbopuffer]] — Competitor in AI search infrastructure
 - [[entities/weaviate]] — Competitor in vector/hybrid search
-- [[entities/cursor]] — Customer (powers coding agent search)
+- [[entities/cursor-ai]] — Customer (powers coding agent search)
 - [[entities/cognition]] — Customer (powers Devin)
 - [[concepts/agentic-search]] — AI agent search paradigm

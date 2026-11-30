@@ -60,7 +60,7 @@ Methodological lesson for this page: the *screening* step was genuinely agentic 
 - [[entities/metR]] — the publishing lab
 - [[concepts/evaluation/ai-evals]] — evaluation methodology
 - [[concepts/scaling-laws]] — scaling dynamics
-- [[concepts/intelligence-explosion]] — time-horizon / AGI forecasting
+- [[concepts/recursive-self-improvement]] — time-horizon / AGI forecasting
 - [[concepts/recursive-self-improvement]] — RSI
 - [[concepts/cybersecurity]] — vulnerability discovery vs exploitation
 

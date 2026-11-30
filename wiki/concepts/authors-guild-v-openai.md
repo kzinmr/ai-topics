@@ -46,7 +46,7 @@ Grisham, Jonathan Franzen, Stacy Schiff, David Henry Hwang; lead counsel Justin 
 - **Training-data provenance is a first-class liability.** The "Project Clear" deletion episode
   is a spoliation-adjacent signal that raw-corpus hygiene ([[concepts/data-repetition-in-training|corpus
   construction]]) now carries legal, not just ethical, weight. It parallels the
-  [[entities/huggingface|Hugging Face]] SwarmTraces lesson that *where* and *how* data enters a
+  [[entities/hugging-face|Hugging Face]] SwarmTraces lesson that *where* and *how* data enters a
   pipeline is the risk surface.
 - **Contrast with the settled Anthropic case.** Bartz established (non-precedentially) that
   *training* can be fair use while *pirating the corpus* is willful infringement. These OpenAI

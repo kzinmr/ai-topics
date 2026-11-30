@@ -72,7 +72,7 @@ Claude Design is powered by Claude Opus 4.7's vision model, which supports image
 ## Related
 - [[concepts/claude-design]]
 
-- [[concepts/claude-opus-4-7]] — Vision model powering Claude Design
+- [[concepts/claude/opus-4-7]] — Vision model powering Claude Design
 - [[entities/claude-code]] — Handoff integration for design-to-code
 - [[entities/anthropic]] — Parent company
 - [[entities/anthropic-labs]] — Experimental product division

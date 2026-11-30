@@ -38,7 +38,7 @@ Chaffin advocates for **fully open retrieval** — not just model weights but tr
 
 ### On the Future Direction of IR (Jun 2026)
 
-In response to [[entities/mixedbread|Mixedbread]]'s Latent Terms paper and [[entities/ben-clavie|Ben Clavie]]'s analysis, Chaffin articulated a reframing of the retrieval problem:
+In response to [[entities/mixedbread|Mixedbread]]'s Latent Terms paper and [[entities/benjamin-clavie|Ben Clavie]]'s analysis, Chaffin articulated a reframing of the retrieval problem:
 
 - **The goal is not information reconstruction** — dense embeddings already contain enough info to reconstruct inputs (known since 2023). The real goal is making information **queryable in sublinear time**.
 - **Scoring mechanism is the real constraint** — the embedding model's role is to convert document info into a format consumable by an efficient scoring mechanism.
@@ -56,7 +56,7 @@ In response to [[entities/mixedbread|Mixedbread]]'s Latent Terms paper and [[ent
 ## Related
 
 - [[entities/mixedbread|Mixedbread]] — Company whose Latent Terms research Chaffin analyzed
-- [[entities/ben-clavie|Ben Clavie]] — Mixedbread researcher, co-discussant on IR direction
+- [[entities/benjamin-clavie|Ben Clavie]] — Mixedbread researcher, co-discussant on IR direction
 - [[entities/late-interaction]] — Late interaction retrieval paradigm
 
 ## Overview

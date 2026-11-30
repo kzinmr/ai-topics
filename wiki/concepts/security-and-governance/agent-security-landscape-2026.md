@@ -18,7 +18,7 @@ The **agent security landscape** encompasses the vulnerabilities, attack vectors
 
 ## Prompt Injection: The Dominant Threat
 
-A June 2026 meta-analysis of 78 studies found an **85% prompt injection success rate** against leading coding agents including [[entities/claude-code|Claude Code]], [[entities/github-copilot|GitHub Copilot]], and [[entities/cursor|Cursor]]. This represents a systemic architectural vulnerability rather than isolated model weaknesses.
+A June 2026 meta-analysis of 78 studies found an **85% prompt injection success rate** against leading coding agents including [[entities/claude-code|Claude Code]], [[entities/github-copilot|GitHub Copilot]], and [[entities/cursor-ai|Cursor]]. This represents a systemic architectural vulnerability rather than isolated model weaknesses.
 
 ### Attack Vectors
 

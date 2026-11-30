@@ -4,6 +4,7 @@ type: concept
 aliases:
   - claude-opus-4-7
   - opus-4-7
+  - concepts/claude-opus-4-7
 created: 2026-04-25
 updated: 2026-04-29
 tags:

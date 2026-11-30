@@ -38,7 +38,7 @@ VLA models typically consist of:
 | InternVLA-A1 | Shanghai AI Lab | 2B-3B | Mixture-of-Transformers for understanding + action |
 | Gemini Robotics | [[entities/deepmind|Google DeepMind]] | — | Agentic capabilities, transparent reasoning (Gen-1, 2025) |
 | Gemini Robotics 2 | [[entities/deepmind|Google DeepMind]] | — | Whole-body humanoid control, 32–92% multi-finger success, <200-example adaptation (Aug 2026) → [[concepts/gemini/gemini-robotics-2]] |
-| SmolVLA | [[entities/huggingface|HuggingFace]] LeRobot | 450M | Community data, runs on consumer hardware |
+| SmolVLA | [[entities/hugging-face|HuggingFace]] LeRobot | 450M | Community data, runs on consumer hardware |
 | LaRA-VLA | Research | — | Latent reasoning, 90% inference latency reduction |
 
 ## OpenVLA Highlights

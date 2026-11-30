@@ -72,7 +72,7 @@ However, Yudkowsky differs from naive techno-optimists in his acute awareness of
 - [[concepts/techno-pessimism]] — Counterpoint: Yarvin's techno-pessimism
 - [[concepts/security-and-governance/ai-safety]] — AI existential risk
 - [[concepts/recursive-self-improvement]] — Intelligence explosion mechanism
-- [[concepts/intelligence-explosion]] — The core dynamic
+- [[concepts/recursive-self-improvement]] — The core dynamic
 
 ## References
 - Yudkowsky, E. (1996, revised 1999). "Staring Into The Singularity." [Archive](https://supaiku.com/archive/staring-into-the-singularity)

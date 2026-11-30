@@ -78,5 +78,5 @@ The techno-optimist Singularitarian framework borrows religious structure withou
 - [[concepts/technological-singularity]] — The event itself
 - [[concepts/techno-pessimism]] — The counterpoint
 - [[concepts/security-and-governance/ai-safety]] — The existential risk dimension
-- [[concepts/intelligence-explosion]] — The mechanism
+- [[concepts/recursive-self-improvement]] — The mechanism
 - [[concepts/recursive-self-improvement]] — The engine

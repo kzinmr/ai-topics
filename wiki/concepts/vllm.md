@@ -50,4 +50,4 @@ Mistral AI's engineering deep-dive (first post in their Engineering Deep Dive se
 - [[concepts/inference/vllm]] — Detailed vLLM architecture and optimization
 - [[concepts/serving-llms-vllm]] — LLM serving patterns with vLLM
 - [[concepts/local-llm/vllm]] — vLLM for local inference
-- [[concepts/huggingface]] — HuggingFace ecosystem
+- [[entities/hugging-face]] — HuggingFace ecosystem

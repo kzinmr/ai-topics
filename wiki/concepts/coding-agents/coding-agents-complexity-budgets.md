@@ -10,7 +10,7 @@ sources:
 related:
   - "[[concepts/ai-native-development]]"
   - "[[concepts/agentic-engineering]]"
-  - "[[entities/cursor]]"
+  - "[[entities/cursor-ai]]"
 ---
 # Coding Agents & Complexity Budgets
 

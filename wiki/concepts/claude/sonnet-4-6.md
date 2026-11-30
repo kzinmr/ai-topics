@@ -17,7 +17,7 @@ sources:
 related:
   - "[[concepts/claude/model-family]]"
   - "[[concepts/claude/opus-4-6]]"
-  - "[[concepts/claude-opus-4-7]]"
+  - "[[concepts/claude/opus-4-7]]"
 ---
 
 # Claude Sonnet 4.6
@@ -49,4 +49,4 @@ Sonnet is positioned as the mid-tier (balanced) model in the Claude family and i
 
 - [[concepts/claude/model-family]] — Claude model family overview
 - [[concepts/claude/opus-4-6]] — Opus released at the same time
-- [[concepts/claude-opus-4-7]] — Opus 4.7 (latest flagship)
+- [[concepts/claude/opus-4-7]] — Opus 4.7 (latest flagship)

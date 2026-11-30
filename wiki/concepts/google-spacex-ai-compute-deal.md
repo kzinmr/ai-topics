@@ -67,7 +67,7 @@ By June 2026, SpaceX had three major compute customers:
 This growth positions SpaceX as a major neocloud competitor, with Baseten also announcing its **$13B Series F** (June 2026).
 
 ### Cursor Acquisition Option
-SpaceX holds an option to acquire AI coding startup [[entities/cursor|Cursor]] for **$60 billion**, signaling ambitions to vertically integrate AI coding tools.
+SpaceX holds an option to acquire AI coding startup [[entities/cursor-ai|Cursor]] for **$60 billion**, signaling ambitions to vertically integrate AI coding tools.
 
 ## Google's AI Capex Surge
 

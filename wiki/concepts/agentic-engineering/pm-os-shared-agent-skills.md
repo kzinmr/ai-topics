@@ -114,4 +114,4 @@ telemetry, self-reported productivity, and an un-benchmarked skill repo. Valuabl
 - [[concepts/agentic-engineering]] — developer-workflow paradigm this extends to PM orgs
 - [[concepts/human-in-the-loop]] — AutoXP's single pre-launch gate
 - [[entities/figma]] — the organization
-- [[entities/cursor]] — AutoXP's automation substrate
+- [[entities/cursor-ai]] — AutoXP's automation substrate

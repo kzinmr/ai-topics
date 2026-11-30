@@ -49,7 +49,7 @@ The full-scale flagship model delivering state-of-the-art performance across ben
 
 LLaMA 4 models are available through:
 - **[[entities/meta|Meta AI]]** — Official distribution
-- **[[entities/huggingface|Hugging Face]]** — Community hosting and fine-tuning
+- **[[entities/hugging-face|Hugging Face]]** — Community hosting and fine-tuning
 - **[[concepts/ollama|Ollama]]** — Local deployment
 - **[[concepts/llama-cpp|llama.cpp]]** — CPU/GPU inference
 

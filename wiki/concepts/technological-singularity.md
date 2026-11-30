@@ -106,7 +106,7 @@ Cross-wikilinks: [[entities/gary-marcus]], [[entities/openai]], [[entities/xai]]
 - [[concepts/techno-optimism]] — Techno-optimism as worldview
 - [[concepts/techno-pessimism]] — The counterpoint
 - [[concepts/security-and-governance/ai-safety]] — Why the Singularity might kill us
-- [[concepts/intelligence-explosion]] — The core dynamic in detail
+- [[concepts/recursive-self-improvement]] — The core dynamic in detail
 - [[concepts/recursive-self-improvement]] — The engine of Singularity
 - [[entities/vernor-vinge]] — Coined the term
 - [[concepts/uploading]] — Moravec Transfer and digital consciousness

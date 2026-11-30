@@ -17,7 +17,7 @@ sources:
 related:
   - "[[concepts/claude/model-family]]"
   - "[[concepts/claude/sonnet-4-6]]"
-  - "[[concepts/claude-opus-4-7]]"
+  - "[[concepts/claude/opus-4-7]]"
 ---
 
 # Claude Opus 4.6
@@ -49,4 +49,4 @@ Opus is the highest tier in the Claude model family, designed for state-of-the-a
 
 - [[concepts/claude/model-family]] — The Claude model family overview
 - [[concepts/claude/sonnet-4-6]] — The contemporaneous Sonnet release
-- [[concepts/claude-opus-4-7]] — Opus 4.7 (latest successor model)
+- [[concepts/claude/opus-4-7]] — Opus 4.7 (latest successor model)

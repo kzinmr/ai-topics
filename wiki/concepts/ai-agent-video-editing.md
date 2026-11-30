@@ -98,5 +98,5 @@ Source: [[raw/newsletters/2026-10-26-ai-by-aakash-meet-claude-your-new-video-edi
 
 ## Related Entities
 
-- [[entities/cursor]] — The harness used for the agent workflow
+- [[entities/cursor-ai]] — The harness used for the agent workflow
 - [[entities/assembly-ai]] — The speech-to-text service powering the editing pipeline

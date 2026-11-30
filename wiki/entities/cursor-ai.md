@@ -13,6 +13,7 @@ tags:
 aliases:
   - "Cursor"
   - "cursor.com"
+  - "entities/cursor"
 related:
   - concepts/ai-benchmarks/programbench
   - entities/openai

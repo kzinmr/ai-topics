@@ -1,7 +1,10 @@
 ---
 title: "Recursive Self-Improvement (RSI)"
+aliases:
+  - intelligence explosion
+  - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-11-28
+updated: 2026-11-30
 type: concept
 tags:
   - concept

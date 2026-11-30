@@ -33,7 +33,7 @@ Candidate explanations: variation in inference expenditure, variation in LLM dif
 → Full details: [[concepts/ai-discovery-acceleration]]
 
 ## Why it matters
-METR's differential-acceleration framing (some domains accelerate, others don't) is a recurring theme in frontier-lab and policy discussion — it undercuts both "AI accelerates everything uniformly" and "AI hasn't accelerated anything" narratives. See also [[concepts/scaling-laws]] and [[concepts/intelligence-explosion]].
+METR's differential-acceleration framing (some domains accelerate, others don't) is a recurring theme in frontier-lab and policy discussion — it undercuts both "AI accelerates everything uniformly" and "AI hasn't accelerated anything" narratives. See also [[concepts/scaling-laws]] and [[concepts/recursive-self-improvement]].
 
 ## Anthropic R&D acceleration assessment (Nov 5, 2026)
 
