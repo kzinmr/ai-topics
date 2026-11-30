@@ -2,7 +2,7 @@
 title: "Ash Vardanyan"
 type: entity
 created: 2026-05-27
-updated: 2026-08-15
+updated: 2026-11-30
 tags:
   - person
   - simd-optimization
@@ -25,6 +25,7 @@ sources:
   - https://ashvardanian.com/posts/parsing-json-with-allocators-cpp/
   - raw/articles/ashvardanian.com--posts-simd-set-intersections-sve2-avx512--529f4680.md
   - raw/articles/ashvardanian.com--posts-parsing-json-with-allocators-cpp--80b0c3c1.md
+  - raw/articles/ashvardanian.com--posts-worlds-smallest-big-tech--a890070f.md
 ---
 
 # Ash Vardanyan
@@ -95,6 +96,27 @@ Vector search engine that uses NumKong for distance calculations and OpenMP for 
 ### Parsing JSON in C & C++: Singleton Tax (Jan 2025)
 
 Essay on memory-allocator patterns in JSON parsing libraries, framed around the thesis that **"singletons are a significant code smell"** — the default global memory allocator being the most common singleton of all. Survey of popular C/C++ parsers: nlohmann/json (most popular, "Modern C++"), yyjson (most portable, pure C), simdjson (fastest on large inputs, SIMD — but no custom allocator support), RapidJSON (Tencent), and Glaze (Stephen Berry). For short JSON (config files, network packets), the bottleneck shifts from SIMD string parsing to state-machine logic and allocation overhead — motivating a **fixed-size on-stack 4 KB arena** (one page, sized to MTU-range packets) for DOM-style parsing with XSS scanning of payloads. The arena keeps just two monotonic counters (`total_allocated`/`total_reclaimed`) instead of free-list bookkeeping, resetting the buffer when reclaimed catches allocated. Consistent with the "No hidden allocations. No hidden threads." philosophy of his ForkUnion thread pool.
+
+### The World's Smallest Big Tech Company (Nov 2026) — the U- engines as a coherent stack
+
+Published November 2026 (announced on Unum's 11th anniversary). The post's spine is a slide Ash first showed investors during "miserable fundraising attempts" in 2022–2023, when he was already 7–8 years into building Unum — pairing Google's and Meta's engines against his own:
+
+| Big Tech engine | Unum counterpart | Role |
+|---|---|---|
+| LevelDB / RocksDB (Google/Meta) | **UStore** | key-value storage engine |
+| ScaNN / FAISS (Google/Meta) | **USearch** | vector / ANN search |
+| gRPC / Thrift (Google/Meta) | **UCall** | RPC |
+| — | **UForm** | (fourth engine, shipped alongside) |
+
+**"The World's Smallest Big Tech Company"** started "as a joke, became an aspiration for me, and seemed completely delusional to everyone else." What makes the revisit substantive rather than aspirational, per Ash, is not only that his engines now **outperform theirs in many relevant workloads**, but that he gets to "architecturally reimagine them for a different era of computing" — his central critique of the ecosystem being that **"few people appreciate how much of the YC and broader Silicon Valley startup ecosystem is built on infrastructure open-sourced by Google and Meta, much of it designed around the hardware and workloads of the 2000s and 2010s."** This is the closest the page comes to a stated *market* thesis for his work: Big Tech's OSS infra was built to support their own products ("I get to build mine for people whose products I may not even be able to imagine yet").
+
+**Release milestone (November 2026)**: he published release candidates on the main branches of all four engines — **UStore, USearch, UCall, UForm** — underpinned by four lower-level libraries: **NumKong, StringZilla, ForkUnion, SmashTable**. The stated architectural goal is to draw explicit boundaries: "where computational primitives end, where engines begin, and where higher-level solutions belong," delivered through **"bindings, one stable C ABI, four engines, and the four libraries beneath them."** The one-C-ABI-across-many-languages boundary is the same design bet documented on [[entities/forkunion]] and the NumKong page ("No hidden allocations. No hidden threads. You own the buffer, you own the threads.").
+
+**Adoption metrics he cites**: his repositories have reached "modest ~17K GitHub stars" but "underpin a more substantial ~0.5M stars' worth of downstream open-source and run on hundreds of millions of devices worldwide."
+
+**Independence as a design constraint.** For two years he reports being asked weekly whether he is ready to (re)incorporate, commercialize, or join one of the **NeoLabs**; he "turned down some extraordinary opportunities" after returning to basic financial stability. He frames the failure of his earlier **"Palantir-like company with a walled-garden approach"** as a lucky escape — "What a shame it would have been to keep all this beauty behind a paywall!" — making the open-source decision a deliberate rejection of the commercialization path his engine parity would have justified. His remaining horizon is explicit: "Unum turns 11 today! With at least 29 years of my original 40-year vision still ahead, I'm arguably just getting started." Intended downstream users he names: drug design, robot automation, personalized education, and "one day — change the way we approach policymaking."
+
+Source: [[raw/articles/ashvardanian.com--posts-worlds-smallest-big-tech--a890070f.md]]
 
 ## Hardware Architecture Philosophy
 

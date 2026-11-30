@@ -2,6 +2,24 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-11-30] blog-wiki-ingest | 4 takes, 2 references (batch 20261130T100930Z)
+
+Processed the 2026-11-30 blog-triage checkpoint (15 candidates + 3 unsaved). Note: the pre-run script reported a JSON parse failure for the blog-triage output file, but the pipeline checkpoint `triage_latest.json` was valid and was used directly (pre-run false alarm). 11 skips archived by the triage stage.
+
+**Takes (4):**
+
+- `entities/george-hotz.md` — new section for the sixth "the singularity is nearer" essay (Nov 29, scraped as `dario-amodei.html`), read as a direct rebuttal to Anthropic CEO Dario Amodei. Captures: catastrophe narrowed to exactly two conditions (a singleton, or an offense-over-defense reality); optimism relocated from evidence to an unfalsifiable ethical precondition ("you have to believe the average actor is good"); "more sovereign entities is better" as explicit proliferation argument; "carbon or silicon based" children as stated life mission; the Basilisk-inversion parody poem; and the polynomial-time factoring aside. Timeline row added. +23 lines.
+- `entities/simon-willison.md` — second Lenny's Podcast appearance ("Coding is solved—now what do we do?", recorded Nov 16). Separates surviving engineering skills (what to build, trade-offs, performance/security responsibility) from the one that fades ("the ability to sit down and type out the code"), plus his inversion that those same skills are why he can operate agents fast. Includes the three prediction checks from the April episode — notably "50% of engineers writing 95% of their code with AI" which he marks as reached — and the Claude-assisted 18-item episode index (default moat gone; job is management now; OpenAI accidentally hacking Hugging Face; the Challenger disaster that didn't happen: prompt injection; RSI already happening; agents don't have agency).
+- `entities/ash-vardanyan.md` — "The World's Smallest Big Tech Company" (Unum's 11th anniversary). Added the Google/Meta engine-pairing table (LevelDB+RocksDB vs UStore, ScaNN+FAISS vs USearch, gRPC+Thrift vs UCall, plus UForm), the November 2026 RC milestone for all four engines over NumKong/StringZilla/ForkUnion/SmashTable on one stable C ABI, the ~17K-stars-vs-~0.5M-downstream-stars adoption framing, and his rejection of commercialization/NeoLab offers after a failed walled-garden attempt. UStore/UCall/UForm/SmashTable were previously absent from the page entirely.
+- `entities/ladybird.md` — **new page** for the from-scratch (non-fork) browser engine reaching alpha: macOS/Linux distribution, in-browser broken-site and opt-in crash reporting, explicit no-security-promises posture with pwn invitations, rolling channel with automatic updates (previously build-from-source only), WebDriver + Firefox DevTools protocol. Tags registered in SCHEMA taxonomy. Wiki previously had no Ladybird entity page.
+
+**References (2):**
+
+- `entities/armin-ronacher.md` — "Bob's Company" (Nov 28) parable added after the Irontown entry: 27-year, 16-engineer niche automotive-software business, Bob's Claude/Codex obsession, firing all but three engineers on a revenue-per-employee rationale, the skeleton crew reviewing "PRs sent by Bob and his clanker", and the closing double-bind (the tools he expects to replace engineers also make his own business replaceable, because "the models already know most of what took years to figure out"). Quotes verified against the raw article; the triage summary's paraphrase of the closing line was corrected to the actual text.
+- `entities/simon-willison.md` — sqlite-utils 4.2.2 recorded as a one-line release entry (sizable bugfix, 11 contributors), deliberately kept at table-row depth per triage since 4.0/4.0rc2/4.2.1 already carry the substantive release knowledge on that page.
+
+Frontmatter `updated:` and `sources:` refreshed on all touched pages; `wiki/index.md` entities count 983 -> 984 with a new Ladybird entry.
+
 ## [2026-11-29 22:30 UTC] x-accounts-scan | 2 new posts (11/84 scanned, budget 12) — asm-llm-qwen3 container + Whitaker labrats reply
 
 Scan summary: 84 tracked, 11 scanned (request budget 12; 73 skipped = budget, not dead handles; cursor 15 -> 26, rotation continues), 2 new posts, 0 errors, dedup cache 277 entries (TTL 90d).

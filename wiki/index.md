@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-11-29
+> Last updated: 2026-11-30
 
-## Entities (983 pages)
+## Entities (984 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -501,6 +501,7 @@
 - [[entities/kyle-corbitt]] — Kyle Corbitt
 - [[entities/kyle-jeong]] — Kyle Jeong — Browserbase growth engineer; browser agent harness + CDP explainer
 - [[entities/kyle-kingsbury]] — Kyle Kingsbury — Jepsen author (distributed-systems fault-injection testing); LLM-era documentation/software trust-collapse argument (Nov 2026)
+- [[entities/ladybird]] — Ladybird — web browser with an independently built (non-fork) engine; Nov 2026 alpha for macOS/Linux, rolling auto-updates, WebDriver + Firefox DevTools protocol, security-researcher pwn invitations
 - [[entities/lance-martin]] — Lance Martin
 - [[entities/langchain]] — LangChain
 - [[entities/langsmith]] — LangSmith

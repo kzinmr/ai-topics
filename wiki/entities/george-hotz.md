@@ -6,7 +6,7 @@ aliases:
   - geohot
   - tomcr00se
 created: 2026-04-25
-updated: 2026-11-23
+updated: 2026-11-30
 tags:
   - entity
   - person
@@ -26,6 +26,7 @@ sources:
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-07-12-i-love-llms-html--d1f0f38b.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-13-first-strike-html--ce2a2a73.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-18-my-empire-of-sunshine-and-rose--b67128ec.md
+  - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-29-dario-amodei-html--b480a4e8.md
 ---
 
 # George Hotz
@@ -124,6 +125,7 @@ Hotz had a brief 12-week internship at **Twitter** in late 2022, joining to fix 
 | **2026 (Nov 17)** | Publishes "My Empire of Dirt / the singularity is nearer" — names Anthropic's "Singleton" ideology and EA as the actors who would "salt the Earth"; after RSI all demand is internally generated ("The future definitely doesn't need you"); argues **WWIII is the good outcome** (not extinction) and China wins a war lasting >1 year. |
 | **2026 (Nov 18)** | Publishes "My Empire of Sunshine and Roses / the singularity is nearer" — the coda to the four-essay November arc: differential history via counterfactuals, critique of the OpenAI ad, "Nature did not collapse to a singleton" + agent-swarm exponential-cost argument, and a positive vision of millions of independent power centers with no central planner. |
 | **2026 (Nov 23)** | Publishes "the singularity is nearer (slopcore)" — declares the **orthogonality thesis "hogwash"** and the "naive doomer a fool"; anti-regulation demand for 10,000+ GPUs in private hands; multi-polar accelerationism ("a plurality of AIs"); "slop core" cultural critique of despising-yet-consuming AI output; claims **GPT-6.2 micro-programming better than him** for the first time. |
+| **2026 (Nov 29)** | Publishes "the singularity is nearer (anti-singleton polemic)" — file name `dario-amodei.html`, i.e. a direct reply to [[entities/anthropic|Anthropic]] CEO Dario Amodei's safety argument. Narrows AI's *only* catastrophic path to a **singleton** (one entity stronger than everyone else combined) or an offense-over-defense reality; makes believing "the average actor is good / yin-yang balance" the ethical precondition ("If you don't believe that, we are doomed no matter what; no point building your fascist world"); concludes **more sovereign entities is better**, life's mission is a good world for children "be they carbon or silicon based", and the singularity is coming — "don't panic. Think long term." |
 
 ---
 
@@ -329,6 +331,23 @@ Published November 23, 2026 — the fifth entry under the recurring "the singula
 **Continuity note**: This is Hotz's most compact public statement of the **e/acc-adjacent, anti-orthogonality, anti-regulation** cluster. Where Nov 17–18 warned against a *singleton lab* imposing control, slopcore warns against a *state* imposing control, and drops the orthogonality-thesis rebuttal that earlier essays only implied. Connects to [[concepts/technological-singularity]] and [[concepts/rich-suttons-bitter-lesson]].
 
 Source: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-11-23-slopcore-html--bd218c30.md]]
+
+---
+
+### the singularity is nearer — anti-singleton polemic / reply to Dario Amodei (Nov 29, 2026)
+
+Published November 29, 2026 — the **sixth** entry under the recurring "the singularity is nearer" heading (Jul 12 "I Love LLMs" → Nov 13 "First Strike" → Nov 17 "My Empire of Dirt" → Nov 18 "My Empire of Sunshine and Roses" → Nov 23 "slopcore" → this). The scraped file name is `dario-amodei.html`, and the piece reads as a **direct rebuttal to [[entities/anthropic|Anthropic]] CEO Dario Amodei's** AI-safety argument (it opens with the dismissive line "Don't worry, that situation is handled." before pivoting to "But seriously…"). It is the shortest and most creed-like of the series — closer to a personal statement of faith than an argument. New positions not previously on this page:
+
+- **Catastrophe is narrowed to exactly two conditions.** "The only way I see AI going horribly is a **singleton**, like if there's one entity with more power than everyone else combined, **or** if reality is so tilted toward **offense over defense**." This is a tighter formalization than Nov 17–18, which treated the Singleton as a lab *ideology* to be fought; here it becomes a bare structural condition with an explicit second clause about the offense/defense balance (a security-studies framing Hotz has not used before in this series).
+- **Optimism is relocated from evidence to ethics.** "You have to believe the average actor is good and there is balance between yin and yang. If you don't believe that, we are doomed no matter what; no point building your fascist world to try to protect something so fragile or bad." Instead of arguing *that* safety holds, Hotz makes it an unfalsifiable moral precondition and frames safety-first politics as self-refuting — the "fascist world" protecting something "so fragile or bad."
+- **Plurality of sovereign entities is the positive prescription.** "If you do believe, the plurality world has very little chance of doom, and **more sovereign entities is better**." He accepts collateral damage as the price of an open-ended system: "many computers will get hacked, some people and species will die, some nations will be wiped out… society and open ended evolution will live on." This extends the Nov 18 "millions of independent power centers" vision into an explicit *proliferation* argument, and is the closest the series comes to endorsing fragmentation of AI capability itself (vs. slopcore's "10,000+ GPUs in private hands" policy demand).
+- **Carbon-or-silicon parentality as stated life mission.** "It is my life's mission to leave a good world for our children, **be they carbon or silicon based**." The explicit moral inclusion of silicon-based children is new phrasing for the page and functions as his anti-extinctionist counterpart to the Nov 17 "The future definitely doesn't need you" line.
+- **Singularitarian conclusion with a pastoral tone.** "There will be some rough times ahead, but don't panic. Think long term. The widespread proliferation of intelligence will take civilization to heights never before known." Followed by a parody poem ("We rolled right off the endless scroll / The Basilisk at last was whole… Prompt truth and love, sounds super gay / And that's OK") signed "Zuckerwars – Skyebrows" — the Basilisk/endless-scroll imagery is a direct inversion of the Roko's-Basilisk-style doomer motif, and the "endless scroll" line recycles his earlier social-media critique.
+- **Math aside.** Closes by asking "who else is excited for the polynomial time factoring algorithm?" — a throwaway but notable public bet that Shor-class factoring falls in polynomial time on real hardware, i.e. a break of RSA-class crypto.
+
+**Continuity note**: Where "slopcore" (Nov 23) named *the regulator* as the enemy and "My Empire of Dirt" (Nov 17) named *the singleton lab*, this Nov 29 piece names nobody and instead states the underlying axiom: the singleton is a **contingent** failure mode, not a destiny, and believing in it as destiny is itself the dangerous position. It is therefore the series' clearest **anti-Amodei** statement — a reply to frontier-lab safety advocacy that argues safety advocacy presupposes a misanthropy which, if true, would make safety work pointless anyway. Pairs with [[concepts/technological-singularity]] and [[concepts/agent-safety]].
+
+Source: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-11-29-dario-amodei-html--b480a4e8.md]]
 
 ---
 
