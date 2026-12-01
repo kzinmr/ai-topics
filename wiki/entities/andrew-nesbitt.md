@@ -3,7 +3,7 @@ title: "Andrew Nesbitt"
 tags: [person]
 sources: [raw/articles/nesbitt.io--2026-08-04-brew-install-actions-checkout-html--7762f317.md, raw/articles/nesbitt.io--2026-08-13-supplier-security-questionnaire-html--5f6fc9cf.md, raw/articles/nesbitt.io--2026-10-23-one-small-bug-html--9b2510ec.md, raw/articles/nesbitt.io--2026-10-24-this-week-in-package-management-html--b6c5a952.md, raw/articles/nesbitt.io--2026-10-30-signing-and-attestations-across-package-registrie--fb28e540.md, raw/articles/nesbitt.io--2026-11-07-this-week-in-package-management-html--37800db7.md, raw/articles/nesbitt.io--2026-11-14-this-week-in-package-management-html--06956290.md, raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md]
 created: 2026-04-24
-updated: 2026-11-22
+updated: 2026-12-01
 type: entity
 ---
 
@@ -610,6 +610,16 @@ Nesbitt's weekly digest, gathered from his package-manager OPML feed collection,
 
 Source: [[raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md]]
 
+### "The Contributor Pledge" (Nov 30, 2026)
+
+Nesbitt launched **The Contributor Pledge** (contributorpledge.com) — a public, individually-signed eight-commitment pledge about respecting maintainers' time, built as an initiative of the **Software Stewardship Lab**, **ecosyste.ms**, and the **Open Source Pledge**, with Vlad Miricioiu. Origin story: while preparing **24 Pull Requests** (his December event since 2012) he realized "a pull request is now quick to generate and as slow as ever to review" and the receiving maintainers never signed up for it — so before asking thousands of people to open PRs, he opened one himself adding contributor guidelines users must agree to; Miricioiu's Open Source Pledge post "How to Respectfully Contribute to Open Source" supplied most of the same points, and the two merged it into a year-round, signable pledge: "the individual version of the Open Source Pledge, with a public commitment about maintainers' time in place of money."
+
+The eight v1.0.0 commitments: read the rules (CONTRIBUTING/SECURITY/CODE_OF_CONDUCT), make meaningful changes (help people not promote yourself), quality over quantity (tested changes, mind CI, one open PR per project), research before coding, prioritise projects I use, **follow the LLM guidelines** (follow each project's policy, disclose where required, "be able to explain all of the code I submit"), no rush to merge, respect volunteers. Only one is LLM-specific — "the other seven are things I could have told a 24 Pull Requests participant in 2012"; generated PRs multiplied volume but claim-then-go-silent and contribution-graph typo fixes predate LLMs.
+
+Mechanics: GitHub/email signing with GitLab/Codeberg/Gitea profile verification, public signatures with private emails (pseudonymous signing works), a lookup page + JSON API, versioned pledge text in `stewardshiplab/contributorpledge`, an optional GitHub App PR check, and opt-in/opt-out per project. Positioned against **vouching** (which gates newcomers who lack an endorser) — anyone can sign, projects can use both. Open problem: moderation when a signer breaks a commitment. Dedicated page: [[entities/contributor-pledge]].
+
+Source: [[raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md]]
+
 ## References
 
 - raw/articles/nesbitt.io--2026-06-03-skills-registry-threat-models-html--63b9387d.md
@@ -637,3 +647,4 @@ Source: [[raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-ht
 - raw/articles/nesbitt.io--2026-10-23-one-small-bug-html--9b2510ec.md
 - raw/articles/nesbitt.io--2026-11-14-this-week-in-package-management-html--06956290.md
 - raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md
+- raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md

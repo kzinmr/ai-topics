@@ -2,6 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-01 10:00 UTC] blog-wiki-ingest | run 20261201T100027Z — 6 takes, 2 new pages, 5 enrichments
+
+- 🆕 [[concepts/agreeability-tax-in-ai-use]] — Goedecke "You have to be disagreeable to use AI well": palantir analogy, Graham Priest ego model, ≤50% suggestion-acceptance heuristic, writing-through-LLMs as training. Raw: `seangoedecke.com--you-have-to-be-disagreeable-to-use-ai-well--afd9cdca.md`.
+- 🆕 [[entities/contributor-pledge]] — Nesbitt + Vlad Miricioiu (Software Stewardship Lab / ecosyste.ms / Open Source Pledge), launched Nov 30: eight signable commitments against PR flooding; "be able to explain all of the code I submit" as the AI-contribution accountability clause. Raw: `nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md`.
+- ✏️ [[entities/george-hotz]] — two new "singularity is nearer" sections: Nov 30 "AI is Now Smarter than Me" (Astra 6.2 / Gemini Neon / Fable-orchestrated-Opuses benchmarks; Campbell-document closure arc; Liang Wenfeng praise) and Dec 1 "Get in losers" (human-vs-human safety reframe, mandatory training disclosure, anti-export-controls, bounded RSI). Raw: `geohot.github.io--...-ai-is-smarter-than-me--465b7be7.md`, `geohot.github.io--...-get-in-losers--e4fd0478.md`.
+- ✏️ [[entities/fernando-borretti]] — "Notes on Alignment" (Nov 2026): five alignment definitions + prosaic-alignment verdict; **capabilities-masking hypothesis** (misbehaviour emerges only past task ability → progress hides misalignment), non-monotonicity, Chernobyl-safety-test analogy. Raw: `borretti.me--article-notes-on-alignment--d1dd7fb1.md`.
+- ✏️ [[entities/seangoedecke-com]] — disagreeable-post section (points at new concept page); sources list updated.
+- ✏️ [[entities/andrew-nesbitt]] — "The Contributor Pledge" section (origin via 24 Pull Requests PR; mechanics; vs vouching).
+- ✏️ [[entities/lcamtuf]] — "Not all frontiers are worth pacing" (Nov 30): "total economic and cultural replacement" critique of Altman/Amodei; math-as-benchmark indictment; slop-culture as product decision. Raw: `blog.coredump.cx--p-not-all-frontiers-are-worth-pacing--f29e4ed5.md`.
+- ✏️ [[entities/anthropic]] — Viticci/MacStories technical anatomy of Claude "Apps" (Dec 1): Electron-shim bundles loading Claude.app's own framework, `window.claude.use('desktop')`, App Store/notarization bypass + Claude-account lock-in, SF-Symbol reverse-lookup via accessibility labels, "if I were Apple I'd be very concerned". Raw: `macstories.net--stories-a-closer-look-at-claudes-mac-apps--2238e9ee.md`.
+- ⏭️ Skipped (non-AI / thin): shkspr.mobi concert review; tedium.co consumer-pushback piece; dfarq Pong-on-this-day; berthub.eu Y-chromosome DNA (Dutch, non-AI); jim-nielsen blog tweaks; anildash founder-promotion (biz, marginal); evanhahn monthly notes; The Talk Show ep. 458 (index only); Pluralistic 30 Nov (personal-computing essay, index only); Raymond "Version control ≠ version numbers" (trivia, index only); WorkOS sponsor ad; simonw "Week Progress" (trivial specific tool, noted on simon page); simonw llm-glm 0.1 (unsaved, Nov 23, stale).
+
 ## [2026-11-30 22:30 UTC] x-accounts-scan | 11/84 accounts, 4 new posts (3 covered, 1 skipped)
 
 - 🆕 [[concepts/pedagogical-rl]] — Chakraborty/Ziems/Huang/Jiang/Bedi/Khattab (MIT/UMD/ND/UCF, May 2026): privileged self-teacher trained with a **spike-aware pedagogy reward** (`R · G_spike`) + **surprisal-gated assimilation** to sample the student's own "nearest successes"; up to ~40% rel. gain on AIME, 2-3x fewer rollouts vs GRPO/OPSD. Raw: `noahziems.com--pedagogical-rl--4d49d100.md`. Amplified on X by @lateinteraction.

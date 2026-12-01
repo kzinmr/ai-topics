@@ -195,6 +195,7 @@
 - [[entities/composio]] — Composio — AI agent integration platform (managed auth/tool access); internal Zen cloud agent 1,300+ PRs; anti-slop software factory case study (Oct 2026)
 - [[entities/construction-physics-com]] — Brian Potter (Construction Physics)
 - [[entities/content-engine]] — Content Engine — AI-automated content pipeline (research→draft→distribute→analyze); Vibe CEO component; canonical implementation [[entities/blotato]]
+- [[entities/contributor-pledge]] — Contributor Pledge — public eight-commitment signable pledge against PR flooding / low-effort contributions (Nesbitt + Software Stewardship Lab, Nov 30 2026; contributorpledge.com)
 - [[entities/contextarena]] — Context Arena
 - [[entities/conviction]] — Conviction — AI-focused VC firm founded by Sarah Guo; portfolio includes Baseten, Mistral, Cognition, Harvey, HeyGen; No Priors podcast, Embed grant program (June 24)
 - [[entities/copilot-cli]] — GitHub Copilot CLI — terminal agentic coding; sub-agents, MCP, BYOK/local models, sandbox, LSP; v1.0.79 (Aug 2026); token-based billing shift
@@ -354,7 +355,7 @@
 - [[entities/geoffreylitt-com]] — Geoffrey Litt
 - [[entities/geoffrey-huntley]] — Geoffrey Huntley — anti-hype field critic of agent engineering; oh-my-agent, term originator context on agent slop; ed26.dev blog (created 2026-09-15)
 - [[entities/geohot-github-io]] — George Hotz (geohot)
-- [[entities/george-hotz]] — George Hotz; enriched with "Liminality" blog post — Fullmetal Alchemist metaphor, liminal state of AI, Cruise movie control metaphor (June 24)
+- [[entities/george-hotz]] — George Hotz; "AI is Now Smarter than Me" (Nov 30: Astra 6.2 beats him at programming micro, Gemini Neon at GPU kernels, Fable 5.2 orchestrating Opuses) + "Get in losers, we're building AI" (Dec 1: human-vs-human safety framing, training-disclosure + export-control positions)
 - [[entities/georgi-gerganov]] — Georgi Gerganov
 - [[entities/gergely-orosz]] — Gergely Orosz; enriched with Craft Conference 2026 "Slow Down to Speed Up" talk (Meta tokenmaxxing case study, Instagram AI exploit, June 23)
 - [[entities/gian-segato]] — Gian Segato
@@ -1305,6 +1306,7 @@
 - [[concepts/ai-agent-traps]] — AI Agent Traps
 - [[concepts/ai-agent-video-editing]] — AI Agent Video Editing
 - [[concepts/ai-agents]] — AI Agents
+- [[concepts/agreeability-tax-in-ai-use]] — Agreeability Tax in AI Use — Goedecke's palantir analogy: effective LLM use requires disagreeing with an apparently-smarter system (ego as the binding skill, ≤50% suggestion-acceptance heuristic)
 - [[concepts/ai-alignment]] — AI Alignment — Ensuring AI systems act in accordance with human values and intentions
 - [[concepts/ai-alliance]] — AI Alliance — IBM/Meta-led open-AI nonprofit (Common Corpus, SYNTH, Project Tapestry, Open Trusted Data)
 - [[concepts/ai-and-authenticity]] — AI and Authenticity

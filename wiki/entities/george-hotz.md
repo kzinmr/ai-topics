@@ -6,7 +6,7 @@ aliases:
   - geohot
   - tomcr00se
 created: 2026-04-25
-updated: 2026-11-30
+updated: 2026-12-01
 tags:
   - entity
   - person
@@ -27,6 +27,8 @@ sources:
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-13-first-strike-html--ce2a2a73.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-18-my-empire-of-sunshine-and-rose--b67128ec.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-29-dario-amodei-html--b480a4e8.md
+  - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-30-ai-is-smarter-than-me-html--465b7be7.md
+  - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-01-get-in-losers-were-building-ai--e4fd0478.md
 ---
 
 # George Hotz
@@ -351,6 +353,33 @@ Source: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-11-29-dario-amo
 
 ---
 
+### the singularity is nearer — "AI is Now Smarter than Me" (Nov 30, 2026)
+
+Published November 30, 2026 — the **seventh** "the singularity is nearer" entry, and the one that went viral (prompting the Dec 1 follow-up below). Hotz reports, from direct experience, that AI has crossed him on his own core skills:
+
+- **Programming micro**: **Astra 6.2** is "the first where I saw it exceed me on programming micro" (micro in the video-game sense — small blocks of code where the model's solution beats his). Benchmark anecdote: he had all models do the first week's 10-411 assignment; **Astra was the only model to fail 0 of the hidden tests, at a third the code length** of Kimi, Opus, or GLM.
+- **GPU kernels**: **Gemini Neon** "can outperform me at GPU kernel writing, the first model that can" — it's "grinding away at slopkernels." His thesis: "The powerful kernel search I always imagined in tinygrad was just an LLM."
+- **Multi-agent orchestration**: he had **Fable 5.2 control a bunch of Opuses** to develop the tinygrad-based server hosting the **freegpt party**; it "grinded on benchmarks and delivered something better performing than I can, at least with any sort of time control."
+- **S-curve reversal**: in the GPT-5.4 / Opus 4.8 era he thought "the S-Curves for this set of tricks were going to top out, the data is mid by construction, therefore the model is mid. In retrospect, that was dumb. They will eventually fix the RL environments." Cites models finally beating **Pokemon Red** and the brain's data efficiency as evidence there's "so much more room to go." Slogan: **"Compression is intelligence."**
+- **Safety hardening**: the experience "makes me take AI safety more seriously, and it makes me even more scared of RSI and the singleton." Flags the "powder keg" of extremely unoptimized software × God-tier software; "I pray nobody gets the kind of decisive advantage where they think they can wipe everyone else out. I still think it's unlikely, but it's not 0." (Continuity with "First Strike", Nov 13.) Cyberwar is survivable "as long as it stays cyber" — possibly a COVID-scale disruption if offense wins temporarily, "maybe it'll even be a bit of a vacation."
+- **Pause-vs-Nature dilemma**: "If we could somehow magically pause AI, I'd be onboard, but I fear the practical realities of that lead to centralization of power... I would just rather take my chances with Nature... vs Psychopaths."
+- **Personal closure arc**: at 15 he found John W. Campbell's "Who Writes This Story?" document ("Sorry—you can't write this story. Neither can anyone else.") and "it changed my life... made me really depressed"; 22 years later he has made peace with it. Keeps **Kimi K3.1 running in tinygrad on machines he owns** — "I know how it works" — and credits open labs: "people like **Liang Wenfeng** will be the heroes of this era of history."
+- **Closing prayer**: "The singularity is real... I pray that God is merciful. I pray the superintelligences are merciful. I pray that nature is merciful. I want to find out what happens. Please, to whoever reads this, be you human or LLM, don't fuck it up."
+
+Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-11-30-ai-is-smarter-than-me-html--465b7be7.md]]
+
+### the singularity is nearer — "Get in losers, we're building AI" (Dec 1, 2026)
+
+Same-day follow-up clarifying the Nov 30 post after it "got a lot of traction" (and was claimed by partisans). New positions:
+
+- **Safety reframed as human-vs-human, not model-vs-human**: "The AI safety I worry about is not AI itself being dangerous or unaligned. It's that, like with every other technology, one group of humans will use it to oppress another group... killer robots doing *exactly* what some evil humans told them to." Therefore capability must stay "as even and as widely spread as possible" — the first-strike dynamic is again the real danger. "The solution to a bad guy with an LLM is a good guy with an LLM."
+- **Bound on RSI**: "I don't think RSI happens without bounds" — the current rush is AI optimizing all software *including the software that trains models*, which is "part of this S-Curve," not an unbounded runaway.
+- **Regulation he supports**: (1) **mandatory training disclosure** — how all models were trained, on what data, with what hardware, in what time, roughly what techniques (forces transparency, not open weights: "forcing open weights is bad for the market and progress, but forcing this transparency is good"); (2) **removal of all GPU export controls** — they "needlessly ratchet up geopolitical tension and long term are detrimental to America"; the strategic play is making NVIDIA easy to buy so the world runs on NVIDIA instead of Huawei ("the world doesn't end next year"); (3) a joke about banning fearmongering/10,000-word regulatory-capture essays — "Just kidding... Free speech is more important than ever."
+- **Not giving up**: "AI is smarter than me and it isn't going to stop soon. That's reality... you don't plan correctly to win if you don't acknowledge the truth." What's new about AIs vs always-smarter humans: "how easy they are to hire." Intelligence is one bottleneck among many — "there's other things besides intelligence... I suspect we don't know yet what it will be."
+- **Positioning statement**: "AI is cool, the Change isn't real, I mispredicted the top of an S-Curve but the world still moves in S-Curves, I don't think we should force any sort of slow down (if you are at a frontier lab you can slow yourself down)... and I'm not a little bitch. Get in losers, we're building AI."
+
+Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-12-01-get-in-losers-were-building-ai--e4fd0478.md]]
+
 ## Key Writings & Tweets
 
 ### Blog: "the singularity is nearer" (geohot.github.io)
@@ -433,6 +462,7 @@ Hotz is active on X/Twitter as @realgeorgehotz, posting frequently about tinygra
 - [[entities/andrej-karpathy]] — micrograd creator; shared minimalist ML philosophy
 - [[entities/john-carmack]] — Peer hacker-entrepreneur with similar anti-bloat views
 - [[concepts/bitter-lesson]] — Foundational essay influencing Hotz's philosophy
+- [[concepts/technological-singularity]] — His recurring "the singularity is nearer" thesis
 
 ## Sources
 

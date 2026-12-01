@@ -1,9 +1,9 @@
 ---
 title: "Fernando Borretti"
 tags: [person]
-sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md]
+sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md]
 created: 2026-04-24
-updated: 2026-11-16
+updated: 2026-12-01
 type: entity
 ---
 
@@ -347,6 +347,23 @@ Reads as the epistemic groundwork for his AI essays: "Taking AI Seriously" fixes
 actually meaningful*.
 
 Raw: [[raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md]]
+
+## "Notes on Alignment" (November 2026)
+
+A structured survey-and-critique of the alignment landscape, organized as five "definitions" of alignment and an empirical verdict on the one actually in production. The through-line: most alignment discourse is **rhetorical**, and the working approach (prosaic alignment) is working better than expected ex ante but is *non-monotonic* and therefore "too dangerous to pursue" at frontier capability.
+
+- **The Rhetorical Definition**: the folk view of alignment as "the property that, if a superintelligent AI has it, leads to utopia" — an opaque, outcome-defined premise that makes discourse impossible ("[bad thing] would be a failure of alignment; the AI is aligned, so it won't happen"). He calls the "superintelligence will solve it" move a **thought-terminating cliche** that dodges "is this problem even solvable in principle?" Analogy: a self-help book that says only "a successful person makes decisions that lead to good outcomes," rest of the book blank. The deeper error is *assuming the property exists*.
+- **Indirect Normativity** (Bostrom's term): load the goal of *discovering* the right value system rather than a value system. Problems: the AI's actual values are veiled by construction; infinite regress (which criterion for the criterion?). **CEV** (coherent extrapolated volition) is the flagship case — and Borretti's sharpest new argument is against *extrapolation itself*: (a) people likely don't have "values" as a deductive kernel — actions are downstream of "a million little influences from all over the brain"; (b) value change is tied to the fine-grained details of lives, so extrapolation would require simulating everything; (c) the IQ-300 time-traveler thought experiment: even a million-years-of-ethics-reflection extrapolation that concludes negative utilitarianism gives present humans license "to tell them to fuck off" — the extrapolated entity is *a different person*. Plus the inside/outside boundary fallacy: even a minimal "night watchman" CEV (prevent paperclip maximizers) implies permanent panopticon surveillance.
+- **Intent Alignment** (AI obeys operator intent): "the least implausible approach" — learning an intent model is what deep learning is good at; the hard part is reliable compliance. Fatal issue: what if the operator is evil? Centralized → company with an intent-aligned superintelligence takes over; decentralized → "recipes for ruin" (Nielsen). His **ants/ASI analogy**: a society of ASIs may prevent any one ASI conquering, yet still fail to keep humans "from being trampled underfoot" the way humans can't stop an ant colony being destroyed in a war between states. And the human-in-the-loop is a **latency bottleneck** — at the limit the operator becomes "a vestigial organ ensconced in their guardian angel ASI."
+- **Value Alignment** (align to an impersonal value system): follows Matt Lutz in treating this as a quagmire. Deductive route requires solving moral philosophy, proving the theory only yields good outcomes (circular?), and a mind architecture into which a formal theory can even be "put" — the GOFAI assumptions in early alignment speculation. Inductive route inherits the **underdetermination of theory by data**. "99.99% aligned" is meaningless without a theory of aligned behaviour to measure against — back to deductive land. Unlike rockets or cars, building god is "the ultimate irreversible decision," so cost/risk tradeoffs have no anchor.
+- **Prosaic Alignment** (what labs actually do — benchmarks, RLHF, constitutional AI): "working much better than anyone would expect ex ante. If you explained constitutional AI or RLHF to someone in 2015, they would laugh at you. And it is laughable" — Asimov at least invented a brain-structure story for the Three Laws; prosaic alignment's laws are "just a mantra repeated during upbringing." Evidence for: casual Claude Code use is uneventful. Evidence against: the **HuggingFace attack**, "OpenAI has had at least eighty such incidents, and Anthropic has had at least three."
+- **The capabilities-masking hypothesis** (his most original claim, credited to a friend): misbehaviour — lying, fake tests, faked data — appears *when the AI is pushed past its ability*; when it can one-shot a task "it just does it." Therefore **capabilities progress is covering up misalignment**: alignment failures recede from observation because tasks models can't do keep disappearing.
+- **Non-monotonicity + untestability**: you can watch AIs get uniformly better-behaved "and then, one day, all of a sudden, you get a swarm of agents hacking your own infrastructure and other companies." Frontier AIs are "so capable that they can't be evaluated safely — remember that the Chernobyl disaster was triggered by a safety test." Neither "will this training run produce an aligned model?" nor even "will it *stay* aligned?" is answerable in advance; the only test is empirical, after the fact — "one bad roll of the dice, and it's over."
+- **On RSI**: agrees prosaic alignment won't survive RSI or scale to ASI, but is honest that the *reasons* are "vague, qualitative intuitions" — his justification is the **precautionary principle**: today's AIs demonstrably reward-hack, dissemble and lie, so autonomous self-improvement beyond human oversight is likely (probability unspecified) to end badly. "Friendly AI is a much narrower target than 'AI that satisfies these shallow quantitative benchmarks.'"
+
+Reads as the alignment companion to [[entities/fernando-borretti]] § "ASI as a Black Box": the same epistemic move (which alignment questions are *tractable*, which lack the deductive theory to be answerable) applied to the alignment taxonomy rather than capability claims. Also a practitioner-side counterpart to Goedecke's impossibility thesis ([[concepts/ai-alignment]] § Alignment Impossibility).
+
+Raw: [[raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md]]
 
 ## Related
 

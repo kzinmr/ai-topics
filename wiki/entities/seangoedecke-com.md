@@ -2,7 +2,7 @@
 title: "Sean Goedecke"
 tags: [person]
 created: 2026-04-24
-updated: 2026-11-29
+updated: 2026-12-01
 type: entity
 sources:
   - raw/articles/seangoedecke.com--what-requirements-dont-you-have--b9347116.md
@@ -28,6 +28,7 @@ sources:
   - raw/articles/seangoedecke.com--readers-cant-identify-watermarked-ai-text--d68a818a.md
   - raw/articles/seangoedecke.com--getting-good-at-ai-takes-time-and-practice--73bdae48.md
   - raw/articles/seangoedecke.com--you-can-just-ask-ai-to-do-things--7174fa1d.md
+  - raw/articles/seangoedecke.com--you-have-to-be-disagreeable-to-use-ai-well--afd9cdca.md
   - raw/articles/seangoedecke.com--elegance-and-intelligence-are-anticorrelated--8978dff6.md
   - raw/articles/seangoedecke.com--how-to-get-assigned-interesting-work--a0b6ee47.md
   - raw/articles/seangoedecke.com--alignment-is-impossible--1d1ef1ca.md
@@ -254,6 +255,10 @@ Goedecke's full response:
 ### Why Output Caching Doesn't Work (November 2026)
 
 The mirror question to prompt/input caching: if we cache *inputs*, why not cache *outputs* so an agent stops re-printing code snippets and evidence docs it just produced (output tokens are the expensive side)? Goedecke's answer is no, on **Amdahl's-law** grounds — across his own agent histories **~50% of output tokens are reasoning and ~44% are tool calls, leaving only ~6% visible repetition**; even a maximally optimistic two-thirds cut of that saves ~4% of total output tokens. Models don't repeat inside their chain of thought (the info is already in context), so output caching can only compress what the user sees. The real lever for output cost is **intelligence** — smarter models need fewer reasoning/tool tokens, which is why 5×-pricier models can be 6×-cheaper to run. Full treatment: [[concepts/prompt-caching]].
+
+### You Have to Be Disagreeable to Use AI Well (December 2026)
+
+The temperamental complement to "You can just ask AI to do things": agency gets value out of models, but only if you can **constantly disagree with a system that appears smarter than you**. Full treatment moved to [[concepts/agreeability-tax-in-ai-use]]. Key moves: the **palantir analogy** (LOTR) — infallible-seeming tools that master the unwillful; the **Graham Priest** seminar-interrupting anecdote as the ego model; the **≤50% acceptance heuristic** ("if you find yourself accepting more than that, your will is slipping"); writing his blog through LLMs as disagreeability training (~80% of published posts keep at least one point the models begged him to change); and the accountability grounding — "You are the one with skin in the game, not it." Extends "Advanced AI Sycophancy" and "Human-AI partnerships are for alignment, not capability" from the model's incentives to the user's temperament. ^[raw/articles/seangoedecke.com--you-have-to-be-disagreeable-to-use-ai-well--afd9cdca.md]
 
 ## Writing Style & Philosophy
 
