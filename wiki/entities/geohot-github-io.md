@@ -3,7 +3,7 @@ title: "George Hotz (geohot)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-07-13
+updated: 2026-12-01
 type: entity
 ---
 
@@ -108,6 +108,16 @@ Unlike many AI researchers, Hotz is **skeptical of AI safety concerns**:
 - **Two Worlds (Mar 2026)** — Capability vs. value distinction: "AI can keep getting better super fast, but the value of anything it produces by itself is low"
 - **zappa: AI-powered mitmproxy (Apr 2026)** — Vibe-coded an AI proxy using GPT-5.4 that intercepts web traffic via mitmproxy, routes it through Qwen (Cerebras API), strips ads/popups/enshittification, and returns clean pages. Advocates for shipping as a browser extension with customizable prompts, and making it agentic with per-site state. "Don't fall for AI browser crap that's marketed to you, that's just them wanting to control your attention better. You need an AI you can trust to fight back!"
 - **"I love LLMs, I hate hype" (Jul 2026)** — Published a post expressing unbridled excitement about AI progress while attacking two forms of hype: (1) negative "window closing" / "perpetual underclass" FUD designed to make people feel bad, and (2) the "strawman jump" from "fancy autocomplete" to "superintelligence owning the light cone." Set up a Linux box with opencode on local GLM-5.2 — "the Year of the Linux Desktop is finally here!" Revisited his earlier "Eternal Sloptember" take: programming is changing, not dying. Compares LLMs to compilers (citing Linus Torvalds: agents = 10x, compilers = 1000x). Warns that models "can increase cognitive fatigue" and vibe-coded output is still slop. Core thesis: "AI is the continuation of the computer revolution." Argues frontier labs won't capture the value they create — "AI is something that's happening mostly due to Moore's law and general progress in computing, not something that they are doing."
+
+## "AI is now smarter than me" (Nov 30 – Dec 1 2026)
+
+Two consecutive geohot posts, both high-signal HN stories, mark a personal and political turn:
+
+- **"AI is Now Smarter than Me"** (Nov 30, HN 247, item 50699176): "Astra 6.2 is the first where I saw it exceed me on programming micro" — only model to fail 0 hidden tests on the 10-411 assignment, code a third the length of Kimi/Opus/GLM; "Gemini Neon can outperform me at GPU kernel writing, the first model that can… The powerful kernel search I always imagined in tinygrad was just an LLM"; had "Fable 5.2 control a bunch of Opuses" to build a tinygrad server. Reverses his earlier S-curve-doubt ("the data is mid by construction, therefore the model is mid… that was dumb"); "Compression is intelligence." Deepens his RSI/singleton fear and runs **Kimi K3.1 in tinygrad on machines he owns**.
+- **"Get in losers, we're building AI"** (Dec 1, follow-up): clarifies his safety worry is **human oppression via AI, not misaligned killer robots** — "the solution to a bad guy with an LLM is a good guy with an LLM"; wants capabilities "as even and as widely spread as possible." Policy positions: mandatory disclosure of how models were trained (data/hardware/techniques) but **against forced open weights**; **removal of all GPU export controls** (China will catch up anyway; keep the world "addicted to NVIDIA"); mocks frontier-lab fearmongering/"vagueposting" and regulatory-capture essays (then jokes about banning them, since "free speech is more important than ever").
+
+Both are consistent with geohot's long-standing open-weights / anti-export-control / anti-centralization stance. Raw: `raw/articles/2026-11-30_geohot-ai-is-now-smarter-than-me.md`, `raw/articles/2026-12-01_geohot-get-in-losers-were-building-ai.md`.
+
 
 ## Related
 

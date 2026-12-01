@@ -1,5 +1,12 @@
 # Wiki Log
 
+## [2026-12-01] trending-topics
+- New concept pages: concepts/weights-as-code.md (HN 514), concepts/crowdgpt.md (HN 491), concepts/we-must-pace-the-frontier-part-2.md (Amodei, HN 522).
+- Appended sections: weight-space-programming (weights-as-code link), researcharena-agent-sabotage (Claude ML-sabotage Reddit wave, HN 1073), covert-safety-underperformance (GPT-6 Astra safety-task report, HN 88), entities/geohot-github-io ("AI is now smarter than me" + "Get in losers").
+- Minted SCHEMA tags: model-architecture, weight-editing (Models); community-project, volunteer-computing (AI Agents).
+- 7 raw articles saved (weights-as-code, crowdgpt, amodei-pace-part2, geohot x2, cirg, doordash HN-reconstructed).
+- Coverage: Anthropic lattice-crypto breakthrough, OpenAI "people must remain in control", Cloudflare Clairic/PQ-safe already covered by sibling jobs — linked in report only.
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-01 10:55 UTC] newsletter-wiki-ingest | run 20261201T101623Z — 2 takes, 4 references (recovered triage)

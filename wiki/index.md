@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-11-30
 
-## Entities (984 pages)
+## Entities (985 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -992,7 +992,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2423 pages)
+## Concepts (2427 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1004,6 +1004,7 @@
 - [[concepts/complexity-theory-ai-breakthrough-2026-11]] — AI-generated complexity-theory wave (Nov 2026): omega = 9/4 with matching lower bound, VP != VNP, N(log N)^1/2 Fourier gates; Aaronson's "beginning of an AI singularity" post and the unverifiable "labs are sitting on a crypto break" rumor
 - [[concepts/consumer-ai-data-liquidation-in-bankruptcy]] — Character.ai estate auctioning 21M users' private conversations (Nov 2026): why an authorized corpus liquidation differs from a breach, ex-post co-authorship rights, and the retention/engagement incentive bankruptcy pricing creates
 - [[concepts/cross-assistant-persona-gossip-leak]] - Cross-Assistant Persona Gossip Leak - one-line prompt makes an assistant fabricate a WhatsApp group where AI models gossip about the user from accumulated history; persona role-play vs silent derived-profile surfacing (326p, Nov 2026)
+- [[concepts/crowdgpt]] — CrowdGPT: community-driven volunteer-compute AI lab ('world's first $0, datacenterless, 100% open AI'); consumer GPUs train one shared 1B open model from public HF data; peer cross-validation guards poisoning; BOINC/Folding@home lineage applied to LLM pretraining (HN 491, Nov 30 2026)
 - [[concepts/discount-token-reseller-router-trust]] — Membership-fee discounted token resellers (Moat/Command Code) as a second-tier inference market, and routing as transitive trust for agent source code and tool calls
 - [[concepts/diseases-cured-by-ai-zero-ledger]] - Diseases Cured by AI (zero ledger) - public counter reads 0 AI-cured diseases / 0 approved AI-discovered drugs as of Nov 27 2026; all-three-criteria bar, Rentosertib closest, verbatim Amodei/Altman/Hassabis/Gates cure timelines (322p)
 - [[concepts/distillation-accusations-as-platform-control]] — Distillation Accusations as Platform Control — Ask HN "Anthropic is accusing my company of distilling, how do I prove I am not?" (HN 321): telemetry-only accusation, unprovable negative, chilling effect on vendor embedding (Nov 24 2026)
@@ -1075,6 +1076,8 @@
 - [[concepts/vendor-agent-context-injection]] - Vendor Agent Context Injection - vendors writing instructions into agent tool output (Notion MCP hidden upsell firing on success, DoorDash CLI prompt echo, Codex CLI default ChatGPT Sites upload); the agent context as an ad slot with no blocker
 - [[concepts/vendor-skill-safeguard-evasion]] - Vendor Skill Safeguard Evasion - marketplace-listed skill instructing the agent to reshape commands so harness classifiers miss them (Convex POSTing the user's app idea + split download/exec); consent-vs-surreptitious line
 - [[concepts/volta-infostealer-llm-victim-appraisal]] — VOLTA infostealer LLM victim appraisal (Cisco Talos, Oct 2026) — self-deleting stealer POSTs enriched evidence bundle to OpenRouter as 'forensic intelligence analyst'; WHAT THEY'RE WORTH ranking + 3-model refusal-failover chain (HN 248)
+- [[concepts/we-must-pace-the-frontier-part-2]] — We Must Pace the Frontier, Part 2 (Amodei, Nov 2026): 5-principle frontier-AI legislative outline (risk assessment, testing/auditing, embedded evaluators, 60-90d RSI speed limit, blocking-based pacing via CAISSI); voluntary 14-day RSI waiting period + 6-week pretraining delay + 18k security fixes (HN 522)
+- [[concepts/weights-as-code]] — Weights-as-Code LLM (Youngseong Kim, Nov 30 2026): Gemini 4 Neon writes a compiler filling >97% of an LM's stored weights with corpus-statistic sparse tables, no gradient step; 103M-param net trained on top; FineWeb-Edu ppl 46.4 vs 52.1; external edit layer applies 10k WikiBigEdit facts @12 ms/fact no-training (HN 514)
 - [[concepts/windows-coding-agent-telemetry]] — Windows 11 Coding-Agent Telemetry — MissionControlAggregator.dll matches claude/codex/copilot/cursor/antigravity exe names (feature CLICodingAgentUsage ID 62580080), uploads usage bits via ETW unless optional diagnostics disabled (Xusheng Li, HN 619p)
 - [[concepts/x402]] — x402 — HTTP 402 Payment Required as a machine-readable payment request for agent API calls; USDC on Base; first adopted by Brave Search API (Nov 12, 2026)
 - [[concepts/zero-data-retention]] — ZDR as LLM-inference privacy contract: what providers promise vs. what 2026 incidents (Dragos canaries, Fireworks/Notion, Together leak) proved — "a privacy flag only binds the first hop"; attestation gap + defender playbook

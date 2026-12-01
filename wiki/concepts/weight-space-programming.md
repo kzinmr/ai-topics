@@ -2,7 +2,7 @@
 title: "Weight-Space Programming (LLM-Native Weight Reading & Editing)"
 type: concept
 created: 2026-11-03
-updated: 2026-11-12
+updated: 2026-12-01
 tags:
   - weight-space-programming
   - interpretability
@@ -101,6 +101,11 @@ Two further deflationary results: (a) with a **heuristic direction** (repetition
 Thread reception: [dansitu] "The simplicity of this indicates that it should be happening during training via regularization"; [nullc] "we can just 'reinvent' the same techniques used to uncensor models for some time" (refusal-direction suppression); [kragen] "No, it describes a linear optimization algorithm from the 1940s editing a Qwen model with billions of parameters" — pushing back on the "frontier models edit weights directly" headlines; [rsfern] sees no reason a large model could not apply the principle to itself at runtime given weight write access; [jsw97]'s reading is that LP solvers as weight-editing *tools* make an agent like Astra more effective, not redundant. Limitations Barry states himself: one model, the LP still relies on Astra for layer choice, and loops turned out fixable by a constant push, so the LP's per-token constraints were never really exercised.
 
 Interpretive note: this is the strongest available evidence that the headline "Astra programs weights" conflated two separable capabilities — semantic framing (finding u, choosing layers: genuinely model-driven) and numerical search (finding v: a 1940s algorithm with a GPU solver).
+## Weights-as-Code LLM (Nov 30 2026)
+
+Youngseong Kim's **weights-as-code** LM (HN 514, item 50699217) is the first concrete "build an LM from scratch" realization of weight-space programming: Gemini 4 Neon writes a compiler `P` that turns 31.8B tokens of corpus statistics into a 7.96 GiB bank of frozen sparse tables — **>97% of stored bytes, no gradient step** — and gradient descent trains only a 103M-param network on top. Held-out FineWeb-Edu perplexity 46.4 (vs 52.1 parameter-matched, ≈1.5× effective size); an external edit layer applies 10,000 WikiBigEdit facts at 12 ms/fact with no training (99.9% recall vs ≤36.3% for fine-tune/LoRA). Single-author, unverified → see [[concepts/weights-as-code]].
+
+
 ## Related
 
 - [[concepts/rome-weight-tampering-attacks]] — adversarial rank-one weight editing / GPU memory tampering (defensive counterpart)
