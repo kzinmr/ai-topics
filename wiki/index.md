@@ -3526,7 +3526,7 @@
 - [[events/trustfall-symlink-rce-2026]] — TrustFall + Symlink RCE — AI Coding Agent Security Crisis (2026)
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 
-## Queries (66 pages)
+## Queries (71 pages)
 
 - [[queries/2026-11-15-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-15: 9 AI umbrella stubs enriched (tinygrad, trey-grainger, ai-alliance, robotics, embodied-ai, ai-coding-tools, generative-ai, vision-models, ai-education)
 - [[queries/2026-11-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-18: 8 search/security/OSS stubs enriched (elasticsearch, threat-modeling, compiler-explorer, searcharray, cohereio, open-source-sustainability, mastodon, fuzzing)
@@ -3595,6 +3595,8 @@
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs
+- [[queries/wiki-graph-analysis-weekly-2026-11-20]] — Weekly Wiki Graph Analysis (2026-11-20) — 3,456 pages; 460 orphans, 2,581 raw broken links, 17 dup groups, 330 oversized
+- [[queries/wiki-graph-analysis-weekly-2026-11-20-annotations]] — Adjudicated verdicts for the 2026-11-20 graph report (companion to the raw report)
 - [[queries/wiki-graph-analysis-weekly-2026-11-27]] — Weekly Wiki Graph Analysis (2026-11-27) — 3,541 pages; 493 orphans (+33, tracks creation), 3,574 raw broken links (inflated by generator counting), 17 dup groups (0 merges), 335 oversized, 2,566 stale, 0 tag violations
 - [[queries/wiki-graph-analysis-weekly-2026-11-27-annotations]] — Adjudicated verdicts: all 17 dup groups = already-redirected/false-positive/legit-split; real index gaps = 2 dir-hubs missing index.md (browser-agent, training); empty-`[[]]` backlog drained 278→1; 5-item missing-page queue escalated (cursor, claude-opus-4-7, intelligence-explosion, huggingface, ben-clavie)
 

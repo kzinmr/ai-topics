@@ -1,5 +1,26 @@
 # Wiki Log
 
+## [2026-12-01] watchdog | auto-fix — index query registration + header recount
+
+### Auto-fixed
+- index.md: registered 2 orphan query pages (queries/wiki-graph-analysis-weekly-2026-11-20 and -annotations) — real files on disk, absent from index (11-27 pair was indexed, 11-20 was not).
+- index.md: corrected Queries header count 66 → 71 (recomputed from actual section lines).
+- queries/wiki-graph-analysis-weekly-2026-11-27.md: added '## Related reports' linking prior-week report — gave the 2 newly-indexed pages an inbound wikilink (they had 0).
+
+### Verified clean (no action needed)
+- index.md structural: 0 pipe-prefix, 0 triple-bracket, 0 line-number-prefix; validate_index.py exit 0.
+- L2 pipe-prefix (entities/concepts): 0. Empty wikilinks: 0. No-frontmatter pages: 0. Missing sources field: 0.
+- log.md: single '# Wiki Log' H1, 0 orphan ### timestamp lines.
+- Header counts Entities(985)/Concepts(2427)/Comparisons(35)/Events(59) match section-line counts.
+- pipeline_watchdog: no alerts (report 5.6h old).
+
+### Needs human review
+- 752 pages carry sources: [] (empty) — systemic gap, out of watchdog auto-fix scope (Section L).
+- Missing-page escalation queue (cursor/claude-opus-4-7/intelligence-explosion/huggingface/ben-clavie) — defer to skeleton-enrich / active-crawl, not watchdog.
+- 150 auto-fixable bare/cross-namespace links — delegated to daily wiki-health-fix job per weekly graph report.
+
+---
+
 ## [2026-12-01] trending-topics
 - New concept pages: concepts/weights-as-code.md (HN 514), concepts/crowdgpt.md (HN 491), concepts/we-must-pace-the-frontier-part-2.md (Amodei, HN 522).
 - Appended sections: weight-space-programming (weights-as-code link), researcharena-agent-sabotage (Claude ML-sabotage Reddit wave, HN 1073), covert-safety-underperformance (GPT-6 Astra safety-task report, HN 88), entities/geohot-github-io ("AI is now smarter than me" + "Get in losers").
