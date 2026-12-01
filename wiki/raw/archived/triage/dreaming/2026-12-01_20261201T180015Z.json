@@ -1,0 +1,104 @@
+{
+  "archived_at": "2026-12-01T18:17:44.665878+00:00",
+  "triage_run_id": "20261201T180015Z",
+  "source": "dreaming",
+  "summary_ja": "10件(dreaming checkpoint 20261201T180015Z, RSSのみ)を triage。4件のAI関連候補(LLM Judge ハルシネーションtalk、Workday System One talk、Goedecke smarter model、Giles Thomas yak-shaving)は本日〜前日までの blog/newsletter-wiki-ingest および concept 更新で既に網羅済み → skip。nesbitt 週次パッケージ管理(11-28号, Hex.pm RCE CVE-2026-129514)は entities/andrew-nesbitt.md 未収録のため reference。残り5件は Doctorow 政治論説・戯劇レビュー・レトロPC・Raspberry Pi など非AI → skip。Takes=0 (飽和)。",
+  "decisions": [
+    {
+      "item_id": "dreaming-nesbitt-hexpm-rce",
+      "source": "dreaming",
+      "source_name": "nesbitt.io",
+      "title": "This Week in Package Management: 28 November 2026",
+      "url": "https://nesbitt.io/2026-11-28/this-week-in-package-management.html",
+      "raw_path": "raw/articles/nesbitt.io--2026-11-28-this-week-in-package-management-html--d0529bfd.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 週次パッケージ管理ラウンドアップ。本文に Hex.pm RCE (CVE-2026-129514, __struct__ 経由のモジュール/関数/引数注入, 69リクエスト/13分) と Composer GHSA-374h-4mh9-7rpm バイパス等の具体的CVE情報あり。entities/andrew-nesbitt.md は 11-21 週分が最新で 11-28 号は未収録。AI/LLM コアテーマではないが supply-chain-security と agent-skill-supply-chain-attacks の隣接文脈で参考価値あり。新規ページ不要、entity の週次セクション追記レベル。",
+      "candidate_wiki_path": "entities/andrew-nesbitt.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-llm-judge-talk",
+      "source": "dreaming",
+      "source_name": "transcript recovered (9.8k chars)",
+      "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+      "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+      "raw_path": "raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-your-llm-judge-is-hallucinating-too--DQwcuXgA.md",
+      "recommended_action": "skip",
+      "reason_ja": "* AI Engineer トーク。concepts/evaluation/llm-as-judge.md に既に専用セクション 'Judge hallucination as a named failure (AI Engineer, Nov 2026)' (L244-291) があり、ZoomInfo Agent Teams の judge が捏造メール送信を承認した事例、tool result=receipts と story の対比、捏造ステップ1,081回中 LLM judge 検出1回 の実測、receipts のみで回答できる固定 yes/no 基準 まで詳述済み。raw も sources に登録済。本日より前のパイプラインで取り込み済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-workday-system-one-talk",
+      "source": "dreaming",
+      "source_name": "transcript recovered (11k chars)",
+      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+      "raw_path": "raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-autocomplete-for-actions-system-one--5hhlNHRV.md",
+      "recommended_action": "skip",
+      "reason_ja": "* AI Engineer トーク。concepts/system-one-models.md (updated 2026-11-29) に raw が sources 登録済み。System One = Kahneman の System 1 由来の高速・安価・型付き構造化意思決定モデル (Jev) の概念、agentic ループ各ステップの LLM コスト削減、という中心スレッドはページ全体で網羅済み。Workday 固有のHR/financeユースケースは付随例示に過ぎず独立ページ閾値未満。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-pluralistic-hitting-yourself",
+      "source": "dreaming",
+      "source_name": "pluralistic.net",
+      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+      "url": "https://pluralistic.net/2026-11-28/power-player/",
+      "raw_path": "raw/articles/pluralistic.net--2026-11-28-power-player--15994506.md",
+      "recommended_action": "skip",
+      "reason_ja": " Cory Doctorow の政治/経済論説。保守イデオロギーの power-blindness、marshmallow test の再現失敗、revealed preferences による搾取的正当化、Facebook ネットワーク効果の強制性を論じる。AI/LLM/agent とは無関係。非AI跳过。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-construction-physics-reading-list",
+      "source": "dreaming",
+      "source_name": "construction-physics.com",
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "raw_path": "raw/articles/construction-physics.com--p-reading-list-11282026--c53847d3.md",
+      "recommended_action": "skip",
+      "reason_ja": " Brent Knox の週次リンク集約ダイジェスト。建築/エンジニアリング/一般テックへのリンク集めで AI/LLM/agent の一次内容是無。LINK_digest / 非AI跳过。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-shkspr-theatre",
+      "source": "dreaming",
+      "source_name": "shkspr.mobi",
+      "title": "Theatre Review: Angels in America Part Two - Perestroika",
+      "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": " 戯劇レビュー(Angels in America)。非AI/非テック内容。跳过。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(Theatre review — non-AI content.)"
+    },
+    {
+      "item_id": "dreaming-dfarq-booter",
+      "source": "dreaming",
+      "source_name": "dfarq.homeip.net",
+      "title": "What a booter PC game is",
+      "url": "https://dfarq.homeip.net/what-a-booter-pc-game-is/",
+      "raw_path": "raw/articles/dfarq.homeip.net--what-a-booter-pc-game-is--f5bc0779.md",
+      "recommended_action": "skip",
+      "reason_ja": " レトロPCゲーム/コンピュータ史(booter ゲームの説明)。非AI内容。跳过。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-berthub-rpi-temp",
+      "source": "dreaming",
+      "source_name": "berthub.eu",
+      "title": "How to easily measure temperature with a Raspberry Pi",
+      "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
+      "raw_path": "raw/articles/berthub.eu--articles-posts-measuring-temperature-raspberry-pi--f7e952f1.md",
+      "recommended_action": "skip",
+      "reason_ja": " Raspberry Pi で温度を測るハードウェア/電子工作記事。AI/LLM/agent とは無関係。非AI跳过。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    }
+  ]
+}
