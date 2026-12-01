@@ -1,5 +1,17 @@
 # Wiki Log
 
+## [2026-12-01] health-fix | wiki-health-fix cron — all clean, no action
+
+### Changes
+- No changes required. Full clean-run verification:
+  - index.md corruption: pipe_prefix=0, line_number_prefix=0, triple_bracket=0, space_prefix=0 (validate_index.py exit 0, 3605 lines)
+  - wiki_health.py --json: orphan_count=0, no index_corruption key
+  - log.md header intact (single `# Wiki Log`)
+- Concepts header 2427 matches actual section lines (digest's 2432 = filesystem flat count, not index lines).
+
+---
+
+
 ## [2026-12-01] watchdog | auto-fix — index query registration + header recount
 
 ### Auto-fixed
