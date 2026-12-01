@@ -1,5 +1,18 @@
 # Wiki Log
 
+## [2026-12-01 22:30 UTC] ingest | x-accounts-scan — 7 new posts (11/84 accounts, budget rotation 37→48)
+
+Tracked X scan; full coverage takes several runs (`accounts_skipped_budget: 73`, cursor 37→48, no errors). 7 candidates, all triaged.
+
+- **NEW** `concepts/monty-host-function-calls.md` — concept for the Monty host↔sandbox call boundary, motivated by Samuel Colvin's Dec 1 real-time-audio-in-a-Logfire-sandbox demo. Added to index (Concepts 2427→2428).
+- **ENRICH** `concepts/monty-sandbox.md` — two Dec 1 Reception bullets (audio demo; Colvin probing Crosby/anthonycorletti on Monty vs custom infra); merged into single Reception heading (was accidentally duplicated then collapsed); `updated` bumped.
+- **ENRICH** `concepts/gemini/gemini-4-neon.md` — new "Hands-on case study: autonomous web-optimization loop" section for Schmid's 13-run Gemini 4 Neon Next.js refactor (screenshot-gated + auto-revert); labelled vendor-affiliated; `updated` bumped.
+- **ENRICH** `entities/samuel-colvin.md` — new "X Activity Log (Dec 2026)" (audio demo + Crosby competitive probe); `updated` bumped.
+- **ENRICH** `entities/philipp-schmid.md` — Nov 28 activity-log bullet folding the Neon blog-optimization case study; `updated` bumped.
+- **ENRICH** `entities/will-mcgugan.md` — Dinkus "Updates (Dec 2026)" (v1.14.0 Mac App Store: multi-pane/search/code view/export; $9.99 marketing); `updated` bumped.
+- **ENRICH** `entities/drew-breunig.md` — Dec 1 timeline row: re-amplification of the Dec 16 Bay Area DSPy Meetup & Book Launch (no new content); `updated` bumped.
+- **SKIP (log-only)** `entities/armin-ronacher.md` — Dec 1 post links an HN thread about his already-documented "Bob's Company" parable (item 50712373). Bob's Company section already fully ingested; added a one-line Reception note quoting his HN-reaction framing; thread not ingested.
+
 ## [2026-12-01] health-fix | wiki-health-fix cron — all clean, no action
 
 ### Changes

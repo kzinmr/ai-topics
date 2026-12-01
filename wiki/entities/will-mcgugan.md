@@ -3,7 +3,7 @@ title: Will McGugan
 type: entity
 handle: "@willmcgugan"
 created: 2026-04-10
-updated: 2026-11-23
+updated: 2026-12-01
 tags:
   - person
   - x-account
@@ -169,6 +169,17 @@ The business entity supporting McGugan's open-source work:
 In October 2026, McGugan announced **Dinkus** (dinkus.textualize.io), a **distraction-free WYSIWYG markdown studio for Mac** built on the Textualize stack. Key features include typewriter mode, focus modes, source view, and files that stay plain markdown — continuing his Ishmael-style philosophy of minimal writing tools that preserve plain-text fidelity. As of Oct 2, 2026 he was iterating on the tree-view icon set (adding per-file-type icons beyond the original folder/file pair), demonstrating his characteristic focus on small UI polish details.
 
 Dinkus extends the Textualize product line alongside Ishmael (novel-writing) into general-purpose markdown authoring.
+
+### Updates (Dec 2026)
+
+- **v1.14.0 released to the Mac App Store** (Nov 29) — added **multiple panes, full-text search,
+  code view, and export to PDF or single-file HTML archive** on top of the distraction-free visual
+  editor.
+- **Dec 1 pricing/marketing post**: positioned for *"the artisans, who still like to write"* —
+  *"Only $9.99 while stocks last. Which is forever, because it's a digital product."*
+- The **export-to-single-file-HTML** capability dovetails with his
+  [[#Single-file shareable artifacts (Nov 2026)|single-file shareable artifact]] thesis: a markdown
+  authoring tool that emits one self-contained, searchable, offline-openable file.
 
 ## Single-file shareable artifacts (Nov 2026)
 

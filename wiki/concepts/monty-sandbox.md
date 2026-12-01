@@ -5,7 +5,7 @@ aliases:
   - monty-sandbox
   - pydantic-monty
 created: 2026-04-25
-updated: 2026-10-19
+updated: 2026-12-01
 tags:
   - concept
   - sandbox
@@ -132,6 +132,26 @@ Programmatic Tool Calling (API mechanism)
 - [[concepts/pydantic-ai-harness]]'s CodeMode feature embeds Monty
 - Its differentiator: achieving strict security while avoiding the "faff" of containers
 
+## Reception
+
+- **Dec 1, 2026 — live host-function-call demo.** Colvin demonstrated code running inside a
+  Logfire Agent Sandbox **calling external host functions in real time to play a musical tune**
+  ("Amazingly it actually sounds good!"), which he billed as *"probably a first"*
+  ([X](https://x.com/samuelcolvin/status/2127749095607665039),
+  [gist](https://gist.github.com/samuelcolvin/5060b451b939b12050bcf44314347054)). Real-time audio
+  is a sharp stress test of the host↔sandbox boundary — it can only happen via host-mediated calls —
+  so the demo is simultaneously a latency/coherence proof and a Logfire observability pitch. See
+  [[concepts/monty-host-function-calls]].
+- **Dec 1, 2026 — external validation solicited.** Replying to a post by
+  Anthony Corletti (@anthonycorletti) / @trycrosby about Crosby running
+  *"client-facing agents"* on its own *"portable, composable sandboxing infrastructure"* where it
+  *"control[s] exactly what [the agent] can read, what it can run, and where it can send data"*
+  ("contracts are infrastructure"), Colvin asked whether Crosby would have chosen Monty / Pydantic
+  Agent Sandboxes for that use case if building today. Signals Monty's sandbox tier being pitched
+  into the production agent-sandbox market previously occupied by custom infrastructure.
+- **Nov 18, 2026 — live demo of the Monty tier.** [[entities/samuel-colvin|Samuel Colvin]] ran a 30-minute public demo of **\"Agent Sandboxes in Pydantic Logfire\"** ([event page](https://pydantic.dev/events/agent-sandboxes-live-demo)): the code an agent writes is executed inside Monty's isolated Rust interpreter and traced in Logfire, with no external sandbox infrastructure. It is the first public end-to-end demonstration of the Monty tier as a product workflow rather than a library benchmark, and pairs the sandbox with the vendor's own observability plane.
+- **Nov 18, 2026 — the isolate-lifecycle blocker.** The same day Colvin escalated [[raw/articles/2026-11-18_github.cloudflare.workerd_issue-8379_isolate-warm-reuse.md|cloudflare/workerd#8379]], asking Cloudflare for a way to *\"reuse isolates (with wasm) on websocket connections.\"* The issue reports WebSocket upgrade requests never reusing a warm isolate, and `placement.region` spreading a session across many isolates — producing production cold-start rates well above Cloudflare's published *Eliminating Cold Starts 2: Shard and Conquer* model. **Why this is the concept's key open dependency:** Monty's economics (0.004 ms start / few-KB snapshot restore) are measured inside a live host process. Once Monty is hosted on an edge isolate platform, the restore cost is irrelevant if the isolate itself is recycled per connection — so wasm-sandbox architectures inherit the host platform's isolate-reuse policy as their real cold-start floor. No other sandbox tier on the Execution Continuum has this coupling, because container/VM tiers are already stateful by design.
+
 ## Release Highlights
 
 - **v1.2.0 (2026-10-18)** — the largest release to date:
@@ -141,11 +161,6 @@ Programmatic Tool Calling (API mechanism)
   - **Import host call** (#942) and host-module fixes (duplicate attr names, assignment docs, module hashing #1021) — deepening the host↔sandbox boundary used by host functions.
   - Performance work: direct sequence unpacking (#1015), shared `PyHashTable` for dict/set (#884), f-string buffer preallocation/refcount optimisation (#1052), CodSpeed benchmark infra (walltime + memory modes).
   - Security/robustness: restored-session budgets capped at destination limits (#1027), float format precision capped at `INT_MAX - 1024` to match CPython 3.14.8 (#1002).
-
-## Reception
-
-- **Nov 18, 2026 — live demo of the Monty tier.** [[entities/samuel-colvin|Samuel Colvin]] ran a 30-minute public demo of **"Agent Sandboxes in Pydantic Logfire"** ([event page](https://pydantic.dev/events/agent-sandboxes-live-demo)): the code an agent writes is executed inside Monty's isolated Rust interpreter and traced in Logfire, with no external sandbox infrastructure. It is the first public end-to-end demonstration of the Monty tier as a product workflow rather than a library benchmark, and pairs the sandbox with the vendor's own observability plane.
-- **Nov 18, 2026 — the isolate-lifecycle blocker.** The same day Colvin escalated [[raw/articles/2026-11-18_github.cloudflare.workerd_issue-8379_isolate-warm-reuse.md|cloudflare/workerd#8379]], asking Cloudflare for a way to *"reuse isolates (with wasm) on websocket connections."* The issue reports WebSocket upgrade requests never reusing a warm isolate, and `placement.region` spreading a session across many isolates — producing production cold-start rates well above Cloudflare's published *Eliminating Cold Starts 2: Shard and Conquer* model. **Why this is the concept's key open dependency:** Monty's economics (0.004 ms start / few-KB snapshot restore) are measured inside a live host process. Once Monty is hosted on an edge isolate platform, the restore cost is irrelevant if the isolate itself is recycled per connection — so wasm-sandbox architectures inherit the host platform's isolate-reuse policy as their real cold-start floor. No other sandbox tier on the Execution Continuum has this coupling, because container/VM tiers are already stateful by design.
 
 ## Related Concepts
 

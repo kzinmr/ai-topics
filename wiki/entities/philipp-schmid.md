@@ -3,7 +3,7 @@ title: Philipp Schmid
 type: entity
 handle: "@_philschmid"
 created: 2026-04-10
-updated: 2026-11-23
+updated: 2026-12-01
 tags:
   - person
   - model
@@ -199,6 +199,22 @@ Schmid's X activity (@_philschmid) typically covers:
 8. **Gemini API CLI + agent skill** (Nov 3, 2026): announced the `gemini-api-cli` skill for the experimental Gemini API CLI — "It gives your agent a CLI to call Gemini models (images, TTS, video, files) without writing one-off scripts" (`npx skills add google-gemini/gemini-skills --skill gemini-api-cli`). See [[events/gemini-api-cli-agent-skill]].
 
 ## X Activity Log (Nov 2026)
+
+- **Nov 28 — autonomous-loop case study: Gemini 4 Neon on his own Next.js blog.** Schmid ran a
+  single prompt (*"Make it faster, cheaper on @vercel, modern web standards and don't change how it
+  looks"*) against **Gemini 4 Neon** ([[concepts/gemini/gemini-4-neon|Gemini 4 Neon]]) overnight; across **13 autonomous runs** it converted
+  accidentally-dynamic Next.js routes to 100% static/SSG, built a cached Sharp AVIF/WebP + OG-image
+  pipeline, scoped CSS/JS per route, and added Speculation Rules, **verifying every run with
+  pixel-level desktop+mobile screenshots and auto-reverting regressions** ([parent tweet](https://x.com/_philschmid/status/2126701934010630545),
+  [blog](https://www.philschmid.de/)). Headline 24h results at +63% traffic: mobile LCP 912→380 ms
+  (2.4×), daily infra cost $0.36→$0.16 (−55%), compute 0.94→0.01 GB-h/day (−99%), client JS −40%,
+  CSS −54%, 27/27 pixel-matched. Load-bearing pattern for the wiki: the **screenshot-verification +
+  git-commit + auto-revert-on-regression loop** is the same harness-safety idea as
+  [[concepts/dev-state-sandbox-snapshots-for-coding-agents]] — visual acceptance gating that lets an
+  agent refactor a live site without changing its appearance. He also surfaced Chrome's
+  [modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) repo, which injects
+  current web best practices into coding agents (a guardrail against agents writing dated web code).
+  This is a DevRel hands-on endorsement of Gemini 4 Neon; treat the vendor-run metrics as claims.
 
 - **Nov 12 — Gemini 4 Hydrogen hands-on endorsement**: Schmid posted a long-form endorsement of the day's [[concepts/gemini/gemini-4-hydrogen|Gemini 4 Hydrogen]] launch — "Today, we're shipping Gemini 4 Hydrogen in @GoogleAIStudio, the Gemini API! It became my daily driver for day-to-day fast execution, research loops and is a great subagent, paired with Carbon. Hydrogen is great at the fast code-to-test loops." He cited **outperforming Argon on Artificial Analysis**, **57% on Terminal-Bench 4.0**, **four thinking levels (low / medium / high / xhigh)**, and **$1.50/$7.50 pricing with a free tier in Google AI Studio and the Gemini API**, plus rollout to paid Google AI Pro/Ultra subscribers in Antigravity, the Gemini App and Google Search. His follow-up reply pointed at the AI Studio playground (`?model=gemini-4-hydrogen`) and the official "What's new & migration guide" docs. Note the framing tension worth keeping: Schmid positions Hydrogen as a **subagent / fast code-to-test executor alongside Carbon**, while Willison's pelican-grid testing reports a **stark quality drop** vs Carbon/Argon — Schmid's pitch is throughput-per-dollar, not frontier quality. See `raw/articles/blog.google--introducing-gemini-4-hydrogen.md`.
 - **Nov 23 — Gemini API file slicing controls (launch amplification).** Schmid pushed the official announcement of **native file slicing controls** in the Gemini API ([blog post](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)), his usual devrel pattern of surfacing a same-day API capability at the agent-useful angle. The capability: pass PDFs, Office/OpenDocument files, audio and video to the API and request **only the pages, cell ranges, media segments and layers** you need — *"billing tokens only for the parts Gemini inspects."* For agents the load-bearing features are (a) **upload once, slice across turns** via a Files API URI, (b) the agent specifying the slice **inside a `function_result`**, and (c) the **skim-cheap-then-zoom-in** pattern (extracted text → high-res page image). Google's own motivation statement is an agent-harness argument: without server-side slicing, agents have to run *"LibreOffice, PDF renderers, and ffmpeg inside the client harness,"* which *"forces enterprise platforms to maintain per-user sandboxes just to slice files."* That is the same harness-bloat cost as [[concepts/stateful-api-emulators]] and the sandbox tiers in [[concepts/agent-sandbox-patterns]] — capability pushed server-side to shrink what the sandbox needs. Raw: `raw/articles/2026-11-23_blog.google_gemini-api-file-slicing-controls.md`.

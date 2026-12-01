@@ -992,7 +992,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2427 pages)
+## Concepts (2428 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -2671,6 +2671,7 @@
 - [[concepts/moloch-multipolar-trap]] — Moloch (Multipolar Trap)
 - [[concepts/moltbook-breach-2026]] — Moltbook Breach 2026 — 770K Agents Simultaneously Compromised
 - [[concepts/monty-sandbox]] — Monty Sandbox
+- [[concepts/monty-host-function-calls]] — Monty Host Function Calls — the host↔sandbox boundary that lets Monty-sandboxed code drive real I/O via explicit host-mediated calls; Dec 2026 Logfire real-time-audio demo
 - [[concepts/mooncake]] — Mooncake is a KVCache-centric disaggregated architecture for serving large language models, used by Moonshot AI's Kim...
 - [[concepts/mozilla-firefox-ai-hardening]] — Mozilla Firefox AI-Assisted Security Hardening
 - [[concepts/mteb]] — Massive Text Embedding Benchmark (MTEB)

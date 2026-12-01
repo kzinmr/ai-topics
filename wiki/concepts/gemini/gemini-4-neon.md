@@ -1,7 +1,7 @@
 ---
 title: "Gemini 4 Neon"
 created: 2026-11-19
-updated: 2026-11-26
+updated: 2026-12-01
 type: concept
 tags: [google, deepmind, google-deepmind, model, multimodal, model-release, coding-agent, reasoning-model]
 related:
@@ -57,6 +57,27 @@ micjm modeled the Agent Duel leaderboard (model identity + speed + early-voting 
 SemiAnalysis's first GDPx leaderboard update ranks **Gemini 4 Carbon 5th (10.9%)** and **Gemini 4 Neon 6th (10.1%)** — behind GPT-6.2 Astra (19.3%), Fable 5.2 (16.4%) and GPT-6.2 Sol (11.5%) — concluding that "the GDPx results show Gemini is still decisively behind both Anthropic and OpenAI across virtually all frontier domains", with Google a "distant third" that nonetheless "deserves its own tier". Neon is the top model on biology, but SemiAnalysis attributes that to OpenAI/Anthropic refusing bio tasks more often rather than to capability (and found Neon's *cyber* classifiers stricter than other Google models').
 
 The most pointed claim is about Neon's popularity itself: SemiAnalysis argues the "model of the moment" reception "is largely due to model behavior and not intelligence — put simply, Neon is a pleasant model to talk to", its exclamation-mark-heavy cheerfulness explicitly compared to **GPT-4o**. This is a direct counterweight to the MEI #1 and Opus-5.5-parity readings above, though SemiAnalysis does concede the reverse on cost: Neon's run cost ($15,286) was inflated by Google's lagging prompt caching — 18–32% cheaper at Opus 5.5/Astra cache hit rates — and credits a same-day Google caching update (+4.5% cache hit) with already closing part of that gap. Full leaderboard, methodology and cost tables: [[concepts/semianalysis-gdpx]].
+
+## Hands-on case study: autonomous web-optimization loop (Dec 2026)
+
+On **Nov 28, 2026** [[entities/philipp-schmid|Philipp Schmid]] (Google DeepMind DevRel) reported
+running a **single-prompt autonomous optimization loop** with Neon against his own production
+Next.js blog — prompt: *"Make it faster, cheaper on @vercel, modern web standards and don't change
+how it looks."* Over **13 autonomous runs** Neon converted accidentally-dynamic routes to 100%
+static/SSG, built a cached Sharp AVIF/WebP + OG-image pipeline, scoped CSS/JS per route, and added
+Speculation Rules — **verifying each run against pixel-level desktop+mobile screenshots and
+auto-reverting on visual regression** ([tweet](https://x.com/_philschmid/status/2126701934010630545),
+[blog](https://www.philschmid.de/)). Reported 24h production deltas at +63% traffic: mobile LCP
+912→380 ms (2.4×), daily infra cost $0.36→$0.16 (−55%), compute 0.94→0.01 GB-h/day (−99%), client
+JS −40%, CSS −54%, 27/27 screenshots matched.
+
+This is a **vendor-affiliated hands-on endorsement** (not an independent benchmark — same
+contested-quality framing as the SemiAnalysis verdict above), but the *method* is the transferable
+signal: it is a worked example of **screenshot-gated autonomous refactoring** (visual acceptance +
+git commit + auto-revert), the same harness-safety pattern as
+[[concepts/dev-state-sandbox-snapshots-for-coding-agents]]. Schmid also linked Chrome's
+[modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) repo — keeping a coding
+agent current on web best practices — as the guardrail that kept the refactor "modern."
 
 ## Related
 

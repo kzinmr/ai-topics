@@ -2,7 +2,7 @@
 title: Drew Breunig
 type: entity
 created: 2026-04-10
-updated: 2026-11-03
+updated: 2026-12-01
 source: blog
 tags:
   - person
@@ -76,6 +76,7 @@ His blog at dbreunig.com, active since 2010, covers AI, geospatial technology, m
 | 2026-08-23 | "Fable & The End of the Free Lunch" — Fable ends the "free lunch": agentic coding now requires deliberate work-routing across model tiers (Fable for design, GLM 5.2 for execution) |
 | 2026-10-17 | X post criticizing **Claude.app** mobile UX: the keyboard cannot be hidden, forcing users to read through a 2–3-line window after typing a paragraph or two of feedback — an input/feedback-surface critique in the vein of his context-UX work |
 | 2026-11-23 | Announced the **final Bay Area DSPy meetup of 2026** (Dec 16, hosted by Figma), closing out the year with a book launch for Mike Taylor's *Context Engineering with DSPy* — lightning talks and discussion; Breunig is the event's organizer ([RSVP](https://luma.com/2czukysp)) |
+| 2026-12-01 | **Re-amplified** the Dec 16 Bay Area DSPy Meetup & Book Launch on X, inviting discussion of **DSPy, decision models, and optimizers** alongside @hammer_mt (Mike Taylor), @dotpem and @ShangyinT — same [RSVP](https://luma.com/2czukysp). Confirms continued organizing; no new content. |
 
 ## Core Ideas
 

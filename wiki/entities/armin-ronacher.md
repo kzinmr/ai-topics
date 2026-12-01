@@ -308,6 +308,11 @@ The genuinely new analytical claim versus the Irontown piece is this **niche-imp
 
 Source: [[raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md]] (lucumr.pocoo.org, Nov 28 2026)
 
+> **Reception (Dec 1, 2026):** Ronacher noted on X that he does not normally link Hacker News
+> comments about his posts, but was *"quite entertained by people's takes on Bob in my lunch break"*
+> ([HN thread](https://news.ycombinator.com/item?id=50712373)). Indicates the parable struck a nerve
+> in the HN developer audience; logged as reception context, thread not ingested.
+
 ## Qwen3-TTS: voice embeddings as a manipulable medium (Oct 2026)
 
 Ronacher's "Custom Voices With Qwen3-TTS" (lucumr.pocoo.org, Oct 29 2026) grew out of a **parent-child dungeron-crawler project with his kids** — they wanted a narrator that "doesn't sound like everyone's standard AI voices," which is a small but revealing instance of the personal-agent content trend: hobby software now expects broadcast-grade voice, and the blocker is a model, not a budget. He started on **Kokoro** and switched for cloning support.

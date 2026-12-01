@@ -5,9 +5,26 @@ sources:
   - https://github.com/pydantic/monty/releases/tag/v1.2.0
   - https://github.com/pydantic/monty/pull/1016
 created: 2026-04-15
-updated: 2026-11-23
+updated: 2026-12-01
 type: entity
 ---
+
+## X Activity Log (Dec 2026)
+
+- **Dec 1 — host-function-call demo (Logfire Agent Sandboxes).** Colvin demonstrated code running
+  inside a Logfire Agent Sandbox **calling external host functions in real time to play a tune**
+  ("I may not have broken post-quantum cryptography, but I'm pretty sure this is a first … it
+  actually sounds good!"), with a follow-up "More on agent sandboxes" link to the
+  [Logfire Agent Sandboxes docs](https://pydantic.dev/logfire/agent-sandboxes) and a
+  [worked gist](https://gist.github.com/samuelcolvin/5060b451b939b12050bcf44314347054). The demo
+  proves the sandbox↔host boundary is fast/coherent enough for time-sensitive tool loops, and
+  doubles as a Logfire observability pitch — every host call is traced next to the agent run. See
+  [[concepts/monty-host-function-calls]] and [[concepts/monty-sandbox]].
+- **Dec 1 — competitive probing at Crosby.** In a reply to an @anthonycorletti / @trycrosby post
+  about Crosby running client-facing agents on its own *"portable, composable sandboxing
+  infrastructure"* ("contracts are infrastructure"), Colvin asked whether Crosby would choose Monty
+  / Pydantic Agent Sandboxes if building today — actively pitching Monty into the production
+  agent-sandbox market previously served by bespoke infrastructure.
 
 ## Related Entities
 
