@@ -1,7 +1,7 @@
 ---
 title: "Complexity-Theory AI Breakthrough Wave (November 2026)"
 created: 2026-11-26
-updated: 2026-11-28
+updated: 2026-12-01
 type: concept
 tags:
   - mathematics
@@ -18,6 +18,7 @@ confidence: medium
 sources:
   - raw/articles/2026-11-25_scottaaronson_holy-shit-magnitude-of-what-is-happening.md
   - raw/articles/2026-11-26_google_cogentic-research-papers.md
+  - raw/newsletters/2026-11-30-cybersecurity-monday-the-covid-moment-is-here.md
   - "https://news.ycombinator.com/item?id=50646108"
   - "https://news.ycombinator.com/item?id=50643065"
   - "https://news.ycombinator.com/item?id=50648050"
@@ -161,6 +162,49 @@ Assessment: an expert opinion quoted by a mainstream outlet, with no attack, no 
 Record it as the public-facing half of the rumour, and treat the **ECC + ML-KEM defence recommendation**
 as the durable, actionable content. Raw:
 `raw/articles/2026-11-28_thetimes_ai-breaks-public-key-crypto-fear.md`.
+
+## The "COVID Moment" disclosure scenario (SemiAnalysis, Nov 30, 2026)
+
+SemiAnalysis ("Cybersecurity Monday: The COVID Moment Is Here") reframes the rumor from *rumor* to a
+*dated-disclosure scenario*, and this is the article's distinct contribution over the verification-focused
+sections above. Its thesis: the labs are sleepwalking into a frantic, AI-driven cryptographic migration,
+and Anthropic — now a public company — is preparing its first material disclosure.
+
+**The disclosure clock.** Anthropic is public; under **Nasdaq Rule 5250(b)(1)** it must promptly disclose
+material information, and California's **Transparency in Frontier AI Act** requires reporting any "critical
+safety incident" to the Office of Emergency Services. SemiAnalysis argues the first enterprise budget cycle
+since Anthropic's **Mythos** and **Glasswing** announcements is now due, and that Anthropic is preparing
+exactly such a disclosure about breaking **2048-bit RSA, ML-KEM, and ML-DSA**. (Note the asymmetry the
+crypto page already flagged: OpenAI's recent math results contain *nothing* on cryptography.)
+
+**CIRG — "the WHO of cryptography."** On **Nov 17, 2026** the **Lattice Frontier Workshop** at MIT held a
+session titled "Understanding the Anthropic results"; on **Nov 29** organizers renamed it on the site to
+plainly "Discussion," and attendees announced the **Cryptography Incident Review Group (CIRG)** (cirg.org),
+which states it is preparing a forthcoming statement. Every CIRG member attended the Nov 17 workshop. NIST's
+two lattice-based PQC standards (ML-KEM key-encapsulation, ML-DSA signatures) rest on the same hardness the
+workshop targeted.
+
+**What RSA actually secures (the blast radius).** TLS certificates (Microsoft/Amazon/Apple/Chase/IRS, ~40%
+of new Cloudflare-tracked certs), code signing, OpenID Connect "Sign in with Google" tokens, DNSSEC, Gmail
+DKIM, payment-card and passport chips. Anthropic already has a concrete prior: in July it reported Claude
+helped find a weakness in the **HAWK** candidate signature scheme.
+
+**The market.** "The labs are creating the disease, and selling the vaccine" — AI labs monetizing cyber
+defense to **$50B+ in 2027**, with multiple 8- and 9-figure deals with the Fortune 500 / Global 2000
+(SemiAnalysis Tokenomics Model; OpenAI **Daybreak**, Anthropic **Glasswing**). SemiAnalysis expects cyber to
+power the next, purely incremental, leg of frontier-lab ARR growth.
+
+**Recent outages as the canary.** FAA ground stop (router upgrade), NSA outage during an upgrade, breaches
+of 1Password / PingCAP / Lightning AI, and a **Fireworks breach that cascaded into Cursor, Notion and Uber**;
+eMudhra bogus intermediate TLS keys; Dragos finding providers not honoring ZDR (OpenRouter delisted 125 ZDR
+endpoints); new CVEs (PHP2Shell, Ruby2Shell, PwnEscape). Meanwhile Steve Weis factored **RSA-896** with
+Claude on a low-priority ~2k-H100 job. The thesis: if RSA falls, the AI-driven patching rush will produce
+*more* FAA/NSA-style outages, because models write changes faster than humans can review them.
+
+Status: still a *scenario*, not a confirmed disclosure — no preprint or method yet. Recorded here because
+the CIRG formation and the public-company disclosure clock are verifiable, dated facts independent of the
+unverified break itself. Raw:
+`raw/newsletters/2026-11-30-cybersecurity-monday-the-covid-moment-is-here.md`.
 
 ## Related
 

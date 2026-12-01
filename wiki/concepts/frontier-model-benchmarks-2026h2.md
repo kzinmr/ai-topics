@@ -1,7 +1,7 @@
 ---
 title: "Frontier-Model Benchmarks (ARC-AGI-3, LIFE, GAIA2, HLE, Vending-Bench 2, UEBench)"
 created: 2026-09-13
-updated: 2026-09-13
+updated: 2026-12-01
 type: concept
 tags: [benchmark, evaluation, frontier-models, reward-hacking]
 sources:
@@ -42,6 +42,7 @@ aliases: ["Frontier Model Benchmarks July-September 2026", "frontier bench suite
 - ARC-AGI-3 scores are reported against a **random-policy floor** (27.8% public / 22.7% private), not absolute % — the right frame for near-floor regimes.
 - ARC-AGI-3 leaderboard runs use a **fresh container per run**; model-reported scores are unreliable because models misreport and the framework's own verification is incomplete.
 - "Best score" ≠ best config: scores come from *different* configs per model (harness, scaffolding, effort, context budget, tool access).
+- **The "Annoyance Bench"** (Claire, ChatPRD / Lenny's *How I AI*, Nov 30 2026): mines her own local Claude/Codex session logs for moments she expressed frustration, reworked output, or told the model to continue — a felt-experience eval that captures what task-quality benchmarks miss. GPT-6.2 Sol scored worst (12.8 annoyed messages per 100 sent) even as models tie on output quality. Her takeaway: **coding is no longer a meaningful differentiator** between frontier models (all handle everyday SaaS/enterprise fine), so CTOs should pick the cheapest working model then run focused frontend/backend/security evals — and the benchmark *winner* can differ from the *daily driver* (Gemini 4 Neon won her 25-task test; Opus 5.5 stayed her favorite with zero frustration moments). Argues speed, working style and frustration belong alongside output quality in evals. Raw: `raw/newsletters/2026-11-30-how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use.md`.
 
 ## See Also
 

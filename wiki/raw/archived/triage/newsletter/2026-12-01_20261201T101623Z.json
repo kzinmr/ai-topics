@@ -1,0 +1,56 @@
+{
+  "archived_at": "2026-12-01T11:04:48.966004+00:00",
+  "triage_run_id": "20261201T101623Z",
+  "source": "newsletter",
+  "summary_ja": "6ニュースレター（Import AI #483 / SemiAnalysis Cybersecurity Monday / Interconnects Nathan Lambert / How I AI / beehiiv AI is now building AI / Hugo Bowne-Anderson VDD）を本文解決して triage。take 2件: Import AI の WorldLeague+MatScope（物理世界自律科学ベンチマーク、wiki全体で言及ゼロ＝新規 concept）と SemiAnalysis「COVID Moment」（CIRG設立・Anthropic上場初開示予告・$50B cyber市場・Fireworks起因 breach連鎖＝cryptoページ更新）。reference 4件（HardwareDx / Nathan Lambert講演 / Hugo Bowne VDD検証方法論 / How I AI Annoyance Bench）。skip 2件（Import AI 残リンク、beehiiv 全CFブロック）。",
+  "decisions": [
+    {
+      "item_id": "ref-hardware-dx-google",
+      "source": "newsletter",
+      "source_name": "Import AI #483 (Jack Clark)",
+      "title": "Google HardwareDx self-healing datacenter",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-30-import-ai-483-google-s-self-healing-datacenter-autonomous-electrical-engineering.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Import AI 483 の Google HardwareDx（Hardware Diagnosers）節。センサー＋LLM生成テキスト特徴を入力にデータセンターのハードウェア障害を分類する「domain-specific graph foundation model」で、専門システムを抑えて現代的な事前学習モデルが障害診断で勝つ事例。自己修復データセンター／インフラ運用自動化の具体事例として既存ページ（concepts/ai-datacenter-infrastructure 系、または entities/google-deepmind / entities/google）に1段落追記が妥当。単独 concept には薄い。",
+      "candidate_wiki_path": "entities/google-deepmind.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-30\n**Subject:** Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method\n**Collected:** 2026-12-01T10:16:08.194762+00:00\n**Articles linked:** 19\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM"
+    },
+    {
+      "item_id": "ref-nathan-lambert-talks",
+      "source": "newsletter",
+      "source_name": "Interconnects (Nathan Lambert)",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-30-my-recent-talks-on-the-state-of-post-training-open-models.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Nathan Lambert（Interconnects）が新規非営利 Trillium Labs と共に実施したポスト訓練/オープンモデル講演のまとめ。RLVR を命名した Tülu 3 へのオマージュで、18か月でポスト訓練がフロンティア進展の中核レバーになったと指摘し、未開拓の研究課題を列挙: harness specialization and design, character training, open-source RL environments, reasoning efficiency in RL, scaling laws for RL, multi-agent scaling laws。RSI への学術界の反応も考察。entities/nathan-lambert.md（updated 2026-11-27）が既に存在し Trillium Labs への言及はゼロ（grep 0件）なので、同エンティティへ講演一覧＋研究課題リスト＋Trillium Labs 設立を追記する reference が最適。",
+      "candidate_wiki_path": "entities/nathan-lambert.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-30\n**Subject:** My recent talks on the state of post-training & open models\n**Collected:** 2026-12-01T10:16:14.449013+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuaW50ZXJjb25uZWN0cy5haS9zdWJzY3JpYmU_dXRtX3Nv"
+    },
+    {
+      "item_id": "ref-hugo-bowne-vdd",
+      "source": "newsletter",
+      "source_name": "Vanishing Gradients (Hugo Bowne-Anderson)",
+      "title": "Verification-Driven Development: How Do You Know Your Agent Got It Right?",
+      "url": "https://open.substack.com/pub/hugobowne/p/verification-driven-development-how",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-01-verification-driven-development-how-do-you-know-your-agent-got-it-right.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Hugo Bowne-Anderson「Show Us Your Agent Skills」第3話（Matt Honnibal/Inés Montani=Explosion, Eleanor Berger=Agentic Ventures, Vincent Warmerdam=marimo）。エージェント出力の検証方法論: 決定的テスト vs 別エージェント検証 vs 人間検証の使い分け、バグを敢えて入れてテストを監査、pre-mortem、「コードを読むのをやめる」(Eleanor)、marimo pair の共有キャンバス、Intent vs scope 失敗。ゲストの Matt Honnibal・Eleanor Berger・Simon Willison(literal trifecta) は既存エンティティあり。concepts/verification-driven-development は未作成だが、ポッドキャスト1話の単独 concept は薄い。entities/hugo-bowne-anderson.md（updated 2026-11-25）に検証方法論の要点を1節追記する reference が妥当。",
+      "candidate_wiki_path": "entities/hugo-bowne-anderson.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-01\n**Subject:** Verification-Driven Development: How Do You Know Your Agent Got It Right?\n**Collected:** 2026-12-01T10:16:21.068052+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1Yn"
+    },
+    {
+      "item_id": "ref-how-i-ai-claire-bench",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny Rachitsky / Claire)",
+      "title": "My late-2026 model bench + 5 AI video workflows",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-11-30-how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Lenny の How I AI（Claire, ChatPRD）ソロ回。25タスクのベンチで Gemini 4 Neon が総合優勝、日常主力は Opus 5.5（ブラインドテストでは負けたがフラストレーション0）、coding はフロンティア間の差別化要因でなくなった、GPT-6.2 Sol は100通中12.8件の「苛立ち」メッセージを誘発（Claire Annoyance Bench）、Fable 5.2 は motion/video 得意・frontend 苦手。モデル価格表は昨日の blog-wiki-ingest で既に追加済み、Gemini 4 Neon も concepts/gemini/gemini-4-neon.md あり。よって新規 concept は重複。唯一の差別点は「Annoyance Bench＝体感フラストレーション計測」という eval 方法論アイデアのみ。concepts/ai-model-benchmarks.md 系へ1行追記、または entities/claire 系の reference に留める。",
+      "candidate_wiki_path": "concepts/ai-model-benchmarks.md",
+      "body_excerpt": "# Newsletter Digest - 2026-11-30\n**Subject:** 🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use\n**Collected:** 2026-12-01T10:16:17.196738+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20v"
+    }
+  ]
+}

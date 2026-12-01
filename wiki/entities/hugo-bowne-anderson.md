@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-11-25
+updated: 2026-12-01
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -382,6 +382,32 @@ Hugo quoted Simon Willison from Lenny's Podcast (Simon was in the room): using c
 
 ### Greg Ceccarelli / SpecStory example
 Greg Ceccarelli (ex-CPO at Pluralsight, led data science at GitHub) — his SpecStory team's agents write code faster than the team can review PRs, so they **push straight to main** and keep branches for experiments; a background agent reviews PRs (e.g., security review) without being asked each time. See [[entities/greg-ceccarelli]].
+
+## "Show Us Your Agent Skills" Ep.3 — Verification-Driven Development (Dec 1, 2026)
+
+Part one of the third episode, guests **Matt Honnibal** & **Inés Montani** (Explosion), **Eleanor Berger**
+(Agentic Ventures), **Vincent Warmerdam** (marimo). Central question: *how do you know the agent got it
+right?* — when to trust deterministic tests, when to use another agent, when a human must look.
+
+- **Matt Honnibal**: agents compress time between steps but make it hard to tell if a prompt change helped
+  when tasks/models/platform keep shifting. Practices: code reviews one job at a time, deliberately inject
+  bugs to check tests catch them, audit exception handling, write **pre-mortems** for code that works today
+  but could break after a reasonable future edit. Suspects training rewards short-term success while
+  under-penalizing maintainability. Uses an LLM only for release-note drafts inside an otherwise procedural
+  workflow. Since recording, Honnibal/Montani launched **Ellf** (equip coding agents to build/train/eval NLP
+  systems on your own data). See [[entities/matthew-honnibal]].
+- **Eleanor Berger**: verifies infrastructure by *running the configuration and inspecting what it creates*
+  (stronger than checking an exit code). Notes the **intent vs. scope** failure (agent understood the request
+  but wrote a novel when she wanted a one-pager). Argues *stopping reading the code agents write* and
+  verifying other ways is more profound than stopping writing it. With Hermes, gives a personal agent room to
+  create its own skills while keeping it off sensitive work.
+- **Vincent Warmerdam**: **marimo pair** — a shared canvas where he and the agent inspect live variables,
+  write code, and use the same controls; the agent debugs against the running program while Vincent changes
+  inputs. A faster, less capable model keeps him engaged; long waits make him switch tasks.
+
+Links to [[entities/simon-willison]]'s lethal-trifecta and Honnibal's "Looming AI Clownpocalypse". Pairs with
+the Nov-25 **verification-driven development** framing above. Raw:
+`raw/newsletters/2026-12-01-verification-driven-development-how-do-you-know-your-agent-got-it-right.md`.
 
 ## Key Quotes
 

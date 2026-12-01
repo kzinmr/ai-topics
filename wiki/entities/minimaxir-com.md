@@ -1,12 +1,13 @@
 ---
 title: "Max Woolf"
 tags: [person, coding-agents]
-updated: 2026-09-15
+updated: 2026-11-30
 sources:
   - raw/articles/minimaxir.com--2025-01-write-better-code--d88107e5.md
   - raw/articles/minimaxir.com--2025-06-movie-embeddings--220f5935.md
   - raw/articles/minimaxir.com--2026-05-openrouter-hy3--e38b0f2d.md
   - raw/articles/minimaxir.com--2026-07-agent-quota-reset--81744d63.md
+  - raw/articles/minimaxir.com--2026-11-opus-fable--567f23b5.md
   - https://minimaxir.com/2025/01/write-better-code/
 created: 2026-04-24
 type: entity

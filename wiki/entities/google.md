@@ -2,7 +2,7 @@
 title: "Google (AI/ML)"
 type: entity
 created: 2026-04-25
-updated: 2026-11-09
+updated: 2026-12-01
 tags: [company, lab, product, platform, infrastructure, gemini, ai-industry-economics, business-model]
 aliases: ["Google DeepMind", "Google Research"]
 sources: [
@@ -205,6 +205,16 @@ AlphaEvolve, Google DeepMind's Gemini-powered evolutionary coding agent, has mov
 - **Gemini training**: 23% kernel speedup → 1% total training time reduction
 - Available on Google Cloud in private preview since Dec 2025
 - See [[concepts/alphaevolve]] for full details
+
+### HardwareDx — Self-Healing Datacenter (Nov 2026)
+
+Google detailed **HardwareDx** ("Hardware Diagnosers"), an AI-driven hardware diagnosis system that applies
+a **domain-specific graph foundation model** to automated datacenter maintenance. It ingests sensor data plus
+LLM-generated text features about hardware failures across Google's globe-spanning fleet, then classifies
+exactly what went wrong to speed repair — another case where a modern pretrained model beats a hand-built
+expert system. Reported in [[entities/jack-clark]]'s Import AI #483 (Nov 30, 2026); pairs with
+[[concepts/ai-robotics-and-autonomous-science-benchmarks|Google's other Nov-2026 infra-AI work]] as evidence
+of AI moving into physical operations. Raw: `raw/newsletters/2026-11-30-import-ai-483-google-s-self-healing-datacenter-autonomous-electrical-engineering.md`.
 
 
 

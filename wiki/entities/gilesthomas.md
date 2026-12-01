@@ -3,7 +3,7 @@ title: gilesthomas
 description: Machine learning researcher, educator, and software developer. Founder of PythonAnywhere. Publishes detailed technical articles on LLM internals, smolagents, training, and inference optimization. Known for accessible, first-person explanations of complex ML concepts built on hands-on experimentation.
 url: https://gilesthomas.com
 type: entity
-updated: 2026-07-31
+updated: 2026-11-30
 aliases: [gpjt, Giles Thomas]
 tags:
   - person
@@ -24,6 +24,7 @@ sources:
   - https://x.com/gpjt
   - raw/articles/gilesthomas.com--2026-07-llm-parameter-counts--674e98c7.md
   - raw/articles/gilesthomas.com--2026-07-why-do-openai-gpt2-weights-beat-mine-1-intro--3b293b43.md
+  - raw/articles/gilesthomas.com--2026-11-yak-shaving--01b0ab96.md
 ---
 
 # Giles Thomas
@@ -205,6 +206,17 @@ Thomas published "[A quick(ish) Chinchilla check](https://www.gilesthomas.com/20
 **Conclusion:** *"Chinchilla held: scaling up the model and the number of tokens evenly did give us a better model than just scaling up the number of tokens."* But the effect was small enough at this scale to potentially be noise — a tentative success.
 
 Source: [[raw/articles/gilesthomas.com--2026-08-chinchilla-check--1041e22c.md]]
+
+### Blog Cadence vs Yak-Shaving, and Weight-Tying Training Difficulty (November 2026)
+
+Two weeks after his 20-year-anniversary post, Thomas published "[The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving)" — a status/meta post explaining why the promised follow-up had not landed. Substantively it is the visible tip of three deferred technical posts, and records two first-hand training observations worth keeping:
+
+- **Weight-tied models are harder to train than models with an independent output head.** He needed a weight-tied / non-weight-tied *twin pair* (identical but for the tying) to make his intended **logit lens** interpretability point, and had not trained a weight-tied model since March under a now-changed training setup. Rather than a nuisance, the difficulty itself became the reason to postpone the logit-lens post: "digging into that was interesting," and the write-up became a post about training weight-tied models. This is the empirical counterpart to the weight-tying interventions in his *LLM from scratch* series (32g).
+- **A training run failed in a way he initially considered impossible**: all weights were updated to **non-finite values in a single step**, which he felt "should be hard" under **AMP (automatic mixed precision)** — which as he understood it filters out non-finite gradients. He reports having worked out the mechanism and plans to write it up. Until published, treat the claim (a single-step all-weights non-finite blowup surviving AMP's gradient filter) as an observation with an unpublished explanation, not an established AMP failure mode.
+
+He closes with the obvious risk: "hopefully that will be the lowest level of this diversion and it won't turn out to be **yaks all the way down**." No metrics or method claims are present in the post itself — the payloads are promised, not delivered, so the durable content is the two observations above plus his framing of blog cadence: the announce-a-milestone-then-go-quiet pattern he is now living himself.
+
+Source: [[raw/articles/gilesthomas.com--2026-11-yak-shaving--01b0ab96.md]]
 
 ## References
 

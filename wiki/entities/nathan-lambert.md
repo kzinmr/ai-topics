@@ -2,7 +2,7 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-11-27
+updated: 2026-12-01
 type: entity
 aliases:
   - natolambert
@@ -381,6 +381,28 @@ The Interconnects analysis [[events/nvidia-ceo-transition-2026|post-Jensen open-
 ## Recent X Activity
 
 - **2026-11-27** (@natolambert): "The important links" reply promoting his three official channels — the Amazon listing for **The RLHF Book** (*Reinforcement Learning from Human Feedback: LLM alignment and post-training*, Manning), the Interconnects Substack subscribe page, and his Cotton Bureau merch store. Confirms the print edition is listed on Amazon alongside the free rlhfbook.com text. No new substantive content beyond the Amazon listing URL.
+
+## Post-training & open-model talks (Nov 30, 2026)
+
+Lambert announced a flurry of talks given with **Interconnects** and his new **post-training non-profit,
+Trillium Labs** (trilliumlabs.org), on the state of post-training and open models — recordings/slides via
+his open-source **Colloquium** slide tool (github.com/natolambert/colloquium). Core thesis: in **18 months**
+post-training went from a lightweight step to "the core lever of frontier model progress." His list of
+*underexplored research questions*:
+
+1. **Harness specialization & design** — designing context-management environments for new LLM paradigms
+2. **Character training** — building model personality and its effect on safety, trust, diffusion
+3. **Open-source RL environments** — scalable, open data methods
+4. **Reasoning efficiency in RL** — controlling/manipulating LLM reasoning efficiency
+5. **Scaling laws for RL** — principled large-scale post-training experimentation
+6. **Multi-agent scaling laws** — main axes of inquiry for multi-LLM systems
+
+Talks: Cornell CS AI Seminar (an homage to the **Tülu 3** paper that coined RLVR, arXiv:2411.15124); a
+state-of-open-models deck (licenses/revenue-share, competitiveness, distillation, openness risk-benefit);
+and Fireworks Forge on how open models win economically (convergence on "open post-training + inference"
+products, fragmented economics). The talks close with his reflections on **RSI** — how academics should react,
+which of his projects are near-automatable, what parts of science are lasting, and how his job changed.
+Raw: `raw/newsletters/2026-11-30-my-recent-talks-on-the-state-of-post-training-open-models.md`.
 
 ## Related
 

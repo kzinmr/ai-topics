@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-01 10:55 UTC] newsletter-wiki-ingest | run 20261201T101623Z — 2 takes, 4 references (recovered triage)
+The newsletter-triage cron job crashed on HTTP 503 (Local LLM busy) before emitting any decisions, and `triage_latest.json` was stale (Nov 30, already applied). This ingest read the checkpoint `latest.json` (6 newsletters) directly, resolved the post bodies (Substack custom-domain curl + `<article>` extraction; beehiiv links all Cloudflare-blocked with no inbox summary), rebuilt the triage, and applied it.
+- 🆕 [[concepts/ai-robotics-and-autonomous-science-benchmarks]] — new concept page for **WorldLeague** (NUS robotics-in-simulation, 60 tasks/3 buckets; Fable 5.2 21.67%, GPT-6.1-Sol 15%, Astra 13.33%, DeepSeek-4.1-Flash 8.33%) and **MatScope** (SJTU+NTU materials science; M1 13.5-19%, M2 agent-assisted Astra 17.82→19.42%/Fable 15.19→19.41%, MatEvoBench-20 32→37.5%/21.42→37.67%). Both show frontier LLMs brittle at chaining physical/lab tasks — a reality-check on autonomous-scientist narratives. Sources: arXiv:2611.12014, arXiv:2611.23398 (Import AI #483).
+- [[concepts/complexity-theory-ai-breakthrough-2026-11]] — new "COVID Moment disclosure scenario (SemiAnalysis, Nov 30)" section: CIRG (Cryptography Incident Review Group, cirg.org) formed after the renamed MIT Lattice Frontier Workshop; Anthropic public-company disclosure clock (Nasdaq 5250(b)(1) + CA TFAIA) around Mythos/Glasswing; $50B+ 2027 AI cyber-defense market; Fireworks→Cursor/Notion/Uber breach cascade; RSA blast radius. Raw: raw/newsletters/2026-11-30-cybersecurity-monday-the-covid-moment-is-here.md.
+- [[entities/google]] — HardwareDx self-healing-datacenter graph-foundation-model section (Import AI 483).
+- [[entities/nathan-lambert]] — Nov 30 post-training/open-model talks + new non-profit **Trillium Labs**; 6 underexplored research questions (harness specialization, character training, open RL envs, RL reasoning efficiency, RL scaling laws, multi-agent scaling laws); Colloquium slide tool.
+- [[entities/hugo-bowne-anderson]] — "Show Us Your Agent Skills" Ep.3 verification-driven development (Honnibal/Montani/Ellf, Berger, Warmerdam/marimo pair).
+- [[concepts/frontier-model-benchmarks-2026h2]] — "Annoyance Bench" methodology note (Claire/ChatPRD; coding no longer a differentiator; benchmark winner ≠ daily driver).
+
 ## [2026-12-01 10:00 UTC] blog-wiki-ingest | run 20261201T100027Z — 6 takes, 2 new pages, 5 enrichments
 
 - 🆕 [[concepts/agreeability-tax-in-ai-use]] — Goedecke "You have to be disagreeable to use AI well": palantir analogy, Graham Priest ego model, ≤50% suggestion-acceptance heuristic, writing-through-LLMs as training. Raw: `seangoedecke.com--you-have-to-be-disagreeable-to-use-ai-well--afd9cdca.md`.

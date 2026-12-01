@@ -992,7 +992,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2422 pages)
+## Concepts (2423 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1515,6 +1515,7 @@
 - [[concepts/ai-ready-apis]] — AI-Ready APIs (API Design for AI Agents)
 - [[concepts/ai-red-teaming-careers]] — AI Red Teaming Careers
 - [[concepts/ai-regulation-2026]] — AI Regulation (2026)
+- [[concepts/ai-robotics-and-autonomous-science-benchmarks]] — AI Robotics & Autonomous-Science Benchmarks (WorldLeague robotics-in-sim: Fable 5.2 21.67%; MatScope materials-science: M1 13.5-19%) — LLMs brittle at chaining physical/lab tasks (Import AI 483, Dec 2026)
 - [[concepts/ai-retail-experiments]] — AI-run Retail Experiments
 - [[concepts/ai-services]] — AI Services (CAIS)
 - [[concepts/ai-search-visibility]]

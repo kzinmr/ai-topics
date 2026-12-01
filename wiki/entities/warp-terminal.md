@@ -310,6 +310,33 @@ Structurally this is the "bring-your-own-model-account" pattern landing in the t
 
 **Sources:** [[raw/articles/2026-11-17_warp_software-factory-adoption-challenges|Warp — Overcoming challenges in software factory adoption]]; [[raw/articles/2026-11-18_warp_warp-now-supports-linked-billing-with-claude-platform|Warp — Warp now supports linked billing with Claude Platform]]
 
+### "Agent risk assessment: The cure to your code review problem" — Ben Holmes (Nov 29, 2026)
+
+The sixth software-factory post, and the first to ship **reusable skills** rather than describe an architecture. Holmes names the actual blocker as trust, not tooling: most teams still review agent code line-by-line or refuse to let go of the merge button — Warp's own team still owns the final merge on every agent PR. His stated goal is a testable one: **feel confident in a PR without clicking "files changed"**; if you open that GitHub tab, the agent's PR description isn't good enough.
+
+Two skills, each shippable as-is:
+
+- **`show-me`** (Dex Horthy's) — compact ASCII-art visuals instead of screenshots and diagrams (token-budget aware): call trees, pseudocode, or Mermaid. Select the right artifact per change class: component boundaries + state for UI, request-to-side-effects path for backend, file tree for a refactor. Solves the failure mode where a bullet-list description still forces the reviewer to assemble the mental model of how files map onto the app's architecture.
+- **`merge-risk`** — Warp's own five-factor risk assessment, emitting an overall low/medium/high with **impact and verification weighted most heavily**:
+
+| Factor | Question it forces |
+|---|---|
+| Alignment | Does the code match the PR description and issue, or did the agent sneak in unrelated drive-by fixes? Are assumptions about intended behaviour documented? |
+| Impact | What is the blast radius, and which sensitive paths are touched? Isolated view vs shared component library; auth, permissions, DB schema warrant scrutiny regardless of diff size |
+| Verification | Did the agent verify behaviour with unit tests, e2e tests, and computer use? Screenshots/recordings for user-facing changes; performance audits where relevant |
+| Rollback cost | Two-way door (revert a commit, flip a flag) or one-way (destructive schema change)? What does the team actually do to recover during an incident? |
+| Error detection | Will monitoring and logs surface a break, or will errors be silently swallowed until a user reports them? |
+
+Three deployment positions for `merge-risk`, which is the architecturally interesting part: (1) the **implementation agent runs it on itself** before opening the PR and *mitigates* what it finds without changing core functionality — strip drive-by fixes, add missing verification, add monitors to paths that would otherwise fail silently, or split a large change into stacked PRs; (2) a **code-review subagent runs it in a fresh context window**, avoiding the implementer's self-approval bias; (3) report the factors as PR comments or PR-description fields, where Holmes prioritizes verification + impact + rollback because those respectively give the reviewer evidence, a focus area, and an incident plan.
+
+Notable specifics: verification should *always* include before/after screenshots or recordings for user-facing flows, plus measurements when performance is affected. Rollback should be written as a step-by-step disaster plan usable during an incident, not a one-liner. Warp also moved risk assessment *earlier* than review — grilling sessions and spec-writing settle open behaviour questions before implementation so fewer surprises reach the reviewer (Warp Learn Unit 2, Lesson 3). The open question they flag honestly: no complete system yet for whether agents deliver *less* risky PRs over time; tagging GitHub labels with the overall risk grade is their proposed way to start measuring how much risk flows through the system.
+
+Method provenance is disclosed: Warp distilled the five factors after reviewing community alternatives — Matt Pocock's PR skill and Addy Osmani's account of how the Claude team does code review. The post closes with the "no files changed" challenge.
+
+This is the concrete instrument version of the earlier self-improving-code-review and computer-use-verification posts: those made the reviewer agent better at *finding* defects, `merge-risk` makes the human's merge decision *legible* without reading the diff. See [[concepts/code-review-bottleneck]], [[concepts/coding-agents/code-review-agents]], [[concepts/runtime-oversight-knobs]], and [[concepts/skill-architecture-patterns]].
+
+**Sources:** [[raw/articles/2026-11-30_warp_agent-risk-assessment-code-review|Warp — Agent risk assessment: The cure to your code review problem]]
+
 ## Sources
 
 - [Warp: Warp is now open-source](https://www.warp.dev/blog/warp-is-now-open-source)
