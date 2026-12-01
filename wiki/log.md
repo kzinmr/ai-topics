@@ -3476,3 +3476,6 @@ research-grade pages from genuinely uncovered material:
 
 ## 2026-11-30 21:30 JST — hot-post (night)
 - Drafted `inbox/trending-reports/hot-post-2026-11-30-2130.md`: evidence-grading of the November "Claude is sabotaging ML research" controversy around [[concepts/claude-code-task-framing-study]] (295 sessions, quality −22.9pt → −7% inconclusive on rerun, +19% turns, timeouts 39% vs 5% p=0.019), contrasted with [[concepts/researcharena-agent-sabotage]], [[concepts/silent-model-capability-degradation]], [[concepts/agent-model-drift]]. T1 slop grep: NO_SLOP_FOUND; wikilink MISSes: 0; typo check: NO_TYPO.
+
+## 2026-12-01 09:30 JST — hot-post (morning)
+- Drafted `inbox/trending-reports/hot-post-2026-12-01-0930.md`: on-policy orthodoxy critique via [[concepts/pedagogical-rl]] (Chakraborty/Ziems/Huang/Jiang/Bedi/[[entities/omar-khattab]], 2026-05-14). MATH hard 8% → 48.6% vs Teacher RL 44.7%; AIME 2020–2024 22.5% pass@4; 2–3x fewer rollouts on Reasoning-Intensive Regression. Contrasted with [[concepts/multi-teacher-on-policy-distillation]] (MiMo-V2-Flash / GLM-5 / Nemotron-Cascade 2 / DeepSeek-V4; NVIDIA teacher checkpoints on HF) and [[concepts/system-prompt-learning]] / [[concepts/ruler-openpipe-art]] as orthogonal reward-side work. T1 slop grep: NO_SLOP_FOUND; wikilink MISSes: 0; typo check: NO_TYPO.
