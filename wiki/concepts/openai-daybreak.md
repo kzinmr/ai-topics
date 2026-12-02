@@ -2,7 +2,7 @@
 title: "OpenAI Daybreak"
 type: concept
 created: 2026-06-23
-updated: 2026-09-04
+updated: 2026-12-02
 tags:
   - daybreak
   - gpt-5-5-cyber
@@ -23,6 +23,7 @@ aliases:
 sources:
   - raw/articles/2026-06-22_openai_daybreak-securing-the-world.md
   - raw/newsletters/2026-08-11-meta-s-big-open-source-comeback.md
+  - raw/articles/openai.com--index-openai-aws-reinvent-2026--a3f7c2d1.md
 ---
 
 # OpenAI Daybreak
@@ -119,6 +120,17 @@ The Blue/Red split mirrors the two-sided nature of the program's own analysis: d
 ## September 2026: Daybreak for Frontline Defenders ($1B)
 
 On September 3, 2026 — one day before the GPT-6 Astra release — OpenAI announced **Daybreak for Frontline Defenders**, a $1 billion initiative subsidizing Daybreak access for defenders of essential services (water/wastewater, electric grid, state/local government, community banks, open-source maintainers). Includes the "Daybreak for America" umbrella, an MS-ISAC pilot, a 35+ product "Daybreak Defense Network," and a stated target of consuming the commitment within six months. Full analysis: [[concepts/daybreak-for-frontline-defenders]].
+
+## December 2026: AWS re:Invent Expansion
+
+At AWS re:Invent (December 1, 2026), OpenAI announced a major expansion of its partnership with AWS, extending Daybreak distribution onto **Amazon Bedrock** and pairing it with AWS's own vulnerability tooling:
+
+- **Cyber models on Bedrock**: eligible AWS customers can now access **GPT-6 Cyber through Daybreak Red** and **GPT-6 Sol / GPT-6 Luna through Daybreak Blue** on Amazon Bedrock, to find exploitable flaws and test defenses. **GPT-6.2 Cyber is coming soon** to Bedrock, with stronger cyber-task performance and more efficient token use. This moves the Daybreak Blue/Red tiering (previously [[concepts/gpt/gpt-5-6|GPT-5.6]]-based, per the August restructure) onto the GPT-6 generation, and marks the first time the Red-gated cyber model is distributed through a third-party cloud. **JPMorgan Chase** is an named early adopter, using OpenAI Cyber models on Bedrock for red teaming and penetration testing.
+- **AWS Continuum × Daybreak**: OpenAI is connecting **AWS Continuum** (which uses evidence from the customer's AWS environment — network paths, access permissions — to validate which vulnerabilities are actually *exploitable* before prioritizing them) with Daybreak. Developers with Continuum access can bring a finding and its evidence into **Codex through Daybreak**; when Continuum proposes a patch, the developer adapts it and tests whether it closes the vulnerability while preserving behavior, seeing both why the fix matters and what the tests showed before merging. This is a prioritization layer (only verified-exploitable flaws get attention) sitting ahead of Daybreak's discovery/patch-validation loop. Robinhood (CISO Evan McHenry) and Notion (Head of Platform Security Jacob Brackett) are cited as co-design partners.
+- **AWS credits for Daybreak**: up to **$25 million in OpenAI-funded AWS credits** for eligible customers in *essential services* industries — **$50,000 per customer** toward qualifying Daybreak models on Bedrock, expiring **March 31, 2027**. This extends the [[concepts/daybreak-for-frontline-defenders]] essential-services subsidy into the AWS Marketplace channel.
+- **Joint forward deployed engineering (FDE)**: AWS and OpenAI say they are the first cloud provider + AI lab to **jointly staff and deliver forward deployed engineering inside the customer's own environment**. FDEs from AWS, OpenAI, and OpenAI Deployment Company work alongside customers on high-value problems in their own AWS environments — a distinct go-to-market move from pure product distribution.
+
+Broader context: in under six months on Bedrock, OpenAI models reportedly grew faster than any other provider, and ChatGPT Enterprise became purchasable through AWS Marketplace. ^[raw/articles/openai.com--index-openai-aws-reinvent-2026--a3f7c2d1.md]
 
 ## See Also
 

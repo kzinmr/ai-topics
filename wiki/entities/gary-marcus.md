@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-11-25
+updated: 2026-12-02
 tags:
   - lab
   - benchmark
@@ -48,6 +48,7 @@ sources:
   - raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md
   - raw/articles/garymarcus.substack.com--p-breaking-employees-at-openai-and--d6c18566.md
   - raw/articles/garymarcus.substack.com--p-breaking-when-it-comes-to-generative--1c11973a.md
+  - raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md
 ---
 
 # Gary Marcus
@@ -583,6 +584,10 @@ Source: [[raw/articles/garymarcus.substack.com--p-breaking-employees-at-openai-a
 Brief market commentary following NVIDIA's reinstatement of Jensen Huang ([[events/nvidia-ceo-transition-2026]]): the Monday post-return bounce faded by Tuesday. Marcus frames the reinstatement itself as politically procured — "In the opinion of many, including both Democratic and Republican members of Congress, President Trump sacrificed the integrity of the Oval Office in order to prop up the AI industry and his own holdings" — with the Humpty-Dumpty epigraph ("Couldn't put Humpty together again") signaling his thesis that the collapse is not reversible by personnel decisions. Consistent with his standing no-moat thesis: rehiring the "ringmaster of all the insane circular financing" doesn't restore fundamentals ([[concepts/ai-bubble-economics]], [[concepts/ai-infrastructure-circular-financing]]). Ed Zitrón's parallel "Defective Accelerationism" (Nov 24) attacks the board's decision more directly (reinstatement without consulting executives, Trump's "assurance" on CNBC, the Alice Huang / Kang Wei NYT reporting).
 
 Source: [[raw/articles/garymarcus.substack.com--p-breaking-when-it-comes-to-generative--1c11973a.md]]
+
+## TAPM — Total Addressable Profitable Market (Dec 2026)
+
+In a Dec 2026 Substack post, Marcus coins a new term, **TAPM ("Total Addressable Profitable Market")**, to capture how much *profit* a company can plausibly earn — as opposed to TAM, which he dismisses as a PR figure "that often reminds me of late-night college bullshit sessions" and which "by design … ignore[s] factors like competition, costs, and so on." The term crystallized while listening to **Julien Garran** (partner at MacroStrategy) speak on a panel convened by **George Noble**. His framing device is the old joke of offering to sell $10 bills for $1: the TAM is essentially infinite, but the TAPM is zero (or negative) — "there are no parts of that business that will ever make money. Generative AI might turn out to be similar." The coinage extends his recurring critique that frontier-lab / IPO valuations rest on addressable-market claims untethered from real unit economics — a direct companion to his capex-vs-revenue arguments and the [[concepts/ai-bubble-economics]] thesis. ^[raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md]
 
 ## References
 

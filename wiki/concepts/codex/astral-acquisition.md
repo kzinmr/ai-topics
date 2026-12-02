@@ -8,10 +8,11 @@ tags:
   - openai
   - developer-tooling
   - company
-sources: []
+sources:
+  - raw/articles/simonwillison.net--2026-dec-1-ty--9506b747.md
 status: complete
 created: 2026-04-30
-updated: 2026-04-30
+updated: 2026-12-02
 ---
 
 # OpenAI Acquires Astral — Codex Toolchain Strategy
@@ -92,6 +93,10 @@ As the Python toolchain becomes agent-native:
 - **Less harness complexity needed** — the tools themselves handle orchestration
 - **Faster feedback loops** — 10-100x speedup means agents can iterate more quickly
 - **More deterministic behavior** — Rust-based tools produce consistent output
+
+## ty reaches 1.0 (December 2026)
+
+On December 1, 2026, **ty reached version 1.0** and Astral now "recommend[s] it for production use." The acquisition's payoff is now measurable inside OpenAI itself: **ty is the default and most widely-deployed type checker at OpenAI**, providing coverage for "many millions of lines of critical Python." The internal migration to ty delivered a **median 24× speedup** and a **73% reduction in peak memory usage** — direct empirical validation of the "machine-speed toolchain" thesis above (Rust-based tooling producing fast, deterministic results that both humans and agents can lean on). ty also ships **built-in Django support** provided the `django-types` package is installed. This milestone converts ty from "the third leg of the Astral triad" into a production-grade default, and gives the Codex team a type checker already battle-tested across OpenAI's own large Python surface — reinforcing the [[concepts/bitter-lesson-harnessing]] argument that agent-native tooling lowers harness complexity rather than requiring agents to reimplement correctness checking. See Simon Willison's coverage at [[entities/simon-willison#Recent Notes (December 2026)]]. ^[raw/articles/simonwillison.net--2026-dec-1-ty--9506b747.md]
 
 ## See Also
 

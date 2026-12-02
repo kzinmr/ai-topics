@@ -1,7 +1,7 @@
 ---
 title: "Agent Credential Leasing (lend)"
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-02
 type: concept
 tags:
   - agent-security
@@ -15,6 +15,7 @@ confidence: medium
 aliases: [lend, credential leasing, remote agent credentials]
 sources:
   - raw/articles/2026-11-17_antonio-cx_running-agents-without-credentials.md
+  - raw/articles/tigrisdata.com--blog-temp-creds--c6f49bef.md
   - https://news.ycombinator.com/item?id=50526152
 ---
 
@@ -53,6 +54,16 @@ It is complementary to runtime isolation: sandboxes constrain what agent code ca
 - **Approval fatigue**: leases + per-action approvals compete with the autonomy that makes parallel agents valuable; the article mitigates with phone approvals but does not quantify approval load.
 - **Trust in the broker**: lend (and the laptop's agent-broker daemon) becomes a new critical component with full operator privilege; its own compromise restores the original threat model.
 - **Single-source maturity**: as of first crawl, lend is one developer's tool with one write-up; confidence is bounded by that single source until independent adoption or a second implementation appears.
+
+## Contrast: Tigris Temporary Credentials (pass-by-value, Dec 2026)
+
+A complementary — and architecturally opposite — approach is Tigris's **Temporary Credentials** (Tigris is an S3-compatible object store; the post is by an author with SRE background, Dec 2026). Where `lend` keeps secrets *out of the agent's hands entirely* via socket forwarding, Tigris mints a real, self-contained credential per agent run and simply makes it cheap and scoped enough that reuse stops being tempting:
+
+- **One fork, one credential, one agent run.** Each agent run gets its own bucket *fork* and its own credential, so the worst-case blast radius of a leaked credential is a single run's fork — the author's explicit goal is reducing "the worst-case blast radius" versus the common "one big credential reused across agents and services" anti-pattern.
+- **Wristband model (revocation stays tied to the root key).** A temporary credential is like a festival wristband tied to your ticket (the real access key): every time the agent flashes the wristband, Tigris re-checks the ticket, so **revoking the root access key instantly kills every wristband it issued**. This closes the usual gap where a minted token outlives the principal that minted it.
+- **Pass-by-value vs pass-by-reference.** Ordinary access keys are **pass-by-reference** — the key is a pointer to a FoundationDB record (stored, replicated across regions, searchable, cleanable). Temporary credentials are **pass-by-value**: at machine speed (one credential per run), storing every minted credential "gets silly," so Tigris stores *nothing* at issuance. Instead it encrypts the equivalent of the DB record with a key only Tigris holds and returns it as a **sealed session token**; validation just decrypts and checks it, so possession of the token *is* the capability and there is no server-side record to look up or leak.
+
+This is the capability-token direction described in [[concepts/capability-based-security]] taken to a stateless extreme: `lend` = brokered access with operator-in-the-loop approval and no token; Tigris temp creds = unforgeable, self-validating, expiring tokens with no broker round-trip. Both attack the same failure mode — standing, broadly-scoped credentials resident on agent hosts — from opposite ends of the state/coordination tradeoff.
 
 ## Related
 

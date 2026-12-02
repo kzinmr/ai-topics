@@ -1,5 +1,18 @@
 # Wiki Log
 
+## [2026-12-02 10:45 UTC] ingest | blog-wiki-ingest — 3 takes, 4 references (run 20261202T100002Z)
+
+Processed the 2026-12-02 blog-ingest triage (13 decisions: 3 take / 4 reference / 6 skip). Pre-run reported a JSON parse failure on the markdown wrapper; the checkpoint `triage_latest.json` was valid, so ingested directly from it (false-alarm recovery).
+
+- **UPDATE** `concepts/openai-daybreak.md` — new "December 2026: AWS re:Invent Expansion" section: GPT-6 Cyber on Bedrock via Daybreak Red, GPT-6 Sol/Luna via Daybreak Blue, GPT-6.2 Cyber coming; AWS Continuum x Daybreak exploitability-prioritized patch loop; $25M AWS credits ($50K/customer, essential services, expiring 2027-03-31); first joint cloud+lab forward-deployed engineering. `updated` bumped.
+- **UPDATE** `concepts/codex/astral-acquisition.md` — new "ty reaches 1.0" section: ty is OpenAI's default/widest-deployed Python type checker (millions of lines), median 24x speedup + 73% peak-memory reduction, django-types Django support. `updated` bumped, sources populated.
+- **UPDATE** `entities/ed-zitron.md` — new "The Rot-Bomb Bubble (Dec 2026)" section: Fed Nov Financial Stability Report anchor, >$3T off-balance-sheet (~$1T yet-to-commence leases + ~$2T take-or-pay/RVGs), Anthropic $895B commitments ($435B uncancellable), OpenAI $718B RPOs, China export controls killing $44-60B NVIDIA revenue / mystery-whale GPU-rental demand, multiyear GPU rental rates down 30-40%, ~$600B depreciation cliff. `updated` bumped.
+- **UPDATE** `entities/gary-marcus.md` — new "TAPM — Total Addressable Profitable Market" subsection (Dec 2026 coined term, Julien Garran / George Noble panel origin). `updated` bumped.
+- **UPDATE** `entities/simon-willison.md` — new "Recent Notes (December 2026)": ty 1.0, AT Protocol Spaces public beta, Josh Dunsterville "Grok Build" rebrand quote. `updated` bumped, 3 sources added.
+- **UPDATE** `concepts/agent-credential-leasing.md` — new "Contrast: Tigris Temporary Credentials (pass-by-value)" subsection: one-fork-one-credential-per-run, wristband revocation tied to root key, pass-by-value sealed session tokens vs pass-by-reference FoundationDB records. `updated` bumped.
+
+All 6 skip decisions and 4 unsaved_articles archived via archive_triage.py. No index.md changes (all pages already indexed).
+
 ## [2026-12-01 22:30 UTC] ingest | x-accounts-scan — 7 new posts (11/84 accounts, budget rotation 37→48)
 
 Tracked X scan; full coverage takes several runs (`accounts_skipped_budget: 73`, cursor 37→48, no errors). 7 candidates, all triaged.

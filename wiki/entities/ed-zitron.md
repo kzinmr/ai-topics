@@ -4,7 +4,7 @@ description: Tech columnist and AI industry critic. Author of Where's Your Ed At
 url: https://www.wheresyoured.at/
 type: entity
 created: 2026-05-09
-updated: 2026-09-09
+updated: 2026-12-02
 aliases: [edward-zitron, "Where's Your Ed At"]
 tags:
   - person
@@ -45,6 +45,7 @@ sources:
   - raw/articles/wheresyoured.at--the-ai-demand-bubble--3cf6131f.md
   - raw/articles/wheresyoured.at--four-horsemen-of-the-aipocalypse--4b0fae4c.md
   - raw/articles/wheresyoured.at--dont-look-up--b2b70566.md
+  - raw/articles/wheresyoured.at--the-rot-bomb-bubble--ca21b114.md
 ---
 
 # Ed Zitron
@@ -893,6 +894,40 @@ NVIDIA's customer base is "effectively Anthropic and OpenAI" directly or by prox
 **Interpretation**: this is Zitron's most complete *structural* statement of the concentration thesis — where earlier pieces (Don't Look Up, Four Horsemen) assembled the data, "Concentration Risk" names the mechanism (teaser-period take-or-pay debt → dated reset wall in 2027) and the single point of failure (two labs). It converts the "AI bubble" debate from a revenue-growth argument into a maturity-schedule argument: the crisis, on this view, has a start date.
 
 Source: [[raw/articles/wheresyoured.at--concentration-risk--80837245.md]]
+
+## The Rot-Bomb Bubble (Dec 2026)
+
+In "[The Rot-Bomb Bubble](https://www.wheresyoured.at/the-rot-bomb-bubble/)" (Dec 2026), Zitron renames and sharpens his long-running Rot-Com Bubble thesis: the AI economy is no longer just a growth story gone wrong, but a stack of **$4 trillion of time-bombs** sitting on — and mostly *off* — the balance sheets of Amazon, Alphabet, Broadcom, Meta, Microsoft, [[entities/nvidia|NVIDIA]], [[entities/anthropic|Anthropic]], [[entities/openai|OpenAI]], and Oracle. His framing: "We do not know how large the explosion from each will be, whether the damage will be contained to the company carrying it, or when said time-bombs might go off." The piece is the direct continuation of the concentration-risk line he set out in "Concentration Risk," "The AI Demand Bubble," and "Don't Look Up," now anchored to a primary institutional source rather than company disclosures alone.
+
+### The Fed's November Financial Stability Report as the anchor
+
+The centerpiece is the **Federal Reserve's November Financial Stability Report**, which Zitron reads as the first hard, third-party confirmation of what he has argued for years:
+
+- The named hyperscalers carry **over $3 trillion in combined off-balance-sheet financing arrangements** — roughly **$1 trillion in yet-to-commence leases** plus **~$2 trillion in "take-or-pay contracts and residual value guarantees (RVGs)"**, i.e. "contracts they have to pay and backstops on other companies' leases."
+- Zitron pushes the total obligation figure to **~$4.6 trillion**, most of which has "little to no insight" attached — no payment schedules, and in many cases no visibility into who the money is owed to.
+- **[[entities/anthropic|Anthropic]]** alone: over **$895 billion in commitments**, of which **over $435 billion are uncancellable** (per its own S-1). Zitron elsewhere notes $161.2B of non-cancellable commitments specifically with Broadcom, which has raised ~$98B in debt to build Anthropic's chips and is backstopping ~$47B of it.
+- **[[entities/openai|OpenAI]]**: accounts for over **$718 billion in the remaining performance obligations (RPOs)** of Microsoft, Amazon, and Oracle (per The Information), and is "existentially" tied to whether Oracle can build 7.1GW of capacity and collect $300B over five years.
+
+His structural point echoes the "Concentration Risk" reset-wall mechanic: these are **debt-equivalent obligations chasing revenue from two unprofitable labs**, so if Anthropic or OpenAI can't pay, hyperscalers are left holding "an indeterminately-large amount of obligations — possibly trillions."
+
+### Export controls kill the mystery whale ($44–60bn gone)
+
+The piece's genuinely new material is on **China export controls**. Per Zitron, the US closed the loophole letting Chinese AI labs rent NVIDIA chips remotely via Southeast Asia (Malaysia, Indonesia, Singapore, Thailand):
+
+- **Jefferies** estimates the rules kill **$44–60 billion of NVIDIA's annual revenue**; Zitron's own framing is that "a massive source of revenue, anywhere from $40 billion to over $60 billion, is gone, **permanently**."
+- Critically, **a major GPU-rental revenue source — likely billions of dollars a year, sourced from Chinese customers — is gone permanently.** This, he argues, was the "mystery whale" he'd spent a year unable to locate: Chinese labs (e.g. Moonshot AI, which cancelled a $150M B300 rental in Indonesia) were the hidden demand propping up Southeast Asian neocloud data centers. Southeast Asia is **10–15% of NVIDIA's GPU sales** (per The Information).
+- The result is a **chip glut**: already-purchased NVIDIA hardware "flooding the market," with GPU Mart reporting cancelled compute orders "every day" and "a few billion in orders" needing a new home.
+
+### Rental-rate collapse and the depreciation cliff
+
+- **Long-term multiyear GPU rental rates are collapsing**: per The Information, multiyear contract prices for the most advanced chips fell **30–40% in a couple of weeks**; one inference CEO negotiated B200/B300 leases at a **~20% discount** to October rates. Brokers and AI firms are now trying to **offload capacity they've already committed to rent** — including a neocloud that had more than half its capacity destined for Chinese clients, now cutting Blackwell prices for the first time in a year. Zitron reads the mere existence of "GPU capacity reselling marketplaces" as deeply bearish: "If there was serious, 'insatiable' demand for compute, there wouldn't *be* excess compute."
+- **~$600bn in depreciation charges** are about to bite. Because only in-service assets depreciate, the ~$1.4T of capex hasn't hit income statements yet; Bloomberg consensus has depreciation for Google, Microsoft, Meta, Amazon, Oracle and SpaceX roughly **doubling from $212.9B (2026) to $378.8B (2027), $472.6B (2028), $604.5B (2029), and $759B (2030)** — with the ~$600bn level (2029) the figure Zitron foregrounds as "kicking in."
+
+### Synthesis
+
+Zitron's attempt to convert the off-balance-sheet number — reported "for months with little concern outside of 'wow, that's sure a big number!'" — into an *accounting* indictment of what is, functionally, a [[concepts/subprime-data-center-crisis|subprime-style debt stack]]: trillions of obligations, no schedules, no counterparties named, no cancellability disclosed, sitting on top of two loss-making customers and a suddenly-vanished Chinese demand base, just as depreciation and (per his earlier piece) 2027 payment resets arrive. The conclusion is unchanged but escalated: hyperscalers are dependent on Anthropic and OpenAI, whose own revenue is a bet on VC, so "the Rot Bomb is the tech industry's punishment for decades of greed."
+
+Source: [[raw/articles/wheresyoured.at--the-rot-bomb-bubble--ca21b114.md]]
 
 ## Cross-References
 
