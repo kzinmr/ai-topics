@@ -2,6 +2,31 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+
+## [2026-12-02 18:30 UTC] dreaming wiki-ingest | upstream render-fail recovery — Takes=0, 1 reference applied (Nesbitt Nov 28 digest)
+
+Upstream `dreaming-group` (18:10) completed its analysis but failed the JSON response render (pre-run: `failed to parse JSON response from dreaming-group output`, output file 5,600 lines). Recovered the triage from the output-file tail (`## Response`, line 5563): **0 takes / 1 reference / 9 skips** across 4 clusters from the 10-RSS / 0-newsletter / 234-raw checkpoint `20261202T180021Z` (all articles dated 2026-11-29).
+
+**Step 0 duplicate check**: Adjacent jobs today — trending-topics (5 concepts), active-crawl (3 topics), blog-wiki-ingest (3 takes / 4 refs), newsletter-wiki-ingest, health-fix, watchdog — none touched these 10 articles. No overlap, no gaps beyond the stale carry-forward.
+
+**Verification of the single reference candidate**:
+
+| Candidate | Status | Details |
+|-----------|--------|---------|
+| Nesbitt "This Week in Package Management: 28 Nov" (Hex.pm CVE-2026-129514) | ❌ Genuine gap | `entities/andrew-nesbitt.md` catalogued the digest series only through Nov 21 (L598-611); the Nov 28 raw existed since 11-29 with zero wiki coverage. `concepts/package-management.md` is a 25-line stub; supply-chain pages had zero Hex.pm / CVE-2026-129514 / Packagist hits. |
+| AI Engineer talks (LLM Judge Hallucinating, Autocomplete for Actions) | ✅ Already covered | `concepts/evaluation/llm-as-judge.md` L244, `concepts/system-one-models.md` L104+L149, `entities/zoominfo.md`, `entities/workday.md` |
+| Goedecke "Just pick the smarter model" | ✅ Already covered | `entities/seangoedecke-com.md` L312/L665/L672 + `concepts/ai-compute-pricing-paradox.md` |
+| Non-AI batch ×5 (Doctorow, Construction Physics, shkspr, dfarq, berthub) + gilesthomas yak-shaving | ✅ Skip | score < 0.45, no agent-specific methodology |
+
+**Cross-cycle finding**: the 11-29 dreaming cycle also marked this Nesbitt item `reference` but never applied it (its `candidate_wiki_path` appears in no post-11-29 commit). Two cycles dropped the same reference — now applied.
+
+**Enrichment applied**: `entities/andrew-nesbitt.md` (+16 lines, 650 → 667) — new "This Week in Package Management: 28 November 2026" subsection covering the Hex.pm pre-auth RCE (decoder running before routing/auth, `__struct__` deserialization, 69 requests / 13 min, unlogged DB reads exposing emails / bcrypt hashes / 2FA secrets), the three-parser-differential cluster (pnpm PAX header, uv ZIP central-directory size, GitHub Actions invalid YAML), credential/sandbox fixes (pnpm `otp` token leak, Flatpak setuid + portal escape, Docker bind-mount), registry trust infra (Renovate 45 release-age bypass, vlt staged publishing, Homebrew attestation policy), Packagist transparency log + Alpha-Omega five-phase roadmap (7.4B installs, +139% YoY), and the Rust Foundation crate maliciousness scorer (135,548 files, 4/4 precision at ≥0.9). Frontmatter `sources` + References list + `updated` bumped; wikilinks to `[[entities/contributor-pledge]]` and `[[concepts/ai-supply-chain-security]]` verified to exist.
+
+**Index**: no `index.md` entry change — the existing Nesbitt summary line already describes the series-catalogue pattern; adding per-week digests to it would balloon the line without new navigational signal.
+
+**Archive**: `archive_triage.py dreaming --keep-reference` over the 10-article checkpoint pool.
+
+
 ## 2026-12-02 12:00 UTC — trending-topics (5 new concepts, 10 raws, 5 appends)
 - Discovery: HN Algolia front-page + keyword pass (hn_algolia_supplement.py) + Chrome-UA urllib fetch (10/12 primaries) + Algolia comment mining.
 - New concepts (wiki/concepts/): amazon-ergo, anthropic-lattice-cryptography-result, claude-ml-task-refusal-reports, nvdriver-clean-room-reimplementation, anthropic-api-account-suspension-risk.
@@ -197,7 +222,6 @@ The newsletter-triage cron job crashed on HTTP 503 (Local LLM busy) before emitt
 - No changes required; upstream watchdog (e77a22e0c) had already applied fixes.
 
 ---
-
 
 
 ## [2026-11-30 17:35 UTC] watchdog | auto-fix — resolved 5-item missing-page escalation queue (34 link rewrites) + committed 14 stray raw articles
