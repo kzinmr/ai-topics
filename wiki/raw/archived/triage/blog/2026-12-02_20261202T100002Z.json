@@ -1,0 +1,128 @@
+{
+  "archived_at": "2026-12-02T10:29:01.110696+00:00",
+  "triage_run_id": "20261202T100002Z",
+  "source": "blog",
+  "summary_ja": "2026-12-02 blog-ingest バッチ（candidates 16 件＋unsaved 4 件、run_id 20261202T100002Z）を全件本文読了でトリアージ。take 3 件: (1) OpenAI×AWS re:Invent 拡大発表（GPT-6 Cyber/Sol/Luna の Bedrock 提供、AWS Continuum×Daybreak 連携、2500 万ドル AWS クレジット、初の共同 FDE）——concepts/openai-daybreak.md が GPT-5.6 世代止まりで明確なギャップ、(2) Astral の ty 1.0（OpenAI 社内のデフォルト型チェッカー、中央値 24x 高速化・メモリ 73% 削減）、(3) Ed Zitron「The Rot-Bomb Bubble」（FRB 11 月報告ベースの 3 兆ドル・オフバランス、対中禁輸 440-600 億ドル消失、GPU レンタル価格 2 週間で 30-40% 下落というチップ・グルット一次分析）。reference 5 件（Gary Marcus の TAPM 新造語、AT Protocol Spaces、Tigris のエージェント用一時クレダル設計、Cursor→Grok Build / xAI→SpaceXSI リブランド引用ポスト 2 件）。skip 8 件（純数学・訃報・スマートホーム・レトロゲーム・ミューテーションテスト、および Datasette a44-a46 リリースノート 4 件をバッチスキップ）。unsaved_articles 4 件（NYT 訃報 2、YouTube サウンドバー検証、LWN の公開鍵暗号）は AI 主題外または本文抽出不可のため全てスキップ扱い。",
+  "decisions": [
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "garymarcus.substack.com",
+      "title": "Generative AI's “Total Addressable Profitable Market” remains low",
+      "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ 短い論評（約 20 行）だが Marcus が新造語 TAPM（Total Addressable Profitable Market）を提示した点に記録価値がある。本文は George Noble 主催のパネルで MacroStrategy の共同パートナー Julien Garran の発言を聞き「企業が現実的に稼げる利益の規模を表す語が必要」と閃いた経緯、TAM が競合・コストを無視する PR 用語である批判、1 ドルで 10 ドル紙幣を売る商売は TAM 無限大・TAPM はゼロ（あるいはマイナス）、生成 AI も同型になり得る、という構造。wiki 全体で TAPM は 0 命中。概念ページを立てる分量ではないので entities/gary-marcus.md の 2026 年 12 月セクションに原語付きで追記するのが適切。",
+      "candidate_wiki_path": "entities/gary-marcus.md",
+      "body_excerpt": "# Generative AI’s “Total Addressable Profitable Market” remains low\nSource: https://garymarcus.substack.com/p/generative-ais-total-addressable\nIPO’s nowadays love to glorify the “Total Addressable Market” (TAM) for their products, a figure, common in the investor world and IPOs, that often reminds m"
+    },
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-1-at-protocol-spaces--cb064910.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ AT Protocol（Bluesky が使うオープンプロトコル）の Spaces 公開ベータ紹介。本文によると従来 AT Protocol 上の公開データはすべて全体に公開・ミラーされていたが、Spaces は PDS（Personal Data Server）内に private / selectively shared なデータを保持するモデルを導入。スペース＝メンバーが参加できるグループで、参加者に自分の PDS からの読取権を与える。個人ジャーナルから数百万人規模のコミュニティまで。Willison 自身は「エンドユーザー機能というより其上に何かを構築するための基盤」と評価。AI/LLM 直接主題ではないが decentralized-social / local-first / データ主権系の文脈で記録価値があり、entities/simon-willison.md の 12 月 Recent Notes に追記する程度で十分（新ページ閾値未満）。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# The Spaces Public Beta is Now Live\nSource: https://simonwillison.net/2026/Dec/1/at-protocol-spaces/\n1st December 2026 - Link Blog\nAT Protocol: The Spaces Public Beta is Now Live\n. Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you "
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "xeiaso.net",
+      "title": "Temporary credentials travel with requests",
+      "url": "https://www.tigrisdata.com/blog/temp-creds/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/tigrisdata.com--blog-temp-creds--c6f49bef.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ Tigris の Temporary Credentials 設計解説（982 行）。エージェント運用に直結する具体設計がある: (1) 1 実行 1 バケット fork 1 クレダブルの粒度で「ワーストケースの波及被害」を削減する思想（作者自身が SRE 経験者なのに大きな鍵を再利用していたと告白）、(2) アクセスキーはパス・バイ・リファレンス（FoundationDB レコード格納・全リージョン複製・検索・クリーンアップ）だが、マシン速度で大量生成される一時クレダルはパス・バイ・バリュー——発行時に何も保存せず、DB レコード相当を暗号化してセッショントークンに封入し、発行元アクセスキーは毎回照合（鍵を無効化すればミント済み全部が無効化）、(3) JWT との違いは濫用耐性、secret access key は Tigris 秘密鍵でセッショントークンから導出所以トークンを見ても秘密は得られない、(4) STS GetFederationToken エンドポイント（sts.storage.dev）で AWS SDK/CLI がそのまま動く。対象は S3 互換ストレージの IAM であり AI エージェント専用的ではないため、既存のサンドボックス/エージェント・セキュリティ系ページ（concepts/sandbox/in-process.md 等）の一次資料として足す参照扱いが妥当。",
+      "candidate_wiki_path": "concepts/runtime-security.md",
+      "body_excerpt": "# Temporary credentials travel with requests\nSource: https://www.tigrisdata.com/blog/temp-creds/\nSecuring your API keys is an annoying affair. We're all guilty of making one big\ncredential and then reusing it across different agents and services because it's\njust\nconvenient\n. Hell, I'm guilty of thi"
+    },
+    {
+      "item_id": "blog-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "A quote from Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-1-josh-dunsterville--59b8d18d.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★ 19 行・609B の引用ポストだが、情報量が濃い。本文の引用は「Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X by X Corp) by SpaceX — Josh Dunsterville, responding to Cursor is now Grok Build」。つまり Cursor が Grok Build にリブランドされ、SpaceX 傘下の xAI 系が SpaceXSI に社名変更という 2 つのリブランド事象を、Willison が「紛らわしすぎる」という揶揄付きで記録している。企業帰属・製品名の一次記録なので entities/simon-willison.md の 12 月 Notes に 1 行追記する参照。単独ページにはならない。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# A quote from Josh Dunsterville\nSource: https://simonwillison.net/2026/Dec/1/josh-dunsterville/\n1st December 2026\nGrok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X ("
+    },
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "johndcook.com",
+      "title": "Chipping away at the Extended Riemann Hypothesis",
+      "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/johndcook.com--blog-2026-12-01-quasi-erh--31469a0a.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 純数学記事。ERH（拡張リーマン予想）に対する quasi-ERH の進展紹介で、10/12 に epsilon=1/32、10/20 投稿の論文が Hecke L 関数に一般化して epsilon=0.12511 を主張、という内容。AI/LLM/エージェントとの接点は皆無で、SCHEMA の主題範囲外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Chipping away at the Extended Riemann Hypothesis\nSource: https://www.johndcook.com/blog/2026/12/01/quasi-erh/\nThe Riemann Hypothesis (RH) is the first rung on a ladder of more general conjectures. The next rung is the\nGeneralized Riemann Hypothesis\n(GRH). Both were proved at the same time, and now"
+    },
+    {
+      "item_id": "blog-11",
+      "source": "blog",
+      "source_name": "daringfireball.net",
+      "title": "Warren Buffett dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/cnbc.com--2026-12-01-warren-buffett-dies-at-age-96-html--5661a2d1.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 非 AI の訃報・一般ビジネス記事。Daring Fireball 経由の CNBC リンクで、本文はバフェットの伝記（バークシャー 60 年複利 20%、慈善 600 億ドル、Munger との出会い等）。AI 関連の含意はなく wiki 主題外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Warren Buffett dies at age 96\nSource: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166\nWarren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96. His death was ann"
+    },
+    {
+      "item_id": "blog-12",
+      "source": "blog",
+      "source_name": "shkspr.mobi",
+      "title": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/shkspr.mobi--blog-2026-12-gadget-review-meross-ms700-and-ms220-paired-wit--9720a668.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ スマートホームガジェット（Meross ハブ＋ドアベル/プラグ）のレビュー。Bluetooth と 433MHz しか喋れない・Home Assistant と統合しにくい等の内容で、AI/LLM とは無関係。非 AI 消費電子カテゴリ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Gadget Review: Meross MS700 and MS220 - paired with MSH450P\nSource: https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/\nI've been\nreviewing Meross Smarthome products\nfor a few years - so I was intrigued when they offered to send me their new hub and a couple "
+    },
+    {
+      "item_id": "blog-13",
+      "source": "blog",
+      "source_name": "dfarq.homeip.net",
+      "title": "Magnavox Odyssey 2: 1978-1984",
+      "url": "https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/dfarq.homeip.net--magnavox-odyssey-2-overlooked-game-console--bf5537af.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 1978 年発売オデッセイ 2 のレトロゲーム機史記事（キーボード搭載初の家庭用機、K.C. Munchkin と任天堂戦略類似点など）。AI 主題外のためスキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Magnavox Odyssey 2: 1978-1984\nSource: https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/?utm_source=rss&utm_medium=rss&utm_campaign=magnavox-odyssey-2-overlooked-game-console\nThe Magnavox Odyssey 2 is an overlooked second generation game console, at least in the United States. I "
+    },
+    {
+      "item_id": "blog-14",
+      "source": "blog",
+      "source_name": "entropicthoughts.com",
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/entropicthoughts.com--killed-any-mutants-recently--7fcade88.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ミューテーションテストの啓発記事。TDD の red フェーズと同型、1 日 1 ミュータントでも情報は価値が高い等。ソフトウェア品質論としては良文だが AI/LLM・エージェントとの接続はなく（AI 生成コードのテスト品質論にも触れない）、wiki 主題外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Killed any mutants lately?\nSource: https://entropicthoughts.com/killed-any-mutants-recently\nI think most people agree this is such an obvious way to measure test coverage.\nWe ask literally the one question that matters:\nhow many bugs are detected by\nour test suite?\nThis is the same idea as the red"
+    },
+    {
+      "item_id": "blog-3/6/7/16-batch",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "datasette 1.0a44 / a45 / a46 + Large CSV imports (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-1-datasette--78457ec1.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ バッチスキップ（4 件）。simonwillison.net の Datasette 系アルファリリースノート群: blog-7 (1.0a44・安定版前の JSON/内部 API 整備・13 行)、blog-6 (1.0a45・many-to-many 関係の表示/編集、382-528B)、blog-16 (1.0a46・大量 CSV インポートと incoming many-to-one 表示)、blog-3 (同じく 1.0a46 の CSV インポートをデモする Datasette Advent Day 1 動画紹介・26,000 行の iNaturalist データ)。内容は全てリリースノート要約と動画紹介に留まり、解説は薄い。entities/simon-willison.md は 2026-11-15 の「1 日 5 リリース」スプリント（1.0a43 等）と datasette 系 raw を多数すでに収録済みで、a44-a46 の微差は wiki 価値として閾値未満。Datasette は LLM 直接主題でもない。下流が処理するなら 1.0a46 の大量 CSV インポート（ブラウザ内ストリーミング解析＋挿入 API バッチ）だけ Recent Notes に 1 行追加する程度。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# datasette 1.0a45\nSource: https://simonwillison.net/2026/Dec/1/datasette/\nThis alpha introduces a major new feature:\nmany-to-many relationship\ndisplay and editing across both tables and row pages.\nThe\ndocumentation\nhas details and screenshots, or you can watch a demo video\nin the PR for the new fea"
+    }
+  ]
+}
