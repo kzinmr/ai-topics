@@ -27,6 +27,16 @@ _Log of all wiki changes. Newest entries at top._
 - Index: 2 entries inserted (concepts +2, counter 2428→2430). Dead-link check: fixed `ai-benchmarks/_index`→`index`, `concepts/code-generation`→`coding-agents/agentic-coding`.
 - Deferred: dbreunig "State of Context Engineering" (HN 275) — direct 404 + r.jina.ai failed; retry via Wayback next crawl.
 
+
+## [2026-12-02] auto-fix | Orphan index registration (wiki-health-fix)
+
+### Changes
+- Registered 2 orphan entity pages in `wiki/index.md`: `entities/noah-ziems`, `entities/souradip-chakraborty`
+- Entities header count recomputed from index lines: 985 → 987
+- Index structural check: clean (0 pipe prefixes, 0 line-number prefixes, 0 triple brackets, 0 space prefixes); `validate_index.py` exit 0
+
+---
+
 ## [2026-12-02] watchdog | auto-fix — clean run, 0 changes
 
 ### Verified (independent live checks; wiki_health.py --json not run — known 200s+ timeout)

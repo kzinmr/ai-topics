@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-11-30
 
-## Entities (985 pages)
+## Entities (987 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -632,6 +632,7 @@
 - [[entities/nightwatch]] — Nightwatch (AI SRE)
 - [[entities/niplav]] — niplav; pseudonymous alignment researcher, GLUT-of-circuits model, forecasting track records
 - [[entities/noam-brown]] — Noam Brown
+- [[entities/noah-ziems]] — Noah Ziems (DSPy core contributor, tracepress creator, co-first author of Pedagogical RL)
 - [[entities/noetik]] — Noetik
 - [[entities/nolan-lawson]] — Nolan Lawson
 - [[entities/nominal]] — Nominal
@@ -846,6 +847,7 @@
 - [[entities/starsling]] — StarSling (YC P25) — self-improving CI: fast GitHub Actions runners + agent loop shipping CI-optimization PRs with statistical-significance gating; Mastra 1,800 PRs/mo; 'CI bill got close to inference bill' (Launch HN Nov 17 2026)
 - [[entities/solo-founder-stack]] — Solo Founder Stack
 - [[entities/soundstream]] — SoundStream
+- [[entities/souradip-chakraborty]] — Souradip Chakraborty (UMD PhD, Furong Huang group; co-first author of Pedagogical RL)
 - [[entities/speakeasy-openapi-generation]] — Speakeasy's open-source OpenAPI→SDK/CLI/MCP code generator; agent-native API surface thesis, DeepMind DevRel partnership (Sep 2026)
 - [[entities/speech-tokenizer]] — SpeechTokenizer
 - [[entities/spice-ai]] — Data and AI platform combining federated SQL query, hybrid search, and LLM inference in a portable, open-source runti...
