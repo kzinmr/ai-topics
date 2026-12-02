@@ -258,7 +258,7 @@
 - [[entities/dji]] — DJI
 - [[entities/dolt]] — Dolt
 - [[entities/dorialexander]] — Pierre-Carl Langlais
-- [[entities/doug-turnbull]] — Doug Turnbull
+- [[entities/doug-turnbull]] — Doug Turnbull — Retrieval scientist (ex Shopify/Reddit/Wikipedia); Maven AI-Powered Search co-instructor; Nov–Dec 2026: synthetic agent traffic over LLM-as-judge, "naive autoresearch cheats" hidden-holdout eval factory
 - [[entities/doug-turnbull-blog]] — Doug Turnbull - Blog Posts & Writing
 - [[entities/doug-turnbull-core-ideas]] — Doug Turnbull - Core Ideas & Philosophy
 - [[entities/doug-turnbull-projects]] — Doug Turnbull - Key Projects & Works
@@ -300,10 +300,10 @@
 - [[entities/envision-group]] — Envision Group — Chinese renewable systems integrator (100GW+ wind); owns the 800MW "China's Stargate" Galaxy campus in Ulanqab; SGLS self-generation, 5MW SST 800V DC pilot, vertical integration from wind turbines to BESS to substations (Nov 2026)
 - [[entities/epoch-ai]] — Epoch AI
 - [[entities/eric-drexler]] — Eric Drexler
-- [[entities/eric-hartford]] — Eric Hartford
+- [[entities/eric-hartford]] — Eric Hartford — QuixiAI CEO (Dolphin models); Dec 2: QuixiAI/nvdriver clean-room Rust NVIDIA driver works with Volta
 - [[entities/eric-jang]] — Eric Jang
 - [[entities/eric-ma]] — Eric Ma
-- [[entities/eric-zhang]] — Eric Zhang — Creator of jax-js (JAX for the browser, WebGPU/Wasm, 845★) and graphon (graph DB in Zig); NY Systems Reading Group organizer (June 27)
+- [[entities/eric-zhang]] — Eric Zhang — Creator of jax-js (JAX for the browser, WebGPU/Wasm, 845★) and graphon (graph DB in Zig); NY Systems Reading Group organizer; Resin inference engine (Dec 2: flags Google DCA as predating mHC/Kimi attention residuals)
 - [[entities/ericmigi]] — Eric Migicovsky
 - [[entities/ethan-he]] — Ethan He
 - [[entities/ethan-mollick]] — Ethan Mollick — Wharton professor; author of "Co-Intelligence"; AI in education and work research
@@ -417,7 +417,7 @@
 - [[entities/hyperbo]] — hyperbo (Stripe engineer's blog on agent engineering, /goal maintenance loops, and organizational design) 🆕
 - [[entities/ian-barber]] — Ian Barber
 - [[entities/ian-goodfellow]] — Ian Goodfellow
-- [[entities/ian-nuttall]] — Ian Nuttall
+- [[entities/ian-nuttall]] — Ian Nuttall — Practical Programmatic (URL Monitor sold $250k); builds SEO Skill + Keep as an autonomous-agent SEO funnel (Dec 2)
 - [[entities/isuru-maduranga]] — Isuru Maduranga (Isuru Wijesiri) — author of Harness Engineering 101; builder of One Code (on pi) and WSO2 MI/BI Copilots
 - [[entities/ibm]] — IBM (AI / watsonx)
 - [[entities/ibm-granite-embedding]] — IBM Granite Embedding Models
@@ -804,7 +804,7 @@
 - [[entities/sergii-makarevych]] — Sergii Makarevych (@sermakarevich) — AI engineer building autonomous AI workers; author of the widely-shared Oct 2026 X Article "Evals: how to know whether an AI system actually works"
 - [[entities/semianalysis]] — SemiAnalysis
 - [[entities/sentra-app]] — Sentra.app
-- [[entities/seo-skill]] — SEO Skill (seoskill.dev) — Ian Nuttall's open-source MCP + CLI for "agent-native teams"; gives AI coding agents real Search Console, GA, Bing data + Google update dates + site crawls
+- [[entities/seo-skill]] — SEO Skill (seoskill.dev) — Ian Nuttall's open-source MCP + CLI for "agent-native teams"; Search Console/GA/Bing + Google update dates + crawls; Dec 2: reverse-engineer-competitor tool at $0.86/report
 - [[entities/sequent]] — Sequent
 - [[entities/sequoia-capital]] — Sequoia Capital
 - [[entities/serena-ge]] — Serena Ge

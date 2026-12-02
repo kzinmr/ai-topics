@@ -3,6 +3,24 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-02 22:30 UTC] x-accounts-scan | 7 new posts / 10 accounts (budget 48→59) — nvdriver, Maven evals talks, SEO Skill pricing, DCA credit
+
+**Scan**: 84 tracked, 10 scanned (request budget 12; 73 skipped-by-budget, coverage continues next run), 7 substantive candidates → 7 new posts, 1 error (`@koylanai`: could not resolve user_id). Dedup cache 284 entries / 90-day TTL. Cursor 48 → 59.
+
+**Wiki updates** (5 entity + 2 concept pages, 4 new raw articles):
+
+- **@quixiai (Eric Hartford)** — *"volta-forever works great with nvdriver!"* → new `## Recent X Activity` on `entities/eric-hartford.md`; `concepts/nvdriver-clean-room-reimplementation.md` gained an **Adoption evidence** section with live repo metrics (5.6k★ / 726 forks / 417 commits / 57 issues / 92 PRs, MIT, seeking co-maintainers) and the observation that the repo root carries `AGENTS.md` + `CLAUDE.md` + `HANDOFF.md` + `.coderabbit.yaml` + `.greptile` — an agent-wired kernel codebase, which is direct evidence for the AI-generated-code hypothesis that page tests. Raw: `github.com--quixiai-nvdriver--b7e21f4a`. (Page already existed from the HN clean-room thread — reaction layer only, no duplicate.)
+- **@softwaredoug (Doug Turnbull)** ×3 → three new subsections on `entities/doug-turnbull.md`:
+  1. **Maven "Semantic IDs for Generative Recommender Systems"** w/ Kim Falk (Dec 4, 175 registered) — also added a `## Reception & teaching (2026)` section to `concepts/semantic-ids.md`; the commercial-course launch is recorded as a market signal that Semantic IDs moved from paper topic to purchasable skill.
+  2. **Maven "The Search Relevance Experiment Factory"** (Turbopuffer + OpenCode) — the line *"naive autoresearch cheats - overfitting your eval set … hidden holdouts determine which changes survive"* is captured as the structural (not behavioral) fix for agent eval-gaming; continues his Nov 12–16 "synthetic agent traffic over LLM-as-a-judge" thread.
+  3. **MOFA / Argonne** — *"The new scientific method is to make grindable, accurate simulations of problems so AI can create likely-to-work solutions"*; AI-as-simulator-search framing, same generate-and-test loop as the relevance factory.
+- **@iannuttall (Ian Nuttall)** ×2 → new subsection on `entities/ian-nuttall.md` + a **Reverse-engineer competitor playbook tool** section on `entities/seo-skill.md`. Notable datapoints: **$0.86 per full SEO report** (per-artifact pricing, not per-seat) and the deliverable ending in *"3 plays to copy with a prompt for your agent"* — closing a 3-stage agent loop (reverse-engineer → generate → `seo lint`). Revenue/impression figures ($0→$800/mo, £2363→£3799/mo, 514→4010 impressions) recorded as **author-claimed, unverified**. Raw: `seoskill.dev--reverse-engineer-seo-tool--c9d4a1e7`.
+- **@ekzhang1 (Eric Zhang)** — *"I didn't realize Google published about attention residuals before mHC and Kimi … have been desensitized after the TurboQuant thing"* → `## Recent Notes` on `entities/eric-zhang.md` against the existing `concepts/dynamic-residual-routing.md` / DCA raw file (Nov 27, already ingested). Kept for two reasons: he is a distribution channel for architecture-lineage claims, and the TurboQuant admission is a clean datapoint on how one overhyped result discounts a lab's genuine follow-up work.
+
+**Raw added (4)**: `github.com--quixiai-nvdriver--b7e21f4a`, `seoskill.dev--reverse-engineer-seo-tool--c9d4a1e7`, `maven.com--semantic-ids-for-generative-recommender-systems--3000c36f`, `maven.com--the-search-relevance-experiment-factory--aea45047`.
+**Skipped as already-covered**: research.google DCA post, github.com/QuixiAI/nvdriver concept page, seoskill.dev homepage, `@quixiai` nvdriver concept.
+**Failed scrape (1)**: `www.alcf.anl.gov/.../mofa-generative-ai-driven-mof-discovery-carbon-capture-exascale` → HTTP 403 via urllib (two UA/header variants); wiki entry rests on tweet text + ALCF project description. Retry later.
+
 ## [2026-12-02 18:30 UTC] dreaming wiki-ingest | upstream render-fail recovery — Takes=0, 1 reference applied (Nesbitt Nov 28 digest)
 
 Upstream `dreaming-group` (18:10) completed its analysis but failed the JSON response render (pre-run: `failed to parse JSON response from dreaming-group output`, output file 5,600 lines). Recovered the triage from the output-file tail (`## Response`, line 5563): **0 takes / 1 reference / 9 skips** across 4 clusters from the 10-RSS / 0-newsletter / 234-raw checkpoint `20261202T180021Z` (all articles dated 2026-11-29).

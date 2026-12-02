@@ -2,7 +2,7 @@
 title: Eric Zhang
 type: entity
 created: 2025-11-17 16:10:46
-updated: 2026-11-24
+updated: 2026-12-02
 aliases: [ekzhang, Eric Zhang]
 status: active
 description: "Systems hacker and designer. Creator of bore, sshx, rustpad, and Percival. Former founding engineer at Modal, now at Thinking Machines Lab."
@@ -184,6 +184,20 @@ Photorealistic path tracer for rendering 3D scenes. Won top project out of 100 s
 
 ## Recent Notes
 
+- **"Google published about attention residuals before mHC and Kimi" (Nov 30, 2026):** react
+  ed to Google Research's *Supercharging transformer residual connections* post (DeepCrossA
+  ttention / DCA, ICML 2025) — "not an arch researcher, but I didn't realize Google publish
+  ed about attention residuals before mHC and Kimi! I need to give google more credit in my
+  mind, have been desensitized after the TurboQuant thing haha."
+  [tweet](https://x.com/ekzhang1/status/2126714350677496074) ·
+  https://research.google/blog/supercharging-transformer-residual-connections/
+  Notable as a *credit reassessment* rather than a discovery: Zhang's audience treats the
+  dynamic-residual wave (Moonshot's attention residuals, DeepSeek's mHC, Thinking Machines'
+  Inkling 2) as lab-original work, and he did not know DCA predated them. Also a candid
+  warning about how fast credibility is spent — a prior overhyped result ("the TurboQuant
+  thing") had flattened his prior on Google's architecture work. See
+  [[concepts/dynamic-residual-routing]] and
+  [[raw/articles/2026-11-27_google-research_deepcrossattention-residual-connections]].
 - **Public Inkling 2 Mini demo endpoint on Modal (Nov 21, 2026):** posted a "just for fun"
   hosted chat UI for **Inkling 2 Mini** at
   `https://ekzhang--inkling2-mini.us-east.modal.run/`, explicitly noting it also exposes a

@@ -2,7 +2,7 @@
 title: "SEO Skill"
 type: entity
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-02
 tags: [tool, mcp, agent-native, developer-tooling]
 aliases:
   - seoskill
@@ -63,6 +63,22 @@ dataset** is the differentiator for the "did this update do this to me?" questio
 "considering just making it free and finding another way to sustain it"
 ([tweet](https://x.com/iannuttall/status/2121160175759302767)) — consistent with the
 agent-native-tools pattern of the free tool feeding an audience/course business.
+
+## Reverse-engineer competitor playbook tool (November–December 2026)
+
+`https://seoskill.dev/tools/reverse-engineer-seo` extends the product from *your* pages to
+*competitors'* pages: "See when any site's Google traffic grew, which pages bring it, where
+its links and AI citations come from, and the plays to copy."
+
+Pricing model as advertised by the author: **"$0.86 for a full SEO report (first one is
+free)"** — priced per artifact, not per seat. Output is explicitly agent-consumable: the
+report ends with *"3 plays to copy with a prompt for your agent"*, and includes *"where AI
+Overviews & ChatGPT cite them (+ why)"*. ([tweet](https://x.com/iannuttall/status/2127753600608923834),
+Dec 1)
+
+This makes SEO Skill a three-stage agent loop over one content pipeline: **reverse-engineer**
+(what do the winners do, where are they cited) → **generate/fix** pages → **`seo lint`** the
+draft for AI-writing tells. Competitor audit output is the prompt for the generation step.
 
 ## Related
 

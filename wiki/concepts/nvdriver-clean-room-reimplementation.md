@@ -36,6 +36,19 @@ Nvdriver is a concrete test case for the collision between **AI-generated code**
 2. It reframes the [[concepts/ai-generated-code-open-source]] question from "should AI code be open?" to "can AI code escape infringement that a human reimplementation would be shielded from?"
 3. "LLM-washing" is emerging as a term for using a model to launder copyrighted or proprietary material into a legally clean-looking artifact — the debate predicts a future litigation battleground.
 
+## Adoption evidence (December 2026)
+
+- **QuixiAI / Eric Hartford** — Dec 1, 2026: *"volta-forever works great with nvdriver!"*
+  ([tweet](https://x.com/quixiai/status/2127895432919675106)). Pairs the clean-room driver with
+  the "Volta forever" argument that pre-GSP datacenter cards stay viable once the allowlist
+  gating is removed. See [[entities/eric-hartford]].
+- Repo metadata as of Dec 2, 2026: **5.6k stars, 726 forks, 417 commits, 57 open issues, 92
+  open PRs**, MIT license, `master` branch, actively seeking **co-maintainers**
+  (`eric@quixi.ai`). Root contains `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `.coderabbit.yaml`,
+  `.greptile` — the repo is wired for coding-agent contribution, which is consistent with the
+  AI-generated-code hypothesis this page tests. Raw:
+  [[raw/articles/github.com--quixiai-nvdriver--b7e21f4a]].
+
 ## Assessment
 
 `confidence: medium`. The repo and its clean-room claim are facts; the *whether-it-holds-up-legally* question is genuinely unresolved and the thread splits (skeptics vs. "court would never prove it"). No Nvidia legal action is known.

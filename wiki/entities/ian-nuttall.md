@@ -3,7 +3,7 @@ title: "Ian Nuttall"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-11-17
+updated: 2026-12-02
 type: entity
 ---
 
@@ -186,7 +186,34 @@ reinforces the pattern that these agent-native SEO tools monetize via the audien
 courses rather than the tool.
 [tweet](https://x.com/iannuttall/status/2121160175759302767)
 
-### Keep iOS app launch (Nov 9)
+### Reverse-engineer competitor SEO/AEO tool (Nov 29 – Dec 1, 2026)
+
+Nuttall shipped a new free/paid tool page, **reverse-engineer SEO**, and marketed it twice in
+three days.
+
+- **Dec 1** — *"Reverse engineer your competitors SEO/AEO playbook with @seoskilldev"* —
+  priced explicitly against human/agency cost: *"$0.86 for a full SEO report (first one is
+  free)"*, with three named outputs: *"See where AI Overviews & ChatGPT cite them (+ why)"*,
+  *"3 plays to copy with a prompt for your agent"*, plus a worked example for the fitness app
+  Hevy. [tweet](https://x.com/iannuttall/status/2127753600608923834) ·
+  https://seoskill.dev/tools/reverse-engineer-seo
+- **Nov 29** — a results thread for the same product, aggregating three case numbers:
+  *"$0 → $800/mo on 3 new iOS apps · £2363 → £3799/mo improving affiliate sites · 514 → 4010
+  daily impressions for a client"*, framed as *"I've been quietly launching + growing apps
+  with autonomous agent SEO and learning how to improve [seoskill.dev] in the process."*
+  [tweet](https://x.com/iannuttall/status/2126975491412279458) · https://seoskill.dev
+
+Two things worth keeping. First, the **per-report price point** ($0.86, first free) is a
+concrete datapoint on how agent-run SEO audits are being costed — commodity-priced per
+artifact rather than per seat or per month. Second, the deliverable shape is now explicitly
+**agent-consumable**: the report ends in *"3 plays to copy with a prompt for your agent"*,
+i.e. one agent's audit output is the input prompt for another agent's execution. That closes
+the loop the `seo lint` entry below describes — agent audits competitors, agent writes,
+agent lints. Note the same self-reported-outcome pattern as the teardown series: these
+revenue/impression figures are Nuttall's own claims, not independently verified.
+Raw: [[raw/articles/seoskill.dev--reverse-engineer-seo-tool--c9d4a1e7]]
+
+### Keep iOS app launch (Nov 9, 2026)
 
 After ~2 months in App Store review, **Keep** ([keep.md](https://keep.md)) shipped an iOS
 app — his Markdown capture layer for later agent use (SEO/AEO/ASO tips, design

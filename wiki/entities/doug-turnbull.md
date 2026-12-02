@@ -2,7 +2,7 @@
 title: Doug Turnbull
 type: entity
 created: 2026-04-10
-updated: 2026-11-17
+updated: 2026-12-02
 tags:
   - person
   - developer-tooling
@@ -370,6 +370,68 @@ instructors from Pinterest/Airbnb/Apple/Uber/Reddit/Amazon). Key posts:
 See [[events/kure-korea-retrieval-suite-2026]] for the related multi-vector embedding wave.
 Sources: [tweet](https://x.com/softwaredoug/status/2113362280461320592),
 [tweet](https://x.com/softwaredoug/status/2113681290008596886).
+
+### Maven: Semantic IDs for Generative Recommender Systems (Dec 2, 2026)
+
+Turnbull promoted a **free Maven lesson** with **Kim Falk** — author of the upcoming Manning
+book *AI Recommender Systems* (and of *Practical Recommender Systems*, 2019) — on
+**Semantic IDs for Generative Recommender Systems**, running Fri **Dec 4, 2026** (60 min,
+175 students registered). Course outline as listed: when generative recommenders make sense;
+how Semantic IDs turn catalog items into representations LLMs can *generate and reason over*;
+how to train an LLM recommender (ID generation, fine-tuning, optimization); how to evaluate
+generative recommendations.
+[tweet](https://x.com/softwaredoug/status/2128143985029808493) ·
+https://maven.com/p/5fb298/semantic-i-ds-for-generative-recommender-systems ·
+raw: [[raw/articles/maven.com--semantic-ids-for-generative-recommender-systems--3000c36f]]
+
+The framing worth noting is the syllabus's own: *"Recsys is moving beyond separate retrieval
+and ranking models toward systems that can generate items directly."* That is the
+generative-retrieval thesis applied to recommendation rather than search — the same argument
+Turnbull has been making for agentic retrieval, now with a dedicated ID-vocabulary component.
+See [[concepts/semantic-ids]].
+
+### Maven: The Search Relevance Experiment Factory (Dec 2, 2026)
+
+Turnbull announced he is speaking on **"The search relevance experiment factory"** using
+**Turbopuffer + OpenCode**. The abstract is the sharpest available statement of his
+agent-evals position and directly continues the "Prefer synthetic agent traffic over
+LLM-as-a-judge" thread above:
+
+> "Coding agents can experiment faster than humans. However naive autoresearch cheats -
+> overfitting your eval set. This talk shows how to build a relevance factory where agents
+> experiment freely on training queries while hidden holdouts determine which changes
+> survive."
+
+[tweet](https://x.com/softwaredoug/status/2128189186997985752) ·
+https://maven.com/p/b8dc14/the-search-relevance-experiment-factory ·
+raw: [[raw/articles/maven.com--the-search-relevance-experiment-factory--aea45047]]
+
+Key concept: **"naive autoresearch cheats"** — name the failure mode of agent-driven
+optimization loops (agents overfit whatever eval they can see) and fix it structurally with a
+**hidden holdout** the agent never observes, rather than by asking the agent to behave. This
+is the agent-era re-instatement of the train/test split as an *adversarial* control. Pair with
+[[concepts/llm-evaluation]] and the benchmaxxing/eval-gaming literature.
+
+### AI as scientific method for climate problems (Nov 30, 2026)
+
+Turnbull linked an Argonne Leadership Computing Facility project as an example of his
+"grindable simulation" thesis:
+
+> "It's not insane to think 'AI could solve climate change' The new scientific method is to
+> make grindable, accurate simulations of problems so AI can create likely-to-work solutions
+> carbon capture is actually one of those problems"
+
+[tweet](https://x.com/softwaredoug/status/2127473724513194469) ·
+https://www.alcf.anl.gov/science/projects/mofa-generative-ai-driven-mof-discovery-carbon-capture-exascale
+
+**MOFA** is an exascale code for discovering metal-organic frameworks (MOFs) for carbon
+capture, running on **Aurora and Frontier**, releasing a new MOF database via the Materials
+Data Facility with exemplars resilient to humid environments and with enhanced CO2 affinity/
+selectivity. Worth recording as a clean instance of the framing that matters for agents:
+AI is not doing the science, it is *searching a fast simulator* for likely-to-work artifacts
+— the same generate-and-test loop as the relevance factory above, pointed at materials
+instead of ranking code. (⚠️ ALCF page returned HTTP 403 to the scraper; the wiki entry rests
+on the tweet plus the ALCF project description.)
 
 ## Key Quotes
 

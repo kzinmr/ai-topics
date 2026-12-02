@@ -1,7 +1,7 @@
 ---
 title: "Semantic IDs"
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-12-02
 type: concept
 tags:
   - semantic-ids
@@ -48,6 +48,28 @@ Semantic IDs are a core component of the **generative retrieval** paradigm, wher
 - [[concepts/information-retrieval]] — Generative retrieval is an emerging subfield of IR
 - [[concepts/tokenization]] — RQ-KMeans and similar methods are specialized tokenization for item representations
 - [[entities/embeddings]] — The quality of the embedding space directly determines Semantic ID effectiveness
+
+## Reception & teaching (2026)
+
+- **Dec 2, 2026 — Maven lesson with Kim Falk.** [[entities/doug-turnbull]] promoted a free
+  60-minute Maven session, **"Semantic IDs for Generative Recommender Systems"** (Dec 4, 2026,
+  175 registered), taught by **Kim Falk** — principal-level recommender systems practitioner,
+  Industrial PhD candidate at the University of Gothenburg (bandit-based exploration /
+  long-term effects), ACM RecSys Industry Track co-chair, UMAP 2026 Industry Track Chair, and
+  author of *Practical Recommender Systems* (Manning 2019) plus the finishing
+  *AI Recommender Systems*.
+  Syllabus positions the topic as a **paradigm shift in recsys**, not a technique: *"Recsys is
+  moving beyond separate retrieval and ranking models toward systems that can generate items
+  directly. Semantic IDs make that possible by giving LLMs a vocabulary for products, content,
+  and other catalog entities."* The stated practitioner takeaway is evaluative — *"where
+  generative models can outperform—or complement—traditional systems"* — i.e. the course sells
+  a decision framework, not a recommendation to replace ranking.
+  https://maven.com/p/5fb298/semantic-i-ds-for-generative-recommender-systems ·
+  [tweet](https://x.com/softwaredoug/status/2128143985029808493) ·
+  raw: [[raw/articles/maven.com--semantic-ids-for-generative-recommender-systems--3000c36f]]
+  The presence of a dedicated commercial course on this in late 2026 is a market signal that
+  Semantic IDs have moved from paper topic (Spotify, Google) to a skill practitioners are
+  expected to buy.
 
 ## Open Questions
 

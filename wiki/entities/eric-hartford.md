@@ -3,7 +3,7 @@ title: Eric Hartford
 type: entity
 handle: "@QuixiAI"
 created: 2026-04-10
-updated: 2026-11-17
+updated: 2026-12-02
 tags:
   - person
   - model
@@ -154,6 +154,31 @@ interop. Full landing-page capture: [[raw/articles/withlang.org--home--2026-11-1
 Open questions for a later run: Hartford's actual role in With (author vs early
 contributor — the tweet says "my programming language" but the GitHub org is
 `withlang-dev`), and whether "Withy" is With's FFI/adapter layer or a separate tool.
+
+## Recent X Activity
+
+- **Dec 1, 2026 — QuixiAI/nvdriver interoperability demo.** Hartford (CEO, QuixiAI) posted
+  *"volta-forever works great with nvdriver!"* with a quoted tweet and a link to the repo.
+  [tweet](https://x.com/quixiai/status/2127895432919675106) ·
+  https://github.com/QuixiAI/nvdriver
+  `nvdriver` (`nvidia_rs.ko`) is QuixiAI's clean-room, `#![no_std]` **Rust** Linux kernel
+  driver for NVIDIA GPUs — a drop-in replacement for NVIDIA's proprietary kernel module that
+  keeps unmodified userspace (CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, NVENC/NVDEC)
+  and unmodified stock companion modules working, while removing the closed driver's
+  product-tier/chipset gates (BAR1 P2P, Resizable BAR1, GPUDirect RDMA, unlocked NVENC
+  sessions, CMP mining-card compute unlock, unprivileged profiling, zero-reboot ECC toggle).
+  5.6k stars / 726 forks / 417 commits, MIT license, Maxwell→Rubin coverage, x86_64 + ARM64,
+  and an explicit call for **co-maintainers** (`eric@quixi.ai`).
+  Why it matters here: the repo is an **agent-native kernel codebase** — `AGENTS.md`,
+  `CLAUDE.md`, `HANDOFF.md`, `.coderabbit.yaml` and `.greptile` config are all committed at
+  the root, i.e. the driver is built and maintained with coding agents in the loop, which is
+  the same "agents write low-level systems code" thesis Hartford's other work sits in. The
+  "Volta forever" pairing is the retention argument: pre-GSP cards (Volta) stay usable with
+  modern toolchains because the driver is open rather than allowlist-gated. The **With**
+  language thread ([[raw/articles/withlang.org--home--2026-11-17]], where Hartford is a listed
+  contributor) is separate and unchanged.
+  See [[concepts/nvdriver-clean-room-reimplementation]] and
+  [[raw/articles/github.com--quixiai-nvdriver--b7e21f4a]].
 
 ## X Activity Themes
 
