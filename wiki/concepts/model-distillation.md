@@ -6,7 +6,7 @@ aliases:
   - knowledge-distillation
   - teacher-student-distillation
 created: 2026-04-25
-updated: 2026-11-27
+updated: 2026-12-02
 tags:
   - concept
   - training
@@ -155,10 +155,23 @@ Lambert and others warn that anti-distillation regulation could backfire:
 - [[concepts/post-training/grpo-rl-training]] — GRPO, the RL framework underlying on-policy distillation
 - [[concepts/synthetic-data]] — Synthetic data generation, a key distillation application
 - [[concepts/ai-api-abuse]] — The API exploitation behavior commonly conflated with distillation
+- [[concepts/distillation-does-not-transfer-censorship]] — CTGT LineageEval: censorship does NOT transfer through distillation
 - [[events/distillation-attacks-2026]] — Anthropic's April 2026 accusations against Chinese labs
 - [[entities/nathan-lambert]] — Author of "The Distillation Panic"
   - raw/articles/2026-05-04_interconnects_distillation-panic
   - raw/articles/2026-05-01_willccbb-sft-rl-on-policy-distillation
+
+## The Accuser Side: Being Falsely Flagged as a Distiller (2026-12-02)
+
+The "distillation panic" is usually framed top-down (labs accusing labs, the US-China race, provenance forensics). A high-signal Ask HN thread on 2026-11-24 (HN 487 pts, 102 comments, `id=50630809`) shows the **bottom-up** failure mode: an ordinary API customer gets an accusation letter and a 24-hour proof deadline.
+
+The original poster's company was flagged by Anthropic for suspected distillation. Their only API behavior that could plausibly trip a detector was **automated regression benchmarks run whenever they change AI settings** — exactly the kind of repeated, structured, near-deterministic eval traffic that a behavioral detector would pattern-match against a distillation harvest, even though they train no models. The thread's recurring, non-hysterical observations:
+
+- **The epistemic problem is the whole story**: "How could they ever know?" Detectors infer *intent* from *traffic shape*, and the same traffic shape can be produced by legitimate eval harnesses, jailbreak-scanning, or a leaked API key. Top-voted mitigation was "show them your test harness, especially if it's in git — then you have receipts for how long it's been alive," i.e. the only defense is volunteering proprietary internal tooling to the accuser.
+- **Key-theft is an under-weighted alternative hypothesis**: several commenters noted the most parsimonious explanation for "your account distilled" is often *someone else got your API keys* and is distilling on your meter — turning the customer into an unwitting front.
+- **Platform-risk reframing**: the dominant complaint was less "is distilling bad" than "a provider that invites you to embed it everywhere, then locks you out arbitrarily and without warning, is bad for business" — folding distillation enforcement into the broader vendor-lock-in / platform-risk critique. See [[concepts/distillation-accusations-as-platform-control]] and [[concepts/ai-api-abuse]].
+
+**Why this matters for the distillation record:** it is evidence that detection false-positives are common enough to generate 487-point HN sympathy threads, and that the burden of proof is being placed on *users* to disprove an unstated classifier. It also quietly supports the CTGT finding below — if even *censorship* doesn't transfer through token-level imitation, the behavioral signal a detector keys on is a weaker proxy for "this customer trained a model on us" than enforcement posture implies. Raw: `raw/articles/2026-12-02_hn-ask-distillation-accusation.md` (community opinions, not facts; confidence: low — single anonymous account, unverifiable).
 
 ## 2026-11-27: distillation slowdown at Chinese labs (AI Weekly)
 

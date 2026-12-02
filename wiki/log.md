@@ -1,5 +1,23 @@
 # Wiki Log
 
+## 2026-12-02 11:00 UTC — active crawl (3 topics, 1 drop)
+- Discovery: HN Algolia `search_by_date` (15 queries, points>=40) + wiki-side dedup. web_search unavailable in cron → curl/urllib + HN item API per skill fallback.
+- Dropped after directory-level dedup: TrnRT (already `concepts/trnrt-trainium-inference-engine`, created Nov 28); hybrid-reasoning-agents (covered Oct 27); sglang cross-request KV cache exposure (covered Oct 26); weight-space programming (covered Nov 3); Minotaur reasoning-without-LLM (still deferred — single blog, no paper).
+- New raw articles (wiki/raw/articles/):
+  - `2026-12-02_ctgt-censorship.md` (CTGT "What a Distilled Model Inherits From Its Teacher", 2026-07-29, content full)
+  - `2026-12-02_go-codegolf.md` (go/codegolf benchmark, content full; leaderboard is JS-gated, About/methodology captured)
+  - `2026-12-02_hn-ask-distillation-accusation.md` (Ask HN 50630809 thread, 487p, top comments)
+  - `2026-12-02_trnrt-readme.md` (raw README; kept for provenance, page already existed → no new page)
+- New pages:
+  - `concepts/distillation-does-not-transfer-censorship` — CTGT LineageEval: censorship does NOT transfer through distillation; teacher gap +45.45 vs students ~base; self-distill matches Chinese-teacher arm at 1/160 cost. confidence:medium (single first-party source, not yet replicated).
+  - `concepts/go-codegolf-benchmark` — 32 ex-Google 2015 byte-count problems; GPT-6.2 Astra first to beat human records (31/32); model-as-oracle circularity caveat. confidence:medium.
+- Updated pages:
+  - `concepts/model-distillation` — new section "The Accuser Side: Being Falsely Flagged as a Distiller" (Ask HN bottom-up failure mode) + See-Also to CTGT page; updated→2026-12-02. confidence:low for the HN section (anonymous, unverifiable).
+- Dedup catch: TrnRT was a re-surfacing of an already-covered engine — caught via `ls concepts/` before write (standing rule), avoided sibling duplicate.
+- Tags: all drawn from existing SCHEMA taxonomy (distillation, model-censorship, open-weight, benchmark, benchmark-integrity, competitive-programming, hn-popular, etc.); no new tags minted.
+- Index: 2 entries inserted (concepts +2, counter 2428→2430). Dead-link check: fixed `ai-benchmarks/_index`→`index`, `concepts/code-generation`→`coding-agents/agentic-coding`.
+- Deferred: dbreunig "State of Context Engineering" (HN 275) — direct 404 + r.jina.ai failed; retry via Wayback next crawl.
+
 ## [2026-12-02 10:45 UTC] ingest | blog-wiki-ingest — 3 takes, 4 references (run 20261202T100002Z)
 
 Processed the 2026-12-02 blog-ingest triage (13 decisions: 3 take / 4 reference / 6 skip). Pre-run reported a JSON parse failure on the markdown wrapper; the checkpoint `triage_latest.json` was valid, so ingested directly from it (false-alarm recovery).
