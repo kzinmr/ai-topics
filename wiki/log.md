@@ -1,5 +1,7 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
 ## 2026-12-02 12:00 UTC — trending-topics (5 new concepts, 10 raws, 5 appends)
 - Discovery: HN Algolia front-page + keyword pass (hn_algolia_supplement.py) + Chrome-UA urllib fetch (10/12 primaries) + Algolia comment mining.
 - New concepts (wiki/concepts/): amazon-ergo, anthropic-lattice-cryptography-result, claude-ml-task-refusal-reports, nvdriver-clean-room-reimplementation, anthropic-api-account-suspension-risk.
@@ -7,7 +9,6 @@
 - Appends: ai-cryptographic-vulnerability-discovery (lattice), prompt-caching (Claude/GPT TTL asymmetry), entities/hetzner-ai (Inference API), weights-as-code (HN reception), crowdgpt (related open efforts).
 - SCHEMA: minted covert-underperformance (Models), clean-room-reimplementation (Domain Concepts).
 - Skipped as sibling-covered: OpenAI/AWS re:Invent, ty 1.0, Rot-Bomb Bubble, weights-as-code/crowdgpt pages (blog/newsletter/active-crawl).
-
 ## 2026-12-02 11:00 UTC — active crawl (3 topics, 1 drop)
 - Discovery: HN Algolia `search_by_date` (15 queries, points>=40) + wiki-side dedup. web_search unavailable in cron → curl/urllib + HN item API per skill fallback.
 - Dropped after directory-level dedup: TrnRT (already `concepts/trnrt-trainium-inference-engine`, created Nov 28); hybrid-reasoning-agents (covered Oct 27); sglang cross-request KV cache exposure (covered Oct 26); weight-space programming (covered Nov 3); Minotaur reasoning-without-LLM (still deferred — single blog, no paper).
@@ -25,6 +26,31 @@
 - Tags: all drawn from existing SCHEMA taxonomy (distillation, model-censorship, open-weight, benchmark, benchmark-integrity, competitive-programming, hn-popular, etc.); no new tags minted.
 - Index: 2 entries inserted (concepts +2, counter 2428→2430). Dead-link check: fixed `ai-benchmarks/_index`→`index`, `concepts/code-generation`→`coding-agents/agentic-coding`.
 - Deferred: dbreunig "State of Context Engineering" (HN 275) — direct 404 + r.jina.ai failed; retry via Wayback next crawl.
+
+## [2026-12-02] watchdog | auto-fix — clean run, 0 changes
+
+### Verified (independent live checks; wiki_health.py --json not run — known 200s+ timeout)
+- index.md: 0 pipe-prefix / 0 triple-bracket / 0 line-number / 0 double-pipe; validate_index.py exit 0 (3613 lines)
+- log.md: exactly 1 `# Wiki Log` H1, 347 `## [` entries, 0 orphan `### 2026-` timestamp lines
+- L2 pipe-prefix scan (entities/ + concepts/): 0 files
+- Frontmatter: 0 pages missing FM, 0 pages missing `sources:` (3560 pages scanned, excl. _archive/_index)
+- Tags: tag_audit clean (0 violations) per weekly graph adjudication
+- Graph report 5d stale (2026-11-27) — re-verified recommendations, not executed:
+  - dir-hub index.md for browser-agent/training: both EXIST (done upstream in 1dfe15ae9)
+  - 5-item missing-page escalation queue (cursor/huggingface/ben-clavie/opus-4-7/intelligence-explosion): all closed 2026-11-30 (commit e77a22e0c) via hub aliasing; residual hits only in log.md/log.md.bak/queries/raw (legitimate per policy)
+
+### Pipeline alert triage
+- `newsletter chain broken: ingest_ok_but_triage_failed` = STALE FALSE POSITIVE:
+  triage crashed on HTTP 503 (local LLM busy) during run 20261201T101623Z; the
+  newsletter-wiki-ingest job self-recovered by reading that checkpoint directly
+  and reconstructing triage_latest.json (8 decisions: 2 take / 4 reference / 2 skip,
+  recovered_by=newsletter-wiki-ingest). No action needed; next scheduled triage run clears the flag.
+- 55 content pages (>500B) with zero outbound wikilinks — needs human review (below watchdog auto-fix scope)
+- 19 dirs with content but no index.md hub (post-training 53, evaluation 43, coding-agents 42, ...) — deferred to wiki-graph-analysis cron; hub creation = page creation, out of watchdog scope
+
+No wiki files modified this run.
+
+---
 
 ## [2026-12-02 10:45 UTC] ingest | blog-wiki-ingest — 3 takes, 4 references (run 20261202T100002Z)
 
@@ -92,7 +118,6 @@ Tracked X scan; full coverage takes several runs (`accounts_skipped_budget: 73`,
 - 7 raw articles saved (weights-as-code, crowdgpt, amodei-pace-part2, geohot x2, cirg, doordash HN-reconstructed).
 - Coverage: Anthropic lattice-crypto breakthrough, OpenAI "people must remain in control", Cloudflare Clairic/PQ-safe already covered by sibling jobs — linked in report only.
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-01 10:55 UTC] newsletter-wiki-ingest | run 20261201T101623Z — 2 takes, 4 references (recovered triage)
 The newsletter-triage cron job crashed on HTTP 503 (Local LLM busy) before emitting any decisions, and `triage_latest.json` was stale (Nov 30, already applied). This ingest read the checkpoint `latest.json` (6 newsletters) directly, resolved the post bodies (Substack custom-domain curl + `<article>` extraction; beehiiv links all Cloudflare-blocked with no inbox summary), rebuilt the triage, and applied it.
