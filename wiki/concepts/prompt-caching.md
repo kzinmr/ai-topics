@@ -2,7 +2,7 @@
 title: "Prompt Caching (Paged Attention & API-Level Patterns)"
 type: concept
 created: 2026-05-09
-updated: 2026-11-21
+updated: 2026-12-02
 status: L2
 tags:
   - kv-cache
@@ -117,6 +117,9 @@ Anthropic's mid-conversation system message feature (May 2026) allows injecting 
 
 Source: [Anthropic Docs — Mid-conversation system messages](https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages)
 
+## Provider TTL asymmetry: Claude 5m vs OpenAI 30m (Requesty, Dec 2026)
+
+Requesty's benchmark (HN 411) quantifies the cost of the Anthropic/OpenAI TTL gap: **Anthropic default prompt-cache TTL is 5 minutes, OpenAI's is 30 minutes** (Claude subscription: 1h main agent / 5m subagents; paid Claude 1h at 2x; OpenAI 12h at 2.5x). For human-paced agentic loops (steering 4-5 chats, feedback pauses >5m) cache misses can reach ~23% of the bill, and one subscription user reported up to ~50% before noticing. Mitigations: ping to keep warm every ~4.5m on API; prefer 30m-TTL providers for interactive loops. Raw: [[raw/articles/2026-12-02_requesty_claude-prompt-cache-cost]].
 ## References
 
 - [How prompt caching works — sankalp's blog](https://sankalp.bearblog.dev/how-prompt-caching-works/) (2025-11-30) — Detailed explanation of Paged Attention + APC

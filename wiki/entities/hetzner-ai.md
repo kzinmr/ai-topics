@@ -2,7 +2,7 @@
 title: "Hetzner AI"
 type: entity
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-12-02
 tags:
   - company
   - infrastructure
@@ -77,6 +77,9 @@ Managed LLM inference presents unique challenges distinct from general-purpose c
 
 Hetzner's challenge will be navigating these [[concepts/llm-inference|LLM inference]] complexities while maintaining its characteristic price advantage.
 
+## AI Inference API (Dec 2026)
+
+Hetzner launched an EU-hosted **AI Inference API** (HN 546, 2026-12-02) positioned as a reliable, EU-only alternative to OpenRouter for European companies. HN reception: praised as a clean-reputation partner vs OpenRouter's rate-limit pain ('advertises 99% success, actually fails >50%'); caveats were Hetzner's scaling limits / dislike of high-frequency use and the flaky S3/object-storage history, not the inference layer. Raw: [[raw/articles/2026-12-02_hetzner_inference-api]].
 ## Related Pages
 
 - [[concepts/llm-inference]] — mathematical and engineering foundations of LLM inference

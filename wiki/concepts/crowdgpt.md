@@ -1,7 +1,7 @@
 ---
 title: "CrowdGPT (collaboratively-trained volunteer-compute AI)"
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 type: concept
 tags:
   - distributed-training
@@ -47,6 +47,9 @@ Support and skepticism were both sharp:
 
 Genuinely novel as a *distribution-of-ownership* experiment more than as an architecture. The open questions the wiki should track: (1) does a 1B model trained this way actually learn usefully; (2) is the peer cross-validation robust to poisoning at scale; (3) who governs the dataset and the roadmap once the community is large. It sits at the intersection of [[concepts/open-source-ai]] ideals and [[concepts/training-infra/distributed-training]].
 
+## Related collective/open efforts (Dec 2026)
+
+CrowdgPT's collaboratively-trained premise sits alongside two Dec-2026 open-model stories: Amazon **Ergo** ([[concepts/amazon-ergo]]), a hyperscaler open-weights release, and the **weights-as-code** project ([[concepts/weights-as-code]]) where an LLM authored initial weights. Together they sketch 2026's expanding 'open model production' spectrum from volunteer collectives to hyperscalers to LLM-written weights.
 ## Related
 
 - [[concepts/open-source-ai]] — the ownership/transparency ideology CrowdGPT embodies.

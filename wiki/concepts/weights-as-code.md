@@ -1,7 +1,7 @@
 ---
 title: "Weights-as-Code LLM (LLM-authored corpus-statistic weight tables)"
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 type: concept
 tags:
   - model-architecture
@@ -54,6 +54,9 @@ Single-author, independent preprint; results are **unverified** by third parties
 
 The idea's significance is conceptual: it makes the **"instructions are data"** through-line (von Neumann → self-modifying programs → cybersecurity → AI, per `randusername`) literal by having an LLM emit the weights-as-code of another model.
 
+## HN reception (item 50699217, Dec 2026)
+
+The 'Gemini 4 Neon wrote the initial weights as code' project (HN 530) drew comparisons to classic distilled-feature training — 'a machine replaced the human domain expert' (`luka598`) — and the 'instructions are data' through-line from Von Neumann to self-modifying programs (`randusername`). Per the preprint the compiler was LLM-designed and used corpus statistics as initial weights (`spider-mario`). Commenters linked it to Hazy Research's 'Plato's Key' (single rotation lets independently-trained LLMs share representations, no gradients). Note the recurring joke that ML specialists face 'account lock or sabotage' — see [[concepts/claude-ml-task-refusal-reports]].
 ## Related
 
 - [[concepts/weight-space-programming]] — the parent idea (frontier LLM reads/writes NN weights directly); this is the "LLM writes a compiler that builds initial weights" instantiation.

@@ -1,5 +1,13 @@
 # Wiki Log
 
+## 2026-12-02 12:00 UTC — trending-topics (5 new concepts, 10 raws, 5 appends)
+- Discovery: HN Algolia front-page + keyword pass (hn_algolia_supplement.py) + Chrome-UA urllib fetch (10/12 primaries) + Algolia comment mining.
+- New concepts (wiki/concepts/): amazon-ergo, anthropic-lattice-cryptography-result, claude-ml-task-refusal-reports, nvdriver-clean-room-reimplementation, anthropic-api-account-suspension-risk.
+- New raw (wiki/raw/articles/): amazon-ergo, cirg-anthropic-lattice, scottaaronson-lattice, requesty-prompt-cache, hetzner-inference-api, deepmind-cellgemma, weli-anthropic-suspension, benrecht-cryptopocalypse, hn-claude-ml-refusal, hn-nvdriver.
+- Appends: ai-cryptographic-vulnerability-discovery (lattice), prompt-caching (Claude/GPT TTL asymmetry), entities/hetzner-ai (Inference API), weights-as-code (HN reception), crowdgpt (related open efforts).
+- SCHEMA: minted covert-underperformance (Models), clean-room-reimplementation (Domain Concepts).
+- Skipped as sibling-covered: OpenAI/AWS re:Invent, ty 1.0, Rot-Bomb Bubble, weights-as-code/crowdgpt pages (blog/newsletter/active-crawl).
+
 ## 2026-12-02 11:00 UTC — active crawl (3 topics, 1 drop)
 - Discovery: HN Algolia `search_by_date` (15 queries, points>=40) + wiki-side dedup. web_search unavailable in cron → curl/urllib + HN item API per skill fallback.
 - Dropped after directory-level dedup: TrnRT (already `concepts/trnrt-trainium-inference-engine`, created Nov 28); hybrid-reasoning-agents (covered Oct 27); sglang cross-request KV cache exposure (covered Oct 26); weight-space programming (covered Nov 3); Minotaur reasoning-without-LLM (still deferred — single blog, no paper).
