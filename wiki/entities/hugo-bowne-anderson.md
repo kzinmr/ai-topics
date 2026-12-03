@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-01
+updated: 2026-12-03
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -463,6 +463,8 @@ the Nov-25 **verification-driven development** framing above. Raw:
 
 ## See Also
 
+- [[concepts/ai-scientist-role]] — "AI scientist" job-title proposal (with Husain)
+- [[concepts/its-hard-to-eval-is-a-product-smell]] — Vanishing Gradients episode theme (Dec 2026)
 - [[concepts/show-us-your-agent-skills]]
 - [[entities/_index]]
 - [[concepts/agent-harness-comparison]]

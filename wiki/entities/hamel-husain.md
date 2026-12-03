@@ -10,7 +10,7 @@ tags:
   - coding-agents
 sources: []
 created: 2026-04-24
-updated: 2026-06-15
+updated: 2026-12-03
 type: entity
 ---
 
@@ -178,6 +178,8 @@ Hamel appeared as a guest on the Season 1 finale of [[entities/hugo-bowne-anders
 
 ## Related Entities
 
+-   [[concepts/ai-scientist-role]] — His proposed job title for data-science-skilled AI builders; "Forget evals. Inspect ten traces."
+-   [[concepts/its-hard-to-eval-is-a-product-smell]] — His essay/maxim: eval difficulty as a product-design smell.
 -   [[entities/shreya-shankar]] — Co-creator of AI evals course, collaborator on Applied LLMs guide.
 -   [[entities/eugene-yan]] — Co-author on Applied LLMs guide, shared evals philosophy.
 -   [[concepts/evaluation/ai-evals]] — The evaluation framework he teaches.

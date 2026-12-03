@@ -2,7 +2,7 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-01
+updated: 2026-12-03
 type: entity
 aliases:
   - natolambert
@@ -406,6 +406,7 @@ Raw: `raw/newsletters/2026-11-30-my-recent-talks-on-the-state-of-post-training-o
 
 ## Related
 
+- [[concepts/amazon-ergo-interconnects-podcast-21]] — His Podcast #21 Ergo / US-China gap / 2027 RSI episode (Dec 2, 2026)
 - [[concepts/allen-institute-ai]] — Current employer, OLMo project
 - [[concepts/post-training/rlhf]] — Core research area, book author
 - [[concepts/post-training/rlhf-dpo-preference]] — Direct Preference Optimization, Zephyr
