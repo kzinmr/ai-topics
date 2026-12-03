@@ -1,7 +1,7 @@
 ---
 title: "NVIDIA CEO Transition (November 2026)"
 created: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-03
 type: event
 tags:
   - nvidia
@@ -157,6 +157,27 @@ See [[entities/jensen-huang]], [[entities/nvidia]].
 
 A French independent investigation (deucalionn.vercel.app, HN 101 pts, item 50626578) documented on-chain evidence of probable insider trading on the Polymarket market *"Will Jensen Huang rejoin NVIDIA by December 31, 2026?"*: a **Gnosis Safe Proxy wallet created 81 hours earlier** accumulated 4,648 USDC on a 6.5% probability **exactly 89 minutes before Trump's Truth Social post**, cashing out 71,518 USDC on the board's unanimous confirmation. On-chain timing is publicly verifiable; insider attribution is inference. Full analysis: [[concepts/polymarket-insider-trading-jensen-huang]].
 
+## Closed-door congressional testimony (December 1–2, 2026)
+
+Eleven days after his reinstatement, Huang sat for an **11-hour transcribed, behind-closed-doors interview** before the House Foreign Affairs Committee (Chair **Brian Mast**) and the House Select Committee on the CCP, recorded on video as Mast had demanded. The released transcript and the committee's own press release materially advanced the wiki's coverage from *reported* allegations to **on-the-record congressional findings**, and shifted the center of gravity from the personal scandal to **export-control / national-security accountability**.
+
+**Committee's "Top Five Takeaways" (House Foreign Affairs press release, Dec 2):** the framing is a bill of particulars on willful blindness —
+1. **Could not recall basic facts about his own business** despite 27 days to prepare: how many AI chips NVIDIA sold to **Megaspeed**, whether Megaspeed had subsidiaries, what due diligence NVIDIA did on Megaspeed/Alice Huang, why NVIDIA stopped selling to them, and the revenue derived — having previously thought Megaspeed had "good operations."
+2. **Security-clearance lapses:** he did not recall whether he held an *active* clearance, whether he disclosed his extramarital affairs (incumbent during the clearance) to the US government as required, whether he received standard clearance training, or the level/type of clearance. At least once **Alice Huang had unmonitored access to his devices in China** (smartphone + PC holding sensitive nonpublic NVIDIA information); he testified to "sporadic" contact with her from late 2023 until a few months prior and said he does not know **Kang Wei**, her alleged husband.
+3. **"Not qualified to make national security judgements":** unaware that Chinese intelligence targeted his technology, unaware of public FBI warnings on Chinese spying, unfamiliar with national-security/military uses of NVIDIA products by customers, and deferring to the US government; unaware the Chinese military used NVIDIA chips.
+4. **First on-the-record admission that chip diversion exists** — having "seen reports that chip smuggling had occurred," calling it a "complex problem," a reversal from his 2025 (unsworn) claim there was "no evidence of any AI chip diversion." He **refused to say whether he stood by** the earlier remark, citing NVIDIA's "strong" export-compliance procedures.
+5. **Deflected to General Counsel Tim Teter**, named as responsible for the export-compliance function, customer due diligence, government liaison, and the Megaspeed relationship — Mast teed up Teter's transcribed interview for the next day.
+
+**Huang's prepared statement (PBS, Dec 2):** he denied believing Alice Huang was "a Chinese intelligence asset or a spy," said he "never received a defensive intelligence briefing about her," and asserted he "never provided sensitive or confidential information" to her; reiterated NVIDIA didn't sell restricted chips to customers believed to be diverting to China; reiterated the "I fell short of the standards expected" / "serious mistakes in my personal life" apology. He was scheduled to testify publicly before the **Senate Banking Committee** that Thursday, and **Trump's personal stock trading in NVDA** (owning and selling during his presidency) entered the scrutiny as a distinct conflict from his earlier push for the reinstatement.
+
+**Gary Marcus, "Something appears to be rotten in the state of Nvidia" (Dec 2):** frames the testimony as **"major Enron vibes"** — noting the historical coincidence that when Enron left the S&P 500 on Nov 29, 2001 it was replaced by *Nvidia*. Marcus's added facts and signals:
+- **Text-message deletion:** WSJ's **Olivia Beavers** reported Rep. Meeks saying Huang "acknowledged regularly deleting his correspondence on messaging applications, **including messages with the President of the United States**," having now committed to preserve them going forward.
+- **The delayed 10-Q:** NVIDIA had not yet filed its SEC-mandated 10-Q (normally alongside the Nov 17 earnings), now **two+ weeks late**, with the CFO publicly reassuring investors *without* releasing it — the "waiting for the Q" anxiety circulating on X. Marcus notes forensic-accountant and short-seller voices openly comparing the case to the Mississippi Bubble / Enron / Arthur Andersen.
+- **Lutnick:** Commerce Secretary **Howard Lutnick** (Huang's close friend, reportedly positioned to gain from a free pass on China chip flows via intermediaries) initially planned to duck testimony; after Sen. **John Kennedy** (R-LA) went scathing on Fox and Sen. **Tim Scott** (R-SC) threatened a subpoena, the White House relented and announced Lutnick *would* testify.
+- **The pardon question:** Trump signaled willingness to **pardon Huang**; Marcus notes the Presidential Records Act could force Trump to keep their (deleted-on-Nvidia's-side) correspondence, and that a federal pardon would not stop **California AG Rob Bonta** from investigating. Marcus does *not* assert guilt — his claim is that "the coverup is worse than the crime" and "nothing that happened yesterday gives any comfort."
+
+Taken together with the Nov 16 GPU-smuggling report (~1.5 GW / ~1.5M banned GPUs) and Zitron's Megaspeed/$12B revenue-integrity detail above, the Dec 1–2 testimony is the first point where an **official congressional body**, not just short-sellers or investigative journalists, has placed on the record that NVIDIA's top executive could not or would not account for the China chip channel — escalating the scandal from personal to *structural/national-security*. See [[entities/jensen-huang]], [[entities/gary-marcus]], [[concepts/us-china-ai-competition]].
+
 ## Related
 
 - [[entities/jensen-huang]] — person page (status updated from "rumor-level ouster" to confirmed resignation; Nov 23 reinstatement noted above)
@@ -167,10 +188,14 @@ A French independent investigation (deucalionn.vercel.app, HN 101 pts, item 5062
 - [[concepts/us-china-ai-competition]] — export-control lobbying at the center of the scandal
 - [[entities/nathan-lambert]] — open-model ecosystem analysis of the transition (Nov 14)
 - [[concepts/open-source-ai-must-win]], [[concepts/state-of-open-source-ai-2026]] — the open-model position being orphaned
+- [[entities/gary-marcus]] — "Something appears to be rotten in the state of Nvidia" (Dec 2) — Enron-vibes op-ed on the congressional testimony
 
 ## Sources
 
 - NVIDIA Newsroom, "NVIDIA Announces CEO Transition" — https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition (raw: `raw/articles/nvidianews.nvidia.com--news-nvidia-announces-ceo-transition--d22abd9c.md`)
 - TechCrunch, "Jensen Huang agrees to testify before Congress" (Nov 12, 2026) — via Daring Fireball (raw: `raw/articles/techcrunch.com--2026-11-12-jensen-huang-agrees-to-testify-before-congress--d574a06f.md`)
 - Gary Marcus, "Jensen Huang resigns." (Nov 13, 2026) — https://garymarcus.substack.com/p/jensen-huang-resigns (raw: `raw/articles/garymarcus.substack.com--p-jensen-huang-resigns--4a2c07c7.md`)
+- House Foreign Affairs Committee, "Top Five Takeaways From Jensen Huang's Transcribed Interview" (Dec 2, 2026) — https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee (raw: `raw/articles/foreignaffairs.house.gov--news-press-releases-top-five-takeaways-from-jensen-huang-s-t--758281f1.md`)
+- PBS NewsHour, "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers" (Dec 2, 2026) — https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers (raw: `raw/articles/pbs.org--newshour-politics-read-nvidia-ceo-jensen-huangs-full-prepare--bc667412.md`)
+- Gary Marcus, "Something appears to be rotten in the state of Nvidia" (Dec 2, 2026) — https://garymarcus.substack.com/p/something-appears-to-be-rotten-in (raw: `raw/articles/garymarcus.substack.com--p-something-appears-to-be-rotten-in--86fbef12.md`)
 - Nathan Lambert, "Open-source AI without Jensen" (Nov 14, 2026) — https://www.interconnects.ai/p/open-source-ai-without-jensen (raw: `raw/newsletters/2026-11-14-open-source-ai-without-jensen-body.md`)

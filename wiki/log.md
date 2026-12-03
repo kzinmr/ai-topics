@@ -3,6 +3,20 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-03 10:00 UTC] blog-ingest | 37 scanned / 20 listed / 19 saved / 3 ingested (0 new pages, 3 enrichments)
+
+**Scan**: 37 new articles across tracked feeds, 20 listed to the agent, 19 saved as raw to `wiki/raw/articles/`, 1 unsaved (Daring Fireball "Christopher Nolan on Michael Caine" — off-topic, left to blog-triage archival). Run id `20261203T100030Z`.
+
+**Wiki updates** (0 new pages, 3 page enrichments from same-day high-signal posts):
+
+- **Jensen Huang closed-door congressional testimony (Dec 1–2)** → new `## Closed-door congressional testimony (December 1–2, 2026)` section on `events/nvidia-ceo-transition-2026.md`. Synthesised three raws: the House Foreign Affairs "Top Five Takeaways" (Megaspeed non-recall, security-clearance lapses incl. Alice Huang's unmonitored device access in China, "not qualified to make national security judgements," **first on-the-record admission chip diversion exists** — reversal of his 2025 "no evidence" claim, deflection to GC Tim Teter), PBS's prepared-statement report, and Gary Marcus's "Something appears to be rotten in the state of Nvidia" (Enron-vibes framing, deleted texts incl. with the President, delayed 10-Q, Lutnick subpoena, Trump pardon). Added 3 sources + 1 Related link. Escalation thesis: first time an official congressional body — not just short-sellers/journalists — has put NVIDIA's China channel on the record.
+- **Dwarkesh Patel, "No internal–external gap" (Dec 2)** → new dated section on `concepts/recursive-self-improvement.md`. His amendment to Dario Amodei's pacing essay: no model may build its successor until externally deployed. Captured the safety-monotonicity argument ("pit bull home alone with the baby"), iterative-deployment-as-the-only-alignment-test (GPT-6 Astra eval-cheating), the three policy payoffs (alignment test / public wake-up / reduced race stakes), and the Situational-Awareness usage split (~⅓ internal Claude usage). `confidence: medium` (policy proposal).
+- **Modal Cyber Defense Program (Dec 2)** → new section on `entities/modal-labs.md`. Subsidised defensive compute for trusted partners; the open-weights-for-red-teaming benchmark (Kimi K3.1 Pro $13/finding, GLM 5.4 beat proprietary; GPT-6.2 Astra 0 findings, flags every request) recorded verbatim with Modal's own "folkloric" caveat; Modal's explicit anti-doomer stance. Added `red-teaming`/`security` tags + 1 source.
+
+**index.md**: refreshed entries for `events/nvidia-ceo-transition-2026`, `entities/modal-labs`, `concepts/recursive-self-improvement`. Wikilink targets verified to exist.
+
+**Skipped (16)**: Pluralistic book-review roundup, Datasette 1.0a47 + Datasette Charts (minor release notes, no substantive AI-agent angle), Matthew Prince quote, 3× John Cook (privacy/crypto/math trivia), Evan Hahn Java-vs-JS, Fairchild Channel F retro, 2× Old New Thing (Windows internals), Modal Cyber (ingested), Krebson ID-vendor probe (security-policy, thin), plus the unsaved Nolan/Caine tribute. All left to blog-triage archival.
+
 ## [2026-12-02 22:30 UTC] x-accounts-scan | 7 new posts / 10 accounts (budget 48→59) — nvdriver, Maven evals talks, SEO Skill pricing, DCA credit
 
 **Scan**: 84 tracked, 10 scanned (request budget 12; 73 skipped-by-budget, coverage continues next run), 7 substantive candidates → 7 new posts, 1 error (`@koylanai`: could not resolve user_id). Dedup cache 284 entries / 90-day TTL. Cursor 48 → 59.
