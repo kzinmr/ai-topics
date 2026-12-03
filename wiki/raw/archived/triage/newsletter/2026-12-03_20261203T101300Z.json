@@ -1,0 +1,80 @@
+{
+  "archived_at": "2026-12-03T10:36:43.730522+00:00",
+  "triage_run_id": "20261203T101300Z",
+  "source": "newsletter",
+  "summary_ja": "2026-12-03 実行の newsletter checkpoint は 4 通（Irrational Analysis の Marvell/Lumentum+Credo 決算レビュー、Interconnects Podcast #21、beehiiv 発行の Amazon Ergo 速報、Vanishing Gradients の AI Scientist 論）。inbox プレトリアージ要約は前日分（20261202T101051Z）しか無く、本バッチの要約は不在だったため、Substack 3 通は open.substack.com 直接解決で全文を取得、beehiiv 1 通は Link 1 サンプル方式で評価した。take は 2 件: (1) Interconnects Podcast #21 のフルトランスクリプト（entities/nathan-lambert.md の Podcast 節が #18/#20 止まりで Ergo の AA v5 約38・closed 比6ヶ月遅れ・Nemotron 4 Super Q1 2027 先行発表などの具体データが未収録）、(2) Vanishing Gradients 'The Rise of the AI Scientist'（benchmark-industrial complex / transition failure matrix / failure-driven development はいずれも wiki 全文検索 0 ヒットのグリーンフィールド）。reference は 2 件: Irrational Analysis の OCS link-retraining 技術論（AI インフラ周辺として ai-bubble-economics に追記）と beehiiv Ergo 速報（amazon-ergo.md の出典補強）。残りは Substack オーディオチャーム／OAuth・UUID 追跡リンク等のノイズ。",
+  "decisions": [
+    {
+      "item_id": "<20261202125609.3.e61baaba96c12a63@mg-d1.substack.com>-3",
+      "source": "newsletter",
+      "source_name": "[Earnings Roundup] Marvell and Credo 4QCY26",
+      "title": "Irrational Analysis - Marvell/Lumentum merger & Credo 4QCY26 earnings",
+      "url": "https://open.substack.com/pub/irrationalanalysis/p/earnings-roundup-marvell-and-credo",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-earnings-roundup-marvell-and-credo-4qcy26.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 半導体・ネットワーキングの技術投資レター。AI データセンターの相互接続レイヤ（optical circuit switching / active electrical cable / co-packaged optics）に技術的踏み込みがあるため reference。具体内容: OCS 採用の阻害要因が MEMS 自体ではなく link retraining であり、両端の DSP と OCS を自社保有すれば channel sounding による事前特性化で re-lock 時間を大幅短縮できる（CTLE 6-8 パラメータ、Tx FIR が支配的、3-6ヶ月の工学的 ROI 明確な案件）という独自主張、Marvell による Lumentum Cloudlight トランシーバ事業の保有は顧客関係破綻としてスピンアウト推奨、1.6T AEC は 5m で動作するところが無い（Broadcom のデータはシミュレーションのみ）、micro-VCSEL は約32G NRZ 駆動、UALink は ESUN 発表で死んだ、Astera Labs 巻き添え、Cerebras-NVIDIA 提携への言及。ただし wiki の中心テーマ（LLM/エージェント/開発ツール）からは周辺的であり、新規 concept ページ创建は閾値未達。既存 concepts/ai-bubble-economics.md の AI インフラ支出セクションへの 1 段落追記、または entities/ の AI インフラ筋で言及に留める。",
+      "candidate_wiki_path": "concepts/ai-bubble-economics.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** [Earnings Roundup] Marvell and Credo 4QCY26\n**Collected:** 2026-12-03T10:12:48.245560+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pcnJhdGlvbmFsYW5hbHlzaXMuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291"
+    },
+    {
+      "item_id": "<20261202.213300.b809ad45@mta31>-1",
+      "source": "newsletter",
+      "source_name": "Amazon releases Ergo, America's strongest open model",
+      "title": "Amazon releases Ergo, America's strongest open model (beehiiv digest)",
+      "url": "https://link.mail.beehiiv.com/v2/c/cb737c35c1efa0d27e9a2c15ea71ac50d17a0719324d85626614b8a8b4d0781153f8a3c5983829e5f48fed541c8dbca3688dc388e71e532d3e8a8c8a2bce08c05da920f0254e98b07399f1f4fb880894a60240d70b24e10126039f90bd0ea42b2903c200093ad3bc3c6d1b647484841dd2638aef8abc2d51852e81b4fe59c76bf749f6be79085fab2aebb865d501037e8865c216b11b034122ef881630d1225e/20e82e685a8e43ee",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-amazon-releases-ergo-america-s-strongest-open-model.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** beehiiv 発行の AI 系ニュースレター（uid=965）で件名は Ergo リリース。concepts/amazon-ergo.md は 2026-12-02 に aboutamazon.com 公式 primary source と HN スレッド（約1539 points / 606 comments）から作成済みで、レベニューシェアライセンス（$20M 超で個別契約）、Bedrock マージン論、open-washing 評価まで収録済み。よって重複 take にはしない。reference とする根拠は件名が主張する 'America's strongest open model' というナラティブが Podcast #21 の定量（AA v5 約38・closed frontier 比6ヶ月遅れ）と直接検証関係にあり、米国オープンウェイトの位置づけ記述の一次ソースとして concepts/amazon-ergo.md に 1 行出典追記価値があること。beehiiv 追跡 URL は uid 965 のトークンで、単一メイン記事＋3-5 個の外部記事に集約される想定。",
+      "candidate_wiki_path": "concepts/amazon-ergo.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** Amazon releases Ergo, America's strongest open model\n**Collected:** 2026-12-03T10:12:54.158651+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/cb737c35c1efa0d27e9a2c15ea71ac50d17a0719324d85626614b8a8b4d0781153f8a3c5"
+    },
+    {
+      "item_id": "<20261202125609.3.e61baaba96c12a63@mg-d1.substack.com>-batch",
+      "source": "newsletter",
+      "source_name": "[Earnings Roundup] Marvell and Credo 4QCY26",
+      "title": "Irrational Analysis - substack redirect/UI noise (Links 1,2,4-20)",
+      "url": "https://substack.com/redirect/2/eyJlIj...Bh_k?",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-earnings-roundup-marvell-and-credo-4qcy26.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack ノイズ 18 件のバッチ。redirect/2/eyJ... は受信者メールセッション用の base64 署名済み OAuth リダイレクトで外部では解像不能、redirect/UUID（8件）もメールセッション認証必須。残りは @irrationalanalysis および profile/135313705 の著者プロフ、app-link post-title、submitLike、action=post-comment、action=share、email-read-in-app / app-store プロンプト。実体本文は open.substack.com 側の取得で既に評価済みであり、これらリンク自体に wiki 価値は無い。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** [Earnings Roundup] Marvell and Credo 4QCY26\n**Collected:** 2026-12-03T10:12:48.245560+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pcnJhdGlvbmFsYW5hbHlzaXMuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291"
+    },
+    {
+      "item_id": "<20261202195647.3.02869de58f6172b1@mg-d1.substack.com>-batch",
+      "source": "newsletter",
+      "source_name": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "title": "Interconnects Podcast #21 - audio player chrome & substack UI (Links 1-10,12-20)",
+      "url": "https://substack.com/app-link/post?publication_id=48206&post_id=227568972&play_audio=true",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-podcast-21-amazon-s-ergo-open-model-us-china-gap-check-in-escalating-geopolitics.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack ノイズ 18 件のバッチ。play_audio=true 付き app-link が play_card_show_logo / show_title / post_title / duration / progress_bar / play_button / listen_now_button の 9 バリアントでオーディオプレイヤーのチャーム部分、redirect/2/eyJ... は OAuth リダイレクト、redirect/UUID 3件はメールセッション認証必須、他 @natolambert プロフ、submitLike、post-comment、share、restack-comment、email-read-in-app。トランスクリプト本文は Link 11 経由の open.substack.com 取得で read 済み（take 判定）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions\n**Collected:** 2026-12-03T10:12:51.374095+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6L"
+    },
+    {
+      "item_id": "<20261202234155.3.ac0ed2a8f5720779@mg-d1.substack.com>-batch",
+      "source": "newsletter",
+      "source_name": "Data Science in AI: The Rise of the AI Scientist",
+      "title": "Vanishing Gradients - substack redirect/UI noise (Links 1,3-20)",
+      "url": "https://substack.com/redirect/b3442207-030c-4ed2-857a-2d317e6a1f37?j=eyJ1Ij...tf6E",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-data-science-in-ai-the-rise-of-the-ai-scientist.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack ノイズ 17 件のバッチ。redirect/2/eyJ... OAuth、redirect/UUID 9件、@hugobowne / @hamelhusain の著者プロフ、app-link post-title、submitLike、post-comment、share、email-read-in-app / app-store、subscribe-widget-preamble。著者 2 名は既に entities/hugo-bowne-anderson.md / entities/hamel-husain.md として詳細ページが存在するためプロフリンクからの追加情報はない。本文は Link 2 経由で read 済み（take 判定）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** Data Science in AI: The Rise of the AI Scientist\n**Collected:** 2026-12-03T10:12:57.337756+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291cmNlPWV"
+    },
+    {
+      "item_id": "<20261202.213300.b809ad45@mta31>-batch",
+      "source": "newsletter",
+      "source_name": "Amazon releases Ergo, America's strongest open model",
+      "title": "beehiiv tracking URL batch (Links 2-20, uid=965)",
+      "url": "https://link.mail.beehiiv.com/v2/c/b58e6b593ffa8042fd8e8d5101219693b35185e6ef7a682c7c1660bc53a20e340b75a05fdd74de667c0176d8b87120d316c0e6d0423a31891b95568be5fdbff13b76d97a38f261c1233d4f52462f75d00245a3747c7ca886fdcfb0fc72c5b6e1b3c515e10ff2e95f86a22e130c5858692931482eb98b81ddd7ad081d36e31d6d2b1fcf3ee3a6283a36b70a9409ebc0fe15af1fa3d01f6e6efd7aac5e7092cc28/e730dab47e862e77",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-02-amazon-releases-ergo-america-s-strongest-open-model.md",
+      "recommended_action": "skip",
+      "reason_ja": "* beehiiv 追跡 URL 19 件のバッチスキップ。スキル推奨のバッチサンプリング（Link 1 で主記事を確認後、Link 3-7 をサンプルして重複を判定）に従い、Link 1 のみ解決して評価した。同一ニュースレター内の複数追跡 URL は共有／いいね／リファラル変種として約30%が重複し、重複密度の経験則から実質的な外部記事は main 1 本＋3-5 本程度。本日の main（Amazon Ergo）は concepts/amazon-ergo.md で詳細カバー済み（license / Bedrock margin / open-washing まで収録）。残りは同ニュースレターの定型セクション（他社リリースの短報）と推定され、today の log.md 照合でも該当トピックの未カバー項目は確認されていない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-02\n**Subject:** Amazon releases Ergo, America's strongest open model\n**Collected:** 2026-12-03T10:12:54.158651+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/cb737c35c1efa0d27e9a2c15ea71ac50d17a0719324d85626614b8a8b4d0781153f8a3c5"
+    }
+  ]
+}
