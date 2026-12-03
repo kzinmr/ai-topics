@@ -2,7 +2,7 @@
 title: "Dario Amodei"
 type: entity
 created: 2026-06-17
-updated: 2026-11-24
+updated: 2026-12-03
 tags:
   - person
   - policy
@@ -89,6 +89,9 @@ The thread's contest was over sourcing and framing rather than the quote itself:
 
 Read alongside his published essays (see Key Essays above), the anecdote's value is durability: the mass-joblessness political-stability problem is not a post-2022 position but dates to his pre-LLM OpenAI years.
 
+## "We Must Pace the Frontier, Part 2" (Nov 2026, published early Dec)
+
+Amodei's second pacing essay (darioamodei.com; HN item 50699609, ~552p) formalizes the policy ask: proposed principles for AI legislation plus voluntary Anthropic actions. Core frame: risk size is not a fixed lottery but "something we could change with our actions"; the "Race to the Top" works via market-like diffusion of safety practices, strongest when the leading company demonstrates them. HN reception was notably adversarial — top comments question the incentives of frontier-lab CEOs ("opaque curtains made of private and venture capital", `par`; "race to the finish line ... buying themselves time", `jacquesm`), while `xiphias2` argued centralization of power is the missing risk in Amodei's internal model. See [[concepts/ai-pacing-framework]].
 ## Related Concepts
 - [[concepts/ai-economics]]
 - [[concepts/security-and-governance/ai-safety]]

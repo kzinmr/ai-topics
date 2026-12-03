@@ -56,6 +56,9 @@ Confidence split (per security-report policy):
 
 This is the companion case to [[concepts/ai-cryptographic-vulnerability-discovery]] (AI finding flaws) and [[concepts/cryptographic-capability-concealment]] (labs withholding capability findings).
 
+## Policy aftermath: NSA advisory + 8-company joint statement (2026-12-02)
+
+One week after the result leaked, the NSA advised **immediate** transition to NIST PQC algorithms (HN 50730738, ~2,360p), and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting accelerated migration. WireGuard v2 shipped post-quantum handshakes and OpenSSH published a PQC roadmap page the same week. The episode is the clearest case to date of an AI-produced cryptanalytic result (theoretical, "galactic" per CIRG) directly moving security policy. See [[concepts/nsa-post-quantum-migration-advisory]].
 ## Related Pages
 
 - [[concepts/ai-cryptographic-vulnerability-discovery]]

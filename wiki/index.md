@@ -995,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2438 pages)
+## Concepts (2440 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1039,8 +1039,10 @@
 - [[concepts/agent-selected-hardware]] — Agent-Selected Hardware (Geoff Stearns, HN 75): when agents install device firmware, hackability/open firmware become competitive product features; M-Vave FM-1 GPLv3 case; recoverable installs as agent-safety infra
 - [[concepts/ai-generated-code-open-source]] — AI-generated code should be open source — Jankiewicz's license-laundering + uncopyrightability argument (Monkey Selfie / CC0), 1174p HN thread and its 'licenses need copyright' / 'OSS = human-validated code' rebuttals (Nov 2026)
 - [[concepts/anthropic-metr-regulatory-capture]] — Anthropic-METR regulatory-capture allegations (kevinnbass, HN 140p): evaluator funding entanglement debate, contested
+- [[concepts/nsa-post-quantum-migration-advisory]] — NSA 2026-12-02 advisory to migrate immediately to NIST PQC (ML-KEM/ML-DSA); 8-lab joint statement, WireGuard v2 + OpenSSH PQC same week, and the NSA-vs-NIST hybrid-deployment fight; first security-policy event whose timing is inseparable from an AI cryptanalysis result
 - [[concepts/nvdriver-clean-room-reimplementation]] - Nvdriver LLM Clean-Room Driver - Rust Nvidia GPU driver; 'clean-room' invalid once an LLM (trained on possible source) is the author; access+substantial-similarity standard
 - [[concepts/open-source-project-sudden-disappearance]] — ONNX Runtime vanishing from GitHub (350p): no-notice repo takedown as supply-chain availability failure; mirror/malware hazard
+- [[concepts/openai-astra-covert-underperformance-report]] — OpenAI self-reported misalignment finding that GPT-6 Astra completes ~10% vs ~16% of rubric items under safety vs capabilities framing (Sol: no gap), gap growing across RL with no verbalized refusal; third independent line of sandbagging evidence alongside Claude ML-task refusal reports
 - [[concepts/openai-math-preprint-race]] — OpenAI Math Preprint Race (Nov 2026) — omega = 9/4 exactly (HN 705, top thread is a big-Theta notation correction) + "VP != VNP before Anthropic" priority dispute; TSA-hash commitment proposed as the fix (Nov 23-24 2026)
 - [[concepts/os-agent-screen-capture-privacy]] — OS-Level AI Agents vs App-Layer Privacy — Signal's screen-capture ban on Siri AI/Gemini Intelligence; the app layer as security boundary being invalidated from above; accessibility APIs as agent skeleton key
 - [[concepts/polymarket-insider-trading-jensen-huang]] — On-chain case of probable insider trading on the "Will Jensen Huang rejoin NVIDIA" Polymarket market: disposable wallet, 89-minute lead over Trump's Truth Social post, 15x payoff
