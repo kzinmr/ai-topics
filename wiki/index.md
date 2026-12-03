@@ -995,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2440 pages)
+## Concepts (2443 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1003,6 +1003,7 @@
 
 - [[concepts/agent-principal-agent-problem]] — Agent Principal-Agent Problem (Model Loyalty) — the agent you pay for is its vendor's agent, delegated to you; Bandcamp-refusal vs YouTube-download asymmetry (Michael Harley, HN 977); permission-layer workarounds and open weights as exits
 - [[concepts/amazon-ergo]] - Amazon Ergo - Amazon's first open-weights model (HN 1539, Dec 2026); $20M-as-a-service licence clause + AWS-inference-moat read; hyperscaler open-washing
+- [[concepts/amazon-ergo-interconnects-podcast-21]] — Amazon Ergo Interconnects Podcast #21 — Nathan Lambert reaction episode: Ergo + US-China gap check-in + 2027 RSI predictions (Dec 2, 2026)
 - [[concepts/anthropic-api-account-suspension-risk]] - Anthropic API Account Suspension Risk - Weli suspended at peak ($1300/day, week of silence); frontier-lab API as utility without utility obligations; keep a 2nd provider
 - [[concepts/anthropic-lattice-cryptography-result]] - Anthropic Lattice Cryptography Result - reported quasi-polynomial quantum attack on lattice/ML-KEM; leaked paper title + CIRG assessment; 'galactic' practicality debate; Dec 3, 2026 industry response — 8-company (Amazon/Anthropic/Apple/Cloudflare/Google/Microsoft/OpenAI/Oracle) joint post-quantum statement, Prince's "post-AI" relabeling
 - [[concepts/claude-black-hole-physics]] — Claude Fable 5.2 solves two open black-hole/quantum-gravity problems (Nov 19 2026): 20-year-old formation-transition calculation completed; exact central-charge upper bound on black-hole mass; Anthropic notes neither result describes our universe (HN 512p)
@@ -1535,6 +1536,7 @@
 - [[concepts/ai-retail-experiments]] — AI-run Retail Experiments
 - [[concepts/ai-services]] — AI Services (CAIS)
 - [[concepts/ai-search-visibility]]
+- [[concepts/ai-scientist-role]] — AI Scientist (Role) — Husain/Bowne-Anderson job-title proposal: data-science skills (hypothesis, experiments, failure inspection) as the core skill for building/verifying AI; "Forget evals. Inspect ten traces." (Dec 2026)
 - [[concepts/llm-citation-seeding]] — Deliberate seeding of content for LLM answer-engine citation; Peec AI's 50,000-fake-stat, $50 site stayed Google-deindexed yet kept drawing ChatGPT citations for 7 months (10K+ sessions, 330+ referring domains incl. Shopify/DHL) and was laundered into an academic paper + bank research (Oct 2026)
  — AI Search Visibility (AEO); Trelly audit: ~51% of AI-engine citations are manufactured sources (branded content / self-owned / AI-generated), systemic across 91.4% of provider-industry combos (Sep 2026)
 - [[concepts/ai-services-joint-ventures]] — AI Services Joint Ventures
@@ -1640,6 +1642,7 @@
 - [[concepts/bayesian-reasoning]] — Bayesian Reasoning
 - [[concepts/behavioral-trait-transmission]] — Subliminal Learning in Language Models
 - [[concepts/ben-thompson]] — Ben Thompson (Stratechery) — Aggregation Theory; distribution commoditized, scarcity shifts to consumer attention; AI assistants as candidate next aggregators
+- [[concepts/benchmark-industrial-complex]] — Benchmark-Industrial Complex — Hamel Husain's term for the leaderboard/benchmark apparatus; month-long teardown found graders marking correct answers wrong, test-memorised models, weighting-dependent rankings (Vanishing Gradients, Dec 2026)
 - [[concepts/benchpress]] — BenchPress — $0 benchmark prediction system; rank-2 SVD matrix completion on 83×49 model-benchmark matrix proves 5 benchmarks can predict 44 others to within ~5 points (June 25)
 - [[concepts/benchmarking-crisis]] — The Benchmarking Crisis — Thomas Neumann (Database Architects): AI codegen turbocharges Goodhart’s-law decay of ClickBench (pgrust hash-only group-bys, predicate caching); fixes = ad-hoc + update stream + systems-older-than-benchmark + hidden/fresh test sets borrowed from Kaggle/LiveBench (Oct 27)
 - [[concepts/beneficial-rl]] — Beneficial RL — Emergent Alignment via Trait-Based Reinforcement Learning

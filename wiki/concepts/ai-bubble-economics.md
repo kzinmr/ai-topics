@@ -2,12 +2,12 @@
 title: "AI Bubble Economics"
 type: concept
 created: 2026-04-10
-updated: 2026-11-21
+updated: 2026-12-03
 tags:
   - economics
   - company
 aliases: ["subprime-ai-crisis", "ai-economics-2026", "ai-bubble-burst"]
-sources: [raw/articles/wheresyoured.at--ai-doesnt-have-roi--02bc55ce.md, raw/articles/pluralistic.net--2026-05-26-the-ai-will-continue--a6fcdb02.md, raw/articles/garymarcus.substack.com--p-if-enough-other-companies-report--0cc8aaec.md, raw/articles/wheresyoured.at--the-revenge-of-the-business-idiot--1bd92b92.md, raw/articles/wheresyoured.at--premium-what-if-were-in-an-ai-bubble-part-3--ee8cde2e.md, raw/articles/garymarcus.substack.com--p-what-happens-next-after-the-decline--84d0fc20.md, raw/articles/wheresyoured.at--ai-is-slowing-down--1b78f0d2.md, raw/articles/garymarcus.substack.com--p-an-entire-industry-is-being-propped--a0b002ca.md, raw/articles/garymarcus.substack.com--p-data-center-madness--f2a6f7a3.md, raw/articles/wheresyoured.at--concentration-risk--80837245.md, raw/articles/2026-10-24_irrational-analysis_market-memo-dancing-in-the-rain.md, raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md]
+sources: [raw/articles/wheresyoured.at--ai-doesnt-have-roi--02bc55ce.md, raw/articles/pluralistic.net--2026-05-26-the-ai-will-continue--a6fcdb02.md, raw/articles/garymarcus.substack.com--p-if-enough-other-companies-report--0cc8aaec.md, raw/articles/wheresyoured.at--the-revenge-of-the-business-idiot--1bd92b92.md, raw/articles/wheresyoured.at--premium-what-if-were-in-an-ai-bubble-part-3--ee8cde2e.md, raw/articles/garymarcus.substack.com--p-what-happens-next-after-the-decline--84d0fc20.md, raw/articles/wheresyoured.at--ai-is-slowing-down--1b78f0d2.md, raw/articles/garymarcus.substack.com--p-an-entire-industry-is-being-propped--a0b002ca.md, raw/articles/garymarcus.substack.com--p-data-center-madness--f2a6f7a3.md, raw/articles/wheresyoured.at--concentration-risk--80837245.md, raw/articles/2026-10-24_irrational-analysis_market-memo-dancing-in-the-rain.md, raw/newsletters/2026-12-02-earnings-roundup-marvell-and-credo-4qcy26.md, raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md]
 ---
 
 
@@ -609,6 +609,18 @@ Standard technique (see [[concepts/model-distillation]]), repurposed as an *inco
 **How this fits the page**: Zitron's September "Compute Reset Wall" update above argues the labs' *payment* capacity is the 2027 question. IA's memo attacks the *quality of the revenue* booked today — same two names, but the fragility moves from the debt schedule into the ARR line. Both are single-perspective skeptic memos, not audited findings; the verifiable spine is the two reported valuation cuts.
 
 Source: [[raw/articles/2026-10-24_irrational-analysis_market-memo-dancing-in-the-rain]] (paywalled tail truncated at capture); [TechCrunch 2026-10-22](https://techcrunch.com/2026-10-22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/)
+
+## Dec 2026 Update: Irrational Analysis on the interconnect layer (Marvell/Lumentum, Credo 4QCY26)
+
+Irrational Analysis' "[Earnings Roundup] Marvell and Credo 4QCY26" (Dec 2, 2026) is the AI-datacenter-*interconnect* complement to the lab-revenue and GPU-concentration updates above — the same author, the semiconductor seat, one layer down in the stack. Author posture: re-shorted ~$800K of holdings (Marvell included) after hours on weak Marvell guidance ("Matt Murphy guiding for 2038 while everyone else is debating CY2028") to return to market-neutral.
+
+**The OCS link-retraining thesis (the letter's original claim).** The real blocker to optical circuit switching in AI fabrics is not MEMS reliability but **link retraining**: every switch event forces transceivers to re-train the link. If one vendor controls the DSPs on both ends *and* the OCS in between, it can pre-emptively characterize every pair of connections via channel sounding and slash re-lock time — ~6–8 CTLE parameters with Tx FIR dominant, so the search space is tractable. IA calls it a clear 3–6-month engineering ROI case. The vertical-integration argument doubles as an investment view: the DSP + OCS owner wins the interconnect layer.
+
+Other calls from the letter, as AI-infrastructure adjacent: Marvell holding Lumentum's Cloudlight transceiver business is customer-relationship destruction → spin-out recommended; **1.6T AEC** "has no working deployment at 5m" (Broadcom's data is simulation-only); micro-VCSEL runs at ~32G NRZ; **UALink is "dead"** per the ESUN announcement, with Astera Labs collateral damage; Cerebras–NVIDIA partnership noted; "very bullish Credo DSP product as is compared to Marvell Ara garbage."
+
+**How this fits the page**: the bubble question above is about *who pays for tokens*; this memo is about *who owns the wires between the GPUs* — the interconnect layer where vertical integration (DSP+OCS) is the moat bet, and where IA's short book says public expectations (Marvell guidance, 1.6T AEC, UALink) are most detached from deployment reality. Single-source practitioner opinion, not audited findings.
+
+Source: raw newsletter digest `raw/newsletters/2026-12-02-earnings-roundup-marvell-and-credo-4qcy26.md`; full letter at irrationalanalysis.substack.com (paywalled tail).
 
 ## Nov 20 market stress test: Nasdaq erases 2026 gains
 

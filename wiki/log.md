@@ -1,3 +1,31 @@
+## [2026-12-03 22:30 UTC] newsletter-wiki-ingest | run 20261203T101300Z completion — Podcast #21 transcript recovered + benchmark-industrial-complex page + 2 references applied
+
+Follow-up to the 18:10 UTC watchdog recovery of the same triage batch (2 take / 2 reference / 4 skip). The watchdog applied both takes at thin depth; this run closed the remaining gaps:
+
+- **`concepts/amazon-ergo-interconnects-podcast-21`** rewritten from the full transcript (recovered via open.substack.com full-HTML fetch; the email digest was UI-chrome-only). Now carries the episode's concrete numbers: AA v5 Ergo ~38 (above Inkling 2 Small, below Kimi K3.1 Pro low-40s, above GLM 5.3 low-30s); six months behind GPT-5.5 — first US open-weight model in the 4-6-month band Chinese open weights have held (US previously 8-9); license split (MIT/OpenMDW/Apache vs revenue-share camp, DeepSeek the exception); Nemotron 4 Super pre-announced for Q1 2027 at GTC; segment map + pacing/RL-cleaning quote.
+- **New `concepts/benchmark-industrial-complex`** — Hamel Husain's coined term (index: 2442 to 2443). Three reported failure modes: graders marking correct answers wrong, test-memorised models, weighting-dependent rankings.
+- **`concepts/ai-scientist-role`** enriched with the transition failure matrix (incl. the "two dimensions but I have 5,000 dimensions" ReAct-loop problem = dimensionality reduction), failure-driven development, and the annotation/active-learning workflow caveat. Fixed broken `it-s-hard-to-eval` wikilink slug.
+- **`concepts/its-hard-to-eval-is-a-product-smell`** enriched with the $4.21M data-agent case study (full working) and a "why not benchmarks" section cross-linking the new page.
+- **Reference 1 applied — `concepts/ai-bubble-economics`**: new "Dec 2026 Update: Irrational Analysis on the interconnect layer" section (OCS link-retraining thesis, DSP+OCS vertical integration, Marvell/Lumentum spin-out call, 1.6T AEC no 5m deployment, UALink-dead claim). Sources + updated bumped.
+- **Reference 2 applied — `concepts/amazon-ergo`**: beehiiv digest "America's strongest open model" framing added to the reception update, verified against AA v5 numbers; digest raw added to Sources.
+- Skip/references for this run were already archived at `raw/archived/triage/newsletter/2026-12-03_20261203T101300Z.json` (6 items) by the watchdog run; no re-archive needed.
+
+
+## [2026-12-03 18:10 UTC] watchdog | newsletter-wiki-ingest 503 recovery: manual completion of 2 triage takes + pipeline status
+
+**Alert**: pipeline-watchdog reported newsletter chain broken (triage_ok_but_wiki_ingest_failed). Root cause: newsletter-wiki-ingest (a1f4d9c3e672) died at 10:55 UTC with HTTP 503 from hermes-llm-serial-gate (no fallback configured); manual cron run via CLI did not dispatch (scheduler busy with this watchdog session). Triage (4e8b0d92c6a1) had succeeded: run 20261203T101300Z, 2 take / 2 reference / 4 skip.
+
+**Manual recovery of the 2 take items** (IMAP re-fetch per newsletter-triage-url-resolution Section 0 recovered full bodies for both, including the link-less beehiiv digest):
+- New concepts: ai-scientist-role (Husain/Bowne-Anderson AI-scientist job title, "Forget evals. Inspect ten traces."), its-hard-to-eval-is-a-product-smell (Husain maxim + workers' comp / lesson-planner / data-agent case studies), amazon-ergo-interconnects-podcast-21 (Lambert Podcast #21; title+digest-metadata only, body was UI-chrome-only raw).
+- Cross-links added: entities/hamel-husain, entities/hugo-bowne-anderson, entities/nathan-lambert (updated bumped), concepts/amazon-ergo. Index +3 concepts (2440 to 2442, header recount verified).
+- Irrational Analysis (Marvell/Credo 4QCY26) take: semiconductor-earnings niche, left for tomorrow's scheduled run (checkpoint unconsumed, no data loss).
+
+**Structural health verified clean (no action needed)**: index pipe/line-number/triple = 0, validate_index.py exit 0, header counts match index lines (entities 988, concepts 2442, events 59, comparisons 35, queries 71), log.md single H1 / 0 orphan ### lines, hooksPath .githooks, wiki graph stable per 11-27 weekly report (0 actionable dups, orphans tracking new pages 1:1).
+
+**NEEDS-HUMAN**: (1) newsletter-ingest (3293c14f4352) and newsletter-wiki-ingest both model=deepseek-v4-flash via local gate with no external fallback; repeated daily 503s at 10:10-10:55 UTC window. (2) skeleton-enrich-daily (503ccbb7530e) max_tokens=2048 too small - last 2 runs failed with response-truncated; recommend raising to 8192. (3) llm-wiki skill ambiguous-name shadowing blocks skill loading for 3+ cron jobs (trending-topics, hot-posts, this job).
+
+---
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
