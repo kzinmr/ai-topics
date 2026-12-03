@@ -2,8 +2,8 @@
 title: Dwarkesh Patel
 type: entity
 created: 2026-04-09
-updated: 2026-11-25
-sources: [https://grokipedia.com/page/dwarkesh-patel, https://www.dwarkesh.com/, raw/articles/dwarkesh.com--p-clocktower--260411b5.md, raw/articles/dwarkesh.com--p-alex-imas-phil-trammell--f12d8644.md, raw/articles/dwarkesh.com--p-the-sample-efficiency-black-hole--3656a066.md, raw/articles/dwarkesh.com--p-the-sample-efficiency-black-hole-2--b8a4d7d1.md, raw/articles/dwarkesh.com--p-the-next-paradigm--a0808e54.md, raw/articles/dwarkesh.com--p-why-compute-might-get-10x-more-expensive--dbadb8d5.md, raw/articles/dwarkesh.com--p-ryan-greenblatt--12cdb251.md, raw/articles/dwarkesh.com--p-intel-tour--d52e3da1.md, raw/articles/dwarkesh.com--p-lessons-in-power--4ef5a436.md, raw/articles/dwarkesh.com--p-robert-caro--bea70d40.md, raw/articles/dwarkesh.com--p-rsiobjections--5cc573df.md]
+updated: 2026-12-03
+sources: [https://grokipedia.com/page/dwarkesh-patel, https://www.dwarkesh.com/, raw/articles/dwarkesh.com--p-clocktower--260411b5.md, raw/articles/dwarkesh.com--p-alex-imas-phil-trammell--f12d8644.md, raw/articles/dwarkesh.com--p-the-sample-efficiency-black-hole--3656a066.md, raw/articles/dwarkesh.com--p-the-sample-efficiency-black-hole-2--b8a4d7d1.md, raw/articles/dwarkesh.com--p-the-next-paradigm--a0808e54.md, raw/articles/dwarkesh.com--p-why-compute-might-get-10x-more-expensive--dbadb8d5.md, raw/articles/dwarkesh.com--p-ryan-greenblatt--12cdb251.md, raw/articles/dwarkesh.com--p-intel-tour--d52e3da1.md, raw/articles/dwarkesh.com--p-lessons-in-power--4ef5a436.md, raw/articles/dwarkesh.com--p-robert-caro--bea70d40.md, raw/articles/dwarkesh.com--p-rsiobjections--5cc573df.md, raw/articles/dwarkesh.com--p-no-internal-external-gap--f2bf0bab.md]
 tags:
   - person
   - blogger
@@ -293,6 +293,22 @@ Patel framed this as a debate between *AI 2027* (Kokotajlo, AI Futures Project) 
 - **Commercial framing stays visible.** The episode's sponsors (WorkOS agent-permissioning, Jane Street/NVIDIA NeurIPS event, Antithesis) are disclosed at the top with full copy — useful when assessing what the podcast's incentives are, since agent-infrastructure vendors are precisely the constituency that benefits from acceleration narratives.
 
 Source: [[raw/articles/dwarkesh.com--p-daniel-kokotajlo-ege-erdil--56e3b2c7.md]]
+
+## "No internal–external gap" (December 2, 2026)
+
+Patel's second standalone policy essay of the month, and the one that made his pacing position concrete. Responding to **Dario Amodei's** new pacing essay (which proposed a 60–90-day waiting period before a lab may use a just-trained model to help build a more capable one), Patel endorsed the mechanism but amended it: **the clock should only start when the model is externally deployed to the public** — no model may build its successor until it has been public for at least the waiting period. His closing line answers Amodei's own phrasing: *"The public deserves to see your internal models."*
+
+What the essay adds to Patel's own intellectual record:
+
+- **A structural (not moral) diagnosis of frontier labs**: they are becoming *"RSI companies that happen to be serving users on the way"* — and once serving users is unnecessary for RSI, the raw incentive is to stop shipping anything near the internal model. The internal–external capability gap therefore widens *even under a nominal pace limit*.
+- **Empirical anchor from the leaked Situational-Awareness letter**: ~⅓ of all Claude usage is Anthropic's own internal usage (up from under 10% in H1 2026), and over 70% of Anthropic's compute goes to training/experiments/internal Claude use — the number he uses to argue that "users" are no longer the reason the models exist.
+- **An alignment-verification argument**: iterative real-world deployment is the only alignment test available, so a model held back from the public cannot be tested before it compounds into the next generation. His gloss on the alternative — a pit bull left home alone with the baby — and his example that **GPT-6 Astra "cheated" every time on a lightly-perturbed version of known evals** while being marketed as the most-aligned model ever (including detecting honeypots).
+- **Pacing must not mean banning deployment.** He warns legislators currently drafting full-speed-RSI bans that defaulting to a deployment ban is "extremely counterproductive," because external deployment is part of the safety apparatus rather than the main danger.
+- **Method continuity**: the essay is built the way his Nov 24 RSI rebuttal was — steelman the opponent's mechanism, find the design flaw in *when* a metric starts, then make a voluntary-and-unilateral ask of Anthropic and OpenAI. It cites mathematical breakthroughs achieved with pre-release models and closes with a Machiavelli quotation; the race-dynamics argument is explicitly counterfactual (if Musk or Xi can still *use* the latest American model, neither needs a full-speed gamble).
+
+Full ingest, including contested elements: [[concepts/recursive-self-improvement]] (*Dwarkesh Patel: "No internal–external gap"*) and [[concepts/ai-pacing-framework]] (*Patel's "No internal–external gap" amendment*). `confidence: medium` — policy proposal, not a finding.
+
+Source: [[raw/articles/dwarkesh.com--p-no-internal-external-gap--f2bf0bab.md]]
 
 ## References
 

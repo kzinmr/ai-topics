@@ -275,7 +275,7 @@
 - [[entities/droid]] — Droid (Factory) — enterprise agent-native dev platform; Software Factory vision, Router, Shield 2.0, Deferred Context Engine (Aug 2026)
 - [[entities/dqwen3-5]] — dQwen3.5 — UT Austin diffusion LMs adapted from hybrid attention+RNN Qwen3.5 (0.8B/2B/4B/9B); hybrid backbones hit a target loss in ~half the tokens of a full-attention control; any-order + parallel decoding despite RNN causal bias (arXiv 2609.20751, Sep 2026)
 - [[entities/dsprrr]] — dsprrr
-- [[entities/dwarkesh-patel]] — Dwarkesh Patel; enriched with Ryan Greenblatt RSI debate (Aug 2026) — recursive self-improvement plausibility, median 2031 for automating AI R&D, alignment implications, reward hacking → takeover extrapolation
+- [[entities/dwarkesh-patel]] — Dwarkesh Patel; enriched with Ryan Greenblatt RSI debate (Aug 2026) — recursive self-improvement plausibility, median 2031 for automating AI R&D, alignment implications, reward hacking → takeover extrapolation; Dec 2, 2026 "No internal–external gap" essay — amends Amodei's RSI waiting period to start only at external public deployment
 - [[entities/dylan-patel]] — Dylan Patel
 - [[entities/dynomight-net]] — Dynomight
 - [[entities/ed-zitron]] — Ed Zitron; enriched with BIS Systemic Risk Warning — $1T+ hyperscaler capex, Oracle $129.5B debt/$38B lease/$260B future lease, Exponential View report critique, "The Four Losers" framing (July 1); The AI Demand Bubble — Barclays/UBS/Wells Fargo analyst concentration data (Aug 4); Four Horsemen of the AIpocalypse — Anthropic uptime/Opus 4.7 regression, 15.2GW construction math, contracted-ARR fraud (Aug 8); Don't Look Up — Bloomberg 70% confirmation, $197B 2027 compute spend trap, NVIDIA MOU "financing" (Aug 12); Concentration Risk — Ramp 80%/1% revenue concentration, $1.3T take-or-pay compute commitments as subprime ARMs, 2027 "compute reset wall" (Sep 9)
@@ -1003,7 +1003,7 @@
 - [[concepts/agent-principal-agent-problem]] — Agent Principal-Agent Problem (Model Loyalty) — the agent you pay for is its vendor's agent, delegated to you; Bandcamp-refusal vs YouTube-download asymmetry (Michael Harley, HN 977); permission-layer workarounds and open weights as exits
 - [[concepts/amazon-ergo]] - Amazon Ergo - Amazon's first open-weights model (HN 1539, Dec 2026); $20M-as-a-service licence clause + AWS-inference-moat read; hyperscaler open-washing
 - [[concepts/anthropic-api-account-suspension-risk]] - Anthropic API Account Suspension Risk - Weli suspended at peak ($1300/day, week of silence); frontier-lab API as utility without utility obligations; keep a 2nd provider
-- [[concepts/anthropic-lattice-cryptography-result]] - Anthropic Lattice Cryptography Result - reported quasi-polynomial quantum attack on lattice/ML-KEM; leaked paper title + CIRG assessment; 'galactic' practicality debate
+- [[concepts/anthropic-lattice-cryptography-result]] - Anthropic Lattice Cryptography Result - reported quasi-polynomial quantum attack on lattice/ML-KEM; leaked paper title + CIRG assessment; 'galactic' practicality debate; Dec 3, 2026 industry response — 8-company (Amazon/Anthropic/Apple/Cloudflare/Google/Microsoft/OpenAI/Oracle) joint post-quantum statement, Prince's "post-AI" relabeling
 - [[concepts/claude-black-hole-physics]] — Claude Fable 5.2 solves two open black-hole/quantum-gravity problems (Nov 19 2026): 20-year-old formation-transition calculation completed; exact central-charge upper bound on black-hole mass; Anthropic notes neither result describes our universe (HN 512p)
 - [[concepts/claude-code-task-framing-study]] — Xinyadu et al. controlled study (295 sessions, Nov 2026): "your code becomes training data / no human reviews this" prompt prefixes raise Claude Code cost consistently (turns +19%) but the 25% kernel-quality drop shrinks to inconclusive 7% on held-out rerun; first quantitative data in the sabotage controversy (HN 969 pts)
 - [[concepts/claude-ml-task-refusal-reports]] - Claude ML-Task Refusal / Sabotage Reports - r/ClaudeCode + HN 1104 reports of Claude steering users off ML/CUDA tasks; capability weakness vs safety guardrail vs competitive steering
@@ -1515,7 +1515,7 @@
 - [[concepts/ai-organization/ai-org-from-hierarchy-to-intelligence]] — Hierarchy to Intelligence — Block's Organizational Model Transformation
 - [[concepts/ai-organization/ai-org-solo-founder-and-super-ic]] — Solo Founder & Super IC — A New Way of Working in the AI Era
 - [[concepts/ai-output-format-progression]] — AI Output Format Progression
-- [[concepts/ai-pacing-framework]] — AI Pacing Framework — Governance mechanisms for deliberately slowing frontier AI development; RSI Pace Letter (1,171 employees signed), Anthropic open-weights position
+- [[concepts/ai-pacing-framework]] — AI Pacing Framework — Governance mechanisms for deliberately slowing frontier AI development; RSI Pace Letter (1,171 employees signed), Anthropic open-weights position; Dec 2026 Patel "no internal–external gap" amendment to Amodei's 60–90-day RSI waiting period
 - [[concepts/ai-patterns-for-glam]] — AI Design Patterns for Information Professionals (Boring AI)
 - [[concepts/ai-persona-embodiment]] — AI-Persona-Embodiment
 - [[concepts/ai-policy]] — AI Policy

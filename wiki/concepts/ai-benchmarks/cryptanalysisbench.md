@@ -62,3 +62,4 @@ The CryptanalysisBench results are significant for several reasons:
 - [[concepts/claude/mythos-preview]] — The Mythos Preview variant deployed for this work
 - [[concepts/ai-benchmarks]] — Other AI evaluation benchmarks
 - [[entities/simon-willison]] — Simon Willison, who reported on the results
+- [[concepts/anthropic-lattice-cryptography-result]] — The later (Nov–Dec 2026) lattice result and the 8-company joint post-quantum/"post-AI" statement it fed into

@@ -2,11 +2,11 @@
 title: "Anthropic Lattice Cryptography Result (CIRG assessment)"
 type: concept
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [post-quantum-crypto, cryptography, quantum-computing, ai-discovery, vulnerability-discovery, controversy, lab-rumors]
 confidence: medium
 related: ["[[concepts/ai-cryptographic-vulnerability-discovery]]", "[[concepts/cryptographic-capability-concealment]]", "[[concepts/cryptography-patterns]]"]
-sources: ["[[raw/articles/2026-12-02_cirg_anthropic-lattice-initial-assessment]]", "[[raw/articles/2026-12-02_scottaaronson_lattice-title-leak]]"]
+sources: ["[[raw/articles/2026-12-02_cirg_anthropic-lattice-initial-assessment]]", "[[raw/articles/2026-12-02_scottaaronson_lattice-title-leak]]", "[[raw/articles/simonwillison.net--2026-dec-3-matthew-prince--1fbdff90]]"]
 ---
 
 # Anthropic Lattice Cryptography Result (CIRG assessment)
@@ -33,6 +33,20 @@ The CIRG statement (signed, independent) is more measured than the Twitter storm
 - The **harvest-and-decrypt-later** threat is the reason Google/Cloudflare/Amazon deployed X25519MLKEM768; if lattices weaken, that migration decision must be revisited (`collinmanderson`), possibly toward NTRU or HQC.
 - **`adrian_b`** noted SSH already has a lattice-diverse alternative (`sntrup761x25519-sha512`, RFC 9941, NTRU Prime) designed to resist exactly this class of attack.
 
+## Industry response: the 8-company joint post-quantum statement (Dec 2026)
+
+On December 3, 2026 Cloudflare CEO **Matthew Prince** amplified a **joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography** — the first time this particular set of eight (which includes both the frontier labs *and* the three hyperscalers that operate most of the world's TLS terminations) signed a single migration call. Prince's framing is notable for collapsing the quantum and AI threat models into one:
+
+> *"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards."*
+
+Why this matters for the Anthropic lattice case above:
+
+- **"post-AI" as a synonym for post-quantum** is the first time a major-CSP CEO publicly fused the two threat narratives. It lands within days of the leaked Anthropic lattice result and CIRG's assessment, i.e. the practical-security conversation is now being conducted in AI-capability terms even though the CIRG assessment rated the lattice attack *theoretical/galactic*.
+- **"Yes, we were briefed on something" / "can't give you all the details yet"** is the disclosure posture of a lab-adjacent insider, which is exactly the pattern [[concepts/cryptographic-capability-concealment]] documents — capability knowledge circulating through briefings ahead of public artifacts.
+- **The joint statement operationalizes CIRG's recommendation** (standardize *additional, diverse* PKC rather than relying on ML-KEM alone) at the industry level: eight of the parties that actually control deployed TLS stacks are jointly urging migration, which is a stronger signal than any research statement.
+
+Confidence: the quote and the eight-signatory list are directly quoted from Prince's post (Simon Willison quote-post, Dec 3, 2026) — **high**. Whether the briefing Prince references is the Anthropic lattice result specifically is **not established** by any source; treat as unresolved.
+
 ## Assessment
 
 Confidence split (per security-report policy):
@@ -56,3 +70,4 @@ This is the companion case to [[concepts/ai-cryptographic-vulnerability-discover
 - Aaronson: https://scottaaronson.blog/?p=10405
 - HN (CIRG): https://news.ycombinator.com/item?id=50707834
 - HN (title leak): https://news.ycombinator.com/item?id=50701252
+- Simon Willison quote-post of Matthew Prince (Cloudflare CEO) on the 8-company joint post-quantum statement (Dec 3, 2026): https://simonwillison.net/2026/Dec/3/matthew-prince/ — raw: `raw/articles/simonwillison.net--2026-dec-3-matthew-prince--1fbdff90.md`

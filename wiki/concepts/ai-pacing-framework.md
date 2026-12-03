@@ -1,7 +1,7 @@
 ---
 title: "AI Pacing Framework"
 created: 2026-07-29
-updated: 2026-08-20
+updated: 2026-12-03
 type: concept
 tags:
   - policy
@@ -15,6 +15,7 @@ tags:
 sources:
   - raw/newsletters/2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-pace-ai-dev.md
   - raw/articles/2026-07-25_tobiknaup-open-weight-kubernetes-moment.md
+  - raw/articles/dwarkesh.com--p-no-internal-external-gap--f2bf0bab.md
 ---
 
 # AI Pacing Framework
@@ -153,6 +154,20 @@ On August 18, 2026, Sam Altman posted on X that OpenAI had paused some frontier 
 The pause matters for pacing frameworks in two ways:
 1. **Precedent**: it demonstrates that a single lab can voluntarily slow its own capability progress without formal coordination, supporting the "targeted intervention at capability thresholds" pillar
 2. **Framing contest**: the same event generated polarized interpretations (prudence vs unraveling), illustrating how pacing actions become political artifacts — the framing contest is part of the pacing landscape, not just the mechanism
+
+## Patel's "No internal–external gap" amendment (Dec 2026)
+
+The pacing debate acquired a new design variable in December 2026. **Dario Amodei** published a pacing essay proposing a **waiting period — initially 60–90 days, longer later — during which a lab may not use a just-trained model to help build a more capable one**. **Dwarkesh Patel** endorsed the mechanism but proposed an amendment that changes *when the clock starts*: the waiting period should only begin once the model has been **externally deployed to the public**, so no model may build its successor until it has been publicly available for at least the waiting period (Patel's 90 days, or Anthropic's self-committed 14 days).
+
+Why the amendment matters for pacing frameworks generally:
+
+- **It closes the "pacing on paper" loophole.** A deployment-free waiting period is verifiable only by the lab itself. Tying the clock to public release makes compliance observable from outside, which is the precondition for any of the verification mechanisms above (licensing, audits, monitoring) to bite.
+- **It supplies the missing alignment test.** Iterative real-world deployment is the only alignment evidence that exists; a model that never faces the public cannot be alignment-tested before it compounds into the next generation.
+- **It targets a structural incentive, not a virtue.** Patel's diagnosis is that frontier labs become "RSI companies that happen to be serving users on the way," and once serving users is unnecessary for RSI, the raw incentive is to stop shipping anything close to the internal model — so the *internal–external capability gap* widens even under a nominal pace limit.
+- **It cools race dynamics from the second-place side**, by lowering the value of coming in second (if the competitor can still *use* the latest model, the full-speed gamble is less attractive).
+- **It constrains what pacing should *not* do**: Patel warns legislators drafting full-speed-RSI bans not to default to banning deployment of powerful models, since external deployment is part of the safety apparatus rather than the main danger.
+
+Full argument, evidence (the leaked Situational-Awareness usage split: ~⅓ of Claude usage internal, >70% of Anthropic compute on training/experiments/internal use) and contested elements: see the dedicated section in [[concepts/recursive-self-improvement]]. `confidence: medium` — a policy proposal by a journalist-commentator, not a lab commitment.
 
 ## Related Pages
 

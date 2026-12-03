@@ -2,7 +2,7 @@
 title: AI Slop
 type: concept
 created: 2026-05-25
-updated: 2026-11-15
+updated: 2026-12-03
 tags:
   - ai-slop
   - coding-agents
@@ -19,6 +19,7 @@ sources:
   - raw/articles/krebsonsecurity.com--2026-08-whos-tracking-you-use-this-new-service-to-find-out--2df50888.md
   - raw/articles/seangoedecke.com--how-to-protect-yourself-from-workslop--b1b3e70a.md
   - raw/articles/news.smashingmagazine.com--2026-09-02-ai-design-quietly-undermining-accessibility--7c28e822.md
+  - raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c93ea.md
 ---
 
 # AI Slop
@@ -55,6 +56,17 @@ Two September 2, 2026 articles mark slop's expansion from an open-source mainten
 - **Author's conclusion**: "accessibility can no longer be left as something that happens at the end, it needs to be built into the process from day one. Requirements, checks, and reviews all have to be part of the workflow from the very beginning."
 
 Together these extend the slop thesis: in code review (Ronacher), in workplace communication (Goedecke), and in generated UIs (Huryn), AI shifts cost from *production* to *verification* — and existing quality systems weren't built for that asymmetry. The eval-loop answer generalizes: embed quality checks in the generation loop rather than reviewing after the fact.
+
+### December 2026: the editorial layer — Jim Nielsen's art-direction experiment
+
+Design engineer **Jim Nielsen** supplies the practitioner datapoint for the layer *above* generated UIs: he asked whether LLMs made per-post "art direction" viable again, ran two experiments (one-shot; then constrained toward Trent Walton's restraint — one palette, one hero, custom typography) across three of his own posts with three variants each, and abandoned the experiment. His outputs were responsive and fast but read as *"marketing websites rather than individually curated blog posts … this is slop."*
+
+Two observations extend the slop thesis rather than repeat it:
+
+1. **The failure is the inability to exercise restraint**: *"Well, I've been told to style stuff, so I'm gonna style the hell out of everything I can! This is such a junior way of thinking."* Constraint prompts improved execution without producing taste — i.e. slop in generated design is not a fidelity problem but a *subtraction* problem, which is why adding rules does not fix it.
+2. **The automation pressure moved up the stack**: Nielsen's actual bottleneck was never code or design choices but **editorial decision-making** — distilling a post's primary idea and judging whether a visual translation is substantively additive. That is the layer where the model gave him no confidence to iterate, so the "LLM does the work, I just nudge it" frame inverted his own priority ordering (write and publish > make it look good).
+
+Full account: [[entities/jim-nielsen]] (*A(I)rt-Directed Blog Posts*). Raw: `raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c93ea.md` (Dec 3, 2026).
 
 ## Two Complementary Critiques
 

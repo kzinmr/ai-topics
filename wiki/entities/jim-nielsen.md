@@ -2,13 +2,13 @@
 title: Jim Nielsen
 type: entity
 created: 2026-04-09
-updated: 2026-08-10
+updated: 2026-12-03
 tags:
   - person
   - developer-tooling
   - writing
   - hn-popular
-sources: [raw/articles/blog.jim-nielsen.com--2026-intelligence-isnt-enough--dd2462b6.md, raw/articles/collective-speed-isnt-the-sum-of-individual-speed--5ba65187.md, raw/articles/blog.jim-nielsen.com--2026-tide-lifts-all-boats--e619bcd4.md, raw/articles/blog.jim-nielsen.com--2026-license-to-act--14b5afa9.md]
+sources: [raw/articles/blog.jim-nielsen.com--2026-intelligence-isnt-enough--dd2462b6.md, raw/articles/collective-speed-isnt-the-sum-of-individual-speed--5ba65187.md, raw/articles/blog.jim-nielsen.com--2026-tide-lifts-all-boats--e619bcd4.md, raw/articles/blog.jim-nielsen.com--2026-license-to-act--14b5afa9.md, raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c93ea.md]
 ---
 
 
@@ -150,6 +150,21 @@ Jim also notes the irony that Grigsby surfaces:
 The analogy: AI is like the person who prides themselves on their independence — claiming they don't bend to society or need anyone — but then asks to borrow twenty bucks.
 
 Source: [[raw/articles/blog.jim-nielsen.com--2026-tide-lifts-all-boats--e619bcd4.md]]
+
+### A(I)rt-Directed Blog Posts — an abandoned LLM experiment (December 2026)
+
+Nielsen revisited a decade-old decision — he had quit "art-directed" blog posts (a bespoke design per post) because design work gated publishing — and asked whether LLMs changed the calculus: *"With LLMs, might it be worth trying art-directed posts again? I could let the LLM do most of the 'work', and I just nudge it in the right direction?"* He ran two experiments on three of his own recent posts, generating three HTML variants each.
+
+- **Experiment 1 (one-shot)**: fast, all variants responsive by default — but *"These look more like marketing websites than individually curated blog posts. This is slop."*
+- **Experiment 2 (constrained toward Trent Walton's restraint** — one palette, one hero, custom typography): execution improved, but still didn't produce a "yes, that's it" result.
+
+The finding that generalizes beyond his blog is his diagnosis of *why* constraint-prompting didn't rescue it: the LLM *"has been told to style stuff, so I'm gonna style the hell out of everything I can! This is such a junior way of thinking"* — i.e. the model cannot exercise **restraint**, the exact quality he admired in Walton's archives. And the deeper failure was scope, not execution:
+
+> *"what I was trying to do was not just automate coding and design choices, but also automate **editorial decision making**."*
+
+The part he actually needed help with — remembering each post, distilling its primary idea, and deciding whether a visual translation is *substantively additive* — is precisely where the model gave him no confidence to keep iterating. Verdict: **abandoned experiment**; he re-commits to the original priority ordering (write and publish > make posts look good), since LLM help inverts it. A useful practitioner datapoint for [[concepts/ai-slop]] and for the "junior way of thinking" failure mode in agentic design work — automation pressure moves up the stack from code → design → editorial judgment, and the third layer is where it currently breaks.
+
+Source: [[raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c93ea.md]]
 
 ## Key Quotes
 
