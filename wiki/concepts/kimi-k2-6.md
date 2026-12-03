@@ -67,8 +67,8 @@ Active discussions on local deployment viability:
 
 ## Related Models
 
-- [[concepts/kimi-k2-5]] — Previous generation (January 2026)
-- [[concepts/kimi-k2-thinking]] — November 2025 variant
+- [[concepts/kimi-k2-5]] — Previous generation (January 2026) — see enriched page
+- [[concepts/kimi-k2-thinking]] — November 2025 variant (interleaved thinking + tool agent)
 - [[entities/qwen3-6-plus|Qwen3.6 35B MoE]] — Competing open MoE model
 - [[concepts/deepseek-v3]] — Competitor from DeepSeek
 

@@ -370,6 +370,7 @@ Author-stated caveats: benchmaxxing, frontier-switching user assumption, and noi
 - [[concepts/local-llm/model-quantization]] — Quantization methods (GPTQ, AWQ, EXL2, FP8)
 - [[concepts/inference/vllm]] — Continuous batching and PagedAttention
 - [[concepts/ai-lab-subscription-vs-api-economics]] — How token economics shapes the subscription vs API business model debate
+- [[concepts/kimi-k2-thinking]] — early "verbosity tax" datapoint: extended thinking generated ~2.5x more tokens than competitors
 - [[concepts/llm-cost-crisis]] — The growing tension between inference demand and infrastructure capacity
 
 ## Sources

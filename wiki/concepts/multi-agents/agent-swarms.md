@@ -209,7 +209,7 @@ Details: [[concepts/multi-agents/cursor-agent-swarm-architecture]]
 
 ## TODO: Research Items
 
-- [ ] Details of "swarm" concept in MoonshotAI's Kimi-K2.5 training
+- [ ] Details of "swarm" concept in MoonshotAI's Kimi-K2.5 training → now documented in [[concepts/kimi-k2-5]] (self-directed swarm: 100 sub-agents / 1,500 tool calls / 4.5x speedup, trained not orchestrated)
 - [ ] Hybrid architectures combining emergent and hierarchical swarms
 - [ ] Real-world application cases of emergent swarms
 - [ ] Design principles for emergent multi-agent systems with safety guarantees

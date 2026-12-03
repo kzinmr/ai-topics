@@ -1,3 +1,11 @@
+## [2026-12-04] skeleton-enrich-daily: kimi-k2-thinking + kimi-k2-5 enriched from stubs
+
+- **Enriched** [[concepts/kimi-k2-thinking]] (260 B stub → ~6.6 KB): Moonshot's Nov 6 2025 native "thinking agent" — interleaved reasoning + 200-300 sequential tool calls, two-axis test-time scaling (thinking tokens + tool steps), INT4 QAT on MoE components (all benchmarks at INT4), Heavy Mode 8-way parallel rollouts, HF-blocked HLE disclosure (44.9 vs 51.3). New raw: `raw/articles/2025-11-06_moonshotai_kimi-k2-thinking.md` (official blog via Jina Reader) + Fireworks best-open-source-llms raw as secondary.
+- **Enriched** [[concepts/kimi-k2-5]] (272 B stub → ~5.1 KB): Jan 2026 multimodal unification (~15T mixed visual+text continued pretraining, MoonViT 400M), self-directed agent swarm (100 sub-agents / 1,500 tool calls / 4.5x), Fireworks full-parameter RL tuning preview, benchmarks (SWE-V 76.8, GPQA-D 87.6, GSM8K 94.1, AA hallucination 64%, LMArena #1 open).
+- **Backlinks**: [[concepts/test-time-compute]], [[concepts/token-economics]], [[concepts/multi-agents/agent-swarms]] (K2.5 swarm TODO resolved), [[concepts/kimi-k2-6]] Related Models, [[entities/kimi]] Related Pages + updated date.
+- **index.md**: descriptions upgraded for both kimi pages (simple `- ` format section, patch-safe). No page-count change.
+- `status: skeleton` count remains **0** (streak since 2026-10-17); these were `status: stub` concept pages from the 2026-04-25 bulk import. Git history checked — no richer prior versions.
+
 ## [2026-12-03 22:30 UTC] newsletter-wiki-ingest | run 20261203T101300Z completion — Podcast #21 transcript recovered + benchmark-industrial-complex page + 2 references applied
 
 Follow-up to the 18:10 UTC watchdog recovery of the same triage batch (2 take / 2 reference / 4 skip). The watchdog applied both takes at thin depth; this run closed the remaining gaps:

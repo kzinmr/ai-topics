@@ -2467,12 +2467,12 @@
 - [[concepts/kernel-evolve]] — KernelEvolve: Meta's Agentic Kernel Authoring System
 - [[concepts/killed-by-gpt]] — KilledByGPT
 - [[concepts/killswitch-llm-hostile-language]] — KillSwitch (Picheta, HN 215p Oct 17) — deliberately LLM-hostile programming language; refuted in-thread when Claude wrote a KS decompiler/compiler, so language-level obfuscation is not an LLM barrier
-- [[concepts/kimi-k2-5]] — kimi-k2-5
+- [[concepts/kimi-k2-5]] — kimi-k2-5 — K2.5 (Jan 2026): native multimodal (MoonViT 400M), ~15T mixed-token continued pretraining, self-directed agent swarm (100 sub-agents / 1,500 tool calls / 4.5x speedup), full-param RL tuning on Fireworks
 - [[concepts/kimi-k2-6]] — Moonshot Kimi K2.6
 - [[concepts/kimi-k2-7-code]] — Kimi K2.7-Code
 - [[concepts/kimi-k3]] — Moonshot Kimi K3 (2.8T MoE / 104B active official, 1M ctx, 69 KDA + 24 Gated MLA, MXFP4 QAT, MoonViT-V2; SWE-Marathon 42.0 / FrontierSWE 81.2 leads); K3.1 Pro API (Oct 23, AA score 55, open weights promised Nov 4)
 - [[concepts/ripple-65b]] — Ripple-65B (Ricursive Intelligence, Nov 4 2026): dense 65B chip-design-lab model, TerminalBench 2.1 80.52 claimed US open-weight SOTA at ~1/10 cost; US-only comparison chart controversy (HN 336p)
-- [[concepts/kimi-k2-thinking]] — kimi-k2-thinking
+- [[concepts/kimi-k2-thinking]] — K2 Thinking (Nov 2025): interleaved thinking + tool agent (200-300 sequential calls), HLE w/tools 44.9 / BrowseComp 60.2 / SWE-V 71.3 (all INT4 QAT), Heavy Mode 8-way parallel rollouts, HF-blocked HLE disclosure
 - [[concepts/kiran-random-labs]] — Kiran (Random Labs)
 - [[concepts/knowledge-graph-memory-agents]] — Knowledge Graph Memory for AI Agents
 - [[concepts/knowledge-shields]] — Knowledge Shields and Systems Understanding

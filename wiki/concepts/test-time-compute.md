@@ -50,6 +50,7 @@ Per [[queries/test-time-compute-three-axes-2026-09-24]], the compute-vs-accuracy
 - [[concepts/inference-time-compute]] — general concept and economics of inference-side compute
 - [[concepts/chain-of-thought]] — the original cheap TTC technique
 - [[concepts/token-economics]] — cost framing of the same axis
+- [[concepts/kimi-k2-thinking]] — early agent-side instantiation: scaling thinking tokens *and* tool-call steps (Nov 2025)
 
 ## Graph Structure Query
 

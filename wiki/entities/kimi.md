@@ -10,7 +10,7 @@ tags:
   - china
   - open-source
 created: 2026-04-30
-updated: 2026-11-28
+updated: 2026-12-04
 type: entity
 sources: ["raw/articles/2026-05-04_nathanbenaich-state-of-ai-may-2026.md", "[[raw/articles/2026-06-03_solo-ai-agency-kimi-2-6]]", "[[raw/articles/2026-06-13_fireworks-ai_kimi-k2p7-code]]", "raw/articles/simonwillison.net--2026-jul-16-kimi-k3--ac21263e.md", "raw/articles/2026-05-10_fireworks-ai_kimi-qkclip.md", "raw/articles/simonwillison.net--2026-oct-23-kimi-k31-pro--a41c8d02.md"]
 sources:
@@ -408,9 +408,9 @@ action problem there" (ianm218).
 
 ## Related Pages
 
-- [[concepts/kimi-k2-5]] — Previous generation (January 2026)
+- [[concepts/kimi-k2-5]] — Previous generation (January 2026) — native multimodal + agent swarm v1
 - [[concepts/kimi-k2-6]] — Technical deep dive on K2.6 architecture
-- [[concepts/kimi-k2-thinking]] — November 2025 reasoning variant
+- [[concepts/kimi-k2-thinking]] — November 2025 reasoning variant (interleaved thinking + 200-300 tool calls, INT4 QAT)
 - [[concepts/deepseek-v3]] — Competitor from DeepSeek
 - [[entities/qwen3-6-plus|Qwen3.6 35B MoE]] — Competing open MoE model
 - [[concepts/open-model-consortium]]
