@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-11-30
 
-## Entities (987 pages)
+## Entities (988 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -403,6 +403,7 @@
 - [[entities/hermes-agent]] — Hermes Agent Architecture
 - [[entities/hightouch]] — Hightouch — composable CDP ($150M @ $2.75B, Goldman Sachs/Bain CV); source of the calibrated-escalation decision-model→frontier benchmark series (Jev+Opus IDR judging, HN 488p, Nov 2026)
 - [[entities/hetzner-ai]] — Hetzner AI — German cloud provider entering the LLM inference market with competitive GPU-backed endpoints and European AI sovereignty positioning
+- [[entities/hetzner-inference-api]] — Hetzner Inference API — EU-hosted managed open-weight LLM serving (launch 2026-12-01, HN 563p); OpenAI+Anthropic-compatible, zero data retention, GDPR/ISO 27001, prompt caching; GLM 5.3 Flash (320B, 1M ctx) €0.10/M in / €0.40/M out (vendor-reported, confidence medium)
 - [[entities/hex-technologies]] — Hex Technologies; agentic notebooks, conversational analytics, DataBench benchmark (Aug 2026); Notebook Agent prompting guide (Sep 2025); Hex 4.0 rewrite (Oct 2026); Hero self-improving agent observability (Nov 2026)
 - [[entities/hidream-o1-image]] — HiDream-O1-Image
 - [[entities/hilary-mason]] — Hilary Mason
@@ -994,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2435 pages)
+## Concepts (2438 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1325,6 +1326,7 @@
 - [[concepts/ai-and-software-engineering]] — AI and Software Engineering
 - [[concepts/ai-hallucination-factuality]] — AI Hallucination and Factuality — Types, causes, detection, and mitigation of LLM factual errors; sycophancy, RAG grounding, benchmark overview
 - [[concepts/ai-adoption-barbell]] — AI Adoption Barbell Distribution — Enterprise AI usage follows a 10-70-20 barbell; binary adoption metrics mask the skill spectrum; power users burn 90% of tokens; solution: diagnostic training, skill publishing, background agents
+- [[concepts/ai-adoption-org-design]] — AI Adoption as an Org Design Problem (Kevin Mannix) — enterprise AI rollout is a structural org-design problem not a tech problem; top-down mandates (Proton CEO berating, Meta tokenmaxxing reversal, Goldman ban) fail via incentive/structure mismatch; cloud-transition analogy (DevOps/SRE, Strangler Fig, Will Larson rollout); cultivate not comply, impact not tokens (HN 168p, Nov 2026)
 - [[concepts/ai-adoption-failures-and-enterprise-psychosis]] — AI Adoption Failures and Enterprise AI Psychosis
 - [[concepts/ai-api-abuse]] — AI API Abuse
 - [[concepts/ai-as-abstraction-layer]] — ai-as-abstraction-layer
@@ -1561,6 +1563,7 @@
 - [[concepts/ambient-agents]] — Ambient Agents
 - [[concepts/american-fuzzy-lop]] — American Fuzzy Lop
 - [[concepts/anastasia-stasenko]] — Anastasia Stasenko
+- [[concepts/anatomy-of-ai-kill-chain]] — Anatomy of an AI Kill Chain (Airwars) — six-stage AI targeting cycle (Sensor/Data, Surveillance, Intel/ID, Selection, Strike, Assessment) mapping each commodity ML technique (CNN anomaly detection, LLM translation/scoring, decision-tree social scoring, RNN terminal guidance) to its failure mode; automation bias, overclassification, accountability vacuum; real cases (Righteous, Gaza bicycle, 13,000 Iran targets) (HN 140p, Dec 2026)
 - [[concepts/andrew-plotkin]] — andrew-plotkin
 - [[concepts/ansible]] — Ansible
 - [[concepts/antangelmed]] — AntAngelMed
@@ -2110,6 +2113,7 @@
 - [[concepts/event-driven-architecture-eda]] — Event-Driven Architecture (EDA)
 - [[concepts/evoontology-self-evolving-ontology-data-agents]] — EvoOntology — self-evolving ontology/semantic layer that closes the agent-data gap for data agents; incremental machine-readable semantics over heterogeneous data, evolving as the agent meets new data/tasks (arXiv 2609.15779)
 - [[concepts/excessive-agency]] — Excessive Agency in AI Agents
+- [[concepts/ext-ebpf-agent-harness]] — ext (eBPF-inspired verifiable agent harness, UT Austin) — agents write execution policies (compaction, reasoning effort, budget guards) via typed hooks; an SMT (Z3) verifier proves each satisfies operator invariants before load; eBPF not exokernel as the mental model; 550+ runs zero violations, $0.30 budget enforced 6/6; RL-trains Qwen3.5-9B policy generation 12.5% to 97.8% (HN 172p, Dec 2026; authors' benchmarks)
 - [[concepts/exploration-benchmarks]] — ExplorationBench — benchmarks whether agents explore to build accurate world models (not just exploit known state); long-horizon agentic exploration evaluation (arXiv:2609.30199, Sep 2026)
 - [[concepts/exec-plans]] — Execution Plans
 - [[concepts/exhaustive-agentic-search]] — Exhaustive Agentic Search — Filesystem Metaphor and BEAM Traversal

@@ -2,7 +2,7 @@
 title: "Space GPUs"
 type: concept
 created: 2026-04-10
-updated: 2026-11-30
+updated: 2026-12-03
 tags:
   - concept
   - infrastructure
@@ -57,6 +57,8 @@ At GTC 2026 (March 16–17), NVIDIA CEO Jensen Huang announced the **"Vera Rubin
 - Designed to reduce downlink bandwidth by processing satellite data at the edge
 
 NVIDIA confirmed six aerospace partners working on orbital integration: **Aetherflux, Axiom Space, Kepler Communications, Planet Labs, Sophia Space, and Starcloud**.
+
+> **Update — December 2026: NVIDIA partners with SpaceX.** The Next Platform reported (2026-12-02; HN front page ~477 points) that **Nvidia has partnered with SpaceX to launch data centers into space**, pairing Nvidia's space-grade GPU roadmap (the Vera Rubin Space-1 module above) with SpaceX's launch cadence and Starlink-scale satellite manufacturing. This is the first direct NVIDIA–SpaceX tie-up for orbital compute and concretizes the vertical-integration thesis that had previously run through the SpaceX–xAI merger rather than through Nvidia's own partner list. *(Full paywalled body not captured; recorded at headline level — `confidence: medium`.)*
 
 > "Space computing, the final frontier, has arrived. As we deploy satellite constellations and explore deeper into space, intelligence must live wherever data is generated." — **Jensen Huang**
 
@@ -170,3 +172,4 @@ Most experts consider this **optimistic**. Brandon Lucia (Carnegie Mellon) calls
 - [Dylan Patel — Deep dive on the 3 big bottlenecks to scaling AI compute](https://www.dwarkesh.com/p/dylan-patel)
 - [Research: Elon's AI ASIC Bet and the Limits of GPUs in Space](https://research.33fg.com/analysis/elon-s-ai-asic-bet-and-the-limits-of-gpus-in-space) (January 2026)
 - [SpaceX's xAI Acquisition: Pioneering Orbiting AI Data Centers](https://applyingai.com/2026/04/spacexs-xai-acquisition-pioneering-orbiting-ai-data-centers-and-the-future-of-space-based-compute/) (April 2026)
+- [The Next Platform: Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026-12-02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) (December 2026)

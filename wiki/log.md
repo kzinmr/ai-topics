@@ -3,6 +3,26 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-03 11:45 UTC] active-crawl | 4 new pages (1 entity, 3 concepts) + 1 enrichment; index counters entities 987→988, concepts 2435→2438
+
+**Discovery**: HN Algolia front-page scan (4-day window) + relevance queries. Tirith-safe ASCII-only patterns; /tmp scripts suffixed `_v38` after a sibling `/tmp/ac_hn_7742.py` collision. Directory-level dedup (`ls concepts/|grep` + `grep log.md`) cleared TrnRT / hybrid-reasoning / sglang-KV / weight-space / codegolf / ctgt as already covered; excluded the NSA/post-quantum cluster and the Dwarkesh internal-external-gap essay (both captured same-day by blog-wiki-ingest at 10:00/10:45 UTC).
+
+**New pages**:
+
+- **`entities/hetzner-inference-api`** — Hetzner's EU-hosted managed open-weight LLM serving product (HN front page 2026-12-01, ~563p). OpenAI+Anthropic API compatible, zero data retention, GDPR/ISO 27001 own-data-centers, prompt caching, renewable/waterless. Catalog GLM 5.3 Flash (zai-org, 320B, 1M ctx, €0.10/M in / €0.40/M out), GLM 5.3, Kolibri 1, BGE M3. Vendor-reported pricing → `confidence: medium`. Complement (not overwrite) of existing `entities/hetzner-ai`. Raw `raw/articles/2026-12-03_hetzner-inference-api-launch.md`.
+- **`concepts/ext-ebpf-agent-harness`** — ext (UT Austin InfraAI/LDOS, Wang & Akella, HN 172p): eBPF-not-exokernel agent harness; agents author execution policies via typed restricted-language hooks, an SMT (Z3) verifier proves operator invariants before load; works with Claude Code unmodified. Exokernel analogy breaks because bad policies hurt the operator. Authors' benchmarks: 550+ runs zero violations, $0.30 budget enforced 6/6, compaction-thrashing 0/204→204/204, RL-trains Qwen3.5-9B policy-gen 12.5%→97.8% → `confidence: medium` (first-party, code unreleased). Raw `..._ext-ebpf-agent-harness.md`. Cross-ref'd to shirudo-ebpf-shield-runtime (containment vs specialization contrast).
+- **`concepts/anatomy-of-ai-kill-chain`** — Airwars interactive investigation (HN 140p): six-stage AI targeting cycle mapping each commodity ML technique (CNN anomaly detection, LLM translation/social classification, decision-tree social scoring, random-forest link analysis, RNN terminal guidance) to its failure mode; automation bias, civilian overclassification, accountability vacuum; real cases (Operation Righteous, Gaza bicycle, 13,000 Iran targets, 2-of-6-stages human-in-loop). `confidence: high` (Airwars/AI Now/Cambridge named authors). Raw `..._anatomy-of-ai-kill-chain-airwars.md`.
+- **`concepts/ai-adoption-org-design`** — Kevin Mannix, Cottage Industry (HN 168p): enterprise AI rollout is org design, not tech; top-down mandates fail (Proton CEO berating an employee, Meta tokenmaxxing reversal, Goldman Sachs ban); cloud-transition analogy (AWS/Netflix/Capital One, DevOps/SRE emergence), Strangler Fig + Will Larson rollout patterns, cultivate-not-comply, incentivize impact not tokens. Raw `..._ai-adoption-org-design-problem.md`.
+
+**Enrichment (0 new pages)**:
+
+- **`concepts/space-gpus`** — added December 2026 update: NVIDIA–SpaceX partnership to launch data centers into space (The Next Platform, HN 477p). Headline-level, paywalled body not captured → `confidence: medium`. +1 source, `updated` bumped. Raw `..._nvidia-spacex-space-datacenters.md`.
+
+**Extraction notes**: hetzner.com is server-rendered (plain urllib OK, nav boilerplate sliced off). airwars interactive and Substack (cottageindustry.ai) both extracted fully via paragraph regex. marcarea.com freelance piece 404'd direct + jina 403 — deferred (low AI-novelty, off-core). ebpf post URL needed trailing-slash-stripped variant (`.../agent-harnesses-need-their-ebpf` without final slash) to resolve.
+
+**Bookkeeping**: index.md hard-anchor insertions verified in-neighborhood (±1); tag validator passed all 4 new pages; all wikilink targets existence-checked (corrected `concepts/openrouter`→`entities/openrouter`).
+
+
 ## [2026-12-03 10:45 UTC] blog-wiki-ingest | triage JSON recovered from output file — 3 takes (1 duplicate), 3 references applied
 
 **Upstream**: `blog-triage` (job `58c2f4a7e1bd`) pre-run reported `failed to parse JSON response from blog-triage output` (output file 1,084 lines). The pipeline checkpoint `cron/data/blog_ingest/triage_latest.json` was valid (`checkpoint_run_id: 20261203T100030Z`, 3 take / 3 reference / 7+batch skip) and was used directly — no rebuild needed.
