@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "run_id": "20261204T101048Z",
+  "triaged_at": "2026-12-04T10:12:00+00:00",
+  "checkpoint_path": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 5,
+  "relevant_count": 2,
+  "items": [
+    {
+      "message_id": "<20261203225130.3.4078cd98971ba795@mg-d1.substack.com>",
+      "subject": "True Positive Weekly #187",
+      "date": "2026-12-03",
+      "source": "AI Weekly (Substack, publication_id=61455)",
+      "canonical_url": "https://open.substack.com/pub/aiweekly/p/true-positive-weekly-187-d39",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-03-true-positive-weekly-187.md",
+      "relevance": true,
+      "importance": "high",
+      "tags": ["ai-news", "weekly-digest", "llm-ecosystem"],
+      "reason": "AI Weekly's True Positive Weekly is a curated weekly digest of LLM/AI agent developments (research, open-source releases, industry news). Directly aligned with wiki scope. Worth full ingest and extraction of notable items into concepts/events pages.",
+      "suggested_action": "full_ingest"
+    },
+    {
+      "message_id": "<20261204040151.3.2510465a14b63974@mg-d1.substack.com>",
+      "subject": "The Everything Store Now Sells Annapurna Silicon",
+      "date": "2026-12-04",
+      "source": "SemiAnalysis (Substack, publication_id=6349492)",
+      "canonical_url": "https://open.substack.com/pub/semianalysis/p/the-everything-store-now-sells-annapurna",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-04-the-everything-store-now-sells-annapurna-silicon.md",
+      "relevance": true,
+      "importance": "high",
+      "tags": ["ai-infrastructure", "ai-chips", "amazon", "annapurna-labs", "semiconductor"],
+      "reason": "SemiAnalysis deep-dive on Amazon selling Annapurna Labs silicon externally — AI accelerator/custom-silicon strategy, directly relevant to the AI inference/training infrastructure and hardware entities in the wiki (AWS Trainium/Inferia, custom silicon landscape).",
+      "suggested_action": "full_ingest"
+    },
+    {
+      "message_id": "<20261203130207.3.5bf6bd9644aa8623@mg2.substack.com>",
+      "subject": "Why put data centres in space?",
+      "date": "2026-12-03",
+      "source": "The Signal (Substack, publication_id=293154, author Alex Banks)",
+      "canonical_url": "https://open.substack.com/pub/thesignal/p/why-put-data-centres-in-space",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-03-why-put-data-centres-in-space.md",
+      "relevance": true,
+      "importance": "low",
+      "tags": ["ai-infrastructure", "data-centres", "space-computing"],
+      "reason": "Peripheral AI-infrastructure topic (orbital data centres, energy constraints for AI compute). Tangentially relevant to data-center/energy concept pages; monitor only unless it contains substantive AI-compute analysis.",
+      "suggested_action": "monitor_only"
+    },
+    {
+      "message_id": "<20261203.190815.c81bdd22@mta8>",
+      "subject": "The US government and Big Tech: switch your encryption now",
+      "date": "2026-12-03",
+      "source": "beehiiv newsletter (opaque redirect links)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-03-the-us-government-and-big-tech-switch-your-encryption-now.md",
+      "relevance": false,
+      "importance": "low",
+      "tags": ["security", "encryption"],
+      "reason": "Post-quantum encryption / security policy topic, outside LLM/AI agent wiki scope. No AI angle detectable from subject; all links are opaque beehiiv redirects.",
+      "suggested_action": "skip"
+    },
+    {
+      "message_id": "<20261203221522.3.42da4be9d322a164@mg-d0.substack.com>",
+      "subject": "6 mistakes to avoid when searching for a job",
+      "date": "2026-12-03",
+      "source": "Elena Verna (Substack, publication_id=1435249)",
+      "canonical_url": "https://open.substack.com/pub/elenaverna/p/6-mistakes-to-avoid-when-searching",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-03-6-mistakes-to-avoid-when-searching-for-a-job.md",
+      "relevance": false,
+      "importance": "low",
+      "tags": ["career", "growth"],
+      "reason": "Career/growth advice newsletter; no AI/LLM content indicated. Out of scope.",
+      "suggested_action": "skip"
+    }
+  ],
+  "notes": [
+    "All raw digests contain only opaque substack/beehiiv redirect URLs; downstream wiki-ingest must resolve the canonical post URLs above before scraping full article text.",
+    "No critical-priority items in this batch."
+  ]
+}
