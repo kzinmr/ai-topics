@@ -3774,3 +3774,6 @@ research-grade pages from genuinely uncovered material:
 
 ## 2026-12-01 09:30 JST — hot-post (morning)
 - Drafted `inbox/trending-reports/hot-post-2026-12-01-0930.md`: on-policy orthodoxy critique via [[concepts/pedagogical-rl]] (Chakraborty/Ziems/Huang/Jiang/Bedi/[[entities/omar-khattab]], 2026-05-14). MATH hard 8% → 48.6% vs Teacher RL 44.7%; AIME 2020–2024 22.5% pass@4; 2–3x fewer rollouts on Reasoning-Intensive Regression. Contrasted with [[concepts/multi-teacher-on-policy-distillation]] (MiMo-V2-Flash / GLM-5 / Nemotron-Cascade 2 / DeepSeek-V4; NVIDIA teacher checkpoints on HF) and [[concepts/system-prompt-learning]] / [[concepts/ruler-openpipe-art]] as orthogonal reward-side work. T1 slop grep: NO_SLOP_FOUND; wikilink MISSes: 0; typo check: NO_TYPO.
+
+## 2026-12-04 15:00 UTC — weekly graph analysis
+- Generated queries/wiki-graph-analysis-weekly-2026-12-04.md (3587 pages). 567 orphans (549 genuine, 485 content-rich), 3839 broken link refs (2282 unique targets), 85 dupe-stem + 111 dupe-title groups, 1560 stale. Top actions: normalize 3 broken link-forms (~600 refs), consolidate same-namespace forks (deliberate-coder/deliberatecoder, alpha-proof-nexus, deer-flow, dspy-rlm, openclaw-ecosystem, throw-away-draft), dedupe ~55 topic-tree relocations, link content-rich orphans from hubs.

@@ -3623,6 +3623,7 @@
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs
 - [[queries/wiki-graph-analysis-weekly-2026-11-20]] — Weekly Wiki Graph Analysis (2026-11-20) — 3,456 pages; 460 orphans, 2,581 raw broken links, 17 dup groups, 330 oversized
 - [[queries/wiki-graph-analysis-weekly-2026-11-20-annotations]] — Adjudicated verdicts for the 2026-11-20 graph report (companion to the raw report)
+- [[queries/wiki-graph-analysis-weekly-2026-12-04]] — Weekly Wiki Graph Analysis (2026-12-04) — 3,587 pages; 549 genuine orphans (485 content-rich), 3,839 broken link refs (2,282 unique; ~600 from 3 link-form bugs), 85 dupe-stem + 111 dupe-title groups (most = topic-tree relocations), 1,560 stale
 - [[queries/wiki-graph-analysis-weekly-2026-11-27]] — Weekly Wiki Graph Analysis (2026-11-27) — 3,541 pages; 493 orphans (+33, tracks creation), 3,574 raw broken links (inflated by generator counting), 17 dup groups (0 merges), 335 oversized, 2,566 stale, 0 tag violations
 - [[queries/wiki-graph-analysis-weekly-2026-11-27-annotations]] — Adjudicated verdicts: all 17 dup groups = already-redirected/false-positive/legit-split; real index gaps = 2 dir-hubs missing index.md (browser-agent, training); empty-`[[]]` backlog drained 278→1; 5-item missing-page queue escalated (cursor, claude-opus-4-7, intelligence-explosion, huggingface, ben-clavie)
 
