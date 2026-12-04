@@ -1,0 +1,20 @@
+{
+  "archived_at": "2026-12-04T11:01:28.982600+00:00",
+  "triage_run_id": "20261204T101048Z",
+  "source": "newsletter",
+  "summary_ja": "run 20261204T101048Z は5件のニュースレター（TPW#187, SemiAnalysis Annapurna, The Signal 宇宙DC, 暗号化 beehiiv, Elena Verna キャリア）。take 2件: SemiAnalysis の Annapurna マーチャントシリコン深掘り（Trn3SR 4GB SRAM・2200 tok/s・Ergo 1.1T MoE アーキテクチャ・Graviton5 外部販売 — custom-ai-silicon.md / amazon-ergo.md の明確なギャップ）と、Vercel AI Gateway Production Index 11月号（decision models 26%・Jev 支配・Anthropic 2:1 — 新規ページ候補）。reference 8件、skip 3バッチ（約70本のUIリンクを一括化）。両 take の本文全文は raw/newsletters/ に保存済み。",
+  "decisions": [
+    {
+      "item_id": "skip-substack-ui-noise-batch",
+      "source": "newsletter",
+      "source_name": "batch: True Positive Weekly #187 + SemiAnalysis Annapurna + The Signal + Elena Verna",
+      "title": "Substack UI chrome / profile / OAuth redirect links (batch)",
+      "url": null,
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 各ニュースレターの 20 リンクの大半は Substack UI チャーム（play_card, submitLike, action=post-comment, action=share, app-store リダイレクト, email-read-in-app）、著者/読者プロファイルリンク（@myronxie, @afzalahmad, @wegachu, @julienmartinprin, @kimbobachen, @aiweekly, profile/21783302-dylan-patel, profile/160965795-daniel-nishball, profile/263820510-reyk-knuhtsen, profile/326649274-kimbo-chen, profile/454479872-bryan-shan）、およびメールセッション認証を要する OAuth/UUID リダイレクト（substack.com/redirect/2/eyJ..., redirect/<uuid>）で解決不能・価値ゼロ。Noise フィルタリング表に従い一括スキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Batch skip: ~70 Substack UI/redirect/profile links across the 4 Substack items in this batch (audio player chrome, like/comment/share actions, app-store prompts, author+reader profile pages, email-session OAuth redirects)."
+    }
+  ]
+}

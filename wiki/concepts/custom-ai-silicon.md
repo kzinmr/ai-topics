@@ -1,7 +1,7 @@
 ---
 title: Custom AI Silicon
 created: 2026-05-27
-updated: 2026-11-28
+updated: 2026-12-04
 type: concept
 tags:
   - concept
@@ -220,6 +220,26 @@ Seven months after the training-side assessment, SemiAnalysis published a cycle-
 
 This flips the historical framing — Trainium was "inference-strong, training-weak" — into a chip now credible on **both** sides, with inference margins as the wedge. See [[concepts/ai-benchmarks/agentx-inferencex]] for the benchmark it runs on, and [[concepts/trnrt-trainium-inference-engine]] for the third-party open serving engine on Trainium2. (Source: raw/newsletters/2026-11-27-semianalysis-trainium3-inferencex-full-body.md)
 
+## Annapurna Goes Merchant: Re:Invent 2026 Deep Dive (SemiAnalysis, December 2026)
+
+SemiAnalysis's Re:Invent 2026 deep dive ("The Everything Store Now Sells Annapurna Silicon", 2026-12-04) documents Amazon's shift from internal-only silicon to **selling Annapurna Labs chips externally on a merchant basis** — not just Trainium, but Graviton CPUs too — after Trainium3 validated on InferenceX with superior perf/$ vs GB300.
+
+**Amazon Ergo (open-weights model, from the hardware side):**
+- **1.1T-parameter MoE** from Amazon Frontier Model Research (FMR). Architecturally **conservative — no innovation since DeepSeek R1 (Jan 2025)**: no attention-sink/gated-attention massive-activation work, no hyper-connections. Two distinctive choices: FFN experts use **ReLU^2** (popularized by Keller Jordan's NanoGPT speedruns and the Nemotron line) instead of SwiGLU, and a **gated residual stream** (variance-preserving residual gate on top of Sandwich Norm) plus liberal normalization (per-head QK-norm) to stabilize training and ease quantization. See [[concepts/amazon-ergo]] for the release/licence side.
+
+**Trainium3SR (Trn3SR) — SRAM decode chip:**
+- New dedicated **low-latency decode** chip: **4 GB SRAM per package** — the largest per-chip SRAM except wafer-scale Cerebras, and **~8x the Nvidia Groq LP30's 500 MB** — with **~400 TB/s SRAM bandwidth** per chip.
+- Serves **1.1T Ergo at 2,200 tokens/s/user, 5x** versus Trn3 alone. Context: Cerebras CS-3 measured **981 tok/s/user on Kimi K2.6** (10K:500 input:output, single-turn, ~20 wafers) — so these speeds come at very high cost; CS-4 doubles bandwidth per wafer.
+- **Decode-only architecture**: prefill servers shard KV cache by layer and push it over **EFA into a DDR5 DRAM pool** in the Trn3SR sleds; chips pull KV into SRAM when free; the model is pipelined across chips (contiguous layer groups, across sleds/racks).
+- Two modes: **UltraSpeed** (entire decode on Trn3SR) and **UltraEfficient** (attention-FFN **disaggregation (AFD)**, analogous to NVIDIA pairing Groq LPX with Rubin — MoE layers on Trn3SR, global-attention elsewhere).
+- **System**: reuses the Trainium3 PDS air-cooled rack; new 2U compute sled with **8 Trn3SR packages = 32 GB SRAM/sled** (approaching WSE-3's 44 GB/wafer), one 1.6T **Nitro v7** NIC, 4 CXL-controlled DDR5 DRAM canisters, two tiers of PCIe Gen6 switches; intra-tray chip mesh + NeuronLink v3 backplane to cross-sled switches.
+
+**Trainium4 / networking:** Teton-4 scale-up networking (big-max copper and plus optical versions), Trainium4 details and SRAM-chip-arena positioning previewed in the article.
+
+**Graviton5 merchant silicon:** Graviton5 expansion for external customers — **C9gn** is the only standalone Graviton5 family paired with the new **1.6 Tbps Nitro v7** card and **5th-gen EFA**; each 192-core socket gets 800 Gbps (600 customer / 200 system+storage), up to 50% higher packet-processing perf and 2x internet-gateway bandwidth vs C8gn — the merchant-CPU wedge alongside Trainium.
+
+(Sources: raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md; vLLM blog 2026-12-01 on Ergo; vLLM PR #35264)
+
 ## Implications
 
 ### For the GPU Market
@@ -246,3 +266,5 @@ The custom silicon boom means more choice and lower costs:
 - [[concepts/inference]] — Inference as the dominant AI workload
 - [[concepts/gpu-vram-fundamentals]] — GPU memory and bandwidth fundamentals
 - [[concepts/compute-scaling-bottlenecks]] — SRAM vs HBM tradeoffs in AI hardware
+- [[concepts/amazon-ergo]] — Amazon's 1.1T MoE open-weights model (licence + strategy view)
+- [[concepts/ai-gateway-production-index]] — demand-side production traffic index (Vercel AI Gateway)

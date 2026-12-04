@@ -1,3 +1,16 @@
+
+## [2026-12-04 11:10 UTC] newsletter-wiki-ingest | run 20261204T101048Z | recovery: upstream triage died on output-length truncation; triage rebuilt from checkpoint + inbox summary
+
+- **Takes applied (2)**:
+  - **SemiAnalysis "The Everything Store Now Sells Annapurna Silicon" (Dec 4)** -> new section "Annapurna Goes Merchant: Re:Invent 2026 Deep Dive" in [[concepts/custom-ai-silicon]] (Trn3SR SRAM decode chip: 4GB SRAM/package, ~400TB/s, 2,200 tok/s/user on 1.1T Ergo = 5x Trn3, UltraSpeed/UltraEfficient-AFD modes, DDR5 KV pool over EFA, sled/rack topology; Ergo 1.1T MoE conservative architecture: ReLU^2 FFN, gated residual + Sandwich Norm; Trainium4/Teton-4; Graviton5 C9gn merchant offering w/ Nitro v7 1.6Tbps + EFA5) + hardware supplement section in [[concepts/amazon-ergo]] + Dec-4 publication entry in [[entities/semianalysis]]. Full-body raw saved: raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md (76 paras).
+  - **Vercel AI Gateway Production Index Nov 2026** (curated by TPW #187) -> new page [[concepts/ai-gateway-production-index]] (100T tokens/month; decision models 26% of requests / 0.53% of spend; Jev/TypeSafe AI ~4x Anthropic requests, $1:$64 spend ratio; Anthropic wins new teams 2:1; voice 2.6x since July; >50% of LM requests to models <2 months old). Full-body raw: raw/newsletters/2026-12-03-vercel-ai-gateway-production-index-november-2026-FULL.md (43 paras).
+- **References (8)**: 7 TPW #187 curated links + The Signal space-datacentres item -> new "Newsletter Issues / TPW #187" section in [[entities/andriy-burkov]].
+- **Skips (3 batch rows, ~73 links)**: beehiiv encryption-policy digest (out of scope), Elena Verna career newsletter (out of scope), Substack UI/OAuth/profile link batch.
+- **index.md**: +1 concept page (2444), new ai-gateway-production-index entry; Last updated -> 2026-12-04.
+- **Tags used**: ai-gateway, inference, model-economics, voice, vercel, anthropic, openai, token-economics (all existing SCHEMA tags).
+
+---
+
 ## [2026-12-04] skeleton-enrich-daily: kimi-k2-thinking + kimi-k2-5 enriched from stubs
 
 - **Enriched** [[concepts/kimi-k2-thinking]] (260 B stub → ~6.6 KB): Moonshot's Nov 6 2025 native "thinking agent" — interleaved reasoning + 200-300 sequential tool calls, two-axis test-time scaling (thinking tokens + tool steps), INT4 QAT on MoE components (all benchmarks at INT4), Heavy Mode 8-way parallel rollouts, HF-blocked HLE disclosure (44.9 vs 51.3). New raw: `raw/articles/2025-11-06_moonshotai_kimi-k2-thinking.md` (official blog via Jina Reader) + Fireworks best-open-source-llms raw as secondary.

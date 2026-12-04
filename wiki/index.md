@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-11-30
+> Last updated: 2026-12-04
 
 ## Entities (988 pages)
 
@@ -995,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2443 pages)
+## Concepts (2444 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1039,6 +1039,7 @@
 - [[concepts/ai-engineering-dekilling]] — AI engineering de-skilling — the erosion of code comprehension and debugging skill from 100% AI-mandate orgs and 'brain fry': r/ClaudeCode one-year retrospective (HN 129pts), Kuhne's manual-coding regimen (HN 306pts), Goldman's engineer-only Claude Code restriction; distinct from cognitive-deskilling (knowledge work) and agent model drift (infra)
 - [[concepts/agent-selected-hardware]] — Agent-Selected Hardware (Geoff Stearns, HN 75): when agents install device firmware, hackability/open firmware become competitive product features; M-Vave FM-1 GPLv3 case; recoverable installs as agent-safety infra
 - [[concepts/ai-generated-code-open-source]] — AI-generated code should be open source — Jankiewicz's license-laundering + uncopyrightability argument (Monkey Selfie / CC0), 1174p HN thread and its 'licenses need copyright' / 'OSS = human-validated code' rebuttals (Nov 2026)
+- [[concepts/ai-gateway-production-index]] — AI Gateway Production Index — Vercel's monthly 100T-token/production-traffic report: decision models 26% of requests for 0.53% of spend (Jev/TypeSafe AI dominance), Anthropic wins new teams 2:1, voice 2.6x since July, >50% of LM requests to models <2 months old (Nov 2026)
 - [[concepts/anthropic-metr-regulatory-capture]] — Anthropic-METR regulatory-capture allegations (kevinnbass, HN 140p): evaluator funding entanglement debate, contested
 - [[concepts/nsa-post-quantum-migration-advisory]] — NSA 2026-12-02 advisory to migrate immediately to NIST PQC (ML-KEM/ML-DSA); 8-lab joint statement, WireGuard v2 + OpenSSH PQC same week, and the NSA-vs-NIST hybrid-deployment fight; first security-policy event whose timing is inseparable from an AI cryptanalysis result
 - [[concepts/nvdriver-clean-room-reimplementation]] - Nvdriver LLM Clean-Room Driver - Rust Nvidia GPU driver; 'clean-room' invalid once an LLM (trained on possible source) is the author; access+substantial-similarity standard

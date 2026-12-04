@@ -2,7 +2,7 @@
 title: "Amazon Ergo"
 type: concept
 created: 2026-12-02
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [open-weight, amazon, model-release, aws, model-economics, open-source, business-model, us-china-ai-race]
 confidence: medium
 related: ["[[concepts/open-source-ai]]", "[[concepts/open-weight-vs-closed-llm-gap]]", "[[concepts/open-weights-licensing-tightening]]", "[[concepts/open-weight-ai-regulation]]"]
@@ -44,6 +44,15 @@ Ergo is best understood as **open-washing with a compute hook**: genuinely open 
 The HN thread (item 50718402, 1,795p) hardened the strategic reading: the $20M-as-a-service clause is widely interpreted as protecting AWS inference margin (`suthakamal`, `RussianCow` — "designed specifically to run on their hardware", same playbook as Aurora/ElastiCache), while `hgoel` and `whateveracct` read it as a government-adjacent move to give the Western market a non-Chinese open-weight option and undercut Anthropic/OpenAI oligopoly pricing. Amazon's partial ownership of both Anthropic and OpenAI (`conradkay`) complicates the "undercut the labs" reading — Bedrock monetizes all of them.
 
 A beehiiv AI digest the same day framed the release as "Amazon releases Ergo, **America's strongest open model**" — a narrative that only holds comparatively: per Artificial Analysis v5 (~38), Ergo tops *US* open weights (above Thinking Machines' Inkling 2 Small) but trails China's Kimi K3.1 Pro (low 40s). The claim's real content is the gap-closing: six months behind closed GPT-5.5, the first US open-weight model in the 4–6-month band Chinese models have held. See [[concepts/amazon-ergo-interconnects-podcast-21]] for Lambert's quantitative check on the same framing.
+
+## Hardware & architecture detail (SemiAnalysis, 2026-12-04)
+
+SemiAnalysis's Re:Invent deep dive adds the silicon-side picture the official post omits: Ergo is a **1.1T-parameter MoE** whose architecture is deliberately **conservative — nothing new since DeepSeek R1** (no gated attention / attention-sink work, no hyper-connections), with two exceptions: **ReLU^2 FFN experts** (NanoGPT-speedrun / Nemotron lineage, instead of SwiGLU) and a **variance-preserving gated residual stream on top of Sandwich Norm** (plus per-head QK-norm), all aimed at training stability and quantization friendliness rather than benchmark wins.
+
+Ergo is also the launch model for **Trainium3SR (Trn3SR)**, Amazon's new SRAM-based decode chip (4 GB SRAM/package, ~400 TB/s, 2,200 tok/s/user = 5x Trn3 alone; UltraSpeed vs UltraEfficient/AFD modes). Amazon is now selling Annapurna silicon externally on a merchant basis (Trainium + Graviton5). Full hardware breakdown: [[concepts/custom-ai-silicon#Annapurna Goes Merchant: Re:Invent 2026 Deep Dive (SemiAnalysis, December 2026)]].
+
+(Source: raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md)
+
 ## Related Pages
 
 - [[concepts/amazon-ergo-interconnects-podcast-21]] — Nathan Lambert's Interconnects Podcast #21 reaction (Ergo + US-China gap + 2027 RSI)
@@ -58,5 +67,6 @@ A beehiiv AI digest the same day framed the release as "Amazon releases Ergo, **
 
 - Raw: [[raw/articles/2026-12-02_aboutamazon_amazon-ergo]]
 - HN discussion: https://news.ycombinator.com/item?id=50718402
+- SemiAnalysis Re:Invent 2026 deep dive: raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md
 - Primary: https://www.aboutamazon.com/amazon-ergo
 - Same-day beehiiv digest ("America's strongest open model" framing): `raw/newsletters/2026-12-02-amazon-releases-ergo-america-s-strongest-open-model.md`

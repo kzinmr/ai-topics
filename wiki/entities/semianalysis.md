@@ -2,7 +2,7 @@
 title: "SemiAnalysis"
 type: entity
 created: 2026-05-20
-updated: 2026-11-26
+updated: 2026-12-04
 tags:
   - company
   - lab
@@ -30,6 +30,7 @@ sources:
   - raw/newsletters/2026-07-06-nvidia-gpu-debt-backstop-unleashes-the-ai-project-trinity-capital-offtake-and-da.md
   - raw/newsletters/2026-08-07-gemini-is-cooked-but-gcp-is-cooking.md
   - raw/articles/2026-11-07_semianalysis-we-visited-chinas-stargate-inner-mongolia.md
+  - raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md
   - https://semianalysis.com/
 ---
 
@@ -179,6 +180,12 @@ First leaderboard update for SemiAnalysis's own **GDPx** benchmark (launched Nov
 - Includes a domain-specific cyber track (Hinoki HO1; Boundless abliterations) and argues such models matter more as the major labs tighten cyber/bio classifiers.
 
 Main page: [[concepts/semianalysis-gdpx]] · [article](https://newsletter.semianalysis.com/p/evaluating-recent-model-releases)
+
+### The Everything Store Now Sells Annapurna Silicon (December 4, 2026)
+
+Re:Invent 2026 deep dive (Kimbo Chen, Bryan Shan, et al.) on Amazon's pivot to **merchant silicon**: selling Annapurna Labs chips (Trainium + Graviton5) externally, not just for AWS. Exclusive details include the new **Trainium3SR** SRAM decode chip (4 GB SRAM/package — largest except wafer-scale Cerebras, ~400 TB/s bandwidth, 2,200 tok/s/user serving 1.1T Ergo at 5x Trn3 alone; UltraSpeed vs UltraEfficient/AFD modes), **Amazon Ergo's** conservative 1.1T MoE architecture (ReLU^2 FFN, gated residual stream, nothing new since DeepSeek R1), Trainium4/Teton-4 networking, and the Graviton5 C9gn merchant offering (Nitro v7 1.6 Tbps, EFA5).
+
+Enriched: [[concepts/custom-ai-silicon#Annapurna Goes Merchant: Re:Invent 2026 Deep Dive (SemiAnalysis, December 2026)]] · [[concepts/amazon-ergo#Hardware & architecture detail (SemiAnalysis, 2026-12-04)]] · [article](https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna)
 
 ## Industry Influence
 

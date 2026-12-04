@@ -3,7 +3,7 @@ title: Andriy Burkov
 type: entity
 handle: "@andriy-burkov"
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-12-04
 tags:
   - person
   - model
@@ -120,6 +120,15 @@ A Google research paper that Burkov featured, relevant to his interest in unders
 | Mar 2025 | True Positive Weekly #101 | [substack.com](https://aiweekly.substack.com/p/true-positive-weekly-101) |
 
 Burkov's Substack archives contain 140+ weekly issues covering ML education, AI industry analysis, and practical guidance for practitioners.
+
+
+## Newsletter Issues
+
+### True Positive Weekly #187 (December 3, 2026)
+
+Curated issue whose standout curation was the **Vercel AI Gateway Production Index (November 2026)** — decision models at 26% of gateway requests for 0.53% of spend, TypeSafe AI's Jev dominating decision traffic, Anthropic winning new teams 2:1 — which the wiki ingested as a dedicated page: [[concepts/ai-gateway-production-index]]. Other items: uncertainty in ML (chrhenning), AI-changing data science interviews, "Don't let Claude Code design your LLM judges" (Decoding AI), Epoch's Inference Performance Index, AWS's four-layer context engineering for production agents (Deep Insight), Google open agent infrastructure, and a Bottou (2016) optimization retrospective.
+
+Source: https://aiweekly.substack.com/p/true-positive-weekly-187-d39 · raw: raw/newsletters/2026-12-03-true-positive-weekly-187.md
 
 ## Related People
 
