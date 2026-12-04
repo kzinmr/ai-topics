@@ -2,6 +2,20 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-04] dreaming wiki-ingest | Pattern E — 5 takes + 1 reference (upstream saturation overruled)
+
+- **Upstream dreaming-group** (18:10) evaluated only the **stale Nov-29 repeat pool** (10 articles) and reported Takes=0/Refs=0 saturation. Per the skill's hard rule, did NOT trust it: ran the archive-index-absence probe, which surfaced genuinely-never-triaged AI candidates from today's 10:00 blog-ingest + 06:00 sitemap batches.
+- **Takes (enriched 4 pages)**:
+  - `entities/decagon.md` — **Arcus** (Decagon Labs in-house **>500B RL post-trained** orchestration model; **adherence-bench 75.6% > GPT-6.2 Sol 74% / Claude Opus 5.5 69%**, median 1.5s / 2-3x faster; Dr.GRPO + DAPO + OPSD, group-RL 8 rollouts, deterministic+LLM-rubric rewards, stateful simulated tool worlds). Two raws (intro + how-we-built).
+  - `entities/fireworks-ai.md` — **SII expansion to 134 evaluations / 87 partners** (LiveQA: DeepSeek V4.1 Flash within 0.3pt of Opus 5.5 at ~90% lower cost; Rapidbench 48%→92% accuracy; open models competitive across security/finance/healthcare at half–1/30 cost).
+  - `entities/sierra.md` — **"Evolving Pinecone"** 8-month follow-up (95% weekly adoption; **Campsites 520 people / 23 departments in a month**; Open Enrollment run through a Campsite; Agency sandboxes + MCP Gateway; proactive Teammates).
+  - `entities/seangoedecke-com.md` — **"AI mathematics does not rely on brute force"** (OpenAI/Anthropic proofs-drops + Buzzard testimony ⇒ "human-like proof, Lean formalization later" camp; AlphaProof/Aristotle as the brute-force minority).
+- **Reference (1)**: `entities/harvey.md` — **Fine-Tuning Retrieval Models for Legal Research** (extends Applied Compute post-training into the retrieval/embed-rerank layer; ties to Voyage AI + Fireworks specialized-intelligence thesis).
+- **Skips (archived)**: ElevenLabs marketing trio (NerdWallet/MatrixCloud/sentiment), Harvey in-house value-prop marketing, OpenAI customer stories (Intuit/Pillsbury) + how-we-measure-alignment stub, non-AI batch (Doctorow/Construction Physics/shkspr/dfarq/johndcook×2/Old New Thing/evanhahn/borretti/entropicthoughts/LWN/nesbitt Dec-3). Carried-forward Nesbitt Nov-28 digest confirmed already applied 2026-12-02.
+- Triage JSON rebuilt (`source: dreaming`, 11 decisions: 5 take / 1 reference / 5 skip) + `archive_triage.py dreaming --keep-reference` → archive 2026-12-04_20261204T180013Z.json (total_archive_urls 3572).
+- **Duplicate check**: trending-topics (6 pages), newsletter-wiki-ingest (Annapurna/AI-Gateway), active-crawl, blog-ingest, skeleton-enrich, graph-analysis touched none of these candidates — no gaps to fill, no re-processing.
+
+
 
 
 ## [2026-12-04] watchdog | index reconciliation

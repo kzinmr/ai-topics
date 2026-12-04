@@ -1,7 +1,7 @@
 ---
 title: "Sierra"
 created: 2026-05-05
-updated: 2026-11-27
+updated: 2026-12-04
 type: entity
 tags:
   - company
@@ -37,6 +37,7 @@ sources:
   - raw/articles/sierra.ai--blog-sierra-acquires-anon--83418c5d.md
   - raw/articles/sierra.ai--blog-jpmorganchase-hall-of-innovation--3856e7f1.md
   - raw/articles/sierra.ai--blog-accelerators--3122018d.md
+  - raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525.md
 ---
 
 # Sierra
@@ -341,6 +342,18 @@ Source: [[raw/articles/sierra.ai--blog-ai-agents-healthcare-hlth-2026--f1e95686.
 ## Significance
 
 Sierra's valuation ($15B+) and ARR growth ($150M in May 2026 → **$400M+ by October 2026**, doubling in five months) make it one of the highest-valued AI application companies, demonstrating that the enterprise AI agent market has reached material scale. Its 50-75x revenue multiple reflects investor expectations that AI agents will capture significant market share from traditional SaaS and human-staffed services.
+
+### "Evolving Pinecone: The AI Agent Sierra runs on" (Dec 4, 2026 — 8-month follow-up)
+
+Eight-month progress report on Sierra's internal single-agent **Pinecone** (the company-OS agent from the "Agent, Singular" section), part of the "AI-pilling our company" series.
+
+- **Adoption**: over **95% of Sierra employees use Pinecone every week**; it has effectively become the company operating system.
+- **One general agent all the way down**: coding / data-analysis / support agents were merged into one so improvements compound company-wide and real cross-department work (Slack → warehouse query → Salesforce lookup → spec → PR) carries context in a single unbroken thread. Pinecone reviews code, acts as personal chief-of-staff, handles incident response, attends meetings, and opens PRs on the spot.
+- **Runtime decoupled from interface**: the same agent surfaces via Slack/mobile/Google Docs/PRs/meetings while sessions run in isolated **Agency** sandboxes reaching internal systems through the **MCP Gateway**. The company is treated as an **event stream** (CI failures, PR reviews, meeting transcripts) filtered by small classifiers that wake the right session; PR-opening sessions auto-subscribe to PR events (retry failed CI, resolve merge conflicts, address review feedback). The same architecture powers proactive **Teammates** that follow team channels/calls and update account wikis within project permissions.
+- **Chat sessions as implementation details**: "Artifacts" persist as shared docs, whiteboards, live apps. **"Campsites"** (nature-themed internal interactive websites) — **520 people across 23 departments shipped one in a month**, replacing dashboards/reporting; Sierra even ran **Open Enrollment** through one (personalized per-employee plan page, zero HRIS interaction). Guardrails baked in per artifact: viewer-permission respect, shared UI components, reviewed metric definitions, pre-write security checks.
+- **Still hard**: manual rollout (sitting with sales/finance teams), Skills/Campsites sprawl blurring prototypes vs hardened features, change trust; the bottleneck shifted — 4x merged PRs made human code-review the new chokepoint, so time moves to deciding what to build.
+
+Source: [[raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525]]
 
 ## Related
 

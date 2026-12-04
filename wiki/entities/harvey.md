@@ -2,7 +2,7 @@
 title: "Harvey"
 type: entity
 created: 2026-05-08
-updated: 2026-11-30
+updated: 2026-12-04
 tags:
   - security
   - company
@@ -60,6 +60,7 @@ sources:
   - raw/articles/2026-11-06_harvey_forum-chicago-product-announcements.md
   - raw/articles/2026-11-14_harvey_building-ethical-wall-enforcement-into-harvey.md
   - raw/articles/2026-11-17_harvey_law-firm-technology-budget.md
+  - raw/articles/2026-12-04_harvey_fine-tuning-retrieval-models-for-legal-research.md
 ---
 
 # Harvey
@@ -809,6 +810,12 @@ Harvey's install base rather than the market. Context worth recording: the same 
 saw a competitor release a free open-source alternative (`sorryharvey.com`, and
 `thomasunise/casecite`, HN 69 pts) explicitly positioned against Harvey's $550M raise at
 a $15.5B valuation — the pricing objection to per-seat legal AI is now productized.
+
+### Fine-Tuning Retrieval Models for Legal Research (Dec 4, 2026)
+
+Harvey published methodology for **fine-tuning domain-specific retrieval (embedding/reranking) models for legal research** — extending its Applied Compute post-training line from generation agents into the retrieval layer. Consistent with the Fireworks "specialized intelligence" thesis ([[entities/fireworks-ai]]): a general model spends capacity being merely adequate at tasks you never run, whereas post-training an open base model concentrates capability on actual legal work; retrieval quality is won at the embed/rerank stage, and a stronger generalist cannot rescue a weak retrieval layer. Builds on the custom legal embedding work with [[entities/voyage-ai]].
+
+Source: [[raw/articles/2026-12-04_harvey_fine-tuning-retrieval-models-for-legal-research]]
 
 ## Related
 

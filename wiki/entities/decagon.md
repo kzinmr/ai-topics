@@ -2,7 +2,7 @@
 title: "Decagon"
 type: entity
 created: 2026-05-08
-updated: 2026-11-12
+updated: 2026-12-04
 tags:
   - company
   - ai-agents
@@ -18,6 +18,8 @@ sources:
   - raw/articles/2026-08-20_decagon_decagon-assist.md
   - raw/articles/2026-11-11_decagon_how-we-taught-our-agents-to-recognize-other-agents.md
   - raw/articles/2026-11-12_decagon_introducing-alto.md
+  - raw/articles/2026-12-04_decagon_arcus-and-adherence-bench.md
+  - raw/articles/2026-12-04_decagon_how-we-built-arcus.md
 ---
 
 # Decagon
@@ -194,6 +196,26 @@ Decagon Labs released **Alto** (Quique Lores, PM; Dante Everart, Speech AI Resea
 **Why it matters**: the answer/wait decision is the reliability-critical primitive for agentic voice — an LLM that asserts unconfirmed state is a trust failure, not a latency issue. Alto is the clearest vendor articulation of that decision as a separately trained, RL-scored policy rather than a prompt. Deutsche Telekom's Niedworok provides the customer framing: callers trained to speak in fragments at IVRs start talking naturally because "the voice sounds like it's actually listening." Related: [[entities/elevenlabs]] (speech-layer competitor), [[concepts/speech-audio-asr-tts-voice]], [[concepts/reward-hacking-research-agents]].
 
 **Source:** [[raw/articles/2026-11-12_decagon_introducing-alto]]
+
+## Arcus: in-house 500B+ RL post-trained orchestration model + adherence-bench (Dec 3, 2026)
+
+Decagon Labs released **Arcus**, an in-house post-trained orchestration model that executes business procedures (Agent Operating Procedures / AOPs) as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2-3x faster. Arcus interprets AOPs, selects tools, and determines the agent's next action or reply across chat, email, and voice — and in-house models now carry the majority of Decagon agents' model traffic.
+
+**adherence-bench** — a public benchmark released alongside the model (adherencebench.com): 100 tasks across five synthetic companies absent from the training environments, graded step-by-step against task-specific rubrics. In a shared minimal harness Arcus passes **75.6%** of tasks (product post: 76%) vs **GPT-6.2 Sol 74%** and **Claude Opus 5.5 69%**, median response time **1.5 s** (~half Sol's estimated latency, one-third Opus's) before in-house harness/inference optimizations.
+
+**Training recipe** (the methodological payload):
+- Base: a pretrained language model of **>500B parameters**, all weights updated.
+- **Multi-turn RL in simulated customer environments** with rewards for **policy adherence, groundedness, and reasoning efficiency**, followed by **on-policy self-distillation (OPSD)** for targeted behavioral corrections.
+- **Group-based RL** with 8 rollouts/group; follows **Dr.GRPO** (center rewards within group, no division by group std-dev — std normalization amplifies judge-noise differences on near-never/near-always-solved tasks) and **DAPO** (no per-rollout length normalization, since episode lengths vary widely).
+- **Reward = deterministic execution-evidence checks + LLM-evaluated rubric assertions** (groundedness/meaning); reasoning efficiency optimized alongside adherence.
+- **Credit assignment**: episode-level advantage + turn-level adjustments for local failures (rubric grades whole conversation but many failures are local).
+- **Environments**: synthetic companies with coherent AOPs/tools/knowledge/business rules + **stateful tool worlds** (actions mutate state observed by later calls) + **user-simulation personas** (separate LM plays a non-cooperative, gradually-disclosing customer); training scenarios derived from clustered observed production failure modes (e.g. acting on stale info after a correction, retrying without confirming success).
+
+**Why it matters**: the clearest vendor case that a domain-specialized in-house RL post-train can beat frontier models on a *held-out, step-graded reliability* benchmark while halving latency — Decagon controls which behaviors are reinforced, building targeted environments for newly-discovered production failures instead of prompt-level workarounds. Compliance-critical: skipping one AOP step is a violation; a few seconds of silence is a hang-up. Customer framing: Emily Russell (Director of Support, Tremendous) on AOPs enforcing recipient-support rules exactly across channels.
+
+Related: [[entities/openai]] (GPT-6.2 Sol baseline), [[concepts/reward-hacking-research-agents]] (LLM-judge/rubric reward noise), [[concepts/evaluation/agent-evaluation-methodology]].
+
+**Sources:** [[raw/articles/2026-12-04_decagon_arcus-and-adherence-bench]], [[raw/articles/2026-12-04_decagon_how-we-built-arcus]]
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: "Sean Goedecke"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-01
+updated: 2026-12-04
 type: entity
 sources:
   - raw/articles/seangoedecke.com--what-requirements-dont-you-have--b9347116.md
@@ -34,6 +34,7 @@ sources:
   - raw/articles/seangoedecke.com--alignment-is-impossible--1d1ef1ca.md
   - raw/articles/seangoedecke.com--llms-are-terrible-at-designing-ai-systems--1bc34f1a.md
   - raw/articles/seangoedecke.com--who-gets-to-decide-if-something-is-written-by-ai--11be4583.md
+  - raw/articles/seangoedecke.com--ai-mathematics-does-not-rely-on-brute-force--385e912b.md
 ---
 
 # Sean Goedecke
@@ -665,6 +666,21 @@ models. See also [[concepts/token-economics]], [[concepts/model-routing]], [[con
 Source: [[raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md]]
 
 ---
+
+### "AI mathematics does not rely on brute force" (Dec 3, 2026)
+
+Counters the common view that AI "creativity" is brute force — generating millions of candidate proofs then checking them through Lean to luck into a correct one (which would make Claude's Riemann Hypothesis proof no more creative than a GPU producing a valid Bitcoin hash). Goedecke argues the available evidence falls decisively in the **"produce proofs in a human-like way, then verify with Lean later"** camp:
+
+- OpenAI's August proofs drop: proofs found → "prepared into manuscripts" with human help → *only then* formalized in Lean (Lean-first would mean formalization happens first).
+- OpenAI's October drop: the ETH disproof discovered in **natural language on Oct 16, formalized Oct 17**; local smoothing conjecture likewise formalized the day after discovery.
+- Kevin Buzzard: OpenAI's May Unit-Distance-conjecture disproof was *not* formalized in Lean (a separate group did it a week later); colleague Akhil Mathew generated a counterexample with **Sol** then had to use **Fable** for the Lean formalization.
+- Anthropic's Riemann lower-bound work produced informally then formalized; Anthropic's released subagent transcript contains heavy natural-language reasoning but **no "Lean" / "formalization" / Lean code**.
+
+Brute-force attempts exist (DeepMind **AlphaProof** formalized search; Harmonic **Aristotle** doing formal search + natural language simultaneously) but are not the dominant approach behind the headline results. Concession: LLM proofs use a *kind* of brute force by trying many human-like reasoning paths, and have not yet generated brand-new mathematical ideas — but they combine existing ideas like human mathematicians, not like solvers. Diagnosis of why people prefer the brute-force framing: it preserves the belief that AI cannot have creative insight (Claude "just got lucky passing the Lean check"). Connects to his "Elegance and intelligence are anticorrelated" von Neumann fly-and-cyclists story.
+
+Related: [[concepts/ai-mathematics-theorem-proving]], [[concepts/formal-verification-llm-agents]].
+
+Source: [[raw/articles/seangoedecke.com--ai-mathematics-does-not-rely-on-brute-force--385e912b]]
 
 ## Sources
 

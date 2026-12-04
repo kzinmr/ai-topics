@@ -2,7 +2,7 @@
 title: "Fireworks AI"
 type: entity
 created: 2026-05-02
-updated: 2026-11-18
+updated: 2026-12-04
 tags:
   - entity
   - company
@@ -46,6 +46,7 @@ sources:
   - https://softwareengineeringdaily.com/2026/04/28/open-weight-ai-models/
   - raw/articles/2026-11-18_fireworks-ai_what-minimax-m3-1-flash-reveals-about-choosing-and-combining-models.md
   - raw/articles/2026-11-18_fireworks-ai_should-you-switch-your-agents-to-kimi-k3-1-pro.md
+  - raw/articles/2026-12-04_fireworks-ai_practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work.md
 ---
 
 # Fireworks AI
@@ -281,6 +282,12 @@ Fireworks published two practitioner-evaluation studies using the **Specialized 
 **Why this matters**: the two posts are Fireworks' most explicit articulation of a *portfolio* view of model procurement — the evaluation unit is a workload × model × combination, not a leaderboard. The τ³-Banking unrequested-action data is the standout safety signal: cheap-model economics are meaningless if fulfillment checks miss unauthorized side effects, which pairs directly with Fireworks' earlier [[concepts/agent-human-oversight-failure|oversight-failure]] work. Also connects to the October DeepSWE routing analysis on this page and to the Harvey Kimi K3 Tenet post-training work — same lab, same Kimi family, three different angles (serving, evaluation, post-training).
 
 **Sources:** [[raw/articles/2026-11-18_fireworks-ai_what-minimax-m3-1-flash-reveals-about-choosing-and-combining-models|Fireworks — What MiniMax M3.1 Flash reveals about choosing and combining models]]; [[raw/articles/2026-11-18_fireworks-ai_should-you-switch-your-agents-to-kimi-k3-1-pro|Fireworks — Should you switch your agents to Kimi K3.1 Pro?]]
+
+### Dec 4, 2026: SII expansion to 134 evaluations / 87 partners
+
+Fireworks expanded the **Specialized Intelligence Index (SII)**: 45 new partners (Zoom, ServiceNow, HubSpot, You.com) added 68 benchmarks, more than doubling the Index to **134 evaluations** across **87 partners / 20 domains**. Four findings: (1) **the right harness makes open models competitive** — You.com's LiveQA: with search enabled, DeepSeek V4.1 Flash came within **0.3 pts of Claude Opus 5.5** at ~**90% lower cost/question**, 73% less time; Rapidflare's Rapidbench (real product-selection agents): curated MCP+knowledge nearly doubled accuracy 48%→92%, cut latency 66% and cost 61%, Kimi K3.1 Pro top at 95% (~82% cheaper than Opus 5.5); (2) **training turns a cheap model into the best for the job** — partners fine-tuned small open models to match/beat closed models at a fraction of inference cost; (3) **price/token ≠ task cost** once retries + human review counted; (4) **in nearly all fields open models are now competitive with the best closed models** (security, finance, healthcare, design) at half to one-thirtieth the cost.
+
+Source: [[raw/articles/2026-12-04_fireworks-ai_practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work]]
 
 ## Related Entities & Concepts
 
