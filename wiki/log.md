@@ -1,5 +1,30 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-04] watchdog | auto-fix — stub redirect + pipeline alert triage
+
+### Pipeline alerts
+- `newsletter` chain `ingest_ok_but_triage_failed`: FALSE POSITIVE. `triage_latest.json` checkpoint_run_id == latest ingest run (20261204T101048Z), 13 decisions populated → chain self-healed, report & close.
+- `blog` chain `ingest_ok_but_triage_failed`: REAL stale triage (checkpoint stuck on Dec-3 run). LLM gate healthy (status ok, 0 waiting) → force-reran `blog-triage` (58c2f4a7e1bd).
+
+### Wiki auto-fix
+- Converted `concepts/throw-away-draft-pattern.md` (332 B TODO-only stub) → redirect to rich nested `concepts/harness-engineering/agentic-workflows/throw-away-draft-pattern.md` (4220 B). Preserved the dir `_index` table link; matched sibling redirect convention.
+
+### Graph-report recommendations re-verified (skill rule: re-check >72h reports) — most WRONG/FP, did NOT execute
+- Priority-1 "~600 broken link-forms": FALSE POSITIVES. `entities/_index` and `concepts/local-llm/_index` exist as files (Obsidian shortlink resolves); `concepts/context-engineering` is a dir-hub resolving to `/index.md`. No cleanup needed.
+- Priority-2 "same-namespace fork merges": 4/6 already redirect stubs (dspyrlm, open-claw-ecosystem, alpha-proof-nexus, deer-flow — 1598/1733 B preserved-fact stubs, NOT deletable). `deliberate-coder` (Ben Ilegbodu) vs `deliberatecoder` (Steve Shogren) are TWO DIFFERENT PEOPLE → merging would destroy data. Only the throw-away stub was a genuine fix.
+
+### Residual (NEEDS-HUMAN)
+- `concepts/throw-away-first-draft-pattern.md` (356 B empty stub, 0 inbound) — consolidate with nested page.
+- `wiki-graph-analysis` report Priority-2 framing is unreliable (mislabels redirect stubs as deletable, mis-merges two people) — flagged upstream.
+
+### Health baseline
+- index.md clean (validate_index exit 0, 3632 lines); 0 pipe/line-number/triple-bracket corruption. Log H1 preserved.
+
+---
+
 ## [2026-12-04] trending-topics — 6 new pages (prelude-9b, minimax-m4, cloudflare-post-quantum-2027, rex-terminal, ai-psychosis, objections-to-ai-essay), 7 raw articles, 2 appends (sebastian-raschka, open-weight-vs-closed-llm-gap), SCHEMA minted human-ai-interaction + llm-failure + europe, index 6 inserts. Sources: HN front page + keyword scan Dec 3-4, 2026 (Prelude 9B 914p, Rex 908p, Cloudflare PQ 868p, Raschka open-weight lag 687p, MiniMax-M4 514p, Objections-to-AI 497p, Jeep ChatGPT 232p). Dwarkesh "no internal-external gap" (870p) already covered by sibling runs — skipped.
 
 ## [2026-12-04 11:10 UTC] newsletter-wiki-ingest | run 20261204T101048Z | recovery: upstream triage died on output-length truncation; triage rebuilt from checkpoint + inbox summary
@@ -51,7 +76,6 @@ Follow-up to the 18:10 UTC watchdog recovery of the same triage batch (2 take / 
 ---
 
 
-_Log of all wiki changes. Newest entries at top._
 
 
 ## [2026-12-03 11:45 UTC] active-crawl | 4 new pages (1 entity, 3 concepts) + 1 enrichment; index counters entities 987→988, concepts 2435→2438

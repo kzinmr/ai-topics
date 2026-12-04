@@ -1,25 +1,20 @@
 ---
-title: "throw-away-draft-pattern"
+title: "Throw-Away Draft Pattern (redirect)"
 type: concept
+redirect: harness-engineering/agentic-workflows/throw-away-draft-pattern
 aliases:
   - throw-away-draft-pattern
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
 sources: []
-status: stub
+status: redirect
 
 ---
 
-# throw-away-draft-pattern
+# Throw-Away Draft Pattern
 
-> **TODO**: Enrich this page.
+> **Redirect**: The canonical page is [[concepts/harness-engineering/agentic-workflows/throw-away-draft-pattern]].
 
-## Overview
-
-Stub page for throw-away-draft-pattern.
-
-## Related Pages
-
-- [[entities/_index]]
+Duplicate stub (TODO-only, no unique facts). The Draft → compare → iterate development cycle is documented on the rich nested page. A near-identical empty stub, [[concepts/throw-away-first-draft-pattern]], also exists and should be consolidated in a future pass.
