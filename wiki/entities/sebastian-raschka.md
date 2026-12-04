@@ -2,7 +2,7 @@
 title: Sebastian Raschka
 type: entity
 created: 2026-05-04
-updated: 2026-08-12
+updated: 2026-12-04
 status: complete
 tags:
   - person
@@ -49,6 +49,11 @@ Sebastian Raschka is a prominent ML researcher and educator known for his practi
 - **Current AI stack**: Mac mini, Codex, and Claude. Uses LLMs for proofreading, quality assurance, and cross-referencing (not for idea generation). Maintains a ~20-item Markdown checklist for article quality review.
 - **Methodology**: Begins with working model releases, runs them inside agent systems and inspects their internals simultaneously. His test of complete understanding is reimplementing an architecture from published weights and matching intermediate tensors.
 - **Muse Glimmer commentary** (Aug 11, 2026, [tweet](https://x.com/rasbt/status/2087180773497421926)): Characterized Meta's [[entities/muse-glimmer|Muse Glimmer]] as a 30B multimodal reasoning model with a Gemma-like architecture, framing it as Meta's first open-weight release "since the good old Llama days" and noting "Glimmer" is likely wordplay on "Spark." (690 bookmarks, ~1.5K likes)
+
+## Open-weight lag measurement (Dec 3, 2026)
+
+Raschka published "How Far Behind Are Open-Weight Models?" using the **Artificial Analysis Progress Index v1** for a common time scale (May 2024 → Dec 2026). Method: for each open-weight release, the lag is the days between the date a public proprietary model first matched its score and the date the weights became public. Headline numbers as of Dec 3, 2026: Claude Fable 5.2 leads the frontier at 368; Kimi K3.1 Pro leads open-weight at 337 (93-day lag, 64 days at release); Amazon Ergo leads US open-weight at 323 (177-day lag) — putting Chinese and US open-weight leaders ~3 months apart. Historical lags: Llama 3.1 405B 71d, DeepSeek-R1 130d, Kimi K3 95d, Ergo 175d. HN (687 pts): top comment caveats the comparison with OpenAI's anti-distillation progress (attack success 54% → 0.2%); commenters split on whether current open-weight models are "enough". Full text: [[raw/articles/2026-12-04_raschka_open-weight-lag.md]]; HN: https://news.ycombinator.com/item?id=50748168
+
 
 ## Related Wiki Pages
 

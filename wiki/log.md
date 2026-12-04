@@ -1,3 +1,6 @@
+# Wiki Log
+
+## [2026-12-04] trending-topics — 6 new pages (prelude-9b, minimax-m4, cloudflare-post-quantum-2027, rex-terminal, ai-psychosis, objections-to-ai-essay), 7 raw articles, 2 appends (sebastian-raschka, open-weight-vs-closed-llm-gap), SCHEMA minted human-ai-interaction + llm-failure + europe, index 6 inserts. Sources: HN front page + keyword scan Dec 3-4, 2026 (Prelude 9B 914p, Rex 908p, Cloudflare PQ 868p, Raschka open-weight lag 687p, MiniMax-M4 514p, Objections-to-AI 497p, Jeep ChatGPT 232p). Dwarkesh "no internal-external gap" (870p) already covered by sibling runs — skipped.
 
 ## [2026-12-04 11:10 UTC] newsletter-wiki-ingest | run 20261204T101048Z | recovery: upstream triage died on output-length truncation; triage rebuilt from checkpoint + inbox summary
 
@@ -47,7 +50,6 @@ Follow-up to the 18:10 UTC watchdog recovery of the same triage batch (2 take / 
 
 ---
 
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 

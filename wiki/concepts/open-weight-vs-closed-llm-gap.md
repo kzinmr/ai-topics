@@ -1,7 +1,7 @@
 ---
 title: "Open-Weight vs Closed LLM Performance Gap"
 created: 2026-06-28
-updated: 2026-11-04
+updated: 2026-12-04
 type: concept
 aliases: [open-vs-closed-llm-gap, open-source-llm-catch-up, frontier-os-llm]
 tags:
@@ -124,3 +124,9 @@ Revolut moved ~2,000 engineers to self-hosted GLM for coding (56 B200s, reported
 - [[concepts/open-source-ai-must-win]] — Strategic case for open-source AI
 - [[concepts/ai-benchmarks/index]] — Comprehensive benchmark catalog
 - [[concepts/ai-economics]] — Economics of AI infrastructure and inference
+
+## Raschka lag measurements (Dec 2026 data point)
+
+Sebastian Raschka's Dec 3, 2026 quantification (Artificial Analysis Progress Index v1): frontier Claude Fable 5.2 = 368; open-weight leader Kimi K3.1 Pro = 337 → **93-day lag** (64 days at release, widening as the frontier moves); US open-weight leader Amazon Ergo = 323 → **177-day lag**. Chinese vs US open-weight leaders now ~3 months apart. Historical release-day lags: Llama 3.1 405B 71d, DeepSeek-R1 130d, Kimi K3 95d. HN caveat: OpenAI's anti-distillation improvements (adversarial-distillation attack success 54% → 0.2%) may freeze the lag at its current level. Sources: [[raw/articles/2026-12-04_raschka_open-weight-lag.md]], HN https://news.ycombinator.com/item?id=50748168
+
+
