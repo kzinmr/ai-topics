@@ -15,7 +15,7 @@ tags:
 aliases: [structured-disagreement, claude-code-subagent-disagreement]
 related:
   - "[[concepts/multi-agents/multi-agent-consensus-patterns]]"
-  - "[[concepts/back-of-house-multi-agent-patterns]]"
+  - "[[concepts/back-of-house-patterns]]"
   - "[[concepts/multi-agents/multi-agent-orchestration-patterns]]"
   - "[[concepts/subagents]]"
   - "[[concepts/excessive-agency]]"
@@ -64,7 +64,7 @@ This approach inverts the conventional "multi-agent collaboration" idea:
 - **Conventional**: Multiple agents agree to reach a conclusion
 - **NYK Framework**: Multiple agents **disagree together**, surfacing blind spots before reaching consensus
 
-This differs from the [[concepts/back-of-house-multi-agent-patterns]] "Back of House" pattern, focusing instead on **decision quality**. It also contrasts with [[concepts/multi-agents/multi-agent-consensus-patterns]]: consensus patterns aim to *reach* agreement reliably across distributed agents (supervisor, voting, quorum), while structured disagreement treats premature agreement itself as the failure mode. The two are complementary — structured disagreement *generates* diverse candidate positions that consensus protocols can then *aggregate*.
+This differs from the [[concepts/back-of-house-patterns]] "Back of House" pattern, focusing instead on **decision quality**. It also contrasts with [[concepts/multi-agents/multi-agent-consensus-patterns]]: consensus patterns aim to *reach* agreement reliably across distributed agents (supervisor, voting, quorum), while structured disagreement treats premature agreement itself as the failure mode. The two are complementary — structured disagreement *generates* diverse candidate positions that consensus protocols can then *aggregate*.
 
 ## Graph Structure Query
 
@@ -81,7 +81,7 @@ This concept informs graph queries: it is a **deliberate disagreement** pattern 
 
 ## Related Concepts
 
-- [[concepts/back-of-house-multi-agent-patterns]] — Multi-agent workflows
+- [[concepts/back-of-house-patterns]] — Multi-agent workflows
 - [[concepts/multi-agents/multi-agent-orchestration-patterns]] — Multi-agent orchestration
 - [[concepts/multi-agents/multi-agent-consensus-patterns]] — Agreement-seeking consensus protocols (inverse of this pattern)
 - [[concepts/multi-agents/agentic-conflict-resolution]] — Conflict resolution among agents

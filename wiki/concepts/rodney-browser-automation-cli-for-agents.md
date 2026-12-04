@@ -4,22 +4,23 @@ type: concept
 aliases:
   - rodney-browser-automation-cli-for-agents
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources:
+  - wiki/concepts/harness-engineering/agentic-workflows/rodney.md
+status: redirect
 ---
 
 # Rodney — Browser Automation CLI for Agents
 
-> **TODO**: Enrich this page.
+> **Redirect / hub.** This page was an auto-generated stub (raw-filename /
+> tag-pile slug). Canonical pages for this material:
+>
+> - [[concepts/harness-engineering/agentic-workflows/rodney]] — canonical Rodney page
 
-## Overview
-
-Stub page for Rodney — Browser Automation CLI for Agents.
+Duplicate of the canonical Rodney page under harness-engineering/agentic-workflows.
 
 ## Related Pages
 
-- [[entities/_index]]
+- [[concepts/harness-engineering/agentic-workflows/rodney]]

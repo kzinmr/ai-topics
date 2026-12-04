@@ -4,22 +4,18 @@ type: concept
 aliases:
   - person-foundation-capital-investor-context-graph
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources: wiki/entities/foundation-capital.md
+status: redirect
 ---
 
-# person, foundation-capital, investor, context-graph
+# Foundation Capital Investor — Context-Graph Thesis (Person)
 
-> **TODO**: Enrich this page.
-
-## Overview
-
-Stub page for person, foundation-capital, investor, context-graph.
-
-## Related Pages
-
-- [[entities/_index]]
+> **Redirect / hub.** This page was an auto-generated tag-pile stub (its title
+> was a comma-separated keyword list). The canonical pages for this material
+> are:
+>
+> - [[entities/foundation-capital]] — the firm; see Jaya Gupta's published thesis
+> - [[concepts/context-engineering/context-graph]] — the Context Graph concept

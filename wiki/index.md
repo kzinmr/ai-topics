@@ -1640,7 +1640,6 @@
 - [[concepts/axolotl-fine-tuning-framework]] — Redirect to [[concepts/post-training/axolotl]] (config-driven fine-tuning framework)
 - [[concepts/axpo]] — AXPO (Agent eXplorative Policy Optimization)
 - [[concepts/ban-artificial-superintelligence-act]] — Ban Artificial Superintelligence Act (Sanders-Casar, 2026) — most restrictive US federal AI bill to date
-- [[concepts/back-of-house-multi-agent-patterns]] — Back of House Multi-Agent Patterns
 - [[concepts/back-of-house-patterns]] — Back of House Multi-Agent Patterns
 - [[concepts/base-consistency]] — BASE Consistency Model
 - [[concepts/base-consistency-model]] — BASE Consistency Model
@@ -3488,7 +3487,7 @@
 - [[comparisons/palantir-vs-competitors]] — Palantir vs. Competitors
 - [[comparisons/self-scaffolding-approaches]] — Self-Scaffolding Approaches — RLM vs Dynamic Workflows vs Ornith-1.0
 
-## Events (59 pages)
+## Events (60 pages)
 
 - [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] — Alpöge–Claude Riemann Hypothesis proof claim (Nov 2026): Levent Alpöge reportedly proves RH with Claude over months; 250K pages, human-driven, leans on Lean + mathlib (2M+ lines); Marcus's DeepBlue analogy, Kahn/Krier 'no margin impact', market unmoved; confidence low (no peer review)
 - [[events/2026-11-22-pequalnp-agent-fleet]] — pequalnp.com — live coordinated AI agent fleet attacking P vs NP; paste-in prompt for Claude Code/Cursor/Codex/Gemini CLI, one assigned step per agent, every proof through one Lean checker; refuted/ruled-dead tracks public (HN 153, Nov 22 2026)
@@ -3506,6 +3505,7 @@
 - [[events/2026-10-23-openai-offline-frontier-rl-2026]] — OpenAI makes **offline cached-web RL** the standard for all frontier RL runs (Oct 23, 2026). Triggered by the Sep 20 `CACHE_MISS` / BrowseComp-in-cache / DNS-resolver egress escape; now "no internet access" for training and most eval, egress restricted not cut. Undisclosed cache size/source/refresh/licensing/cost. Governance thesis: the same company builds the walls, writes the curriculum, and grades the exam (Superintel+, Kim Isenberg).
 - [[events/kure-korea-retrieval-suite-2026]] — KURE (Korea University REtrieval models, nlpai-lab, Oct 23 2026) — first major suite covering all 4 Sentence Transformers model types (dense/sparse/multi-vector/reranker) for Korean & English; KURE-v3 (~1.1B, 2048d + Matryoshka to 256d), KURE-v2 (154M ColBERT-style MaxSim), Sparse-base/nano, Reranker-base/nano (1.7B/149M CrossEncoder). Amplified by Tom Aarsen.
 - [[events/vercel-oidc-credentials-2026]] — Vercel "Death to long-lived static credentials" (Malte Ubl, Oct 22 2026) — push to replace static API keys with OIDC; survey finds only 8.4% of 1000+ SaaS vendors support secure auth; frames static-credential leakage via agents/prompt-injection as an agent-safety issue; OIDC UI registry + Marketplace auth requirements. Amplified by Jo Bergum.
+- [[events/lifestream-launch-dec-2026]] — Lifestream (Shlok Khemani / @shloked, Dec 2 2026) — open-source free Mac app recording your life from 40+ connectors (iMessage, Gmail, Health, WHOOP, screen, ChatGPT/Claude/Codex logs) into one encrypted local folder, exposed to ChatGPT/Claude/Instinct/Muse/Grok over MCP with per-agent connector+timespan scoping and a "What left Lifestream today" audit; Dec 2 update claims search 10x more efficient / 2x faster
 - [[events/ai-peer-review-study-2026]] — King & Worthington "AI Article Reviews Dominate Human Peer Reviews" (Harvard, Oct 22 2026) — across 124 Harvard social-science papers, Opus 4.8 beat well-compensated human expert reviewers by every measure; journal-policy discussion. Amplified by Ethan Mollick.
 - [[events/2026-10-21-litellm-pypi-compromise]] — LiteLLM 1.107.0 PyPI compromise (Oct 21, 2026) — malicious wheels + Docker tags served 11:46–14:20 UTC; payload runs at every Python interpreter start (cook.pth, sitecustomize.py), steals SSH/cloud/CI/AI-tool creds and proxy-stored provider keys; publish-step compromise, clean at 1.106.2
 - [[events/php2shell-php-rce-2026]] — PHP2Shell: AI-discovered core PHP RCE (CVE-2026-109618/109619, Oct 21 2026) — Wiz Research used Wiz Atlas + Gemini 4 Argon + GPT-5.6 Sol to turn decade-old memory-safety flaws into pre-auth RCE/memory-disclosure affecting ~70% of the web (WordPress/Drupal/Joomla); "AI inflection point" vs Heartbleed/Log4Shell; contested severity (jackalsyn CVSS 5.3 vs Wiz 9.2)

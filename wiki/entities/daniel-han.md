@@ -2,7 +2,7 @@
 title: Daniel Han
 type: entity
 created: 2026-04-10
-updated: 2026-11-19
+updated: 2026-12-04
 source: "x-account"
 tags:
   - person
@@ -12,6 +12,7 @@ tags:
   - fine-tuning
 sources:
   - raw/articles/2026-07-15_danielhanchen_inkling-1bit-gguf-quants.md
+  - raw/articles/2026-12-04_danielhanchen_qwen4-engram-kld.md
   - raw/articles/2026-07-15_danielhanchen_inkling-unsloth-studio.md
   - raw/articles/2026-07-29_unsloth_kimi-k3-local-inference.md
   - raw/articles/2026-07-31_unsloth_deepseek-v4-flash-0731-gguf.md
@@ -157,6 +158,7 @@ Investment analysis scored Unsloth at **8.10/10** (highest in the OSS index):
 
 | Post | Date | Topic |
 |------|------|-------|
+| **Qwen4-35B-A3B: How to Run Locally** (docs + X thread) | Dec 2026 | Day-zero **Unsloth Dynamic v3.1 (UD3.1)** quants for **Qwen4-35B-A3B** (35B/3B-active MoE, 1M ctx, agentic coding + vision; Qwen claims 61.8 DeepSWE v1.1 / 21.2 Terminal-Bench 4.1). **UD-Q4_K_XL = 95.0%** across GSM8K/MATH-500/CRUXEval-O/MMLU-Pro vs **95.3% BF16** (300 q × 4 samples, thinking on). **UD3.1 ported to MLX — claims 87% lower KLD than generic MLX quants.** Engram (SSD-stored hashed n-gram table, ~30% of a 4-bit quant) ships as a swappable file in BF16/Q8_0/Q5_1/IQ4_NL; KLD sweep across those precisions at 512- and 32K-context on a 12-eval suite (tool calls, chat, multilingual) → **a Q8_0 engram table cut mean KLD ~6% on UD-Q4_K_XL, and BF16 gave no further gain** (i.e. Q8_0 is the practical ceiling). RULER-style needle/variable-tracking at 32K/64K/128K: UD-Q8_K_XL (plus Q3_K_XL, IQ4_XS, Q4_K_XL) score 1.000. 3-bit runs on 18 GB RAM + 20 GB SSD engram. All figures vendor-run. [docs](https://unsloth.ai/docs/models/qwen4), [thread](https://x.com/danielhanchen/status/2128743179440767058) |
 | **AMD NPU: Run Models Locally Guide** | Nov 2026 | **Unsloth Desktop now supports AMD NPUs** — collab with AMD to run local models on Ryzen AI PCs with XDNA 2 NPUs (Strix/Krackan/Gorgon Point + Strix Halo, future AMD NPU devices out of the box). Claims *"2–4× less energy per token"* vs GPUs. AMD FastFlowLM runtime, Q4NX 4-bit format, GGUF→Q4NX CPU conversion, OpenAI/Anthropic-compatible endpoints, managed+SHA-256-pinned Lemonade/FastFlowLM. [docs](https://unsloth.ai/docs/get-started/install/amd/amd-npu), AMD blog: *Unlocking the AMD Ryzen AI NPU for Unsloth Desktop* |
 | **Qwen3.8-Flash-Next GGUFs + mix-n-match engrams** (docs) | Nov 2026 | Updated Unsloth Dynamic V3.1 GGUFs for Qwen3.8-Flash-Next claim 15% higher accuracy on Terminal Bench / DeepSWE at 256K context (32GB+ RAM). New guide section lets users swap the **engram** (hashed n-gram memory table) precision independently of the main quant — BF16 / Q8_0 / Q5_1 / IQ4_NL — "seamlessly", trading knowledge-table fidelity for RAM headroom on a fixed budget. [docs](https://unsloth.ai/docs/models/qwen3.8-next#mix-n-match-engrams), [HF](https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF) |
 | **Sandboxing in Unsloth** (docs) | Oct 2026 | OS-level sandboxing for Studio tool calls, auto-enabled by default: MXC on Windows 11 24H2+, Bubblewrap on Linux, Seatbelt on macOS. Two modes — "low" (software string/AST/regex checks, 1-3ms) vs "high" (true OS sandbox, 50-164ms per call). Blocks rm/dd/sudo/curl/ssh/eval etc., strips secret env vars, refuses Studio credential files, caps processes/memory (8GB)/CPU (600s). Built with the Windows MXC team. [docs](https://unsloth.ai/docs/new/studio/sandboxing-in-unsloth) |

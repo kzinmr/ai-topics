@@ -1,7 +1,7 @@
 ---
 title: "Shlok Khemani (@shloked)"
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-12-04
 type: entity
 tags:
   - person
@@ -72,6 +72,14 @@ Khemani publishes technical analysis at [shloked.com](https://www.shloked.com/),
 - **2026-03-26** — ChatFerry v0.1.0 released (MIT license)
 - **2025-10-14** — "Anthropic's Opinionated Memory Bet" — six-operation file-based memory analysis
 - **2025-09-22** — OpenPoke: open-source replication of Poke's multi-agent architecture
+
+## Lifestream (Dec 2026)
+
+**Lifestream** — [github.com/shlokkhemani/lifestream](https://github.com/shlokkhemani/lifestream) / [trylifestream.com](https://trylifestream.com/) — is Khemani's biggest departure from CLI tooling into a **consumer personal-AI data layer**: an open-source, free Mac app (Apple silicon, macOS 14.2+, notarised build from `main`) that continuously records your digital life from **40+ connectors** (WhatsApp, iMessage, Gmail, Google Calendar, Photos/Google Photos, Apple Health, WHOOP, Notes, Granola, calls, Spotify, browsing, GitHub, and ChatGPT/Claude/Claude Code/Codex logs) into **one encrypted folder on the Mac**, backfills years via Google Takeout / iPhone backup / ChatGPT-Claude-Spotify-Maps exports, and exposes it to ChatGPT, Claude, Instinct, Muse and Grok Bot **over MCP**, scoped per agent by connector *and* time span. There is no Lifestream server. A "What left Lifestream today" panel itemises what each company received, per item. See [[events/lifestream-launch-dec-2026]].
+
+- **2026-12-02** — Announcement tweet: **search is "now 10x more efficient and 2x faster"**, framed as an agent capability unlock — "Today we search our own lives like cavemen… It's genuinely sci-fi shit." (First-party figures, no methodology published.)
+
+This is the practical continuation of the memory-systems line in [[entities/shlok-khemani]] — from *analyzing* other companies' memory architectures to shipping a local-first one, with MCP as the interoperability boundary.
 
 ## X Activity Themes
 

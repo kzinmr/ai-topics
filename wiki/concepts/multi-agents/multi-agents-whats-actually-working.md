@@ -12,7 +12,7 @@ sources:
 related:
   - concepts/multi-agent-autonomy-scale.md
   - concepts/agent-team-swarm.md
-  - concepts/back-of-house-multi-agent-patterns.md
+  - concepts/back-of-house-patterns.md
   - concepts/cognition-devin-philosophy.md
   - concepts/context-window-management.md
 ---

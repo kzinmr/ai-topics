@@ -167,7 +167,7 @@ These patterns directly relate to AI coding agents:
 - [[concepts/multi-agents/agent-team-swarm]] — Multi-agent team orchestration
 - [[concepts/harness-engineering]] — Single agent execution environment design
 - [[concepts/openai/symphony]] — Ryan Lopopolo's Symphony project
-- [[concepts/back-of-house-multi-agent-patterns]] — Kitchen metaphor multi-agent patterns
+- [[concepts/back-of-house-patterns]] — Kitchen metaphor multi-agent patterns
 
 ## Sources
 

@@ -4,22 +4,20 @@ type: concept
 aliases:
   - serialization-structured-output-schema-generation-python-pydantic
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources: 
+  - wiki/concepts/structured-outputs.md
+  - wiki/concepts/pydantic.md
+status: redirect
 ---
 
-# serialization, structured-output, schema-generation, python, pydantic
+# Serialization / Structured Output / Schema Generation (Pydantic)
 
-> **TODO**: Enrich this page.
-
-## Overview
-
-Stub page for serialization, structured-output, schema-generation, python, pydantic.
-
-## Related Pages
-
-- [[entities/_index]]
+> **Redirect / hub.** This page was an auto-generated tag-pile stub (its title
+> was a comma-separated keyword list). The canonical pages for this material
+> are:
+>
+> - [[concepts/structured-outputs]] — canonical structured-output concept
+> - [[concepts/pydantic]] — the Python schema/validation library at the center of this space

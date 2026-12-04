@@ -2,10 +2,11 @@
 title: Single-Agent Ceiling
 type: concept
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-12-04
 tags: [coding-agents]
 aliases: ["single-agent-limitations", "sloperator-anti-pattern"]
-sources: []
+sources:
+  - wiki/raw/articles/milksandmatcha-0xsero-single-agent-nightmare-2026.md
 ---
 # Single-Agent Ceiling
 

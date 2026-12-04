@@ -1,7 +1,7 @@
 ---
 title: "Microsoft Arbor — Autonomous Research Agent"
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-12-04
 type: concept
 tags:
   - concept
@@ -9,12 +9,16 @@ tags:
   - ai-agents
   - microsoft
 aliases: ["Arbor", "Microsoft Arbor"]
-status: stub
+
 sources:
   - https://huggingface.co/papers
+status: unverified
 ---
 
+
 # Microsoft Arbor — Autonomous Research Agent
+
+> **Status: unverified (do not enrich without a primary source).** As of 2026-12-04 no arXiv paper, Microsoft Research publication, or reliable secondary coverage confirms the existence of a Microsoft research agent named "Arbor" with hypothesis-tree refinement. The claims below trace only to a generic HuggingFace papers listing and cannot be attributed. Treat every benchmark/claim on this page as contested until a primary source is ingested.
 
 > **Definition:** Microsoft Arbor is an autonomous research agent developed by Microsoft Research that uses persistent hypothesis-tree refinement for long-horizon research tasks. It is designed for extended unsupervised operation on scientific and ML research problems.
 

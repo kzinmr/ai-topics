@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-04] ingest | x-accounts-scan: Lifestream launch, Qwen4 engram KLD, NeurIPS RLM poster
+
+- Window: 84 tracked accounts, 11 scanned (cursor 70 -> 81), 73 skipped on the 12-request budget (rotation continues, nothing dropped). 3 new substantive candidates; 1 API error (`@realmcore_` could not resolve user_id -> dead-handle check deferred to a run with spare budget). `source_posts: 0` counter was wrong; trusted `new_posts[]`.
+- **New event page** `events/lifestream-launch-dec-2026.md` — Shlok Khemani's **Lifestream** (Dec 2): open-source local-first Mac life-recorder, 40+ connectors -> one encrypted folder, exposed to ChatGPT/Claude/Instinct/Muse/Grok via MCP with per-agent connector+timespan scoping. Root tweet fetched via xurl (scan post was a link-only reply); GitHub README scraped for the full connector/architecture/privacy picture. Raw: `raw/articles/github.com--shlokkhemani-lifestream--2026-12-02.md`.
+- **Enriched** `entities/shloked.md` with a `## Lifestream (Dec 2026)` section (framed as the continuation of his memory-systems research line) + announcement bullet.
+- **Enriched** `entities/daniel-han.md` — new Blog/Recent Posts row for the **Qwen4-35B-A3B Unsloth UD3.1** launch: UD-Q4_K_XL 95.0% vs 95.3% BF16 (GSM8K/MATH-500/CRUXEval-O/MMLU-Pro), UD3.1 ported to MLX (87% lower KLD claim), and the **engram table-swap KLD sweep** — Q8_0 table cuts mean KLD ~6% on UD-Q4_K_XL, BF16 adds nothing. 3-tweet chain retrieved via xurl (scan post was the deepest reply). Raws: `raw/articles/2026-12-04_danielhanchen_qwen4-engram-kld.md` (thread) + `raw/articles/unsloth.ai--docs-models-qwen4--2026-12-04.md` (docs scrape). All figures labelled vendor-run.
+- **Enriched** `entities/alex-zhang.md` — new `## Conference Presence` section: RLMs poster at **NeurIPS 2026 Atlanta, Hall C1 #A626, Dec 9 10:00-13:00** (virtual listing shows the same session as Dec 10 AEDT). Folded into the existing RLM concept page rather than a new page: `concepts/rlm-recursive-language-models` already covers the paper.
+- **Index**: registered the new event page; Events 59 -> 60 (verified against live `grep -c`). `updated:` bumped on the three touched entity pages. No concept/comparison pages added, so their counts untouched.
+- Skips: none — all 3 candidates ingested.
+
 ## [2026-12-04] dreaming wiki-ingest | Pattern E — 5 takes + 1 reference (upstream saturation overruled)
 
 - **Upstream dreaming-group** (18:10) evaluated only the **stale Nov-29 repeat pool** (10 articles) and reported Takes=0/Refs=0 saturation. Per the skill's hard rule, did NOT trust it: ran the archive-index-absence probe, which surfaced genuinely-never-triaged AI candidates from today's 10:00 blog-ingest + 06:00 sitemap batches.

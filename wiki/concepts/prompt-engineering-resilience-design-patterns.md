@@ -4,22 +4,25 @@ type: concept
 aliases:
   - prompt-engineering-resilience-design-patterns
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources:
+  - wiki/concepts/resilient-prompt-engineering.md
+status: redirect
 ---
 
-# prompt-engineering, resilience, design-patterns
+# Prompt Engineering — Resilience Design Patterns
 
-> **TODO**: Enrich this page.
+> **Redirect / hub.** This page was an auto-generated stub (raw-filename /
+> tag-pile slug). Canonical pages for this material:
+>
+> - [[concepts/resilient-prompt-engineering]] — canonical resilient-prompting page
+> - [[concepts/prompt-engineering]] — general prompt engineering
 
-## Overview
-
-Stub page for prompt-engineering, resilience, design-patterns.
+Tag-pile duplicate of [[concepts/resilient-prompt-engineering]].
 
 ## Related Pages
 
-- [[entities/_index]]
+- [[concepts/resilient-prompt-engineering]]
+- [[concepts/prompt-engineering]]

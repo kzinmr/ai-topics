@@ -4,22 +4,19 @@ type: concept
 aliases:
   - observability-monitoring-ai-opentelemetry-python-production
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources: wiki/concepts/ai-observability.md
+status: redirect
 ---
 
-# observability, monitoring, ai, opentelemetry, python, production
+# Observability / Monitoring / OpenTelemetry for AI (Python, Production)
 
-> **TODO**: Enrich this page.
-
-## Overview
-
-Stub page for observability, monitoring, ai, opentelemetry, python, production.
-
-## Related Pages
-
-- [[entities/_index]]
+> **Redirect / hub.** This page was an auto-generated tag-pile stub (its title
+> was a comma-separated keyword list). The canonical pages for this material
+> are:
+>
+> - [[concepts/ai-observability]] — canonical AI observability concept
+> - [[concepts/active-observability]] — active vs passive observability
+> - [[concepts/agent-memory-interoperability]] — the OpenTelemetry-for-agent-memory debate

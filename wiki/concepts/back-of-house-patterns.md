@@ -2,14 +2,15 @@
 title: Back of House Multi-Agent Patterns
 type: concept
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-12-04
 tags:
   - multi-agent
   - orchestration
   - coding-agents
   - agentic-engineering
 aliases: ["kitchen-metaphor", "head-chef-pattern", "line-cook-pattern", "multi-agent-kitchen"]
-sources: []
+sources:
+  - wiki/raw/articles/milksandmatcha-0xsero-single-agent-nightmare-2026.md
 ---
 
 # Back of House Multi-Agent Patterns

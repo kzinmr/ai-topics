@@ -4,22 +4,27 @@ type: concept
 aliases:
   - context-management-cognition-claude-models
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-04
 tags:
   - concept
-sources: []
-status: stub
-
+sources:
+  - wiki/concepts/context-engineering/index.md
+status: redirect
 ---
 
-# context-management, cognition, claude, models
+# Context Management — Cognition / Claude Models
 
-> **TODO**: Enrich this page.
+> **Redirect / hub.** This page was an auto-generated duplicate stub. Canonical
+> pages for this material:
+>
+> - [[concepts/context-engineering/index]] — canonical Context Engineering hub
+> - [[concepts/claude/memory-tool]] — Cognition's memory/context tool
+> - [[concepts/harness-engineering/system-architecture/anthropic-memory-tool-cognition]] — Anthropic/Cognition context-management dynamics
 
-## Overview
-
-Stub page for context-management, cognition, claude, models.
+Tag-pile duplicate of context-management material already covered under the Context Engineering hub and the Cognition memory-tool pages.
 
 ## Related Pages
 
-- [[entities/_index]]
+- [[concepts/context-engineering/index]]
+- [[concepts/claude/memory-tool]]
+- [[concepts/harness-engineering/system-architecture/anthropic-memory-tool-cognition]]

@@ -3,7 +3,7 @@ title: "Alex L. Zhang"
 tags: [person]
 sources: []
 created: 2026-04-13
-updated: 2026-10-11
+updated: 2026-12-04
 type: entity
 ---
 
@@ -122,6 +122,10 @@ Evaluates LLMs on video game understanding and interaction — part of Zhang's b
 | 2025 | KernelLLM-8B | — | Language model for kernel tasks |
 | 2024 | Triton kernels for OSS AlphaFold3 | — | 1k+ GitHub stars |
 | 2024 | Language-guided World Models | ACL 2024 (SpLU-RoboNLP) | Robotics + language |
+
+## Conference Presence
+
+- **NeurIPS 2026 (Atlanta)** — presenting **Recursive Language Models** as a poster: **Hall C1 #A626, Dec 9, 10:00–13:00** (the virtual listing shows a Thu Dec 10 2:00–5:00 AM AEDT slot, i.e. the same session in another timezone). [poster page](https://neurips.cc/virtual/2026/loc/atlanta/poster/154541). Zhang announced it on X ([@a1zhang](https://x.com/a1zhang/status/2128493362680594596), Dec 3, 2026): *"happy to chat with anyone about anything if you're around, my email / DMs are open."* See [[concepts/rlm-recursive-language-models]].
 
 ## Career Timeline
 
