@@ -2446,6 +2446,7 @@
 - [[concepts/interactive-explanations]] — Moved to concepts/harness-engineering/agentic-workflows/interactive-explanations.md
 - [[concepts/interactive-fiction]] — interactive-fiction
 - [[concepts/interpretability]] — Interpretability (LLM)
+- [[concepts/its-hard-to-eval-is-a-product-smell]] — "It's Hard to Eval" Is a Product Smell — Hamel Husain's maxim: persistent eval difficulty signals a badly designed product (Dec 2026)
 - [[concepts/inverted-stack-trace-native-engineering]] — The Inverted Stack — When AI Becomes the Substrate and Code Becomes the Harness
 - [[concepts/iqm-quantum-computers]] — IQM Quantum Computers
 - [[concepts/ivan-yamshchikov]] — Ivan Yamshchikov

@@ -3,6 +3,14 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+
+## [2026-12-04] watchdog | index reconciliation
+
+- Registered orphan page `concepts/its-hard-to-eval-is-a-product-smell` in index.md (Concepts section, alphabetical; count 2450 -> 2451)
+- All index corruption checks clean (pipe/line-number/triple-bracket/space-prefix = 0); validate_index.py pass
+
+---
+
 ## [2026-12-04] watchdog | auto-fix — stub redirect + pipeline alert triage
 
 ### Pipeline alerts
