@@ -2,7 +2,7 @@
 title: "Raymond Weitekamp (@raw_works)"
 type: entity
 created: 2026-04-21
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - entity
   - person
@@ -28,6 +28,7 @@ sources:
   - raw/articles/2026-06-20_raw-works_machine-studying-library-and-lab.md
   - https://raw.works/
   - raw/articles/2026-11-11_raw-works_ai-engineer-rdm-os1-talk.md
+  - raw/articles/2026-12-02_raw-works_recursive-language-models-as-memory-systems.md
 ---
 
 # Raymond Weitekamp (@raw_works)
@@ -67,6 +68,13 @@ Published two foundational articles on RLMs:
 2. **["RLMs are SOTA on LongCoT"](https://raw.works/rlms-are-sota-on-longcot/)** (April 19, 2026)
    - Benchmark results showing RLM scaffolding beating GPT-5.2 with small models
    - Full LongCoT benchmark (2500 questions) validation
+
+3. **["Recursive Language Models as Memory Systems"](https://raw.works/recursive-language-models-as-memory-systems/)** (Feb 11, 2026; reshared on X 2026-12-02 as *"vanilla rlm is itself a very powerful memory system"*)
+   - Benchmarks RLM / DSPy.RLM on **LongMemEval** after seeing Mastra.AI's "observational memory" SOTA result. Raw saved at `raw/articles/2026-12-02_raw-works_recursive-language-models-as-memory-systems.md`.
+   - Best result: **dspy.RLM + observational memory (Pydantic-typed) on Gemini 3 Flash = 89.8%** (~$0.035/query) — a Top-5 LongMemEval entry with only helper functions on top of `dspy.RLM`. Mastra (GPT-5-mini) leads at 94.87%.
+   - Key findings: (a) *RLMs are powerful memory systems with no pre-processing*; (b) DSPy's enforced structured output keeps Gemini models "on the rails" vs the freeform standalone RLM package — Flash matched Pro inside DSPy.RLM (87.2% vs standalone-RLM Flash 58%); (c) cheap/fast models reach near-SOTA under RLM scaffolding.
+   - Speculative claim: RLM-as-test-time-scaling may be **orthogonal to model size**, the way built-in CoT reasoning models gained separately from parameter count.
+   - Caveat noted: ~$400 of GEPA prompt optimization *regressed* the score (89.8% → 87.8%) — overfit to small val sets. Several DSPy.RLM improvements upstreamed via stanfordnlp/dspy#9295.
 
 ## Technical Focus
 

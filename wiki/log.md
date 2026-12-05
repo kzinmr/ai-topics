@@ -1,3 +1,11 @@
+## [2026-12-05] x-accounts-scan: RLM-as-memory (raw_works)
+
+> `x-accounts-scan` cron run (2026-12-05 22:30 UTC). 11/84 accounts scanned (request budget), 2 new posts, 0 errors.
+
+- **@raw_works (Raymond Weitekamp)** reshared his Feb 11, 2026 essay *"Recursive Language Models as Memory Systems"* — RLM/DSPy.RLM benchmarked on LongMemEval, dspy.RLM+observational memory (Gemini 3 Flash) = 89.8% Top-5. Scraped to `raw/articles/2026-12-02_raw-works_recursive-language-models-as-memory-systems.md`.
+- Updated `entities/raw-works.md` (new blog-post entry #3, sources, updated date) and added a `## Reception` section to `concepts/rlms.md`.
+- **@dejavucoder (Sankalp Sinha)** reply promoting foreheadcapital.com party game — non-AI, skipped (no standalone value, reply without substance).
+
 ## [2026-12-05] skeleton-enrich-daily: GAIA canonical backfill + multi-agent hub
 
 > `skeleton-enrich-daily` cron run (2026-12-05 ~19:0x UTC).

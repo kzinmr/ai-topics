@@ -2,7 +2,7 @@
 title: "RLMs: Recursive Language Models"
 description: "RLMs (Recursive Language Models) are a paradigm where LLMs perform self-optimization at inference time by recursively reading and writing their own context. Unlike DSPy, they require no training data and can handle 10M+ token contexts."
 created: 2026-04-20
-updated: 2026-04-20
+updated: 2026-12-05
 type: concept
 status: emerging
 depth_tracking:
@@ -125,6 +125,10 @@ DSPy (Declarative Programming)
        │
        └──► Future Integration: GEPA-initialized + RLM dynamic refinement
 ```
+
+## Reception
+
+- **2026-02-11 / reshared 2026-12-02** — [[entities/raw-works]] (Raymond Weitekamp) benchmarked RLM as a *memory system* on LongMemEval, reporting *"vanilla rlm is itself a very powerful memory system"*. `dspy.RLM` + Pydantic-typed observational memory on **Gemini 3 Flash scored 89.8%** (~$0.035/query, Top-5 on the leaderboard), with Flash matching Pro once DSPy's structured output was enforced (87.2% vs 58% standalone RLM). Argues RLM-as-test-time-scaling may be **orthogonal to model size**, analogous to built-in CoT. Notable negative result: ~$400 of GEPA prompt optimization *regressed* the score (overfit to small val sets). Raw: `raw/articles/2026-12-02_raw-works_recursive-language-models-as-memory-systems.md`. See [[concepts/ai-agent-memory]] and [[concepts/ai-agent-memory-two-camps]] for the LongMemEval memory-system landscape.
 
 ## Open Questions
 
