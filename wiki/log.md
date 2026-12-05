@@ -1,5 +1,24 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-05] watchdog | Wiki health auto-fix: no changes needed
+
+### Checks (all clean)
+- index.md corruption: pipe 0 / line-number 0 / triple-bracket 0 / space-prefix 0 (validate_index.py exit 0)
+- Ghost entries (recursive scan, 3617 unique links): 0
+- Orphan top-level pages not in index.md: 0
+- Non-SCHEMA tags: 0 violations across 3615 pages
+- No-frontmatter pages: 0; L2 pipe-prefix corruption: 0
+- log.md header intact (1x `# Wiki Log`)
+
+### Notes
+- Dirty tree is sibling skill-file WIP (config/hermes/skills/) — intentionally not staged per watchdog policy (skip pull, no scope to touch).
+- Stale pages (2954) and unprocessed raw backlog (7648) are report-only; no auto-fix applied.
+
+---
+
 ## [2026-12-05] trending-topics | HN scan + newsletter supplement
 Sources: hn_algolia_supplement --days 2 --min-points 20 + keyword search_by_date, HN item trees for lead stories, Guardian/Futurism WSJ coverage, Andon Labs MMM-Bench, Noema essay, echo.ls OpenAI Dot write-up.
 Coverage check: sibling jobs (blog/newsletter/active-crawl/x-accounts-scan) already covered the open-weight cluster (MiniMax M4, Prelude 9B, Raschka lag), MiniMax M4 concept, gpu-smuggling page, Anthropic lattice result, NSA PQC advisory, cloudflare-post-quantum-2027, openai-math-preprint-race. This run adds the remaining gaps.
@@ -63,7 +82,6 @@ Skipped: LWN.net Article 1111121 (403 paywall, subscription-only). Simon Williso
 Wiki updates: openai.md (+California statewide OpenAI for Government deal section), sierra.md (+OpenAI Codex customer story: 2-day RBAC overhaul, 100+ PRs / 50k LoC), lcamtuf.md (+cursed-circuits-7 reference), construction-physics-com.md (+antibiotics economics recent-theme, updated bump 2026-04-24 -> 2026-12-05).
 
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-04] ingest | x-accounts-scan: Lifestream launch, Qwen4 engram KLD, NeurIPS RLM poster
 
