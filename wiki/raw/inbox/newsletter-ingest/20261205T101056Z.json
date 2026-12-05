@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "run_id": "20261205T101056Z",
+  "triaged_at": "2026-12-05T10:12:00+00:00",
+  "checkpoint_path": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 2,
+  "relevant_count": 2,
+  "items": [
+    {
+      "message_id": "<20261204.190828.fa753697@mta25>",
+      "subject": "China strikes back with MiniMax M4 and Qwen4",
+      "date": "2026-12-04",
+      "source": "Superintelligence (beehiiv, 'AI & POLITICS' Friday digest, by Kim Isenberg)",
+      "canonical_url": null,
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md",
+      "url_resolution": "beehiiv /v2/c/<hex> click-tracker URLs are opaque and 403 on curl. Resolved via IMAP re-fetch (Section 0 of newsletter-triage-url-resolution.md); anchor text recovered from raw HTML. Individual deep URLs remain beehiiv-wrapped; downstream ingest should resolve by anchor title, not hex.",
+      "relevance": true,
+      "importance": "critical",
+      "paywalled": false,
+      "tags": ["llm", "open-weight-models", "china-ai", "minimax", "qwen", "huawei", "ai-chips", "us-china-ai-competition", "ai-policy"],
+      "reason": "Lead story: MiniMax M4 (reported to run on Huawei chips) and Alibaba Qwen4 (fits on a single GPU) — both directly on the open-weight frontier-model and China-silicon-independence track, core wiki scope. Existing pages minimax.md, qwen.md, nvidia.md, us-china-ai-competition.md, china-datacenter-buildout.md all warrant updates. Digest also carries multiple AI-relevant secondary items.",
+      "suggested_action": "full_ingest",
+      "secondary_items": [
+        {"title": "OpenAI's revenue stalls after the weak GPT-6.2 launch; Anthropic raises $81B in biggest IPO ever", "source": "WSJ", "importance": "high", "relevance": true},
+        {"title": "Nvidia's small model teaches robots to find their way (Jetson Thor; Caterpillar construction adaptation)", "source": "NVIDIA", "importance": "high", "relevance": true},
+        {"title": "Bill Gates says AI's leaders hold too much power; risks must come first", "source": "The Economist", "importance": "low", "relevance": true},
+        {"title": "Trump signs a law making data centers pay for their own power lines (FERC rules pending)", "source": "White House / Utility Dive / Bloomberg", "importance": "medium", "relevance": true, "note": "AI data-center energy/policy angle"},
+        {"title": "Epoch AI eval: model making up a score for a non-existent report; over-thinks long math problems", "source": "Epoch AI (video)", "importance": "medium", "relevance": true},
+        {"title": "Image-generator fidelity study — each AI image was generator's first try copying a real photo", "source": "Epoch AI", "importance": "low", "relevance": true},
+        {"title": "SpaceX/Cognition: Bloomberg reports SpaceX approached Cognition about a takeover after the Cursor deal", "source": "Cognition on X / Bloomberg", "importance": "medium", "relevance": true},
+        {"title": "Open-weight cluster gives Chinese labs one less reason to need Nvidia; Amazon pitches 'Ergo' as America's answer in open AI", "source": "GitHub", "importance": "high", "relevance": true}
+      ]
+    },
+    {
+      "message_id": "<20261204221930.3.ed0bbedd99dd0a05@mg2.substack.com>",
+      "subject": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "date": "2026-12-04",
+      "source": "SemiAnalysis (Substack, publication_id=6349492; authors Jordan Nanos, Dylan Patel, Simi Sherman, Chaim Eisenberg, Sagar Kumathe, Jeremie Eliahou Ontiveros, Doug, Nigel Chiang)",
+      "canonical_url": "https://open.substack.com/pub/semianalysis/p/no-red-flags-jensen-is-back-but-things",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md",
+      "url_resolution": "Substack app-link post_id=227780996 in checkpoint gives canonical publication/post; resolved title/summary from IMAP-fetched HTML body. Behind-paywall predictions section not accessible in preview.",
+      "relevance": true,
+      "importance": "critical",
+      "paywalled": true,
+      "paywall_note": "Public preview covers 'GPU Smuggling Is Undeniable' + BIS IFR policy framing; predictions on US-China next steps are behind paywall.",
+      "tags": ["ai-chips", "nvidia", "jensen-huang", "us-china-ai-competition", "export-controls", "semiconductor-supply-chain", "gpu-smuggling", "bis", "ai-policy", "semianalysis"],
+      "reason": "SemiAnalysis flagship deep-dive on the US-China AI chip war: GPU smuggling ('GPUs Without Borders', 1.5GW+ restricted Nvidia chips reaching China), Taiwan-China trade-stat discrepancy (75x), ~$11B at-risk AI server value in 2026, BIS IFR implications, RASA/MATCH legislation, and US escalation across chips/fabs/models. Directly extends us-china-ai-competition.md, nvidia.md, jensen-huang.md, semianalysis.md, and china-mofcom-announcement-48-export-controls.md. High-signal, dated, sourced analysis — prime wiki material.",
+      "suggested_action": "full_ingest"
+    }
+  ],
+  "notes": [
+    "Both newsletters are directly on-scope and rated CRITICAL — recommend both be picked up by newsletter-wiki-ingest this cycle.",
+    "beehiiv digest (Superintelligence) individual article URLs are click-tracker-wrapped; downstream must resolve via anchor titles (recovered via IMAP re-fetch, saved at /tmp/nl_beehiiv.txt) or re-scrape by title.",
+    "SemiAnalysis article is paywalled past the GPU-smuggling section; record the paywall boundary and only ingest the freely visible portion.",
+    "No out-of-scope / skip items in this batch — all 2 processed messages are relevant."
+  ]
+}
