@@ -1,3 +1,29 @@
+## [2026-12-05] skeleton-enrich-daily: GAIA canonical backfill + multi-agent hub
+
+> `skeleton-enrich-daily` cron run (2026-12-05 ~19:0x UTC).
+
+**Backlog**: `status: skeleton` = **0** across the whole tree (streak since 2026-10-17; YAML-frontmatter regex scan of `entities/`, `concepts/`, `comparisons/`, `events/` returns no live markers). Per established practice, pivoted to the `status: stub` + TODO backlog (~329 pages). Git history checked for both targets — the 2026-04-25 bulk-import commit contains no richer prior version (both files were born as 25-line stubs).
+
+**Enriched this run (2 pages, both *inbound-link magnets* — high value per byte):**
+
+| Page | Before | After | Basis |
+|---|---|---|---|
+| [[concepts/ai-benchmarks/gaia-benchmark]] | 292 B stub | ~5.3 KB | Canonical benchmark page backfill. The `concepts/gaia` redirect explicitly pointed here but this file was an empty TODO — a broken-reference loop. Content: 466 questions, ~92% human vs ~15% GPT-4+plugins, 3-level difficulty table with what each level *isolates*, exact-match/single-scorable-answer design, what GAIA measures well vs poorly (read-only, no state, no rubric grading, contamination), successor routing to Gaia2/ARE, TheAgentCompany, DeepResearchBench. |
+| [[concepts/multi-agents/multi-agent]] | 280 B stub | ~5.8 KB | **18 pages** linked to this exact slug, and the near-identical `multi-agent-systems` (28 inbound links) already carried the theory content — so creating a competing theory page would have been a duplicate. Resolved as a **disambiguation hub** instead: "which page do I want?" routing table over 12 cluster pages, plus the two-axis disambiguation (topology: hierarchical/recursive vs flat/peer; write authority: intelligence-only vs actions) that reconciles Cognition's single-writer finding with Anthropic's collusion/sabotage failure modes. |
+
+**Backlinks added (bidirectional):**
+- [[concepts/evaluation/ai-benchmarks-and-evals]] ← gaia-benchmark, gaia2-are
+- [[concepts/subagent-patterns]] ← multi-agents/multi-agent
+- [[concepts/multi-agents/multi-agent-systems]] ← multi-agents/multi-agent (hub ↔ canonical-theory pair)
+
+**index.md**: 2 one-line descriptions upgraded (both in simple `- ` format sections — patch-safe, no renumbering). No page-count change; no new pages.
+
+**Verification**: programmatic wikilink-resolution loop over both new pages — 0 broken targets. Tags used (`benchmark`, `evaluation`, `ai-agents`, `agent-evaluation`, `multi-agent`, `agent-orchestration`, `taxonomy`) all pre-existing in SCHEMA.md — no new tags minted.
+
+**Next-run candidates** (highest-scoring remaining stubs with TODO, AI-relevant): `concepts/evaluation-coding-agents-mcp-automation-harness-engineering` (484 B, likely a tag-pile duplicate — check for canonical page before enriching), `concepts/javascript-runtimes-for-ai-agents`, `concepts/writing-effective-tools-for-ai-agents`, `concepts/llm-inference-optimization-performance`, `concepts/prompt-caching-strategies`, `concepts/token-pooling`, `concepts/olmo-open-language-model`.
+
+Prior run: [[queries/2026-11-30-skeleton-enrich-stub-action]].
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._

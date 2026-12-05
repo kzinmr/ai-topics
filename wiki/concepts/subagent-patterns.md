@@ -96,6 +96,7 @@ The main agent acts as a high-level supervisor. It sets up the team and steps ba
 
 ## Related Concepts
 
+- [[concepts/multi-agents/multi-agent]] — Hub for the wider multi-agent cluster (beyond subagent delegation: peer swarms, consensus, protocols)
 - [[concepts/evaluation/agent-observability-feedback]] — Observability and feedback loops are critical for managing subagent teams
 - [[concepts/harness-engineering]] — The harness surrounds and constrains agents; subagent patterns are part of the harness design
 - [[concepts/mistral-vibe-remote-agents]] — Factory/enterprise-level subagent orchestration with cloud execution

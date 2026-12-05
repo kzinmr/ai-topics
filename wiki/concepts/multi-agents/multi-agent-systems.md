@@ -117,6 +117,7 @@ Source: [[raw/articles/2026-08-13_anthropic_multiagent-systems-patterns-problems
 
 ## Related Pages
 
+- [[concepts/multi-agents/multi-agent]] — Cluster hub / disambiguation page (this is the canonical theory page)
 - [[concepts/structured-test-time-scaling]] — The unified theoretical framework
 - [[concepts/subagent-patterns]] — Four subagent coordination patterns
 - [[concepts/multi-agents/multi-agent-orchestration-architecture]] — Architectural approaches

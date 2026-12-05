@@ -296,6 +296,8 @@ Comprehensive summary of Florian Brand's (@xeophon) 18-part "Popular Benchmarks 
 - [[concepts/evaluation/evals-vs-monitoring-debate]] — Evals vs monitoring debate
 - [[concepts/evaluation/evaluation-harness-validity]] — OpenAI harness design framework
 - [[concepts/evaluation/llm-evaluation-harness]] — EleutherAI lm-eval
+- [[concepts/ai-benchmarks/gaia-benchmark]] — GAIA (canonical page; top-level [[concepts/gaia]] is a redirect)
+- [[concepts/ai-benchmarks/gaia2-are]] — Gaia2 + ARE runtime (execution-scored successor to GAIA)
 - [[concepts/ai-benchmarks/benchmaxxing]] — Benchmark over-optimization
 - [[concepts/evaluation/agent-evaluation-methodology]] — Agent evaluation lifecycle
 - [[concepts/ai-benchmarks/swe-bench]] — SWE-bench (origin of agentic benchmarks)

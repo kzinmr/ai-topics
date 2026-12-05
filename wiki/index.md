@@ -1392,7 +1392,7 @@
 - [[concepts/ai-benchmarks/freshstack-benchmark]] — FreshStack Benchmark
 - [[concepts/ai-benchmarks/frontier-swe-benchmark]] — FrontierSWE Benchmark
 - [[concepts/ai-benchmarks/frontiercode]] — FrontierCode
-- [[concepts/ai-benchmarks/gaia-benchmark]] — GAIA Benchmark
+- [[concepts/ai-benchmarks/gaia-benchmark]] — GAIA Benchmark (canonical) — 466 human-solvable/AI-hard assistant questions (Meta × HF × AutoGPT, ICLR 2024); 3 difficulty levels isolating reasoning vs tool-chaining vs long-horizon; exact-match scoring; ~92% human vs ~15% GPT-4+plugins
 - [[concepts/ai-benchmarks/gaia2-are]] — Gaia2 and ARE
 - [[concepts/ai-benchmarks/gdpval]] — GDPval
 - [[concepts/ai-benchmarks/gpqa]] — GPQA (Graduate-Level Google-Proof Q&A)
@@ -2717,7 +2717,7 @@
 - [[concepts/multi-agents/agentic-data-science]] — Agentic Data Science
 - [[concepts/multi-agents/agentic-workflow-patterns]] — Agentic Workflow Patterns
 - [[concepts/multi-agents/managed-devins]] — Managed Devins
-- [[concepts/multi-agents/multi-agent]] — multi-agent
+- [[concepts/multi-agents/multi-agent]] — Multi-Agent hub — navigation page for the multi-agent cluster; disambiguates the two decisive axes (hierarchical vs flat topology; intelligence-only vs write-authority agents) and routes to canonical theory page
 - [[concepts/multi-agents/multi-agent-autonomy-scale]] — Multi-Agent Autonomy Scale
 - [[concepts/multi-agents/multi-agent-consensus-patterns]] — Multi-Agent Consensus Patterns
 - [[concepts/multi-agents/multi-agent-kernel-optimization]] — Multi-Agent Kernel Optimization
@@ -3625,6 +3625,7 @@
 - [[queries/2026-11-13-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-13)
 - [[queries/2026-11-25-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-25: 4 keyword/concept stubs enriched (signal, formal-methods, founder-mode, overture-maps-foundation); recommends dedup-first triage for the 374-page keyword-stub queue
 - [[queries/2026-11-26-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-26: 5 stubs enriched (tim-kraska, zjit, yourbench, max-irwin, minijinja) + clefourrier/frontier-swe link fixes; gaia redirect restored after accidental overwrite
+- [[queries/2026-12-05-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-05: 2 stubs enriched (gaia-benchmark canonical backfill fixing a redirect loop, multi-agent disambiguation hub); broken-reference-loop + inbound-link prioritisation heuristic
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs
