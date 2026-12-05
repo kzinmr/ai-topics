@@ -189,6 +189,7 @@
     "https://blog.llvm.org/posts/2025-03-11-flang-new/",
     "https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server",
     "https://blog.miguelgrinberg.com/post/i-am-not-a-reverse-centaur",
+    "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
     "https://blog.miguelgrinberg.com/post/sqlalchemy-2-in-practice---chapter-3---one-to-many-relationships",
     "https://blog.miguelgrinberg.com/post/sqlalchemy-2-in-practice---chapter-4---many-to-many-relationships",
     "https://blog.miguelgrinberg.com/post/sqlalchemy-2-in-practice---chapter-5---advanced-many-to-many-relationships",
@@ -1310,6 +1311,7 @@
     "https://lwn.net/Articles/1109691/",
     "https://lwn.net/Articles/1109990/",
     "https://lwn.net/Articles/1110302/",
+    "https://lwn.net/Articles/1111121/",
     "https://ma.tt/2026/06/om-forever/",
     "https://macaw.social/@mergesort/117055390966724799",
     "https://maestral.app/",
@@ -1814,6 +1816,7 @@
     "https://pluralistic.net/2026/11/12/starvation-wages/",
     "https://pluralistic.net/2026/11/18/malice-v-incompetence/",
     "https://pluralistic.net/2026/11/26/science-of-liberty/",
+    "https://pluralistic.net/2026/12/04/quick-fixes/",
     "https://prefeitura.rio/rio-3.5-open-397b/",
     "https://prismml.com/news/bonsai-27b",
     "https://ptrchm.com/posts/nothing-works-and-everyone-is-euphoric/",
@@ -2078,6 +2081,10 @@
     "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "https://simonwillison.net/2026/Dec/2/datasette/",
+    "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "https://simonwillison.net/2026/Dec/4/november/",
+    "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
     "https://simonwillison.net/2026/Jul/10/nilay-patel/#atom-everything",
     "https://simonwillison.net/2026/Jul/10/openai/#atom-everything",
     "https://simonwillison.net/2026/Jul/11/sqlite-utils/#atom-everything",
@@ -3573,5 +3580,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-04T18:30:49.684457+00:00"
+  "updated": "2026-12-05T10:26:40.285060+00:00"
 }

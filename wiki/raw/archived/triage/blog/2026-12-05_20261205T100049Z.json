@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-05T10:26:40.284255+00:00",
+  "triage_run_id": "20261205T100049Z",
+  "source": "blog",
+  "summary_ja": "blog-ingest 2026-12-05 バッチ（candidates 13 + unsaved 7）を triage。take 4 件: (1) Giles Thomas の GradScaler 退記事前 — 11 月に予告された AMP 全重み NaN 化メカニズムの本編で、entity ページの但し書き付き観察が解明済みに格上げされる genuine gap。(2) Ed Zitron の Applied Digital / ChronoScale 調査 — 6.4 億ドル約束に対し実績 1.85 億ドル、H100 6,144 基据わり、ChronoScale は wiki 0 ヒットの greenfield。(3) Modal の Kepler ケーススタディ — 専門小モデル 94% vs フロンティア 38-46%、文書 1 件 0.0014 ドル、単一 H100 で 25 万 token/秒など高密度の数値、modal-labs ページに Kepler 未収録。(4) Daring Fireball 経由の Acyn クリップ — Huang 上院公聴会での Warner 質疑（大統領・Lutnick 一族への投資認識を『知らなかった』と否定）が 201 行のイベントページに未収録。reference 1 件（Lessig の Against AI-shaming 引用、raw が引用のみのため参照止まり）。skip は同日 recovery 済み 4 件、AI スコープ外 7 件、目次/告知 2 件。",
+  "decisions": [
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "A quote from Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-5-lawrence-lessig--411c3c78.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ Simon Willison の引用投稿（1,047B・本文は Lessig の一節のみ）。Lessig の Against AI-shaming から『重要な人々は昔から他人に文章・原稿準備を書かせており、社会はそれを黙認してきた。なのに一般人だけ AI 利用を恥じさせるのか。恥じさせるなら権力者のスタッフ利用も同じように恥じさせよ』という二重基準批判。grep 確認で Lessig も AI-shaming 系コンセプトページも wiki に不在＝トピック自体は greenfield だが、raw が 引用2段落のみで一次記事本文を持たないため take 基準（BODY-READING MANDATE）を満たさず reference 扱い。将来 AI 利用開示・スティグマ系のコンセプトページを作る際の典拠として、entities/simon-willison.md の Recent Notes に日付付き 1 行参照を残す。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# A quote from Lawrence Lessig\nSource: https://simonwillison.net/2026/Dec/5/lawrence-lessig/\n5th December 2026\nThe point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to tha"
+    },
+    {
+      "item_id": "blog-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-4-november--9b0f6068.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ 有料スポンサー向けニュースレター 11 月号の告知ポスト（825B）。本文は目次のみで、LLM inflection points at AIE Code Summit / Lenny's Podcast / My month of Claude Fable 5.2 / External sandboxing for coding agents / Claude helped solve the Riemann hypothesis / Model releases in November の各見出しが一行ずつ並ぶだけ。内容そのものは本編を持たず、AIE Code Summit の三つの転換点論は entities/simon-willison.md の 2026-11-24 キーノート節に既に詳細収録済み。有料版のティザーであり取り込み対象なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# November sponsors-only newsletter\nSource: https://simonwillison.net/2026/Dec/4/november/\n4th December 2026\nI just sent the November edition of my\nsponsors-only monthly newsletter\n. If you are a sponsor (or start a sponsorship now) you can\naccess it here\n. This month:\nLLM inflection points at AIE C"
+    },
+    {
+      "item_id": "unsaved-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-4-datasette-lite--c203648e.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ Datasette Advent 4 日目は lite.datasette.io の動画紹介ポスト（923B・本文3文＋YouTube タグ）。内容の核（サービスワーカー＋Pyodide による完全リライト、セッション別 web worker、163 版本的 SQLite WASM ホイール、Fable 5.2 での構築）は entities/simon-willison.md の 2026-11-17 Datasette Lite 詳細節に既に完全収録されており、本ポストは動画への案内のみで新規データなし。動画トランスクリプトも未取得。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\nSource: https://simonwillison.net/2026/Dec/4/datasette-lite/\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video i"
+    },
+    {
+      "item_id": "unsaved-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-4-talk-python--cb40fdfe.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ポッドキャスト（Talk Python To Me）への言及ポスト（887B）。Python バージョン互換性に関する python.org 開発者へのインタビュー紹介で、AI/LLM エージェント技術とは無関係。wiki スコープ外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Talk Python: Hello Python 3.15, now we can use 3.11\nSource: https://simonwillison.net/2026/Dec/4/talk-python/\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Pyt"
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "pluralistic.net",
+      "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/04/quick-fixes/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/pluralistic.net--2026-12-04-quick-fixes--8b04e2c5.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ Cory Doctorow の日次リンクポスト。冒頭エッセイは規制と競争の相互依存論（規制当局＝大きく遅い／競合＝小さく速い、両輪が揃わないと企業は enshittify する）で、本文後半は PRISM Break 2.0 リリースと DMCA 1201 適法化キャンペーン、HBO Max と Paramount の契約条項論争などデジタル権中心。AI 関連は冒頭の robot apocalypse 比喩程度で具体的な AI 技術・企業・政策の新知見なし。entities/cory-doctorow.md があれば参照程度、単独の wiki 編集価値はなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Pluralistic: Regulating, fast and slow (04 Dec 2026)\nSource: https://pluralistic.net/2026/12/04/quick-fixes/\nToday's links\nRegulating, fast and slow (\npermalink\n)\nIn the robot apocalypse, computers make the art and humans do the shit jobs. In the corporate apocalypse, humans are subject to endless"
+    },
+    {
+      "item_id": "blog-batch-nontech",
+      "source": "blog",
+      "source_name": "multiple",
+      "title": "Batch skip: 5 non-AI articles (johndcook x2, filfre.net, shkspr.mobi, dfarq.homeip.net)",
+      "url": null,
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★ AI スコープ外の 5 本を一括スキップ。johndcook.com 2 本は量子鍵サイズ可視化と S3 共役類サイズ、filfre.net は Icewind Dale（1999 年 CRPG）連載、shkspr.mobi は手回し充電式緊急ラジオ DAB376BT のガジェット評、dfarq.homeip.net は IBM ハードディスク事業を殺した \"Death Star\" プロジェクトの回顧録。いずれも LLM / AI Agent と無関係。 blogwatcher の OPML 収録ブログからの定期収集であり、wiki 対象外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "johndcook.com 2 本は量子鍵サイズ可視化と S3 共役類サイズ、filfre.net は Icewind Dale（1999 年 CRPG）連載、shkspr.mobi は手回し充電式緊急ラジオ DAB376BT のガジェット評、dfarq.homeip.net は IBM ハードディスク事業を殺した \"Death Star\" プロジェクトの回顧録。いずれも LLM / AI Agent と無関係。"
+    },
+    {
+      "item_id": "blog-13",
+      "source": "blog",
+      "source_name": "miguelgrinberg.com",
+      "title": "I Have Post-Quantum Depression",
+      "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/blog.miguelgrinberg.com--post-i-have-post-quantum-depression--7292586e.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ Miguel Grinberg によるポスト量子暗号移行（ML-KEM/ML-DSA 等）の実務愚痴記事。暗号移行の運用負荷論で、AI/LLM とは無関係。なお wiki には concepts/cloudflare-post-quantum-2027.md が 2026-12-04 に作成済みだが、あれは Cloudflare の PQ 展開レポートであり、本記事は開発者個人の移行疲れ論点で重複もなし。AI スコープ外としてスキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# I Have Post-Quantum Depression\nSource: https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression\nThe sites I go to for tech news, as well as my social media timelines are all infested with the craziest takes about encryption and cryptography. If you are to believe what people are saying "
+    },
+    {
+      "item_id": "blog-batch-recovered",
+      "source": "blog",
+      "source_name": "multiple",
+      "title": "Batch skip: 4 items already processed by today's unsaved-article recovery",
+      "url": null,
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★★ 同日 10:01-10:03 UTC の blog-ingest unsaved-article recovery で既に wiki 反映済みの 4 件をスキップ（log.md 2026-12-05 エントリで確認）。OpenAI California 州向け公共部門ディール→entities/openai.md、Sierra の Codex 顧客事例（RBAC 改修 2 日・100+ PR/5万 LoC）→entities/sierra.md、lcamtuf cursed circuits #7→entities/lcamtuf.md、construction-physics 抗生物質経済論→entities/construction-physics-com.md。同じ内容を重複判断しない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "unsaved_articles（OpenAI x2, lcamtuf, construction-physics）は同日の recovery パイプラインで raw 保存・wiki 反映済み。"
+    },
+    {
+      "item_id": "unsaved-3",
+      "source": "blog",
+      "source_name": "LWN.net",
+      "title": "[$] A step toward scatterlist removal",
+      "url": "https://lwn.net/Articles/1111121/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★ unsaved_articles — 抽出不可（LWN 有料購読記事）。Linux カーネルの scatterlist 削除作業に関するカーネル内部記事で、AI/LLM とは無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可・LWN 課金記事／カーネル内部ネタで AI スコープ外）"
+    }
+  ]
+}
