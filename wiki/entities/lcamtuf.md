@@ -3,7 +3,7 @@ title: "Michał Zalewski (lcamtuf)"
 tags: [person]
 sources: [raw/articles/lcamtuf.substack.com--p-meta-7000--c0ce64cc.md]
 created: 2026-04-24
-updated: 2026-12-01
+updated: 2026-12-05
 type: entity
 ---
 
@@ -189,6 +189,7 @@ The Watchdog Timer safety mechanism in his Game of Life build — forcing a rebo
 - lcamtuf.substack.com--p-cursed-circuits-2-switched-capacitor--261fd8dd
 - lcamtuf.substack.com--p-cursed-circuits-3-true-mathematics--667ffa1c
 - lcamtuf.substack.com--p-cursed-circuits-4-pll-frequency-multiplier--54d0a322
+- lcamtuf.substack.com--p-cursed-circuits-7-incandescent-gain--7373eaa3
 - lcamtuf.substack.com--p-cursed-circuits-charge-pump-voltage--d06dbc06
 - lcamtuf.substack.com--p-how-much-of-hn-is-ai--09963a39
 - lcamtuf.substack.com--p-its-all-a-blur--953baff0

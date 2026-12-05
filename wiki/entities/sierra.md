@@ -1,7 +1,7 @@
 ---
 title: "Sierra"
 created: 2026-05-05
-updated: 2026-12-04
+updated: 2026-12-05
 type: entity
 tags:
   - company
@@ -354,6 +354,11 @@ Eight-month progress report on Sierra's internal single-agent **Pinecone** (the 
 - **Still hard**: manual rollout (sitting with sales/finance teams), Skills/Campsites sprawl blurring prototypes vs hardened features, change trust; the bottleneck shifted — 4x merged PRs made human code-review the new chokepoint, so time moves to deciding what to build.
 
 Source: [[raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525]]
+
+### OpenAI customer story: Sierra completes 3 months of work in 2 days with Codex (Dec 5, 2026)
+
+OpenAI published a customer story on Sierra's internal use of **Codex** (companion to Sierra's own "Evolving Pinecone" post the day before). Engineer **Allen Chen** (AI Acceleration) needed to build **role-based access control** for Pinecone — Sierra's internal company-OS agent — after adoption made permissions a company-wide blocker. Estimated at **at least a quarter** of work manually; **delivered in two days with Codex**: Codex drew architecture diagrams, laid out hundreds of steps, then an orchestrator delegated implementation to sub-agents producing pull requests in parallel, and verified each PR with browser tools in Sierra's dev environment, returning a testing matrix. Final output: **100+ pull requests, ~50,000 lines of code, 80 permissions**, access-request and admin tooling, testing and rollout — all "agentically verified with browser use" in two days. Corroborates Sierra's Dec 4 claim that merged-PR volume (4x) made human code review the bottleneck: the story is Codex marketing, but the RBAC-overhaul scale is a concrete third-party-verifiable datapoint for [[concepts/coding-agents]] orchestration + browser-based verification loops.
+Source: [[raw/articles/openai.com--business-customer-stories-sierra-internal-ai-codex--cb0c8bb2.md]]
 
 ## Related
 

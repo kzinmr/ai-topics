@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-11-28
+updated: 2026-12-05
 tags:
   - company
   - model
@@ -609,6 +609,11 @@ Source: [[raw/articles/openai.com--index-introducing-gpt-6-cyber--8a77616c.md]] 
 
 **National Community Compact + Compute Campus Policy Blueprint (2026-11-05).** OpenAI published commitments for communities hosting its data-center ("compute campus") buildouts: residents get a say in campus development, developers cover the cost of powering them (no new costs to families), and local jobs/business sharing. The Blueprint extends this into policy proposals for broad benefit-sharing. Counter-narrative packaging against the AI-bubble/data-center-backlash discourse (cf. Gary Marcus's same-week "Mayhem in the market" post on hyperscaler capex revolt).
 Source: [[raw/articles/openai.com--index-setting-new-standard-responsible-ai-infrastructure--e1307179.md]] (Wayback; direct fetch 403)
+
+## December 2026: California statewide government deal (OpenAI for Government)
+
+**Expanding AI access for California's public servants (2026-12-05).** OpenAI for Government announced a **statewide agreement with the State of California** making its AI tools available to California's state and local government workforce — the largest US state by population (~40 million residents) and OpenAI's home state. Commercial terms: eligible state and local agencies get **ChatGPT Enterprise with no monthly platform fee per user and a 50% usage discount, with no minimum seat count or spending commitment** — explicitly designed so a rural county or small city can start with one local priority. Framed as an extension of the **OneGov 2.0** initiative spanning federal, state, local, and tribal governments; use-case precedents cited include Minnesota linguists drafting translations in <48h and North Carolina's treasurer's staff using ChatGPT to find unclaimed property. Agencies purchase via California's state contract listing (Form 20A / sites-contract@openai.com); informational webinar Dec 10.
+Source: [[raw/articles/openai.com--index-expanding-ai-access-california-government--36c9e1ec.md]]
 
 ## 2026-11-28: GPT-6.2 Astra makes a verified historical attribution (non-maths discovery)
 

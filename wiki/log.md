@@ -1,3 +1,18 @@
+## [2026-12-05] blog-ingest | unsaved-article recovery (6 recovered)
+
+Recovered 6 of 7 `unsaved_articles` from the 2026-12-05 blog-ingest checkpoint into `wiki/raw/articles/`:
+
+- simonwillison.net -- Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
+- simonwillison.net -- Talk Python: Hello Python 3.15, now we can use 3.11
+- construction-physics.com -- Why Did Big Pharmaceutical Companies Abandon Antibiotics?
+- blog.coredump.cx -- Cursed circuits #7: incandescent gain control
+- openai.com -- Expanding AI access for California's public servants
+- openai.com -- Sierra completes 3 months of work in 2 days with Codex
+
+Skipped: LWN.net Article 1111121 (403 paywall, subscription-only). Simon Willison link posts needed manual extraction (readability returned empty bodies).
+
+Wiki updates: openai.md (+California statewide OpenAI for Government deal section), sierra.md (+OpenAI Codex customer story: 2-day RBAC overhaul, 100+ PRs / 50k LoC), lcamtuf.md (+cursed-circuits-7 reference), construction-physics-com.md (+antibiotics economics recent-theme, updated bump 2026-04-24 -> 2026-12-05).
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._

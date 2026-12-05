@@ -3,7 +3,7 @@ title: "Brian Potter (Construction Physics)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-05
 type: entity
 ---
 
@@ -117,6 +117,8 @@ This post exemplifies Potter's method: take a seemingly narrow technical problem
 > — Goolsbee and Syverson analysis, January 2023
 
 ## Recent Themes (2024–2026)
+
+- **Pharma / biotech economics**: *"Why Did Big Pharmaceutical Companies Abandon Antibiotics?"* (Dec 4, 2026) applies Potter's price-incentive analysis to a non-construction domain — big pharma exited antibiotic R&D (15 of 18 largest firms) because the per-unit-sales model punishes saving a drug for last-resort use and resistance destroys the market; covers WHO AMR data (1 in 6 infections resistant in 2023, 4.7M deaths associated in 2021), the Waksman-platform natural-product revival argument, and demand-side fixes (PASTEUR Act, UK £100M subscription pilot, EU antibiotic vouchers). Same "misaligned incentives vs engineering feasibility" frame as prefab-housing and Katerra analyses. ^[raw/articles/construction-physics.com--p-why-did-big-pharmaceutical-companies--cc84d79b.md]
 
 - **AI and data center construction**: Examining the enormous capital investment in AI infrastructure and its impact on construction markets
 - **Prefab housing skepticism**: Multiple posts on why prefabricated homes consistently fail to deliver promised cost savings (Operation Breakthrough, Katerra, Broad Group, Lustron)
