@@ -645,6 +645,11 @@ Anthropic confirmation; HN was sceptical that A/B testing and marketing leaks ar
 (item 50655798, 47 pts). Raw:
 `raw/articles/2026-11-28_testingcatalog_claude-opus-5-6-ab-route.md`.
 
+## OpenAI revenue stall & Dec 2026 sell-off (2026-12-04)
+
+On 2026-12-04 the WSJ reported OpenAI is **missing internal revenue targets** for Q4 2026: November annualised revenue settled around **$50bn**, roughly flat vs September and ~20% below the Q4 internal forecast, attributed to the weak GPT-6.2 launch. The reporting triggered a global tech sell-off (KOSPI -5.2%, Nikkei -2.7%) and reinforced the "air has come out of the bubble" framing from the Futurism follow-up. Balance-sheet cash is $130bn+; the latest funding round was **cut**, with the target valuation reduced to **$1.25T**. ChatGPT advertising was earlier reported at ~$3bn annualised. This event is paired with the same-week PQC advisory (see [[concepts/ecc-ai-rediscovery]]) and Anthropic's $1.6T-market-cap IPO in a single "AI-trade wobble" week. Full analysis: [[concepts/openai-revenue-stall-dec-2026]]. Sources: Guardian 2026-12-04 (HN 50760716), Futurism 2026-12-04 (HN 50756365).
+
+
 ## Related Concepts
 - [[concepts/openai/agents-sdk]] — OpenAI's agent development framework
 - [[concepts/openai/workspace-agents]] — Codex-powered enterprise shared agents

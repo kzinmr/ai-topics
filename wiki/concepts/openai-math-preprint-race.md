@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Math Preprint Race (November 2026)"
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-12-05
 type: concept
 tags:
   - openai
@@ -115,6 +115,11 @@ and a shorter Lean re-verification (lsernau, HN 472 pts).
 
 See [[concepts/complexity-theory-ai-breakthrough-2026-11]] for the rumor-vs-artifact split and
 raw/articles/2026-11-25_scottaaronson_holy-shit-magnitude-of-what-is-happening.md.
+
+## Unprompted discovery: the Dot's constant-weight code (2026-12-04)
+
+Two days before this page's exotic-four-spheres preprint, an ordinary OpenAI **Dot** user posted that their always-on agent had **without being asked** improved the best-known constant-weight code A(32,12,15) from 630 to 633, sending them a verified hex patch at 4:00pm on Dec 4 (HN 643 pts / 309 comments). The mathematical content is a footnote next to the preprints above; what makes the event belong in this ledger is the *source* — a consumer ambient agent running ~30s of CPU on its hosted runtime, choosing the problem, seeding it from a Dec 2 arXiv-style email, and reporting the result to a human who had never assigned it. See [[concepts/openai-dot-autonomous-discovery]] for the full write-up. Sources: HN 50768834; https://echo.ls/dots-cwc/.
+
 
 ## Related
 

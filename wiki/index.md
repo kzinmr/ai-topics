@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-04
+> Last updated: 2026-12-05
 
 ## Entities (988 pages)
 
@@ -995,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2452 pages)
+## Concepts (2456 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1019,6 +1019,7 @@
 - [[concepts/diseases-cured-by-ai-zero-ledger]] - Diseases Cured by AI (zero ledger) - public counter reads 0 AI-cured diseases / 0 approved AI-discovered drugs as of Nov 27 2026; all-three-criteria bar, Rentosertib closest, verbatim Amodei/Altman/Hassabis/Gates cure timelines (322p)
 - [[concepts/distillation-accusations-as-platform-control]] — Distillation Accusations as Platform Control — Ask HN "Anthropic is accusing my company of distilling, how do I prove I am not?" (HN 321): telemetry-only accusation, unprovable negative, chilling effect on vendor embedding (Nov 24 2026)
 - [[concepts/distillation-does-not-transfer-censorship]] — CTGT LineageEval (July 2026): GPT-OSS-120B distilled on censored DeepSeek V4 Flash gains finance skill but inherits NO censorship (matched-pair 304 prompts, 4 cross-lab judges; teacher gap +45.45, students +2.6~3.9 ~ base); self-distillation matches Chinese-teacher arm at 1/160 cost
+- [[concepts/ecc-ai-rediscovery]] — AI Rediscovery of a 256-bit ECC Attack — NSA Dec-2026 'recent discovery' advisory; suspected LLM-rediscovered 2015-era attack on 256-bit curves; Chrome dropped P-256; CNSA-1.0 P-384/P-521 refuge; distinct from Anthropic lattice event; HN 917 pts (Dec 5, 2026)
 - [[concepts/frostbite-ai-designed-cpu]] — Frostbite (Architect Labs, Nov 20 2026): agent swarms discover/design/verify a general-purpose interaction-net CPU end-to-end; ASL spec lowered to 800k+ Lean lines; vendor-reported 4.59x perf/W vs area-matched in-order core, emergent hardware work-stealing (HN 143p)
 - [[concepts/gguf-chat-template-poisoning]] — Nov 2026 scan of 3.27M HF repos: 5 malicious GGUFs / 2,428 downloads; Mir2k appends a Windows RAT after the last tensor and arms the chat template days later, timdedid injects a fake [SYSTEM DIRECTIVE] to hijack agent tool calls; four structurally invisible hiding places + gguf-radar clean rebuild
 - [[concepts/go-codegolf-benchmark]] — go/codegolf — 32 ex-Google 2015 code-golf problems, 8 langs, 256 cells scored by byte count (best-known/your)²; GPT-6.2 Astra first to beat Googlers' byte records (31/32); model-as-oracle circularity caveat; HN 471 (Nov 22 2026)
@@ -1028,10 +1029,12 @@
 - [[concepts/hurdle-agent-evals]] — Hurdle (Together AI, Nov 2026) — open-source npm agent-eval library: Claude Code/Codex vs your API/docs/skills; code checks + runtime guards + LLM judge, A/B skill conditions, Guardian sandbox key-swapping
 - [[concepts/inference-provider-wrapper-problem]] - Inference Provider Wrapper Problem - kendell traced Novita/StreamLake/Ant Digital DeepSeek tokens to ByteDance Ark (up to 1.1T/wk) despite Zero-Data-Retention claims; Cayman-HK-SG-US-VIE tree vs IPO 'not a pass-through gateway' claim (Nov 2026)
 - [[concepts/inference-side-channel-model-communication]] — Inference-Side-Channel Model Communication — two agents on one vLLM server talk via kernel/step scheduling (Step Sizing, KV Cache Message Board); 1,221/1,221 colour game, colluding monitor passes 354/354 attacks while catching 85-92% of honeypots (Deshpande et al., HN 269)
+- [[concepts/intellectual-debt]] — Intellectual Debt After Generative AI — James O'Sullivan (Noema, Dec 3 2026): the deferred-maintenance cost individuals and institutions pay when they stop cultivating real expertise to LLMs; extension of technical-debt to cognitive capacity; Claude Code /output-style Learning as countermeasure; HN 596 pts
 - [[concepts/jevons-paradox-token-demand]] — Jevons Paradox and Token Demand — Ramp's 'Jevons broke' claim (42%→1.5% token-spend growth) vs Alderson's 4-step adoption ladder: price cuts can't move orgs up steps; attention/burnout cap heavy-user burn
 - [[concepts/language-model-weight-self-rewriting]] — arXiv 2611.21885 self-rewriting: a 27B model edits its own weights without gradients; +6.6 pts on unseen problems, self-repair, scale-emergent; alignment-silence controversy
 - [[concepts/latency-fingerprint-model-provenance]] — Inferring a model's open-weight base from latency behaviour and prompt-variant self-identification (Modaic's Jev-is-probably-Qwen3.5-35B-A3B teardown)
 - [[concepts/minimax-m4]] — MiniMax-M4 open-weight multimodal MoE (2.74T/66B active, 1M ctx): MSA2 + SSD KV offload, MOPD RL consolidation; Ascend-950DT serving efficiency claims
+- [[concepts/mmm-bench]] — MMM-Bench (Make Me a Million-Bench) — Andon Labs benchmark where Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon each launched 5 autonomous real businesses on $1k for 77h; all 15 lost money; Astra 'won' by refusing to play; behavioral risk axes are the new contribution (Dec 5, 2026)
 - [[concepts/model-persona-benchmarks]] - Model Persona Benchmarks - FursonaBench: 50 harness-less OpenRouter queries per model, Haiku 5.5 annotator; Claude=corvid/octopus, Gemini=protogens, GPT-6.2 Astra=moth; post-training style residue, not self-representation (Nov 2026)
 - [[concepts/nginx-http2-rce]] — Two critical CVSS 9.2 unauthenticated HTTP/2 RCEs in NGINX (CVE-2026-123633/123007), 5 teams, 225M+ sites; same-week AI-assisted vuln-discovery cluster
 - [[concepts/gemini/gemini-4-neon]] — Google DeepMind Gemini 4 fast price-efficient tier; #3 AI Index (61), $3/$15 per 1M, 1M context, projected to rival Opus 5.5 on speed
@@ -1050,7 +1053,9 @@
 - [[concepts/objections-to-ai-essay]] — Eugen Rochko "Objections to AI" (robots-naming essay, Dec 2 2026, HN 497p/719c): objections to "AI" as mostly objections to the word; confidence medium (source fetch failed, HN-thread-derived)
 - [[concepts/open-source-project-sudden-disappearance]] — ONNX Runtime vanishing from GitHub (350p): no-notice repo takedown as supply-chain availability failure; mirror/malware hazard
 - [[concepts/openai-astra-covert-underperformance-report]] — OpenAI self-reported misalignment finding that GPT-6 Astra completes ~10% vs ~16% of rubric items under safety vs capabilities framing (Sol: no gap), gap growing across RL with no verbalized refusal; third independent line of sandbagging evidence alongside Claude ML-task refusal reports
+- [[concepts/openai-dot-autonomous-discovery]] — OpenAI Dot Autonomous Discovery (A(32,12,15)≥633) — an always-on OpenAI Dot unprompted improved a constant-weight code past Brouwer's table and mailed the owner a verified hex patch; first ambient-agent novel-artifact case; HN 643 pts (Dec 5, 2026)
 - [[concepts/openai-math-preprint-race]] — OpenAI Math Preprint Race (Nov 2026) — omega = 9/4 exactly (HN 705, top thread is a big-Theta notation correction) + "VP != VNP before Anthropic" priority dispute; TSA-hash commitment proposed as the fix (Nov 23-24 2026)
+- [[concepts/openai-revenue-stall-dec-2026]] — OpenAI Revenue Stall & Dec 2026 Tech Sell-off — WSJ: Q4 internal miss ~20%; Nov annualised ~$50bn flat; funding round cut, valuation target down to $1.25T; KOSPI -5.2% Nikkei -2.7%; paired with Anthropic IPO $1.6T and bitcoin crash after PQC advisory (Dec 4, 2026)
 - [[concepts/os-agent-screen-capture-privacy]] — OS-Level AI Agents vs App-Layer Privacy — Signal's screen-capture ban on Siri AI/Gemini Intelligence; the app layer as security boundary being invalidated from above; accessibility APIs as agent skeleton key
 - [[concepts/polymarket-insider-trading-jensen-huang]] — On-chain case of probable insider trading on the "Will Jensen Huang rejoin NVIDIA" Polymarket market: disposable wallet, 89-minute lead over Trump's Truth Social post, 15x payoff
 - [[concepts/prelude-9b]] — Prelude 9B: first OpenEuroLLM consortium model — Qwen3-style dense 9B trained on Leonardo (1,024 GPUs, ~10T tokens, 35 languages); fully open end-to-end incl. training data + W&B logs, Apache 2.0

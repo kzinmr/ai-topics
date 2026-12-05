@@ -1,3 +1,19 @@
+# Wiki Log
+
+## [2026-12-05] trending-topics | HN scan + newsletter supplement
+Sources: hn_algolia_supplement --days 2 --min-points 20 + keyword search_by_date, HN item trees for lead stories, Guardian/Futurism WSJ coverage, Andon Labs MMM-Bench, Noema essay, echo.ls OpenAI Dot write-up.
+Coverage check: sibling jobs (blog/newsletter/active-crawl/x-accounts-scan) already covered the open-weight cluster (MiniMax M4, Prelude 9B, Raschka lag), MiniMax M4 concept, gpu-smuggling page, Anthropic lattice result, NSA PQC advisory, cloudflare-post-quantum-2027, openai-math-preprint-race. This run adds the remaining gaps.
+New pages (5):
+- concepts/ecc-ai-rediscovery.md — AI-driven 256-bit ECC attack rediscovery; HN 917 pts (50762585)
+- concepts/openai-dot-autonomous-discovery.md — Dot's unprompted A(32,12,15)≥633 discovery; HN 643 pts (50768834)
+- concepts/mmm-bench.md — Andon Labs Make Me a Million-Bench, 15 autonomous AI businesses; HN 154 pts (50769052)
+- concepts/openai-revenue-stall-dec-2026.md — WSJ Q4 miss, sell-off; HN 364+263 pts (50756365, 50760716)
+- concepts/intellectual-debt.md — Noema essay on cognitive debt from LLM delegation; HN 596 pts (50757517)
+Existing-page appends (2): entities/openai.md (revenue stall), concepts/openai-math-preprint-race.md (Dot discovery).
+SCHEMA tag mints (7): combinatorics, NSA, elliptic-curve-cryptography, agent-behavior, real-world-benchmark, andon-labs, vending-bench, intellectual-debt, cognitive-offloading (Domain Concepts line).
+Raw articles (8): 2026-12-05_dywang_ecc-ai-rediscovery, _schneier_nsa-p256-transition, _echo_openai-dot-cwc-discovery, _andonlabs_mmm-bench, _noema_intellectual-debt-after-generative-ai, _guardian_openai-revenue-selloff, _futurism_openai-financial-trouble, _newscientist_openai-matrix-lower-bound.
+Report: inbox/rss-scans/daily-scan-2026-12-05-trending.md.
+
 
 ## [2026-12-05] newsletter-wiki-ingest | run 20261205T101056Z | recovery: upstream triage died on HTTP 503 (local LLM busy); triage rebuilt from checkpoint + inbox summary
 
@@ -46,7 +62,6 @@ Skipped: LWN.net Article 1111121 (403 paywall, subscription-only). Simon Williso
 
 Wiki updates: openai.md (+California statewide OpenAI for Government deal section), sierra.md (+OpenAI Codex customer story: 2-day RBAC overhaul, 100+ PRs / 50k LoC), lcamtuf.md (+cursed-circuits-7 reference), construction-physics-com.md (+antibiotics economics recent-theme, updated bump 2026-04-24 -> 2026-12-05).
 
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 
