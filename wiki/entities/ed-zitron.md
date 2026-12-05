@@ -4,7 +4,7 @@ description: Tech columnist and AI industry critic. Author of Where's Your Ed At
 url: https://www.wheresyoured.at/
 type: entity
 created: 2026-05-09
-updated: 2026-12-02
+updated: 2026-12-05
 aliases: [edward-zitron, "Where's Your Ed At"]
 tags:
   - person
@@ -928,6 +928,36 @@ The piece's genuinely new material is on **China export controls**. Per Zitron, 
 Zitron's attempt to convert the off-balance-sheet number — reported "for months with little concern outside of 'wow, that's sure a big number!'" — into an *accounting* indictment of what is, functionally, a [[concepts/subprime-data-center-crisis|subprime-style debt stack]]: trillions of obligations, no schedules, no counterparties named, no cancellability disclosed, sitting on top of two loss-making customers and a suddenly-vanished Chinese demand base, just as depreciation and (per his earlier piece) 2027 payment resets arrive. The conclusion is unchanged but escalated: hyperscalers are dependent on Anthropic and OpenAI, whose own revenue is a bet on VC, so "the Rot Bomb is the tech industry's punishment for decades of greed."
 
 Source: [[raw/articles/wheresyoured.at--the-rot-bomb-bubble--ca21b114.md]]
+
+## Premium: The Applied Digital Files (December 5, 2026)
+
+In "[Premium: The Applied Digital Files](https://www.wheresyoured.at/premium-the-applied-digital-files/)", Zitron turns his forensic method on **Applied Digital** and its AI-compute spinoff **ChronoScale** — a company absent from the wiki until now — and produces what is arguably his cleanest documented case of AI-compute revenue inflation: **$640M+ of announced contract value against $184.9M of actually collected cloud revenue.**
+
+### The spinoff mechanics
+
+- In **May 2026**, Applied Digital separated its cloud business ("Sai" / "second AI", launched May 2023 as a joint venture with Foundry Technologies, since rebranded **Mitril**) into a standalone company, **ChronoScale**, via a reverse merger with **EKSO Bionics Holdings** — a publicly-traded California exoskeleton maker that had *under $4M in cash* and had disclosed "substantial doubt about [its] ability to continue as a going concern" as of its April 2026 earnings. Applied Digital issued itself **139.4M ChronoScale shares (~97%)**; by October 2026 EKSO's IP was dumped in an **unpriced** sale to competitor Wandercraft, "leaving a completely different company in its place."
+- ChronoScale's leadership is Applied Digital's own: co-founder **Jason Zhang** and CEO **Wes Cummins** both list themselves as ChronoScale co-founders (Zhang since 2025).
+
+### The revenue gap (the core numbers)
+
+- May/June 2023 announcements: first customer worth **up to $180M over 24 months** (with a "significant prepayment," which the July 2026 lawsuit implies was ~$30M) and a second worth **up to $460M over 36 months**. Actual cloud revenue: **$29M in FY2024, $84.4M in FY2025** — total $184.9M including the spinoff.
+- The first customer was **Character.ai**, which stopped paying after its **Google acquisition (Aug 2024)** "no longer needed and largely stopped using these computing assets"; Applied Digital sued in **July 2026** for the remaining Phase 1/Phase 2 tranches ($35.7M + $26.9M = **$62.6M**, ~$120M less than advertised). The second customer appears to have been **Together** at **$75M** (March 2024) — one-sixth of the promised $460M.
+- Deployment claims vs reality: promised **26,000 GPUs by April 2024**; delivered **6,144 H100s by May 2024**, with only 4,096 "actively recognizing revenue." **As of August 31, 2026, ChronoScale *still* has only 6,144 H100s** — three years of zero fleet growth.
+- ChronoScale FY2026 (ending May 31, 2026): **$71.6M revenue, $49.3M loss, 100% of revenue from Together AI.** Yet its Q1 10-Q ($41.4M revenue, $9.52M EBITDA loss, ~$15.2M cash) commits to **$2B in AI-infrastructure purchase obligations and $2.3B in capex**, plus a **$390M** contribution to a November 19, 2026 joint venture with **STN** to serve a "leading frontier AI lab" in Odessa, Texas.
+
+### The Cenly Chen connection
+
+The piece's connective tissue is **Cenly Chen** — Supermicro's Corporate SVP of Strategic Sales, the executive who at Applied Digital's October 2023 investor day declared the two companies' "combined success knows no bounds." In May 2026 ChronoScale appointed her **CEO**, in an announcement Pangram scored 47% AI / 53% human. Zitron's dated chain around her:
+- **March 7, 2026** (per WSJ): Chen married **Jay Puri**, NVIDIA's former EVP of Worldwide Field Operations, who left NVIDIA in June 2026 to become an adviser to the company.
+- **Ten days later**: DOJ unsealed an indictment against three Supermicro employees — including co-founder/board member **Wally Liaw** — for shipping sanctioned NVIDIA GPUs to China through front customers including Bangkok-based **OBON**, a suspected **Megaspeed** affiliate (the same channel at the center of [[events/nvidia-ceo-transition-2026]]).
+- **November 17, 2026**: Muddy Waters disclosed a NVIDIA short, quoting a class action alleging Chen "managed [SMCI's] acquisition of GPU chips" with "no way Cenly Chen lacked knowledge of [SMCI's] illicit sales."
+- Zitron's caveat, worth preserving: "there are no smoking guns connecting Chen directly to GPU smuggling" — his claim is that ChronoScale is "one of the weirdest companies I've ever seen," with Chen's earlier role at post-bankruptcy **Global Crossing** (the dot-com-era carrier that imploded in an Enron-tainted accounting scandal) as the historical rhyme.
+
+### Why it matters for the wiki
+
+Zitron frames Applied Digital — "a former potato farm, staffing firm, aerospace tech firm, defense manufacturer, cryptocurrency miner and now AI data center colocation firm" — as **existentially dependent on raising $10B+ within six months**, and warns that its failure "blows up CoreWeave — along with its massive deal with Meta — in the process." It extends his Rot-Bomb/concentration line from the demand side (two labs) to the **supply side: neocloud/colo operators whose announced backlog numbers do not survive contact with their own earnings filings**, the same revenue-integrity pattern he documented for Megaspeed. Directly relevant to [[concepts/neocloud]], [[concepts/ai-bubble-economics]], and the GPU-smuggling thread in [[events/nvidia-ceo-transition-2026]].
+
+Source: [[raw/articles/wheresyoured.at--premium-the-applied-digital-files--4cde8dd5.md]]
 
 ## Cross-References
 

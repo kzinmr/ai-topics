@@ -3,7 +3,7 @@ title: gilesthomas
 description: Machine learning researcher, educator, and software developer. Founder of PythonAnywhere. Publishes detailed technical articles on LLM internals, smolagents, training, and inference optimization. Known for accessible, first-person explanations of complex ML concepts built on hands-on experimentation.
 url: https://gilesthomas.com
 type: entity
-updated: 2026-11-30
+updated: 2026-12-05
 aliases: [gpjt, Giles Thomas]
 tags:
   - person
@@ -217,6 +217,16 @@ Two weeks after his 20-year-anniversary post, Thomas published "[The Shaving of 
 He closes with the obvious risk: "hopefully that will be the lowest level of this diversion and it won't turn out to be **yaks all the way down**." No metrics or method claims are present in the post itself — the payloads are promised, not delivered, so the durable content is the two observations above plus his framing of blog cadence: the announce-a-milestone-then-go-quiet pattern he is now living himself.
 
 Source: [[raw/articles/gilesthomas.com--2026-11-yak-shaving--01b0ab96.md]]
+
+### The GradScaler Implosion: Filtered NaN Gradients Becoming NaN Weights (December 2026)
+
+The promised follow-up to the November yak-shaving post landed as "[The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans)" — the published mechanism for the November observation that *all weights of an AMP-trained model became NaN in a single step* despite GradScaler supposedly filtering non-finite gradients. The November caveat ("treat as an observation with an unpublished explanation") is now retired: this is a documented, reproduced behavior.
+
+**The finding.** PyTorch AMP's `GradScaler` does prevent non-finite gradients from reaching `optimizer.step()`, but Thomas argues that filtering is *"more a side-effect of its real purpose"* — the scaler's job is loss scaling to keep small gradients representable in fp16, with inf/NaN detection used to decide whether to skip a step and back off the scale factor. Once the scaler has backed off into a sufficiently degenerate state (scale collapsed to its floor), it can keep filtering the non-finite gradients while responding to the remaining *finite, good* gradients in a way that trashes all weights to NaN in one step. His diagnosis route: since finite updates to finite weights can only produce non-finite values via overflow, he added an optional `log_model_norms` training parameter that logs per-parameter norms to JSONL from rank 0 right after the optimizer/LR-scheduler step, and confirmed the weights were being driven upward step-after-step until they overflowed. The investigation was motivated by his weight-tied / logit-lens twin-pair work (see the November section).
+
+**His own framing (important for how the wiki should cite this).** Thomas does **not** call it a bug: it only triggers when the model is already so broken that the run is "probably doomed anyway," and "a well-designed training run should have errored out before it kicks in." The durable lesson he draws is about tool understanding — the AMP recipe's claim that non-finite gradients are filtered invited a false sense of safety. Practical guidance to take from it: rely on loss/grad-norm monitoring and early-stopping, not on GradScaler as a correctness guarantee, and treat a collapsed scale factor as a terminal signal rather than something the scaler recovers from.
+
+Source: [[raw/articles/gilesthomas.com--2026-12-gradscaler-implosion-nans-from-filtered-nans--aebd662f.md]]
 
 ## References
 

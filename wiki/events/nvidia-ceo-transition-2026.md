@@ -1,7 +1,7 @@
 ---
 title: "NVIDIA CEO Transition (November 2026)"
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-05
 type: event
 tags:
   - nvidia
@@ -177,6 +177,17 @@ Eleven days after his reinstatement, Huang sat for an **11-hour transcribed, beh
 - **The pardon question:** Trump signaled willingness to **pardon Huang**; Marcus notes the Presidential Records Act could force Trump to keep their (deleted-on-Nvidia's-side) correspondence, and that a federal pardon would not stop **California AG Rob Bonta** from investigating. Marcus does *not* assert guilt — his claim is that "the coverup is worse than the crime" and "nothing that happened yesterday gives any comfort."
 
 Taken together with the Nov 16 GPU-smuggling report (~1.5 GW / ~1.5M banned GPUs) and Zitron's Megaspeed/$12B revenue-integrity detail above, the Dec 1–2 testimony is the first point where an **official congressional body**, not just short-sellers or investigative journalists, has placed on the record that NVIDIA's top executive could not or would not account for the China chip channel — escalating the scandal from personal to *structural/national-security*. See [[entities/jensen-huang]], [[entities/gary-marcus]], [[concepts/us-china-ai-competition]].
+
+## The Warner–Huang investor exchange (December 2026)
+
+A clip circulated via Daring Fireball (from the Acyn/X clip of the hearing) captures the single most-quoted line of the closed-door session on the *conflict-of-interest* axis, distinct from the Megaspeed/export-control findings above:
+
+> **Warner:** "You must have been aware that the president and his family, Lutnick and his family, were all investors in your company."
+> **Huang:** "I did not."
+
+Senator **Mark Warner** (D-VA) — the ranking Democrat whose questioning also produced the "not qualified to make national security judgements" exchange — pressed on whether Huang knew that the Trump family and Commerce Secretary **Howard Lutnick's** family were both NVIDIA investors. Huang's two-word denial is the on-record counterpart to the *financial* conflict of interest the page had previously covered only secondhand: Trump's own NVDA trading (above), Lutnick's alleged stake in a China-policy free pass (Marcus, Dec 2), and Trump's earlier reinstatement pressure and pardon signaling. It is also the sharpest illustration of the committee's central "willful blindness" thesis — that NVIDIA's founder-CEO did not know basic facts about who backed his company — extended from customers (Megaspeed) to *shareholders*. The clip is a two-line transcript excerpt; treat it as verified quotation of the hearing record, not as evidence of anything beyond the denial itself.
+
+Source: raw/articles/x.com--acyn-status-2128521225047790006--def0a1e8.md (via Daring Fireball)
 
 ## Related
 
