@@ -26,6 +26,7 @@ sources:
   - raw/articles/wheresyoured.at--exclusive-openai-financials--55499629.md
   - raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md
   - raw/newsletters/2026-04-24-chatgpt-images-2-0-is-genuinely-fantastic.md
+  - raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md
   - raw/articles/openai-is-cooking-the-anthropic-sweep-and-spacex-courts-cursor.md
   - raw/newsletters/2026-04-28-openai-breaks-free-from-microsoft.md
   - raw/articles/simonwillison.net--2026-apr-25-romain-huet--fea00393.md
@@ -789,6 +790,10 @@ Two linked 26 Nov signals that GPT-6.2 was tuned for cost rather than capability
 - **Usage-limit tightening** (HN 491 pts): Astra hits its usage limit 40% faster, Sol 25% faster. OpenAI attributed part of this to a billing error, having first sent a short email lacking context and then a clarifying follow-up.
 
 HN readings split between deliberate margin defence ("OpenAI's business is heavily skewed towards consumer, meanwhile enterprise has better margins and they're losing to Anthropic") and demand exhaustion ("people just ran out of stuff to do with smarter, more expensive models"). Raw: `raw/articles/2026-11-26_micjm_openai-cost-control-mode.md`. Confidence: medium on the measurements, low on intent.
+
+## December 2026: revenue stall before IPO (WSJ via Superintel digest, Dec 4)
+
+Superintelligence's "AI & POLITICS" digest (Dec 4, citing WSJ) reports that **OpenAI's annualized revenue sits at $50B and has been flat for two months** — stalling just as the company prepares to go public, and attributed in the headline to the **weak GPT-6.2 launch**. The digest frames the week as "who pays for the AI boom": OpenAI's stall is contrasted with **Anthropic raising $81B in the biggest IPO ever** the same week (see [[entities/anthropic]]) and with China's MiniMax M4 / Qwen4 open-weight wave (see [[concepts/minimax-m4]]). Single-source digest-level reporting of the WSJ numbers; treat as reported-not-audited. This is consistent with, and concretizes, Brockman's Nov 4 WSJ remarks and the Nov 26 cost-control signals above.
 
 ## Sources
 - **OpenAI Agents SDK Blog (2026-04-15)** — [openai.com](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)

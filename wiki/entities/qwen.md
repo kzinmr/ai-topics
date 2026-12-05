@@ -1,7 +1,7 @@
 ---
 title: Qwen
 created: 2026-07-15
-updated: 2026-11-16
+updated: 2026-12-05
 type: entity
 tags:
   - qwen
@@ -28,6 +28,7 @@ sources:
   - https://en.wikipedia.org/wiki/Qwen
   - https://qwen.ai
   - https://huggingface.co/Qwen
+  - raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md
 ---
 
 # Qwen
@@ -126,6 +127,15 @@ Flash-Next architecture preview ("completes random deepswe challenges locally at
 flagging **serving speed** (≈30 tok/s vs ~80 for Opus in one agent-battle harness) and an odd
 image-input gap in the 2.4T OpenRouter listing as the blockers to adoption; several asked for a competitive
 30-70B model to fill the "dead zone between 24GB and <100GB of VRAM". Full page: [[concepts/qwen-4-max]].
+
+### Small single-GPU Qwen4 variant (Dec 4, 2026)
+
+Superintelligence's Dec 4 digest reports Alibaba putting out a **Qwen4 model small enough to fit on a
+single graphics card** — the community's requested "dead zone" fill arriving within days of Amazon's Ergo
+release, and framed by the digest as part of China's coordinated answer ("China needed just a few days to
+answer America's strongest open model"). Note the digest does not name the specific variant or publish
+specs; treat as reported-until-weights-land. See [[concepts/minimax-m4]] (same-wave release) and
+[[concepts/open-weight-vs-closed-llm-gap]].
 
 ## Related
 

@@ -1,4 +1,23 @@
 
+## [2026-12-05] newsletter-wiki-ingest | run 20261205T101056Z | recovery: upstream triage died on HTTP 503 (local LLM busy); triage rebuilt from checkpoint + inbox summary
+
+2 newsletters processed (Superintelligence beehiiv digest + SemiAnalysis Substack), both rated critical by the inbox pre-triage.
+
+- **NEW** `concepts/gpu-smuggling.md` — SemiAnalysis "No Red Flags: Jensen Is Back, But Things Have Changed" (Dec 4): "GPU Smuggling Is Undeniable" / "GPUs Without Borders" public section — 1.5 GW+ restricted Nvidia chips reaching China, 75x Taiwan-China trade-stat discrepancy, ~$11B AI-server value at risk in 2026, BIS IFR + RASA/MATCH tracks. Paywalled predictions excluded. Cross-linked from us-china-ai-competition lineage (checkpoint forensics, MOFCOM-48, Supermicro case).
+- **Updated** `concepts/minimax-m4.md` — Huawei-chip independence framing from the Superintel lead story (M4 runs on Huawei chips; designed around weaker silicon; MiniMax admits the hard-coding-test gap; digest stats $50B/$78B/54%).
+- **Updated** `entities/minimax.md` — M4 Huawei-independence narrative section + digest source.
+- **Updated** `entities/qwen.md` — small single-GPU Qwen4 variant (Dec 4 digest; variant unnamed, flagged reported-until-weights-land).
+- **Updated** `entities/anthropic.md` — IPO completed: $81B raised, biggest ever (WSJ via digest), closing the contested Oct-2026 valuation thread (old rows retained).
+- **Updated** `entities/openai.md` — Dec 2026 revenue stall section: $50B annualized, flat 2 months after weak GPT-6.2 launch, pre-IPO (single-source digest-level caveat).
+- **Updated** `concepts/ai-energy.md` — Trump signs law making data centers pay for their own power lines; FERC rules pending.
+- **Updated** `entities/semianalysis.md` — publication entry for the Dec 4 chip-war deep dive.
+- **Updated** `entities/jensen-huang.md` — "Jensen Is Back" compliance-posture framing tied to gpu-smuggling.
+- **Updated** `entities/nvidia.md` — Jetson Thor robot-navigation small model (Caterpillar), reference-tier note.
+- **Updated** `entities/cognition.md` — SpaceX takeover-approach rumor (Bloomberg via digest) + $78B valuation.
+- **Updated** `entities/bill-gates.md` — Economist interview: AI leaders hold too much power, risks first.
+- **index.md**: +1 concept (2452), gpu-smuggling entry inserted alphabetically.
+- Triage JSON rebuilt (`source: newsletter`, 12 decisions: 4 take / 5 reference / 3 skip) -> `cron/data/newsletter/triage_latest.json`; archive via `archive_triage.py newsletter --keep-reference`.
+
 ## [2026-12-05] blog-wiki-ingest | 4 takes + 1 reference from 20261205T100049Z
 
 Pre-run wrapper reported `ok:false` ("failed to parse JSON response from blog-triage output"), but `blog_ingest/triage_latest.json` was valid and current for run `20261205T100049Z` — recovered from the checkpoint, never rebuilt. All 5 non-skip decisions independently verified as genuine gaps (zero body coverage in every target page before this run) and applied. The prior same-day commit `ec8ad3456` committed only the triage JSON + archive; the wiki pages had not been touched.

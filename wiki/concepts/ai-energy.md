@@ -1,7 +1,7 @@
 ---
 title: "AI Energy"
 created: 2026-08-08
-updated: 2026-11-24
+updated: 2026-12-05
 type: concept
 tags:
   - concept
@@ -323,7 +323,18 @@ Brian Merchant's **"AI is becoming a disaster for the climate"** (bloodinthemach
 - The article's own math invites the scale objection in print: it cites ~20 megatons CO2-e/yr for AI/data centers against **animal agriculture's ~6,200 megatons/yr**, while its forward projection is that AI reaches *"half of all animal agriculture"* in a decade. rsfern made the projection's logic explicit: with compute scaling still the dominant performance mechanism (RL post-training + test-time scaling), *"it's only two more rounds of 10x increase in compute capacity to hit parity"* — plausible enough to warrant study, not settled fact.
 - The thread's moderation drama is itself a data point on discourse health: the submission was flagged dead and **revived by a moderator** (nkurz: *"Even if you think the whole climate narrative is bunk, please explain why in a comment rather than flagging this away"*), and the top comment still dismissed it as *"a polemic that doesn't seem to add very much"* (petesergeant).
 
-The transparency ask is the consensus-adjacent position: *"Regardless of our opinion on data centers, I think they should be fully transparent about the information"* (skwon816) — which connects directly to the community-veto thread in [[concepts/data-center-politics]].
+- The transparency ask is the consensus-adjacent position: *"Regardless of our opinion on data centers, I think they should be fully transparent about the information"* (skwon816) — which connects directly to the community-veto thread in [[concepts/data-center-politics]].
+
+## Data-center cost allocation: federal power-line law (Dec 2026)
+
+On Dec 3-4, 2026 **President Trump signed a law making data centers pay for their own power lines** —
+cost allocation for grid interconnection shifts from ratepayers/households to the data centers
+themselves, with **FERC implementation rules still pending** (White House / Utility Dive / Bloomberg, via
+the Superintel "AI & POLITICS" digest, Dec 4). The digest frames it as the week's "who pays for the AI
+boom" policy beat alongside OpenAI's revenue stall. Significance: first federal statutory answer to the
+grid-cost externality documented in the Behind-The-Meter and Data Center Infrastructure sections above;
+watch the FERC rulemaking for whether it closes the behind-the-meter escape hatch (cf. the Sep 2026
+section). Raw: `raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md`.
 
 ## Related Pages
 

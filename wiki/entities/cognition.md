@@ -2,7 +2,7 @@
 title: "Cognition"
 type: entity
 created: 2026-05-08
-updated: 2026-11-30
+updated: 2026-12-05
 tags:
   - company
   - ai-agents
@@ -99,6 +99,13 @@ Cognition partnered with pre-seed fund **Afore Capital** on **BOTOPIA**, a hacka
 Announced Dec 1–2, 2026 via Cognition Growth Engineer [[entities/nader-dabit]] (registration deadline Dec 2) and Cognition cofounder @walden_yan. Signals Cognition's positioning of Devin Bots as an autonomous *employee*, not a copilot.
 
 Source: [[raw/articles/cognition.afore.vc--botopia-afore-cognition--e70e2534.md]]
+
+## SpaceX takeover approach rumor (Dec 2026)
+
+Bloomberg reported (via the Superintel digest, Dec 4) that **SpaceX approached Cognition about a takeover**
+following the Cursor deal. Not confirmed by either company at digest time; the digest also cites Cognition's
+new valuation at **$78B after raising over $3B**. Treat as a dated rumor data point. Raw:
+`raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md`.
 
 ## Related
 

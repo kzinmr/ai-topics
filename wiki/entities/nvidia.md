@@ -1,7 +1,7 @@
 ---
 title: NVIDIA
 created: 2026-04-26
-updated: 2026-11-16
+updated: 2026-12-05
 type: entity
 tags: [company, platform]
 sources:
@@ -229,6 +229,13 @@ Blank's NVIDIA-specific hazards:
   salary, innovation pays your pension."
 
 Raw: [[raw/articles/steveblank.com--2026-11-15-whats-next-for-nvidia--a8d1ffab.md]]
+
+## Small robot-navigation model on Jetson Thor (Dec 2026)
+
+NVIDIA published a blog (surfaced by the Superintel digest, Dec 4) on a **small model that teaches robots
+to find their way**, deployed on **Jetson Thor** edge modules, with **Caterpillar** cited for
+construction-site adaptation. Physical-ai/edge footprint beyond the datacenter lineup; body not ingested
+(company blog, sitemap-monitor's beat). Raw: `raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md`.
 
 ## Related
 

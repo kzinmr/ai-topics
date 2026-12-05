@@ -3,7 +3,7 @@ title: "Jensen Huang"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-11-19
+updated: 2026-12-05
 type: entity
 ---
 
@@ -237,6 +237,14 @@ company like NVIDIA be possible"*), read as courting political support amid expo
 instead of staying near the political midfield Tim Cook maintains — leaving NVIDIA (unlike Apple) exposed to
 corruption/national-security exposure; Gruber notes Trump floated **Tim Cook** as Huang's successor. Raw:
 [[raw/articles/daringfireball.net--2026-11-the-50-yard-line--1dbb4704.md]]. See [[entities/daringfireball-net]].
+
+**SemiAnalysis: "Jensen Is Back, But Things Have Changed" (Dec 4, 2026).** SemiAnalysis's US-China
+chip-war deep dive uses Huang's renewed public-facing role as its frame ("Jensen Is Back"), examining
+NVIDIA's compliance posture ("No Red Flags") against documented grey-channel diversion of restricted
+chips into China — 1.5 GW+ reaching China, a 75x Taiwan–China trade-stat discrepancy, ~$11B AI server
+value at risk in 2026, BIS IFR and RASA/MATCH as the policy response tracks. Public section only;
+paywalled predictions excluded. Full treatment: [[concepts/gpu-smuggling]]. Raw:
+`raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md`.
 
 ## Related
 

@@ -1,0 +1,44 @@
+{
+  "archived_at": "2026-12-05T11:05:38.946022+00:00",
+  "triage_run_id": "20261205T101056Z",
+  "source": "newsletter",
+  "summary_ja": "2通のニュースレター（Superintelligence beehiiv digest / SemiAnalysis Substack）は両方ともcritical評価。SemiAnalysisのGPU密輸深掘り記事はgpu-smuggling概念页が完全に欠落しており新規作成の★★★★★。Superintelligence头条（MiniMax M4-Huawei / Qwen4单GPU）と2条の重大财务/政策记事（OpenAI收入停滞+Anthropic IPO $81B、数据中心输电线路付费法）は既存页更新のtake。参考8件・スキップはchrome一括行として処理。",
+  "decisions": [
+    {
+      "item_id": "nl-5-nvidia-robot-model",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site, Kim Isenberg, AI & POLITICS Fri Dec 4)",
+      "title": "Nvidia's small model teaches robots to find their way (Jetson Thor; Caterpillar)",
+      "url": "beehiiv tracker-wrapped URL (IMAP re-fetch anchor text recovered at /tmp/nl_beehiiv.txt)",
+      "raw_path": "raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ Nvidia公式blog的机器人导航小模型（Jetson Thor、Caterpillar建筑适配）。company-blog内容是sitemap-monitor管线的常规捕获对象，且对现有entities/nvidia.md仅为次要补充，reference级处理。",
+      "candidate_wiki_path": "entities/nvidia.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "nl-11-beehiiv-chrome",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site, Kim Isenberg, AI & POLITICS Fri Dec 4)",
+      "title": "Beehiiv digest chrome: subscribe/forward/ad/anchor-duplicate tracking links (11+ URLs)",
+      "url": "https://link.mail.beehiiv.com/ (11+ tracker URLs)",
+      "raw_path": "raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ beehiiv邮件UI噪音: Read online、Subscribe free、Forwarded?、In partnership with、ADVERTISEMENT（AI notetaker广告）、以及指向同一导语故事的重复anchor tracker链接。按semantic-article-grouping的beehiiv过滤表整批丢弃。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "nl-12-substack-chrome",
+      "source": "newsletter",
+      "source_name": "SemiAnalysis (Substack, pub 6349492)",
+      "title": "SemiAnalysis email chrome: author profiles, like/comment/share, app-store, UUID redirects (19 URLs)",
+      "url": "https://substack.com/app-link/post?publication_id=6349492&post_id=227780996",
+      "raw_path": "raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ Substack邮件UI噪音: @作者profile链接x7、like/comment/share按钮、read-in-app提示、app-store重定向、5条UUID session-auth重定向（不可解）。按过滤表整批丢弃，实质内容即post本体（已由nl-1处理）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    }
+  ]
+}

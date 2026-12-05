@@ -1,7 +1,7 @@
 ---
 title: Bill Gates
 created: 2026-08-28
-updated: 2026-08-28
+updated: 2026-12-05
 type: entity
 tags: [person, company, philanthropy, ai-governance, labor-economics, ai-safety, microsoft, ai-commentary, governance]
 sources: [raw/articles/bill-gates-turbulent-ai-era-2026.md, raw/articles/gary-marcus-gates-ai-plan-2026.md]
@@ -35,6 +35,7 @@ Co-founder of Microsoft and chair of the Gates Foundation. In August 2026 he pub
 - Explicit bias disclosure: tech-industry financial ties; all AI-related profits go to the Foundation.
 - Gary Marcus (Aug 26 2026) called it "excellent," noting it echoes his *Taming Silicon Valley* (2024) themes — while adding independent *scientists* to the table, which Gates omits. Notable: Gates converges with a long-time skeptic [[entities/gary-marcus]] on risks while remaining optimistic on benefits (healthcare via Viz.ai, agriculture in low-income countries, government services, mental health, "productive struggle" education AI).
 - Sits alongside Pope Leo XIV's May 2026 AI encyclical as a major non-technologist institutional intervention in AI policy.
+- **Dec 2026 (The Economist interview, via Superintel digest)**: Gates said **AI's leaders hold too much power and "risks must come first"** — a continuation of the Aug 2026 essay's risk-first thesis into direct commentary on power concentration among frontier-lab leadership. No new policy specifics reported. Raw: `raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md`.
 
 ## Related
 

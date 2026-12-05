@@ -1,7 +1,7 @@
 ---
 title: "MiniMax M4"
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 type: concept
 tags:
   - model
@@ -16,6 +16,7 @@ aliases:
 sources:
   - raw/articles/2026-12-04_minimax_minimax-m4.md
   - https://news.ycombinator.com/item?id=50747624
+  - raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md
 confidence: medium
 related:
   - [[concepts/minimax-m3]]
@@ -41,6 +42,24 @@ related:
 - HN read it as part of a wave of Chinese labs (GLM 5.3, DeepSeek 4.1, MiniMax M4) clustering near last quarter's frontier ("Any model in Gemini 3, GPT 5 series"), with only Google/OpenAI/Anthropic at the next tier.
 - The Ascend-950DT efficiency claims were flagged as evidence relevant to the export-controls debate — one commenter: "insane cost efficiency serving on Huawei chips, even more than GB300. Maybe Jensen's fears were warranted."
 - Distillation-dependence debate: skeptics argue Chinese labs rely on distilling proprietary models; others counter that export controls (hardware), not distillation, are the binding constraint.
+
+## Huawei-chip independence framing (Superintel digest, Dec 4)
+
+Superintelligence's "China strikes back with MiniMax M4 and Qwen4" lead story (Kim Isenberg, Dec 4)
+frames M4 explicitly as China's answer to Amazon's Ergo release days earlier: *"Amazon released Ergo on
+Tuesday. By Friday morning, MiniMax had shown a giant model built to run on Huawei chips, and Alibaba
+had put out a Qwen4 model small enough for one graphics card."* Key framing points:
+
+- MiniMax **says its model runs on Huawei chips** — the digest presents "design the model around the
+  weaker chips China can actually get" as M4's strategic thesis, directly targeting the assumption that
+  US chip curbs slow this class of progress.
+- The digest concedes the gap MiniMax itself admits: US models still lead the hardest coding tests.
+- Paired release data: OpenAI annualized revenue **$50B, flat for two months**; Cognition valuation
+  **$78B** after a $3B+ raise; people identify AI images from Epoch AI's fidelity study at **54%** —
+  barely above guessing.
+
+See [[concepts/amazon-ergo]] (same-week US open-weight counter-programming) and
+[[concepts/us-china-ai-competition]].
 
 ## Caveats
 

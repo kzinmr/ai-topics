@@ -2,7 +2,7 @@
 title: "SemiAnalysis"
 type: entity
 created: 2026-05-20
-updated: 2026-12-04
+updated: 2026-12-05
 tags:
   - company
   - lab
@@ -186,6 +186,15 @@ Main page: [[concepts/semianalysis-gdpx]] · [article](https://newsletter.semian
 Re:Invent 2026 deep dive (Kimbo Chen, Bryan Shan, et al.) on Amazon's pivot to **merchant silicon**: selling Annapurna Labs chips (Trainium + Graviton5) externally, not just for AWS. Exclusive details include the new **Trainium3SR** SRAM decode chip (4 GB SRAM/package — largest except wafer-scale Cerebras, ~400 TB/s bandwidth, 2,200 tok/s/user serving 1.1T Ergo at 5x Trn3 alone; UltraSpeed vs UltraEfficient/AFD modes), **Amazon Ergo's** conservative 1.1T MoE architecture (ReLU^2 FFN, gated residual stream, nothing new since DeepSeek R1), Trainium4/Teton-4 networking, and the Graviton5 C9gn merchant offering (Nitro v7 1.6 Tbps, EFA5).
 
 Enriched: [[concepts/custom-ai-silicon#Annapurna Goes Merchant: Re:Invent 2026 Deep Dive (SemiAnalysis, December 2026)]] · [[concepts/amazon-ergo#Hardware & architecture detail (SemiAnalysis, 2026-12-04)]] · [article](https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna)
+
+### No Red Flags: Jensen Is Back, But Things Have Changed (December 4, 2026)
+
+US-China chip-war deep dive (Jordan Nanos, Dylan Patel, Simi Sherman, Chaim Eisenberg et al.). The public
+section *"GPU Smuggling Is Undeniable"* documents *"GPUs Without Borders"*: **1.5 GW+ of restricted NVIDIA
+chips reaching China**, a **75x Taiwan–China trade-statistic discrepancy**, **~$11B of AI server value at
+risk in 2026**, BIS IFR policy implications, and the RASA/MATCH legislative track, set against US
+escalation across chips/fabs/models. Predictions on US-China next steps are behind the paywall (not
+ingested). Full treatment: [[concepts/gpu-smuggling]]. · [article](https://open.substack.com/pub/semianalysis/p/no-red-flags-jensen-is-back-but-things) · raw: `raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md`
 
 ## Industry Influence
 

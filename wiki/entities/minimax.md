@@ -1,10 +1,10 @@
 ---
 title: MiniMax
 created: 2026-05-08
-updated: 2026-08-05
+updated: 2026-12-05
 type: entity
 tags: [entity, company, model, china, open-source, coding-agents, video-generation]
-sources: [raw/articles/2026-05-04_nathanbenaich-state-of-ai-may-2026.md, raw/newsletters/2026-08-01-ainews-not-much-happened-today.md, raw/articles/simonwillison.net--2026-aug-4-minimax-h3-mlx--38cf1186.md, raw/newsletters/2026-08-04-china-open-sourced-the-cheapest-video-studio-yet.md]
+sources: [raw/articles/2026-05-04_nathanbenaich-state-of-ai-may-2026.md, raw/newsletters/2026-08-01-ainews-not-much-happened-today.md, raw/articles/simonwillison.net--2026-aug-4-minimax-h3-mlx--38cf1186.md, raw/newsletters/2026-08-04-china-open-sourced-the-cheapest-video-studio-yet.md, raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md]
 ---
 
 # MiniMax
@@ -69,6 +69,14 @@ On August 4, 2026, MiniMax published the **H3 weights** on Hugging Face — the 
 - **Local constraint**: local inference runs up to **768p**; the 2K module and **H3-Context-IR** are not public
 
 This extends the [[concepts/ai-video-generation-2026|2026 video generation landscape]] — H3 is the strongest open-weight video model on third-party rankings, a milestone for the open-video movement.
+
+## M4 and the Huawei-independence narrative (Dec 2026)
+
+Superintelligence's Dec 4 lead story presents MiniMax as delivering "China's answer" within days of
+Amazon's Ergo release: **MiniMax says M4 runs on Huawei chips**, i.e. the model is deliberately designed
+around the weaker silicon China can actually obtain under US curbs — see [[concepts/minimax-m4]] for
+specs (2.74T/66B MoE, MSA2 + MFlashKV, Ascend-950DT efficiency claims) and the digest's counterpoints
+(US models still lead the hardest coding tests; MiniMax itself admits the gap).
 
 ## Related Pages
 

@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-11-30
+updated: 2026-12-05
 sources:
   - "raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md"
   - "https://x.com/RLanceMartin/status/2041927992986009773"
@@ -213,6 +213,7 @@ Anthropic leads enterprise AI adoption with strong market metrics:
 - **⚠️ Contested higher valuation (Aug 2026)**: Financial Times reported (via Superintel+) that "half a dozen backers" expect an October float at **$2tn or more** — which would be the largest IPO ever — and annualized revenue of **$100–120bn by year-end** (800% growth). This supersedes/conflicts with the earlier WSJ-derived $400–500B October target; treat the $2tn figure as investor speculation rather than a confirmed valuation.
 - Revenue growth driven by enterprise Claude adoption and Code with Claude 2026 launches (M365 GA, Dreaming, Managed Agents)
 - Cleaner unit economics than OpenAI; focused on enterprise over consumer scale
+- **IPO completed — $81B raised (Dec 2026)**: per WSJ (via Superintel digest, Dec 4), Anthropic **raised $81B in the biggest IPO ever**, closing out the contested-valuation thread above (the Oct 2026 target rows are retained for history). The same digest contrast: OpenAI's annualized revenue **$50B, flat for two months** after a weak GPT-6.2 launch, just as it prepares its own float — see [[entities/openai]].
 
 
 ### Enterprise Adoption Milestones (May 2026)

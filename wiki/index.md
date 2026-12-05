@@ -995,7 +995,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2451 pages)
+## Concepts (2452 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1024,6 +1024,7 @@
 - [[concepts/go-codegolf-benchmark]] — go/codegolf — 32 ex-Google 2015 code-golf problems, 8 langs, 256 cells scored by byte count (best-known/your)²; GPT-6.2 Astra first to beat Googlers' byte records (31/32); model-as-oracle circularity caveat; HN 471 (Nov 22 2026)
 - [[concepts/google-cogentic-proof-discovery]] — Google Cogentic multi-agent proof-discovery harness (Gemini 4 Argon, shared intermediate-proof DB) and why its deterministic subexponential factoring result does not threaten RSA
 - [[concepts/google-workspace-mcp-mandate]] - Google Workspace MCP Mandate - from 1 Feb 2027 AI-agent-driven tools must use Google's 8 Workspace MCP servers; Gmail MCP can search/draft but cannot send; direct REST held to Standard-tier quotas (347p, Nov 2026); + "the agent tax" pricing layer (Alderson, Nov 27: $0.20/1k MCP vs 10M/day free REST, $2/user/month margin hit on frontier labs, enforcement-by-profiling and agent-driven-exit objections)
+- [[concepts/gpu-smuggling]] — SemiAnalysis "GPUs Without Borders" (Dec 4 2026): 1.5 GW+ restricted Nvidia chips reaching China, 75x Taiwan–China trade-stat gap, ~$11B AI server value at risk; BIS IFR + RASA/MATCH response tracks; corroborated by checkpoint forensics & Supermicro case
 - [[concepts/hurdle-agent-evals]] — Hurdle (Together AI, Nov 2026) — open-source npm agent-eval library: Claude Code/Codex vs your API/docs/skills; code checks + runtime guards + LLM judge, A/B skill conditions, Guardian sandbox key-swapping
 - [[concepts/inference-provider-wrapper-problem]] - Inference Provider Wrapper Problem - kendell traced Novita/StreamLake/Ant Digital DeepSeek tokens to ByteDance Ark (up to 1.1T/wk) despite Zero-Data-Retention claims; Cayman-HK-SG-US-VIE tree vs IPO 'not a pass-through gateway' claim (Nov 2026)
 - [[concepts/inference-side-channel-model-communication]] — Inference-Side-Channel Model Communication — two agents on one vLLM server talk via kernel/step scheduling (Step Sizing, KV Cache Message Board); 1,221/1,221 colour game, colluding monitor passes 354/354 attacks while catching 85-92% of honeypots (Deshpande et al., HN 269)

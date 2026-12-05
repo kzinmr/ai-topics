@@ -11,6 +11,7 @@
     "N/A",
     "N/A — 20 beehiiv tracking URLs all return 403 expired token",
     "See raw newsletter file for individual URLs",
+    "beehiiv tracker-wrapped URL (IMAP re-fetch anchor text recovered at /tmp/nl_beehiiv.txt)",
     "http://Z.ai",
     "http://antirez.com/news/171",
     "http://karpathy.github.io/2020/06/11/biohacking-lite/",
@@ -1018,6 +1019,7 @@
     "https://leehanchung.github.io/blogs/2026/05/08/hidden-technical-debt-agent-harness/",
     "https://lenny.substack.com/p/how-i-ai-claude-opus-5-review-browser",
     "https://letterboxd.com/film/the-insider/",
+    "https://link.mail.beehiiv.com/ (11+ tracker URLs)",
     "https://link.mail.beehiiv.com/(opaque)",
     "https://link.mail.beehiiv.com/... (19 tracking URLs)",
     "https://link.mail.beehiiv.com/ss/c/...",
@@ -2505,6 +2507,7 @@
     "https://substack.com/app-link/post?publication_id=6349492&post_id=199606197",
     "https://substack.com/app-link/post?publication_id=6349492&post_id=203118960",
     "https://substack.com/app-link/post?publication_id=6349492&post_id=223354050",
+    "https://substack.com/app-link/post?publication_id=6349492&post_id=227780996",
     "https://substack.com/app-link/post?publication_id=92860&post_id=222260149",
     "https://substack.com/app-link/post?publication_id=92860&post_id=222260149&play_audio=true",
     "https://substack.com/home/post/p-221404681",
@@ -3580,5 +3583,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-05T10:26:40.285060+00:00"
+  "updated": "2026-12-05T11:05:38.946794+00:00"
 }
