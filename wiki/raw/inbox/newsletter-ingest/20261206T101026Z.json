@@ -1,0 +1,118 @@
+{
+  "run_id": "20261206T101026Z",
+  "triaged_at": "2026-12-06T10:10:26+00:00",
+  "checkpoint_path": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 2,
+  "newsletters": [
+    {
+      "message_id": "<20261205.190733.45fc8f71@mta20>",
+      "subject": "No lock in daily use is known to be broken. So why the rush to quantum-safe encryption?",
+      "date": "2026-12-05",
+      "source_label": "uid=974",
+      "raw_path": "wiki/raw/newsletters/2026-12-05-no-lock-in-daily-use-is-known-to-be-broken-so-why-the-rush-to-quantum-safe-encry.md",
+      "publisher": "beehiiv-hosted newsletter (likely The Marginalian / same publisher as 2026-12-03 'The US government and Big Tech: switch your encryption now')",
+      "importance": "low",
+      "wiki_relevant": false,
+      "reason": "Quantum-safe / post-quantum cryptography topic — outside the LLM/AI Agent scope of this wiki. All 17 content links are beehiiv click-tracker redirects that return HTTP 403 to non-recipient scrapers, so article targets cannot be resolved or scraped. No actionable article extraction possible.",
+      "articles": [],
+      "action": "skip"
+    },
+    {
+      "message_id": "<20261205190611.3.a4b2deda7f899d01@mg2.substack.com>",
+      "subject": "Claude Meetings.",
+      "date": "2026-12-05",
+      "source_label": "uid=975",
+      "raw_path": "wiki/raw/newsletters/2026-12-05-claude-meetings.md",
+      "publisher": "AI by Aakash Gupta (aibyaakash.com, Substack pub 5747120)",
+      "importance": "high",
+      "wiki_relevant": true,
+      "reason": "Core AI Agent / coding-agent / Anthropic-ecosystem coverage: Claude Meetings product launch, Claude on-premises via AWS, OpenAI Dots agent expansion, Google Search personal knowledge agent, NVIDIA export-control politics.",
+      "articles": [
+        {
+          "link_index": 2,
+          "title": "Claude Meetings (main post)",
+          "url": "https://www.aibyaakash.com/p/claude-meetings",
+          "importance": "high",
+          "relevance": "AI agents / knowledge-work agents / Anthropic product",
+          "suggested_targets": ["entities/anthropic.md", "entities/claude.md", "entities/aakash-gupta.md", "concepts/ai-agents.md"]
+        },
+        {
+          "link_index": 8,
+          "title": "Axios: Anthropic Claude Meetings / knowledge work (2026-11-10)",
+          "url": "https://www.axios.com/2026-11-10/anthropic-claude-meetings-knowledge-work",
+          "importance": "high",
+          "relevance": "Anthropic product launch coverage",
+          "scrape_note": "HTTP 403 to curl; use readability/browser fallback",
+          "suggested_targets": ["entities/anthropic.md", "events/ (Claude Meetings launch)"]
+        },
+        {
+          "link_index": 19,
+          "title": "TechCrunch: AWS makes Anthropic Claude available on-premises for the first time (2026-12-02)",
+          "url": "https://techcrunch.com/2026-12-02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "importance": "critical",
+          "relevance": "Claude deployment options / Anthropic-AWS infrastructure / enterprise AI",
+          "suggested_targets": ["entities/anthropic.md", "entities/claude.md", "entities/amazon-web-services.md", "events/"]
+        },
+        {
+          "link_index": 18,
+          "title": "The AI Insider: OpenAI expands Dots AI agent to ChatGPT Plus, adds new features (2026-12-04)",
+          "url": "https://theaiinsider.tech/2026-12-04/openai-expands-dots-ai-agent-to-chatgpt-plus-subscribers-and-adds-new-features/",
+          "importance": "high",
+          "relevance": "OpenAI agent product / AI agents ecosystem",
+          "suggested_targets": ["entities/openai.md", "entities/dots.md (if not exists)", "concepts/ai-agents.md"]
+        },
+        {
+          "link_index": 20,
+          "title": "Search Engine Roundtable: Google Search personal knowledge agent",
+          "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+          "importance": "high",
+          "relevance": "Google agent product / search + personal knowledge agents",
+          "suggested_targets": ["entities/google.md", "concepts/ai-agents.md"]
+        },
+        {
+          "link_index": 16,
+          "title": "Claude Duet review (aibyaakash.com)",
+          "url": "https://www.aibyaakash.com/p/claude-duet-review",
+          "importance": "medium",
+          "relevance": "Claude product review / assistant UX",
+          "suggested_targets": ["entities/claude.md"]
+        },
+        {
+          "link_index": 12,
+          "title": "KPBS: Lawmakers describe willful blindness by Nvidia's Huang about national security (2026-12-01)",
+          "url": "https://www.kpbs.org/news/science-technology/2026-12-01/lawmakers-describe-willful-blindness-by-nvidias-huang-about-national-security",
+          "importance": "medium",
+          "relevance": "AI geopolitics / NVIDIA / export controls",
+          "suggested_targets": ["entities/nvidia.md", "entities/jensen-huang.md", "concepts/ai-export-controls.md"]
+        },
+        {
+          "link_index": 13,
+          "title": "Senate Banking hearing: Protecting America's AI advantage — oversight of US export controls",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "importance": "low",
+          "relevance": "AI policy / export-control oversight (context for link 12)",
+          "scrape_note": "HTTP 403 to curl",
+          "suggested_targets": ["concepts/ai-export-controls.md"]
+        },
+        {
+          "link_index": 10,
+          "title": "Amplitude AI benchmark report (sponsored)",
+          "url": "https://amplitude.com/resources/AI-benchmark-report",
+          "importance": "low",
+          "relevance": "Sponsored content; vendor benchmark report, low durable value",
+          "action": "skip"
+        }
+      ],
+      "noise_links": "link 8-related images, 11/17 (X posts by @aakashgupta), 14 (substackcdn image), 15 (CNBC ANT quote page), 1/3/4/5/6/7/9 (Substack UI chrome/subscribe/share links)",
+      "action": "ingest"
+    }
+  ],
+  "summary": {
+    "critical": 1,
+    "high": 4,
+    "medium": 2,
+    "low": 2,
+    "skip_newsletters": 1,
+    "recommended_next": "newsletter-wiki-ingest should scrape the 5 high/critical articles (TechCrunch Claude on-prem first), then the 2 medium ones. Beehiiv-tracked quantum-encryption digest skipped entirely (off-topic + unresolvable links)."
+  }
+}
