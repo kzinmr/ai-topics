@@ -1,3 +1,22 @@
+## [2026-12-06] watchdog | auto-fix clean run - 0 content fixes, 1 pipeline alert triaged (newsletter 503)
+
+### Pipeline alert triaged
+- `newsletter` chain broken: `triage_ok_but_wiki_ingest_failed` (5.6h old).
+- Root cause: `newsletter-wiki-ingest` (a1f4d9c3e672) failed today 2026-12-06 10:53 UTC with `HTTP 503: Local LLM server is busy` (one-off; Dec 3-5 all succeeded). Upstream ingest + triage both ran ok today; `triage_latest.json` is fresh, `recovered_by` NOT set (so NOT the 12-02 self-recovery FP).
+- Verified no data loss: `newsletter_triage_checkpoint.py` idempotently re-emits `triage_latest.json` from the latest triage output each run and does NOT mark the checkpoint consumed on failure -> today's 3 takes (Claude Meetings / AWS Claude on-prem / Google personal knowledge agent, targeting `entities/anthropic` + `concepts/ai-agents`) will be reprocessed by tomorrow's scheduled run.
+- Action: report-only. No force-rerun (one-off transient; rerun at same hour just 503s again). No model/provider auto-set (config-safety boundary). See `watchdog-session-2026-11-13-pipeline-alert-triage.md` + `-12-02` refs.
+
+### Independent health checks (all clean, no action)
+- index.md: pipe/line-number/triple-bracket = 0; `validate_index.py` exit 0 (3648 lines).
+- Pipe-prefix `|- [[` in entities/+concepts/: 0. No-frontmatter top-level pages: 0. log.md H1 count: 1. Pre-commit hooksPath: `.githooks` (active).
+- wiki_snapshot: entities 984, concepts 1852.
+
+### Graph report (2026-12-04, 50h old) - no watchdog action
+- 549 orphans / 3,839 broken refs / ~55 topic-tree relocations = content-authoring tasks, already routed to weekly-report queue.
+- Checked top-priority 🔴 merge `deliberate-coder` vs `deliberatecoder`: both rich pages (130/139 lines) with DIFFERENT titles ("Deliberate Coder" vs "Steve Shogren (Deliberate Software)") -> merge needs human judgment, left for review per 10+files/judgment-edit stop rule.
+
+---
+
 # Wiki Log
 
 ## [2026-12-06] trending-topics | 5 new pages + 3 appends, 8 raws (weekend HN-led run)
