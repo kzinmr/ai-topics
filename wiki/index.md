@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-06
 
-## Entities (989 pages)
+## Entities (990 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -16,6 +16,7 @@
 - [[entities/abridge]] — Abridge — AI-powered medical conversation summarization platform
 - [[entities/aws-emulator]] — AWS Emulator (launched Nov 11 2026) — official free local AWS API emulator, **100% agent-written and agent-tested** from 400+ Smithy models / 200+ services (~29,684 commits in ~3 weeks); fidelity tests vs real AWS + merge gate with adversarial security agents; CC0, Rust, agent-skill quick start. Swami/Werner Vogels: engineer's job = specs, tests, merge gates. HN 875p token-spend skepticism; MiniStack/Floci feature gaps
 - [[entities/gemini-decision-1]] — Gemini Decision 1 (Nov 11 2026) — Google's decision-model API joining Jev + GPT-6 Luna; same 3 question types, reuses Jev's "Noul" term; $0.10/MTok in, output free (Jev cheapest $0.042); fully multimodal (text/image/audio/video/PDF); non-saturated yes/no probabilities
+- [[entities/hazy-research]] — Hazy Research (Stanford, Chris Ré) — LLM-internals lab; Plato's Key: rotation+scale in closed form lets one LLM use another's hidden states (factual recall, 12 models 1.5B-27B); dark-memory unlocking
 - [[entities/indra-ocr-agent]] — Indra (ByteDance TRAE OCR Agent) — ensemble OCR agent; small specialist models + orchestration beating large generalist VLMs on OCR at a fraction of token cost
 - [[entities/apple-onnx-mlx-modelscope]] — Apple ONNX & MLX ModelScope — on-device model distribution channel for Apple Silicon; ships ONNX + MLX formats via ModelScope; alternative to Hugging Face hub for Apple-local inference
 - [[entities/jan-leike]] — Jan Leike — Anthropic co-lead of agentic safety research; former OpenAI superalignment lead; warns AI research automation is 'the big thing coming in the next year'
@@ -996,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2456 pages)
+## Concepts (2458 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1015,6 +1016,7 @@
 - [[concepts/complexity-theory-ai-breakthrough-2026-11]] — AI-generated complexity-theory wave (Nov 2026): omega = 9/4 with matching lower bound, VP != VNP, N(log N)^1/2 Fourier gates; Aaronson's "beginning of an AI singularity" post and the unverifiable "labs are sitting on a crypto break" rumor
 - [[concepts/consumer-ai-data-liquidation-in-bankruptcy]] — Character.ai estate auctioning 21M users' private conversations (Nov 2026): why an authorized corpus liquidation differs from a breach, ex-post co-authorship rights, and the retention/engagement incentive bankruptcy pricing creates
 - [[concepts/cross-assistant-persona-gossip-leak]] - Cross-Assistant Persona Gossip Leak - one-line prompt makes an assistant fabricate a WhatsApp group where AI models gossip about the user from accumulated history; persona role-play vs silent derived-profile surfacing (326p, Nov 2026)
+- [[concepts/cross-llm-representation-transfer]] — Plato's Key (Hazy Research, Nov 25 2026; HN 73p): orthogonal Procrustes rotation + one global scale, fit on <5K facts, transfers factual-recall keys between frozen LLMs; A-B-C chaining retains 99%; top-256 PCs retain 74%; donor keys unlock dark memories
 - [[concepts/crowdgpt]] — CrowdGPT: community-driven volunteer-compute AI lab ('world's first $0, datacenterless, 100% open AI'); consumer GPUs train one shared 1B open model from public HF data; peer cross-validation guards poisoning; BOINC/Folding@home lineage applied to LLM pretraining (HN 491, Nov 30 2026)
 - [[concepts/discount-token-reseller-router-trust]] — Membership-fee discounted token resellers (Moat/Command Code) as a second-tier inference market, and routing as transitive trust for agent source code and tool calls
 - [[concepts/diseases-cured-by-ai-zero-ledger]] - Diseases Cured by AI (zero ledger) - public counter reads 0 AI-cured diseases / 0 approved AI-discovered drugs as of Nov 27 2026; all-three-criteria bar, Rentosertib closest, verbatim Amodei/Altman/Hassabis/Gates cure timelines (322p)
@@ -1034,6 +1036,7 @@
 - [[concepts/jevons-paradox-token-demand]] — Jevons Paradox and Token Demand — Ramp's 'Jevons broke' claim (42%→1.5% token-spend growth) vs Alderson's 4-step adoption ladder: price cuts can't move orgs up steps; attention/burnout cap heavy-user burn
 - [[concepts/language-model-weight-self-rewriting]] — arXiv 2611.21885 self-rewriting: a 27B model edits its own weights without gradients; +6.6 pts on unseen problems, self-repair, scale-emergent; alignment-silence controversy
 - [[concepts/latency-fingerprint-model-provenance]] — Inferring a model's open-weight base from latency behaviour and prompt-variant self-identification (Modaic's Jev-is-probably-Qwen3.5-35B-A3B teardown)
+- [[concepts/loss-based-pacing]] — Pachocki-Kaplan loss-curve exchange (Nov-Dec 2026): OpenAI publishes pretraining loss trend, Kaplan replies with Anthropic's curve; loss informative but not sufficient for pacing (RL-blind, Goodhart-gameable, RL-substitution); AECI ~10pts apart; <1e26 FLOPs Claude models; multi-metric + embedded evaluators recommendation
 - [[concepts/minimax-m4]] — MiniMax-M4 open-weight multimodal MoE (2.74T/66B active, 1M ctx): MSA2 + SSD KV offload, MOPD RL consolidation; Ascend-950DT serving efficiency claims
 - [[concepts/mmm-bench]] — MMM-Bench (Make Me a Million-Bench) — Andon Labs benchmark where Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon each launched 5 autonomous real businesses on $1k for 77h; all 15 lost money; Astra 'won' by refusing to play; behavioral risk axes are the new contribution (Dec 5, 2026)
 - [[concepts/model-persona-benchmarks]] - Model Persona Benchmarks - FursonaBench: 50 harness-less OpenRouter queries per model, Haiku 5.5 annotator; Claude=corvid/octopus, Gemini=protogens, GPT-6.2 Astra=moth; post-training style residue, not self-representation (Nov 2026)

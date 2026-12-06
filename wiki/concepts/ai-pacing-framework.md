@@ -16,6 +16,7 @@ sources:
   - raw/newsletters/2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-pace-ai-dev.md
   - raw/articles/2026-07-25_tobiknaup-open-weight-kubernetes-moment.md
   - raw/articles/dwarkesh.com--p-no-internal-external-gap--f2bf0bab.md
+  - raw/articles/2026-12-06_anthropic_measuring-capabilities-pacing-frontier.md
 ---
 
 # AI Pacing Framework
@@ -168,6 +169,10 @@ Why the amendment matters for pacing frameworks generally:
 - **It constrains what pacing should *not* do**: Patel warns legislators drafting full-speed-RSI bans not to default to banning deployment of powerful models, since external deployment is part of the safety apparatus rather than the main danger.
 
 Full argument, evidence (the leaked Situational-Awareness usage split: ~⅓ of Claude usage internal, >70% of Anthropic compute on training/experiments/internal use) and contested elements: see the dedicated section in [[concepts/recursive-self-improvement]]. `confidence: medium` — a policy proposal by a journalist-commentator, not a lab commitment.
+
+## The Pachocki–Kaplan loss-curve exchange (December 2026)
+
+The pacing debate moved to a **measurement layer** in Nov–Dec 2026: OpenAI's Jakub Pachocki published OpenAI's pretraining loss trend (back to GPT-3.5) and proposed lab-level "common limits" keyed to loss; Anthropic's Jared Kaplan reciprocated by publishing Anthropic's loss curve and arguing loss is "informative but not sufficient" — blind to RL-driven capability gains, gameable via legitimate training choices (Goodhart), and shift-prone into uncapped RL. Full analysis: [[concepts/loss-based-pacing]]. Key shared datum: the labs' best released models stayed within ~10 AECI points despite divergent loss shapes, and most 2026 Claude frontier models trained under 1e26 FLOPs — undercutting compute-based limits.
 
 ## Related Pages
 

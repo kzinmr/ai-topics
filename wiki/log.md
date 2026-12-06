@@ -1,3 +1,24 @@
+## 2026-12-06 ~11:00 UTC — active crawl (4 topics: 2 new, 2 enrich)
+- Trend discovery: HN Algolia search_by_date (15 queries, >=15 pts, 4-day window) + blogwatcher SQLite (only 8 unread in 3d — sibling pipelines swept it). execute_code blocked in cron -> /tmp/ac_*_1206.py scripts.
+- Dedup drops (already covered by siblings today): MMM-Bench/million-bench, ECC-AI rediscovery, OpenAI Dot discovery, PQC joint statement, OpenAI revenue stall, intellectual-debt, Dwarkesh "no internal-external gap" (ai-pacing-framework + recursive-self-improvement, Dec 5), gpu-smuggling, minimax-m4, openai-math-preprint-race (incl. New Scientist matrix article raw 2026-12-05_newscientist_openai-matrix-lower-bound.md).
+- New raw articles (wiki/raw/articles/):
+  - 2026-12-06_hazyresearch_platos-key.md (full extract, 5.7K chars)
+  - 2026-12-06_anthropic_measuring-capabilities-pacing-frontier.md (full extract, 16.6K chars)
+  - 2026-12-05_spectruminstitute_claude-old-jailbreak-exploits.md (5.7K chars)
+  - 2026-12-05_mistral_vibe-coding-agent.md (product page, 10.7K chars)
+- New pages:
+  - concepts/cross-llm-representation-transfer — Plato's Key (Hazy Research): Procrustes rotation + single scale transfers factual-recall keys between frozen LLMs; chaining 99%, 256-PC 74%, dark-memory unlocking. confidence:medium (single first-party blog, no arXiv found via export API query).
+  - concepts/loss-based-pacing — Kaplan response to Pachocki: loss curves published by both labs; three drawbacks (RL-blindness w/ GPT-4.5-vs-o3 AECI inversion, Goodhart gaming via legitimate training choices, RL substitution); AECI within ~10pts; sub-1e26-FLOP Claude models; recommends multi-metric + embedded evaluators. confidence:high (first-party position piece).
+  - entities/hazy-research — Chris Ré Stanford group skeleton-plus (Plato's Key + Snorkel/DSPy lineage).
+- Updated pages:
+  - concepts/ai-jailbreaking — new "Regressed resolved jailbreaks" section: Kuszmar IEEE Spectrum (Inception still works pre-IPO, no vendor response; Time Bandit self-exploit reading of July sandbox escapes; agent-Telephone meaning-propagation). +source, updated bump.
+  - concepts/ai-pacing-framework — Pachocki-Kaplan exchange section + source + link to loss-based-pacing.
+  - entities/mistral-ai — Vibe "chonky codebases" Dec 5 relaunch section (HN 425p; SSRF-incident demo; confidence:low marketing).
+- No SCHEMA tag mints needed (all tags pre-existing; verified via taxonomy set-diff).
+- Index: 3 entries inserted (entities +1: 989->990, concepts +2: 2456->2458); +/-8-line neighborhood dump verified; grep -c == 1 per slug.
+- Pre-existing dead links in entities/mistral-ai.md (entities/paraform x2, 2 raw/newsletters refs) left as-is (out of scope).
+- Deferred: OpenIDEA (openidea.sh), qe self-written inference engine (34p, toy scale), Weavon Pandoc rewrite (non-AI), Claude Coke red-team blog (86p, thin single blog).
+
 ## [2026-12-06] blog-wiki-ingest | run 20261206T100044Z | 4 takes + 2 references applied
 
 Batch: 13 blog candidates + 7 unsaved articles. Pre-run reported a JSON parse failure; the checkpoint `triage_latest.json` was in fact valid (20 decisions) and was consumed directly, so no rebuild was needed.

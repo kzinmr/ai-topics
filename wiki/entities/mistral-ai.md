@@ -2,7 +2,7 @@
 title: Mistral AI
 type: entity
 created: 2026-05-04
-updated: 2026-09-03
+updated: 2026-12-06
 tags:
   - company
   - model
@@ -174,6 +174,16 @@ From the podcast discussion:
 - **RL for long trajectories**: Current RL (GRPO-style) works well for short-horizon tasks (math problems solvable in a few thousand tokens). The next challenge is supporting multi-hour reasoning trajectories
 - **Algorithm-hardware co-design**: New algorithms must be designed alongside infrastructure that supports extremely long training runs
 - **Open-source mission**: "We don't want to lead in a world where the best models are only behind closed doors" — Mistral continues releasing open-weight models, detailed technical reports, and research papers
+
+## Mistral Vibe: "the coding agent for chonky codebases" (December 2026)
+
+On 2026-12-05 Mistral launched a major **Vibe** product push (mistral.ai/products/vibe, HN 50774578, 425 pts), repositioning the Devstral-2-powered agent from its terminal-native Vibe 2.0 roots (Jan 2026) as a **cross-platform agent for long-horizon tasks in large ("chonky") codebases** — desktop apps for macOS/Windows/Linux plus iOS/Android, "fluent in your knowledge and tools."
+
+The product page is structured as a security-incident walkthrough: a pasted red-team finding (SSRF in a document-preview service leaking EC2 IAM role credentials via `169.254.169.254`) is answered in three moves — (1) reasoning about the attack chain, including DNS-rebinding around build-time-resolved egress allowlists, and asking for current IMDSv2 defaults and GuardDuty coverage **before** answering; (2) targeted CloudTrail queries to confirm exploitation; (3) an agent-executed fix: IP-range blocklist, per-hop redirect revalidation, connection pinning to the validated IP, 8 regression tests, and a PR (SEC-1042) with rollback plan and explicit out-of-scope tracking (SEC-1043/1044).
+
+The demo signals Mistral's competitive framing against Claude Code/Codex: security-incident competence, cite-your-sources answers (AWS/OWASP/MITRE ATT&CK), and end-to-end "diagnose → confirm → patch → PR" autonomy rather than code completion.
+
+**Raw**: `raw/articles/2026-12-05_mistral_vibe-coding-agent.md` (product page; marketing copy — capability claims `confidence: low`). Prior coverage: `raw/articles/2026-05-10_mistral-ai_mistral-vibe-2-0.md`.
 
 ## Related
 
