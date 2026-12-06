@@ -1,3 +1,26 @@
+# Wiki Log
+
+_Log of all wiki changes. Newest entries at top._
+
+
+
+## [2026-12-06] health-fix | auto-fix clean run + log.md header-burial repair
+
+### Automated fix applied
+- log.md header burial: `# Wiki Log` was buried at line 20 by the 12-06 watchdog prepend (expected per HEADER-BURIAL GUARANTEE 2026-11-14). Ran `config/hermes/skills/_overrides/wiki-graph-health/scripts/fix_log_header_burial.py` LAST — header restored to line 1, 373 entries preserved, mid-file duplicate H1 removed.
+
+### Independent verification (all clean, no action needed)
+- index.md: pipe prefix=0, triple bracket=0, line-number prefix=0; `validate_index.py` exit 0 (3648 lines, 3622 index entries).
+- Digest orphan section: all L2 pages indexed ✅ (no orphan_index registrations required).
+- No index_corruption flags from health scan.
+
+### Report-only observations
+- Digest stats drift vs filesystem: digest reports entities 991 / concepts 2467, top-level flat count is 2869 total L2 files; header counts healthy, no action (nested subdir pages intentionally served by 21 `_index` hubs, not main index).
+- 7654/12253 unprocessed raw articles (62.5%) — backlog handled by raw-backlog/dreaming pipelines, not watchdog scope.
+- 2955 stale pages (>30d) — informational; oldest 241d (concepts/caid-coordination).
+
+---
+
 ## [2026-12-06] watchdog | auto-fix clean run - 0 content fixes, 1 pipeline alert triaged (newsletter 503)
 
 ### Pipeline alert triaged
@@ -16,8 +39,6 @@
 - Checked top-priority 🔴 merge `deliberate-coder` vs `deliberatecoder`: both rich pages (130/139 lines) with DIFFERENT titles ("Deliberate Coder" vs "Steve Shogren (Deliberate Software)") -> merge needs human judgment, left for review per 10+files/judgment-edit stop rule.
 
 ---
-
-# Wiki Log
 
 ## [2026-12-06] trending-topics | 5 new pages + 3 appends, 8 raws (weekend HN-led run)
 
@@ -174,7 +195,6 @@ Batch: 13 blog candidates + 7 unsaved articles. Pre-run reported a JSON parse fa
 Prior run: [[queries/2026-11-30-skeleton-enrich-stub-action]].
 
 
-_Log of all wiki changes. Newest entries at top._
 
 
 ## [2026-12-05] watchdog | Wiki health auto-fix: no changes needed
