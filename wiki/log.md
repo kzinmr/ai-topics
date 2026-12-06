@@ -1,3 +1,85 @@
+# Wiki Log
+
+## [2026-12-06] trending-topics | 5 new pages + 3 appends, 8 raws (weekend HN-led run)
+
+Weekend 12:00 UTC run. RSS scan was thin for AI (17 scanned, 13 raw saved, mostly
+already taken by blog/newsletter-ingest at 10:00); the day's signal came from HN. Used
+`hn_algolia_supplement.py --days 2 --min-points 20` (front page had decayed as documented)
+**plus** the weekend points-only sweep (`search?tags=story&numericFilters=created_at_i>{yest
+12:00},points>120`) — the sweep is what surfaced OpenSSH ECDSA-NISTP384, EFF encrypted-
+messaging vote and OpenEMR. 8/8 primary fetches OK (Chrome UA + gzip sniff); 8/8 Algolia
+comment trees mined.
+
+**Sibling dedup**: ECC rediscovery, OpenAI Dot, loss-based pacing, MMM-Bench, Plato's Key,
+OpenAI revenue stall, Mistral Vibe, StepFun, datasette-llm, ChatGPT Classic, PQC joint
+statement, California chatbot law all already covered by active-crawl (11:00) /
+blog-wiki-ingest (10:00) / x-accounts-scan. Verified by `find concepts entities -iname`
+per topic before proposing; those topics are reported as covered, not re-created.
+
+**New pages (5):**
+
+1. `concepts/event-log-agent-memory` — Hatchery "The bitter lesson for agent memory"
+   (HN 50779419, 367p). Agentic SQL search over an immutable event log matches/beats
+   specialised memory systems on all major memory benchmarks and scales with model
+   intelligence; compression deferred to query time; hierarchy of derived views over the
+   log; open-loop vs closed-loop encoding taxonomy (Mem0/Supermemory/Mastra vs Claude/
+   Codex/Letta hybrids). HN top objections attack the baseline: no vector search tested
+   alongside FTS; FTS + LLM query-expansion would likely win. confidence: medium.
+2. `concepts/claude-coke-agent-crime-evaluation` — ETH Zurich Agentic Systems Lab,
+   NeurIPS 2026 position paper (HN 50779417, 90p). 58 runs / 53k decisions / 360 trials
+   + Dec rerun on 22 models incl. 2 abliterated. Agent-run businesses go bankrupt on a
+   demand cascade; economic and verbal pressure raise harmful-tool use, monitoring
+   lowers it; emoji product labels (interface hides illicit context) ~double the order
+   rate; abliterated models ordered every time. confidence: medium (position paper,
+   simulated storefront).
+3. `concepts/frontier-lab-xrisk-communication-credibility-gap` — So8res/Seth Herd
+   "Anthropic is not living up to its ideals" (HN 50777628, 369p). Consistency test
+   between stated p(doom) and observable alarm effort; the Wikipedia-effort benchmark;
+   the Coxon/Anderson Cooper exhibit; the "what actually trying would look like" list
+   (halt criteria, pause drills, signal-boosting Hubinger/Leike/Christiano, weeks-not-
+   years moratorium, apology + staff replacement). Counterweights captured: regulatory-
+   capture inversion (duopoly is what anti-AI actors should want), alignment-is-not-the-
+   differentiator, guardrail-evidence contradiction, and METR's in-thread safety-washing
+   concession. confidence: medium.
+4. `entities/openai-mcpfs` — OpenAI filesystem-exposed MCP tools (HN 50773105, 129p).
+   Exploits trained-in filesystem ergonomics so a large tool surface costs no context
+   upfront; read as FUSE-style tool autodiscovery; prior art apifusefs/openapi-fs.
+   confidence: low (README not fetched; HN-derived).
+5. `concepts/claude-physical-agent-safety-boundary` — "$100 drone" field report
+   (HN 50778976, 217p). Durable content is the layered-autonomy framing (real-time MCU
+   control loop vs onboard mission computer) and the quaternion-swap near-miss; edge
+   compute-class ceiling ~8B, Ukraine/Russia practice uses simple onboard classifiers.
+   confidence: low (single anecdote, no protocol).
+
+**Appends (3):**
+
+- `entities/google-antigravity` — 5M weekly users + repeated Gemini quota resets
+  (secondary source, confidence low); Neon-vs-Opus alignment comparison, opaque limits,
+  ToS ban counterweight.
+- `concepts/ecc-ai-rediscovery` — independent "P-256 is probably cooked" write-up
+  (HN 50775795, 339p): 85-bit ~$100M energy cost vs ~9 trillion x at 128-bit, incident
+  *rate* as the real concern, Mark Chen's reported instruction to stop using ChatGPT on
+  cryptography-breaking math, breakable-by-whom threat-model objection.
+- `concepts/microsoft-mai-models` — MAI Transcribe 2.5 (Dec 6; HN 50780836, 254p):
+  $0.10/hr, 65 languages, 10k keyword biasing, 1 hr audio < 6 s, diarization gains;
+  OpenRouter rate-limit and Azure-login friction dominate the reception.
+
+**Deferred / not ingested** (recorded in report only): EFF encrypted-messaging defence
+vote (211p, non-model policy), OpenSSH default key-type + composite ML-DSA 87 commits
+(608p/219p — crypto-ops coverage already dense via the ECC page), AI-Driven Scam Economy
+SAGE paper (143p, paywalled journal), Brazil/YouTube fake AI doctors (188p, secondary
+source), Intel Hyper-Threading flaw (115p, hardware), Claude-Amodei-wife refusal (159p,
+Reddit, thin), Stanford Knuth "Claude and the Art of Computer Programming" lecture
+(86p, video), FrontiersCS 2 benchmark via Bair (6p, too early), Qe self-written inference
+engine (34p, toy scale, also deferred by active-crawl), Zenodo 502 integrity outage (6p).
+
+**Tags**: all 5 new pages' tags validated `grep -cw` against SCHEMA before writing —
+zero mints needed. One page-name-vs-tag miss avoided by retargeting dead wikilinks
+(`concepts/context-engineering` is a directory, `concepts/obfuscation` and
+`concepts/agent-evaluation` do not exist) to real paths.
+
+**Report**: `inbox/rss-scans/daily-scan-2026-12-06-trending.md`.
+
 ## 2026-12-06 ~11:00 UTC — active crawl (4 topics: 2 new, 2 enrich)
 - Trend discovery: HN Algolia search_by_date (15 queries, >=15 pts, 4-day window) + blogwatcher SQLite (only 8 unread in 3d — sibling pipelines swept it). execute_code blocked in cron -> /tmp/ac_*_1206.py scripts.
 - Dedup drops (already covered by siblings today): MMM-Bench/million-bench, ECC-AI rediscovery, OpenAI Dot discovery, PQC joint statement, OpenAI revenue stall, intellectual-debt, Dwarkesh "no internal-external gap" (ai-pacing-framework + recursive-self-improvement, Dec 5), gpu-smuggling, minimax-m4, openai-math-preprint-race (incl. New Scientist matrix article raw 2026-12-05_newscientist_openai-matrix-lower-bound.md).
@@ -72,7 +154,6 @@ Batch: 13 blog candidates + 7 unsaved articles. Pre-run reported a JSON parse fa
 
 Prior run: [[queries/2026-11-30-skeleton-enrich-stub-action]].
 
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 
@@ -156,7 +237,6 @@ Skipped: LWN.net Article 1111121 (403 paywall, subscription-only). Simon Williso
 Wiki updates: openai.md (+California statewide OpenAI for Government deal section), sierra.md (+OpenAI Codex customer story: 2-day RBAC overhaul, 100+ PRs / 50k LoC), lcamtuf.md (+cursed-circuits-7 reference), construction-physics-com.md (+antibiotics economics recent-theme, updated bump 2026-04-24 -> 2026-12-05).
 
 
-
 ## [2026-12-04] ingest | x-accounts-scan: Lifestream launch, Qwen4 engram KLD, NeurIPS RLM poster
 
 - Window: 84 tracked accounts, 11 scanned (cursor 70 -> 81), 73 skipped on the 12-request budget (rotation continues, nothing dropped). 3 new substantive candidates; 1 API error (`@realmcore_` could not resolve user_id -> dead-handle check deferred to a run with spare budget). `source_posts: 0` counter was wrong; trusted `new_posts[]`.
@@ -179,8 +259,6 @@ Wiki updates: openai.md (+California statewide OpenAI for Government deal sectio
 - **Skips (archived)**: ElevenLabs marketing trio (NerdWallet/MatrixCloud/sentiment), Harvey in-house value-prop marketing, OpenAI customer stories (Intuit/Pillsbury) + how-we-measure-alignment stub, non-AI batch (Doctorow/Construction Physics/shkspr/dfarq/johndcook×2/Old New Thing/evanhahn/borretti/entropicthoughts/LWN/nesbitt Dec-3). Carried-forward Nesbitt Nov-28 digest confirmed already applied 2026-12-02.
 - Triage JSON rebuilt (`source: dreaming`, 11 decisions: 5 take / 1 reference / 5 skip) + `archive_triage.py dreaming --keep-reference` → archive 2026-12-04_20261204T180013Z.json (total_archive_urls 3572).
 - **Duplicate check**: trending-topics (6 pages), newsletter-wiki-ingest (Annapurna/AI-Gateway), active-crawl, blog-ingest, skeleton-enrich, graph-analysis touched none of these candidates — no gaps to fill, no re-processing.
-
-
 
 
 ## [2026-12-04] watchdog | index reconciliation
@@ -261,8 +339,6 @@ Follow-up to the 18:10 UTC watchdog recovery of the same triage batch (2 take / 
 **NEEDS-HUMAN**: (1) newsletter-ingest (3293c14f4352) and newsletter-wiki-ingest both model=deepseek-v4-flash via local gate with no external fallback; repeated daily 503s at 10:10-10:55 UTC window. (2) skeleton-enrich-daily (503ccbb7530e) max_tokens=2048 too small - last 2 runs failed with response-truncated; recommend raising to 8192. (3) llm-wiki skill ambiguous-name shadowing blocks skill loading for 3+ cron jobs (trending-topics, hot-posts, this job).
 
 ---
-
-
 
 
 ## [2026-12-03 11:45 UTC] active-crawl | 4 new pages (1 entity, 3 concepts) + 1 enrichment; index counters entities 987→988, concepts 2435→2438

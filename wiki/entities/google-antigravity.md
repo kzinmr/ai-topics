@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-05-23
-updated: 2026-11-15
+updated: 2026-12-06
 type: entity
 tags:
   - entity
@@ -223,6 +223,32 @@ Two design choices address known long-horizon-agent failure modes:
 This is the same "verification + context partition" pattern argued for in [[concepts/formal-verification-llm-agents]] and adjacent to METR-style long-horizon task framing.
 
 Raw: `raw/articles/2026-11-15_google-antigravity-teamwork.md`
+
+## December 2026 — 5M weekly users, Gemini quota resets
+
+Per a secondary market report (Dec 6, 2026; HN 50780801), Google Antigravity reached
+**5 million weekly users**, and Google has been **resetting Gemini quotas repeatedly** for
+subscribers. `confidence: low` — third-party finance site, not a Google first-party
+statement.
+
+User-reported texture from the HN thread:
+
+- **Neon** (the Antigravity-side agent) was described as having *noticeably stronger
+  alignment than Opus*: it tries to achieve your goal rather than objecting to details.
+  The flip side quoted in the same comment is that Opus "will constantly henpeck and nag
+  you about every minor detail it disagrees with".
+- Multiple users said the quota resets are frequent enough that a reset happened in
+  effectively every week — and that **limits are not transparent**, requiring digging
+  through Settings; a third-party taskbar usage extension exists for exactly this reason.
+- A competitive note: one commenter cancelled two OpenAI subscriptions after moving to
+  the Google AI Pro plan, calling Neon more capable than the OpenAI offering for their
+  workload at a lower weekly-quota cost.
+- Counterweight: at least one account was **banned outright** ("Services for this account
+  are disabled for violation of Terms of Services") after using the CLI alongside a
+  third-party harness, with no easy official appeal route. Quota generosity and ToS
+  enforcement are being applied at the same time.
+
+Source: raw/articles/2026-12-06_koody_google-antigravity-5m-weekly-users.md
 
 ## Related
 

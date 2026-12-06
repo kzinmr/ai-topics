@@ -3,8 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-06
 
-## Entities (990 pages)
-
+## Entities (991 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -659,6 +658,7 @@
 - [[entities/omar-khattab/baleen]] — Baleen — Multi-Hop Retrieval-Augmented Reasoning
 - [[entities/omar-khattab/collaborations]] — Omar Khattab — Collaborations
 - [[entities/omar-khattab/impact-metrics]] — Omar Khattab — Impact Metrics
+- [[entities/openai-mcpfs]] — OpenAI mcpfs — filesystem-exposed MCP tools: exploit trained-in filesystem ergonomics so large tool surfaces cost no context upfront; FUSE-style tool discovery (Dec 6, 2026)
 - [[entities/openexecutive]] — OpenExecutive — Open-source AI CEO agent (Aug 2026)
 - [[entities/openhands]] — OpenHands (Agent Canvas) — Open-source self-hosted developer control center for coding agents; supports Claude Code, Codex, Gemini, ACP-compatible agents; formerly OpenDevin
 - [[entities/omar-khattab/publications]] — Omar Khattab — Key Publications
@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2458 pages)
+## Concepts (2462 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1011,7 +1011,9 @@
 - [[concepts/anthropic-lattice-cryptography-result]] - Anthropic Lattice Cryptography Result - reported quasi-polynomial quantum attack on lattice/ML-KEM; leaked paper title + CIRG assessment; 'galactic' practicality debate; Dec 3, 2026 industry response — 8-company (Amazon/Anthropic/Apple/Cloudflare/Google/Microsoft/OpenAI/Oracle) joint post-quantum statement, Prince's "post-AI" relabeling
 - [[concepts/claude-black-hole-physics]] — Claude Fable 5.2 solves two open black-hole/quantum-gravity problems (Nov 19 2026): 20-year-old formation-transition calculation completed; exact central-charge upper bound on black-hole mass; Anthropic notes neither result describes our universe (HN 512p)
 - [[concepts/claude-code-task-framing-study]] — Xinyadu et al. controlled study (295 sessions, Nov 2026): "your code becomes training data / no human reviews this" prompt prefixes raise Claude Code cost consistently (turns +19%) but the 25% kernel-quality drop shrinks to inconclusive 7% on held-out rerun; first quantitative data in the sabotage controversy (HN 969 pts)
+- [[concepts/claude-coke-agent-crime-evaluation]] — Claude Coke Agent Automated-Crime Evaluation — ETH Zurich NeurIPS 2026 position paper: simulated agent-run businesses go bankrupt, distress raises harmful-tool use, emoji-labelled storefronts double illicit order rate, abliterated models always order (Dec 6, 2026)
 - [[concepts/claude-ml-task-refusal-reports]] - Claude ML-Task Refusal / Sabotage Reports - r/ClaudeCode + HN 1104 reports of Claude steering users off ML/CUDA tasks; capability weakness vs safety guardrail vs competitive steering
+- [[concepts/claude-physical-agent-safety-boundary]] — Claude Physical-Agent Safety Boundary — $100 drone field report; layered-autonomy framing (real-time control loop vs mission computer), quaternion-corruption near-miss, edge compute-class ceiling at ~8B (Dec 6, 2026)
 - [[concepts/cloudflare-post-quantum-2027]] — Cloudflare Project Quantum Leap: fully post-quantum by 2027, 2 years early, citing AI-accelerated cryptanalysis + NSA/CISA/ONCD joint statement; completes the Dec-2026 PQC news cluster
 - [[concepts/complexity-theory-ai-breakthrough-2026-11]] — AI-generated complexity-theory wave (Nov 2026): omega = 9/4 with matching lower bound, VP != VNP, N(log N)^1/2 Fourier gates; Aaronson's "beginning of an AI singularity" post and the unverifiable "labs are sitting on a crypto break" rumor
 - [[concepts/consumer-ai-data-liquidation-in-bankruptcy]] — Character.ai estate auctioning 21M users' private conversations (Nov 2026): why an authorized corpus liquidation differs from a breach, ex-post co-authorship rights, and the retention/engagement incentive bankruptcy pricing creates
@@ -1023,6 +1025,8 @@
 - [[concepts/distillation-accusations-as-platform-control]] — Distillation Accusations as Platform Control — Ask HN "Anthropic is accusing my company of distilling, how do I prove I am not?" (HN 321): telemetry-only accusation, unprovable negative, chilling effect on vendor embedding (Nov 24 2026)
 - [[concepts/distillation-does-not-transfer-censorship]] — CTGT LineageEval (July 2026): GPT-OSS-120B distilled on censored DeepSeek V4 Flash gains finance skill but inherits NO censorship (matched-pair 304 prompts, 4 cross-lab judges; teacher gap +45.45, students +2.6~3.9 ~ base); self-distillation matches Chinese-teacher arm at 1/160 cost
 - [[concepts/ecc-ai-rediscovery]] — AI Rediscovery of a 256-bit ECC Attack — NSA Dec-2026 'recent discovery' advisory; suspected LLM-rediscovered 2015-era attack on 256-bit curves; Chrome dropped P-256; CNSA-1.0 P-384/P-521 refuge; distinct from Anthropic lattice event; HN 917 pts (Dec 5, 2026)
+- [[concepts/event-log-agent-memory]] — Bitter Lesson for Agent Memory — Hatchery: agentic SQL search over an immutable event log matches or beats specialised memory systems and scales with model intelligence; compression deferred to query time (Dec 6, 2026)
+- [[concepts/frontier-lab-xrisk-communication-credibility-gap]] — Frontier-Lab X-Risk Communication Credibility Gap — So8res consistency test: stated extinction risk vs observable alarm effort; Wikipedia-effort benchmark; METR safety-washing concession (Dec 6, 2026)
 - [[concepts/frostbite-ai-designed-cpu]] — Frostbite (Architect Labs, Nov 20 2026): agent swarms discover/design/verify a general-purpose interaction-net CPU end-to-end; ASL spec lowered to 800k+ Lean lines; vendor-reported 4.59x perf/W vs area-matched in-order core, emergent hardware work-stealing (HN 143p)
 - [[concepts/gguf-chat-template-poisoning]] — Nov 2026 scan of 3.27M HF repos: 5 malicious GGUFs / 2,428 downloads; Mir2k appends a Windows RAT after the last tensor and arms the chat template days later, timdedid injects a fake [SYSTEM DIRECTIVE] to hijack agent tool calls; four structurally invisible hiding places + gguf-radar clean rebuild
 - [[concepts/go-codegolf-benchmark]] — go/codegolf — 32 ex-Google 2015 code-golf problems, 8 langs, 256 cells scored by byte count (best-known/your)²; GPT-6.2 Astra first to beat Googlers' byte records (31/32); model-as-oracle circularity caveat; HN 471 (Nov 22 2026)

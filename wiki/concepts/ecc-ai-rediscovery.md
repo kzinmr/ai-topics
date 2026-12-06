@@ -50,6 +50,31 @@ Counter-evidence / open questions (from the HN thread):
 - **Backdoor theory** (NSA knew via design weakness): explicitly *lowered* in plausibility by the advisory per tptacek
 - **NSA capability to gag frontier labs**: contested on the HN thread; "born secret" doctrine exists but applying it to a mathematical fact is constitutionally dubious (per quotemstr)
 
+## Independent cryptanalysis write-up: P-256 is probably cooked (Dec 5, 2026)
+
+A practitioner analysis of the same event, independent of the advisory reporting
+(int08h, Dec 5 2026; HN 50775795, 339 points), works out what "256-bit curve, weakened"
+means in practice for ordinary key holders.
+
+- The framing the thread endorsed: much of public-key security rests on assumptions that
+  are **expensive to test** — either research into alternative algorithms or brute-force
+  work — and the concern is not any single incident but the **rate and breadth** of
+  incidents now that AI is applied to finding them.
+- Cost-of-attack arithmetic discussed in-thread: breaking 85 bits was estimated at roughly
+  **$100 million in energy cost** (citing John Cook), with 128 bits *nearly nine trillion
+  times* that — the standard "the margin is still enormous" rebuttal, i.e. the practical
+  exposure is at the reduced 256-bit curve, not at symmetric 128-bit primitives.
+- The thread pressed on a detail the advisory coverage left soft: that OpenAI's Chief
+  Research Officer reportedly told researchers to **stop using ChatGPT on mathematical or
+  algorithmic problems that might break cryptography** — an unusual disclosure of a
+  deliberate capability-suppression decision by a lab.
+- Threat-model objection: "Breakable by whom?" — an adversary spending $100M to attack an
+  account holding $1,000 is irrational; direct social engineering dominates for all but
+  the largest holders. This is the same threshold logic as Justin Drake's $10M rule of
+  thumb above, reached from a different direction.
+
+Source: raw/articles/2026-12-05_int08h_yes-p256-is-probably-cooked.md
+
 ## Related
 
 - [[concepts/anthropic-lattice-cryptography-result]] — the "other" December 2026 cryptanalysis event, on the lattice/ML-KEM side
