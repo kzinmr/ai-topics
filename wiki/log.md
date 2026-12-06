@@ -1,3 +1,22 @@
+## [2026-12-06] blog-wiki-ingest | run 20261206T100044Z | 4 takes + 2 references applied
+
+Batch: 13 blog candidates + 7 unsaved articles. Pre-run reported a JSON parse failure; the checkpoint `triage_latest.json` was in fact valid (20 decisions) and was consumed directly, so no rebuild was needed.
+
+**Takes (4):**
+
+1. **Created `entities/stepfun-step-5.md`** (new page, from Together AI blog). Chinese flagship agentic model from StepFun: 1M-token context, model string `stepfun-ai/Step-5`, $1.00 input / $0.10 cached / $2.70 output per 1M. Separates StepFun's self-reported numbers (AA Intelligence Index 29 to 40, Terminal-Bench 4.1 33.8 to 44.4 percent, DeepSWE 62.0 to 74.8 percent, each with 45-63 percent fewer output tokens per task) from Together's own endpoint measurements (52 of 60 follow-ups read about 95 percent from cache, all 45 requests from the third follow-up on cached, an 894,064-token request cost $0.8942, 19 of 20 tool-call runs succeeded, `reasoning_content` null in 6 of 19). Confidence medium: capability claims are vendor-reported. Wiki-wide grep found no prior StepFun page.
+2. **Updated `concepts/nsa-post-quantum-migration-advisory.md`** with a new "OpenAI + Anthropic joint statement (Dec 5, 2026)" section. The page previously covered only the Dec 2 eight-company statement. New facts: the two labs independently found cryptographic weaknesses while testing unreleased models, the weaknesses are in the underlying mathematics and always existed, NIST PQC standards unaffected, US government notified immediately and cited the discoveries on Dec 2, self-migration pulled forward from several years out to H1 2027, methods and discovery timelines withheld, plus the Shafi Goldwasser quote (zero hits wiki-wide before this edit). Added cross-link to `concepts/ecc-ai-rediscovery`.
+3. **Updated `concepts/datasette-llm.md`** release history with **v0.2a0** (2026-12-05): adds a `datasette llm` sub-command exposing standard LLM CLI commands, fixing the Homebrew / `uv tool install` case where LLM is not on `$PATH` so keys could not be configured (`datasette llm keys set openai`). Page previously stopped at v0.1a11 (Nov 14).
+4. **Updated `entities/openai.md`** with a new section on the ChatGPT Classic retirement and Chat/Work merge (9to5Mac via Daring Fireball): Classic retires January 30, 2027 with history migrated; Chat and Work tabs being merged in testing after Brockman called the interface "kind of a mess" and promised to drop the Work tab by year end; Codex stays separate; new shared ChatGPT + Codex usage allowance with Unlimited Instant excluded from consumption. The page previously only mentioned the ChatGPT Classic rename.
+
+**References (2):**
+
+5. **`concepts/ai-regulation-2026.md`** gained a "California: Right to Human Customer Service Act" subsection under State-Level Surge: from January 1, 2027 companies with $500M+ revenue must allow chatbot bypass to a human answering within 15 minutes; authored by Assemblymember Rick Chavez Zbur; $5,000 first violation / $10,000 subsequent; no private right of action; phone, ISP, utility, healthcare and credit-reporting exemptions. Source: Pluralistic, Dec 5 2026.
+6. **`concepts/ecc-ai-rediscovery.md`** gained the John Cook cost-of-attack framing in Practical status: about 2^85 operations, $10M-$1B range depending on hardware specialization, and Justin Drake's threshold statement that holders of less than $10M in assets need take no action, flagged as a personal-asset rule of thumb rather than a cryptographic boundary. Source: johndcook.com, Dec 5 2026.
+
+**Skips (14):** duplicate coverage of the same crypto statement across sources, Datasette Agent overlap, non-AI blogs (Old New Thing, construction-physics, nesbitt, dfarq, shkspr), and unsaved video / LWN items. Archived via `archive_triage.py blog --keep-reference`.
+
+**Index:** Entities 988 to 989; new `entities/stepfun-step-5` entry inserted alphabetically; `concepts/datasette-llm` summary line enriched.
 ## [2026-12-05] x-accounts-scan: RLM-as-memory (raw_works)
 
 > `x-accounts-scan` cron run (2026-12-05 22:30 UTC). 11/84 accounts scanned (request budget), 2 new posts, 0 errors.

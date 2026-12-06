@@ -2,10 +2,10 @@
 title: "AI Rediscovery of a 256-bit ECC Attack (Dec 2026)"
 type: concept
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [cryptography, post-quantum-crypto, ai-discovery, vulnerability-discovery, controversy, lab-rumors, nsa, elliptic-curve-cryptography]
 confidence: medium
-sources: ["[[raw/articles/2026-12-05_dywang_ecc-ai-rediscovery]]", "[[raw/articles/2026-12-05_schneier_nsa-p256-transition]]"]
+sources: ["[[raw/articles/2026-12-05_dywang_ecc-ai-rediscovery]]", "[[raw/articles/2026-12-05_schneier_nsa-p256-transition]]", "[[raw/articles/johndcook.com--blog-2026-12-05-dlp-attack--f96fb93c.md]]"]
 ---
 
 # AI Rediscovery of a 256-bit ECC Attack (Dec 2026)
@@ -38,7 +38,10 @@ Counter-evidence / open questions (from the HN thread):
 - **Seth Larson** published a key-rotation guide for P-256 / ED25519 / Curve25519 holders (HN 280 pts)
 - **PQC rollout pain** is now visible: "What broke when I enabled PQC for Git and SSH" (HN 135 pts), "Post-Quantum GitHub SSH" (55 pts)
 - Cloudflare's "Project Quantum Leap" fully-post-quantum-by-2027 plan (see [[concepts/cloudflare-post-quantum-2027]]) cites the AI-accelerated cryptanalysis directly, making this a second event that made PQC timing inseparable from AI capability claims
-- Bitcoin wallets, most Bluetooth pairing, and long-lived secrets above the "worth attacking" threshold are widely judged still safe *for now*
+- **Bitcoin wallets, most Bluetooth pairing, and long-lived secrets above the "worth attacking" threshold are widely judged still safe *for now***
+- **Cost-of-attack estimate (John Cook, Dec 5).** Cook's back-of-envelope analysis of the n^(1/3) hypothesis puts the work at **~2^85 operations**, and — because bits of security are logarithmic (each +1 bit doubles the effort) and AES is the yardstick — translates 85 bits as "enough energy to bring a lake to a boil," costing **somewhere between $10M and $1B** depending on hardware specialization. For scale he notes 128 bits would take enough energy to boil all the water on Earth.
+  - **Justin Drake's practical threshold:** the Bitcoin security researcher said *"If you hold less than $10M in assets, no action is currently required. Sit tight, and do not fall for scams. Small wallets are safe."* Cook reads Drake's $10M figure as implying a similar conclusion — that attacking Bitcoin's EC signatures would cost **more than $10M** — and warns that the rumor cycle itself is now a scam vector. Drake's threshold is a *personal-asset* rule of thumb, not a cryptographic boundary.
+  - Cook also notes the NSA has recommended **P-384** for years, with speculation it has known of the attack for a decade; under n/2→n/3, a 384-bit key restores exactly the 128 bits 256-bit keys were thought to provide. Raw: `raw/articles/johndcook.com--blog-2026-12-05-dlp-attack--f96fb93c.md`.
 
 ## Assessment (confidence split)
 
@@ -62,3 +65,4 @@ Counter-evidence / open questions (from the HN thread):
 - https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html (HN 50767100, 458 pts)
 - NSA advisory (media.defense.gov, 2026-12-01) via HN thread
 - https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys (HN 50767789, 280 pts)
+- https://www.johndcook.com/blog/2026-12-05/dlp-attack/ (John Cook — cost-of-attack estimate, Justin Drake threshold)

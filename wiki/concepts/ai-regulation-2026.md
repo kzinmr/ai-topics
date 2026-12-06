@@ -2,7 +2,7 @@
 title: "AI Regulation (2026)"
 type: concept
 created: 2026-04-30
-updated: 2026-11-15
+updated: 2026-12-06
 tags:
   - concept
   - regulation
@@ -118,6 +118,17 @@ The pace is accelerating dramatically. The most active areas: generative AI regu
 - **Colorado:** First state AI law (SB 24-205) — AI in high-risk decision-making
 - **Texas, Illinois, Minnesota:** Active AI bills in 2025–2026 sessions
 - **22 states:** Enacted nonconsensual explicit deepfake laws
+
+### California: Right to Human Customer Service Act (Dec 2026)
+
+California added a **consumer-protection** AI rule that is unlike the frontier-model and deepfake statutes above — it regulates the *interface* rather than the model:
+
+- **Effective January 1, 2027**, companies with **$500M+ in annual revenue** must let consumers **bypass customer-service chatbots** and reach a human, who must **pick up within 15 minutes**.
+- Written by **Assemblymember Rick Chavez Zbur** (the "Right to Human Customer Service Act").
+- **Penalties:** $5,000 for an initial violation, $10,000 for each subsequent one.
+- **Weaknesses worth noting:** there is **no private right of action** (consumers cannot sue directly), and the law **exempts phone companies, ISPs, utilities, healthcare, and credit reporting** — precisely the sectors with the most notorious bot walls.
+
+Reported by Cory Doctorow, *Pluralistic* ("Thank You, Come Again", Dec 5 2026). This is the clearest US example of the "conversational-UI as regulated utility" framing — a distinct regulatory dimension from the model-level and content-level rules elsewhere on this page. Raw: `raw/articles/pluralistic.net--2026-12-05-thank-you-come-again--8358fa5c.md`.
 
 ### Federal Landscape
 - **119th Congress:** ~150+ AI bills introduced, none passed in 118th Congress

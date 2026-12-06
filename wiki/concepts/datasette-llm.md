@@ -2,7 +2,7 @@
 title: "datasette-llm"
 type: concept
 created: 2026-05-06
-updated: 2026-11-15
+updated: 2026-12-06
 status: L1
 tags:
   - tool
@@ -11,6 +11,7 @@ tags:
 sources:
   - https://simonwillison.net/2026/May/5/datasette-llm/
   - raw/articles/simonwillison.net--2026-nov-14-datasette-llm--cbf5757f.md
+  - raw/articles/simonwillison.net--2026-dec-5-datasette-llm--5f461180.md
 ---
 
 # datasette-llm 0.1a7
@@ -36,6 +37,7 @@ This represents the continuing convergence of **data tools and LLM interfaces**.
 
 - **v0.1a7** (2026-05-05) — initial documented release: natural language → SQL via LLM providers.
 - **v0.1a11** (2026-11-14) — adds support for **OpenAI-compatible endpoints**: Datasette can now use any LLM that speaks the OpenAI pseudo-standard web protocol. This unlocks fully local stacks — models served by **LM Studio**, **Ollama**, or **llama.cpp** (which just hit v1.0.0) — via a `plugins.datasette-llm.default_model` setting, e.g. `{"model": "lmstudio-qwen", "model_name": "qwen/qwen3.8-27b", "api_base": "http://localhost:1234/v1"}`, run through `uvx --with datasette-agent datasette ...` to get a Datasette Agent instance powered by a local model.
+- **v0.2a0** (2026-12-05) — adds a **`datasette llm` sub-command** that exposes all of the standard [[entities/llm]] CLI commands under Datasette. This solves a real installation-shape problem: installing Datasette via **Homebrew** or `uv tool install datasette` puts Datasette on `$PATH` but **not** the `LLM` CLI that `datasette-llm` (and therefore Datasette Agent) pulls in as a dependency — so there was previously no way to configure a provider key. Now `datasette llm keys set openai` works without a separate LLM install. See [release note](https://simonwillison.net/2026/Dec/5/datasette-llm/).
 
 ## Related
 
@@ -48,9 +50,11 @@ This represents the continuing convergence of **data tools and LLM interfaces**.
 
 - [datasette-llm 0.1a7 release notes](https://simonwillison.net/2026/May/5/datasette-llm/)
 - [datasette-llm 0.1a11 — OpenAI-compatible endpoints](https://simonwillison.net/2026/Nov/14/datasette-llm/) (2026-11-14)
+- [datasette-llm 0.2a0 — `datasette llm` sub-command](https://simonwillison.net/2026/Dec/5/datasette-llm/) (2026-12-05)
 - [Datasette project](https://datasette.io/)
 
 ## References
 
 - simonwillison.net--2026-may-5-datasette-llm--9b418a5a
 - simonwillison.net--2026-nov-14-datasette-llm--cbf5757f
+- simonwillison.net--2026-dec-5-datasette-llm--5f461180

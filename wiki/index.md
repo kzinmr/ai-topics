@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-05
+> Last updated: 2026-12-06
 
-## Entities (988 pages)
+## Entities (989 pages)
 
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
@@ -856,6 +856,7 @@
 - [[entities/sriraam-27upon2]] — Sriraam (27upon2)
 - [[entities/stable-audio-3]] — Stable Audio 3.0
 - [[entities/stefano-marinelli]] — Stefano Marinelli
+- [[entities/stepfun-step-5]] — StepFun Step 5 — Chinese flagship agentic model: 1M-token context, $1.00/$0.10 cached/$2.70 per 1M on Together; AA Intelligence Index 29→40 vs Step 5 Preview with 45–63% fewer output tokens per task; Together-measured 52/60 cache hits ~95%, 894,064-token request = $0.8942, 19/20 tool-call success (Dec 2026)
 - [[entities/stella-biderman]] — Stella Biderman — Executive Director and co-founder of EleutherAI; open-weight safety, interpretability over time, Pythia, The Pile, lm-eval
 - [[entities/steve-blank]] — Steve Blank
 - [[entities/steve-yegge]] — Steve Yegge — Veteran software engineer, blogger, AI industry commentator; builds Wyvern MMO with multi-agent fleets via Wheelhouse harness
@@ -1958,7 +1959,7 @@
 - [[concepts/data-scaling-limits]] — Data Scaling Limits
 - [[concepts/datalog]] — Datalog
 - [[concepts/dataset-engineering]] — dataset-engineering
-- [[concepts/datasette-llm]] — datasette-llm
+- [[concepts/datasette-llm]] — datasette-llm — Datasette plugin for natural-language SQL via LLM; v0.2a0 (Dec 5, 2026) adds `datasette llm` sub-command so provider keys work under Homebrew/uv installs without LLM on `$PATH`
 - [[concepts/datasette-referrer-policy]] — datasette-referrer-policy
 - [[concepts/david-montague]] — david-montague
 - [[concepts/david-steurer]] — david-steurer

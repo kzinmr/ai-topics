@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-12-05
+updated: 2026-12-06
 tags:
   - company
   - model
@@ -799,6 +799,16 @@ HN readings split between deliberate margin defence ("OpenAI's business is heavi
 ## December 2026: revenue stall before IPO (WSJ via Superintel digest, Dec 4)
 
 Superintelligence's "AI & POLITICS" digest (Dec 4, citing WSJ) reports that **OpenAI's annualized revenue sits at $50B and has been flat for two months** — stalling just as the company prepares to go public, and attributed in the headline to the **weak GPT-6.2 launch**. The digest frames the week as "who pays for the AI boom": OpenAI's stall is contrasted with **Anthropic raising $81B in the biggest IPO ever** the same week (see [[entities/anthropic]]) and with China's MiniMax M4 / Qwen4 open-weight wave (see [[concepts/minimax-m4]]). Single-source digest-level reporting of the WSJ numbers; treat as reported-not-audited. This is consistent with, and concretizes, Brockman's Nov 4 WSJ remarks and the Nov 26 cost-control signals above.
+
+## ChatGPT Classic retirement date + Chat/Work tab merge (9to5Mac via Daring Fireball, Nov 2 2026)
+
+The interface consolidation that began with the July 2026 desktop-app unification now has **dates and a concrete plan** (reported by 9to5Mac, picked up via Daring Fireball):
+
+- **ChatGPT Classic retires January 30, 2027.** Users opening the app now see a banner: *"This app will retire on January 30, 2027. Get the latest features in the new ChatGPT app. Your full chat history comes with you, so you can pick up where you left off."* Chat history migrates automatically; the banner links to the downloads page. Classic had become progressively less reliable as new models shipped with features exclusive to the new app (e.g. selectable reasoning-effort levels).
+- **Chat and Work tabs are being merged.** OpenAI began testing a combined Chat + Work experience with a small group, a few months after president **Greg Brockman** called the new interface *"kind of a mess"* and said he wanted the Work tab **eliminated by end of year**, folding its functionality into regular ChatGPT. Positioning: "move from exploring an idea to having ChatGPT carry it through, all in one place" — files and plugins in, then have ChatGPT build a site/deck or act on the web while the user reviews and guides. **Codex remains a separate experience** in the desktop app.
+- **Shared ChatGPT + Codex usage allowance.** A single allowance replaces the separate ChatGPT and Codex limits. OpenAI claims "most users won't need to wait for their usage to reset more often than they do today"; usage depends on model and task; **"Unlimited Instant" is included in the plan and does not draw from the allowance**. See [[concepts/token-economics]] — this is the consumer-side counterpart to the Nov 26 usage-limit tightening above, replacing two clocks with one.
+
+Context for the controversy that forced the rollback loop: the original unification replaced a native macOS app with an Electron build and made it hard to distinguish ChatGPT / Work / Codex, prompting the Chat/Work toggle and sidebar-menu fixes described in the July 2026 section. Raw: `raw/articles/9to5mac.com--2026-11-02-openai-is-retiring-chatgpt-classic-app-will-soon---a7234b88.md`.
 
 ## Sources
 - **OpenAI Agents SDK Blog (2026-04-15)** — [openai.com](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)

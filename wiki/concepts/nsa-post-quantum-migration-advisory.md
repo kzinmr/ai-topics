@@ -2,11 +2,11 @@
 title: "NSA Post-Quantum Migration Advisory (Dec 2026)"
 type: concept
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 tags: [post-quantum-crypto, cryptography, quantum-computing, ai-discovery, cybersecurity, policy]
 confidence: medium
-related: ["[[concepts/anthropic-lattice-cryptography-result]]", "[[concepts/ai-cryptographic-vulnerability-discovery]]", "[[concepts/cryptographic-capability-concealment]]"]
-sources: ["[[raw/articles/2026-12-03_hn_nsa-pqc-advisory-discussion.md]]", "[https://news.ycombinator.com/item?id=50730738]"]
+related: ["[[concepts/anthropic-lattice-cryptography-result]]", "[[concepts/ai-cryptographic-vulnerability-discovery]]", "[[concepts/cryptographic-capability-concealment]]", "[[concepts/ecc-ai-rediscovery]]"]
+sources: ["[[raw/articles/2026-12-03_hn_nsa-pqc-advisory-discussion.md]]", "[https://news.ycombinator.com/item?id=50730738]", "[[raw/articles/openai.com--index-joint-statement-recent-advances-cryptography--4d8a2c61.md]]"]
 ---
 
 # NSA Post-Quantum Migration Advisory (Dec 2026)
@@ -28,6 +28,20 @@ The most contested point in the HN thread: **NSA discourages classical+PQC hybri
 - `d1sxeyes`: hybrids let you keep the heavily-audited classical layer (X25519) beneath a younger PQC layer whose weaknesses the Anthropic result just illustrated — exactly the argument for hybridizing after the lattice scare.
 - `fidotron` / `ShinyLeftPad` / `polytely`: the NSA has opposed hybrids "with little explanation," and skeptics noted the NSA is not a neutral party ("don't listen to the fox when you want advice on how to secure the hen house").
 - `harshaw`: history cautions that double-encryption is not automatically stronger (double DES was weak → 3DES).
+
+## The OpenAI + Anthropic joint statement (Dec 5, 2026)
+
+Three days after the 8-company statement, **OpenAI and Anthropic published their own joint statement** (openai.com, December 5, 2026, "Security") that is a *distinct document* with materially different content — it is the first time a frontier lab publicly confirmed that AI was involved in finding the weaknesses, rather than merely endorsing the migration timeline. Its specific claims:
+
+- **Independent discovery by unreleased models.** "While testing unreleased models, researchers at OpenAI and Anthropic **separately found weaknesses** in some of the cryptography that protects the internet." The companies stress the weaknesses are in the **underlying mathematics and have always existed** — i.e. a rediscovery, not a newly created break (consistent with the [[concepts/ecc-ai-rediscovery]] reading).
+- **NIST PQC standards unaffected, no immediate public threat.** Explicitly: the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public." The statement also distances the findings from [[concepts/anthropic-lattice-cryptography-result|Anthropic's lattice-cryptography papers]].
+- **Government notified immediately; disclosure was coordinated.** Both labs "promptly reported these weaknesses to the US government" and consulted on "what to disclose and when." The government's **December 2 announcement referenced these discoveries** — retroactively supplying the causal context for the advisory's timing.
+- **Self-migration pulled forward to H1 2027.** OpenAI and Anthropic are "aggressively bringing forward the migration of our own systems **from several years out to the first half of 2027**, with critical systems finishing migration earlier." This is the concrete operational commitment absent from the 8-company statement.
+- **Pre-release crypto capability testing as policy.** "We test our models' cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act" — framed as standard practice ("systems earn trust by surviving repeated attempts to break them").
+- **Concealment, and the argument justifying it.** Access to the findings is restricted, security around the most capable models tightened, and **methods and exact discovery timelines are not published**. The statement quotes Turing Award winner **Shafi Goldwasser**: *slowing legitimate research will not prevent adversaries from making similar discoveries.* This is the anti-gag argument, and it directly frames the [[concepts/cryptographic-capability-concealment]] dilemma.
+- **Misuse safeguards.** Both are increasing safeguards around commercial and internal models "to prevent them from helping to develop new attacks on widely used cryptography."
+
+**Why this matters for the advisory's reception.** The 8-company Dec 2 statement read as industry *endorsing* a government push. The Dec 5 statement inverts that: industry disclosed first, the government then cited it, and the labs used their own statement to argue against research restrictions while accepting accelerated migration. It also converts the "AI found a crypto break" rumor thread ([[concepts/ecc-ai-rediscovery]], [[concepts/complexity-theory-ai-breakthrough-2026-11]]) into a partially confirmed fact — with the important qualifier that the labs describe a *mathematical* weakness in internet cryptography, not a break of NIST's PQC algorithms.
 
 ## Relation to the AI angle
 
