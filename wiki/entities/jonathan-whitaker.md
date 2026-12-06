@@ -3,7 +3,7 @@ title: Jonathan Whitaker
 type: entity
 handle: "@johnowhitaker"
 created: 2026-04-10
-updated: 2026-11-29
+updated: 2026-12-06
 tags:
   - person
   - model
@@ -178,6 +178,10 @@ Jonathan's X activity (@johnowhitaker) centers on:
 7. **fastai Ecosystem** — Contributing to and promoting the fastai curriculum and community.
 
 ## Recent X Activity
+
+### Dec 4, 2026 — anaesthetic fire/explosion history (reply)
+
+In a reply (@softminus) Jonathan reacts with "*Woah WHAT? TIL there were in fact multiple accidents!*" and links a 1994 PubMed review, ["A short history of fires and explosions caused by anaesthetic agents"](https://pubmed.ncbi.nlm.nih.gov/8024925/) — documenting ether/acetylene/ethylene/cyclopropane fires dating back to 1850. A bare third-party link-share with no AI claim or original analysis; logged for activity-theme continuity (his recurring history-of-science / safety-accident curiosity), **not ingested** as a page or raw article.
 
 ### Nov 25, 2026 — cell-culture media tasting (reply)
 

@@ -2,6 +2,64 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-06] ingest | x-accounts-scan: 1 new post (log-only)
+
+**Job**: `x-accounts-scan`. Budget-limited rotation: 11 of 84 tracked accounts scanned (cursor 8→19, 73 skipped for budget, `with_errors: 0` — rotation continues, nothing dropped). `source_posts: 0` but `new_posts[]` carried 1 linked post (trusting the per-post array over the aggregate counter).
+
+- **@johnowhitaker (Jonathan Whitaker), Dec 4** — reply to @softminus reacting to a 1994 PubMed review ["A short history of fires and explosions caused by anaesthetic agents"](https://pubmed.ncbi.nlm.nih.gov/8024925/). Thin third-party link-share, no AI claim, no original analysis, off core LLM-tooling scope. Per the "Thin third-party-paper link-share = log-only" procedure: added a dated bullet to `entities/jonathan-whitaker.md` §Recent X Activity, bumped `updated:`. **No new page, no raw file, no index change.**
+
+No other candidates warranted ingestion.
+
+## [2026-12-06] skeleton-enrich-daily: 6 tag-pile stubs resolved into hubs/aliases (0 → 0 skeletons, stub backlog 334 → 328)
+
+**Job**: `skeleton-enrich-daily`. No `status: skeleton` pages remain anywhere in `wiki/entities/` or `wiki/concepts/` (streak since 2026-10-17). As in recent runs, work was redirected to the highest-value `status: stub` targets using the composite heuristic (inbound-link count × AI/agent keyword relevance) over `scripts/classify_stubs.py` output — not by size, which favours already-decent pages.
+
+### Targets chosen: the 3 `redirectable` stubs + 3 tag-pile stubs with real inbound demand
+
+| Page | Before | After | Pattern |
+|---|---|---|---|
+| [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] | 488 B | ~7.9 KB | **Cluster hub** (~6 inbound). Tag pile `ai-safety, alignment, rlhf, scalable-oversight, interpretability`. Added routing table over the 6 canonical safety pages + the **alignment / control / oversight / interpretability** 2×2 division-of-labour frame (cause vs impact × internals vs supervision) with per-position failure modes, and an inbound-link re-routing table. |
+| [[concepts/security-and-governance/ai-safety-and-alignment]] | 352 B | ~2.4 KB | **Alias pointer** (~10 inbound). Second stub duplicating the hub's scope → made a lean redirect with a direct-destination table, so its 10 inbound links have somewhere useful to land and editors get retargeting guidance. |
+| [[concepts/evaluation-coding-agents-mcp-automation-harness-engineering]] | 484 B | ~6.1 KB | **Cross-cutting hub**. All 5 title-words are registered SCHEMA tags with mature pages, so a 6th survey page would duplicate ~10 pages. Instead scoped to the one unanswered question: *how do you evaluate a system whose behaviour is jointly produced by model × harness × tools × eval construction?* Added the composite-quality equation, 6 intersection-only concerns (transcript–outcome gap, creative cheating as a harness/permission variable, tool-description quality as an eval confound, non-determinism × unattended automation, harness-specific scores, eval-awareness), and a reading order. |
+| [[concepts/gpt/chatgpt-memory-bitter-lesson-extended]] | 536 B | ~4.8 KB | **Hub** (0 inbound — lowest priority, but its sibling `chatgpt-memory-bitter-lesson` is a real 5 KB page and the two nearly-identical bitter-lesson memory pages needed disambiguation). Mapped the 5 title tags to their 4 canonical pages and explained *why* the two bitter-lesson memory pages are not duplicates (product critique vs design guidance). |
+| [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] | 421 B | ~3.8 KB | **Alias + selection guide**. Was an exact-title duplicate of `rlhf-dpo-preference` with only a TODO block. Points to `rlhf` / `rlhf-dpo-preference` / the RLHF deep dive; adds a decision-shortcut guide (binary telemetry → KTO; one-stage small data → ORPO; pairs w/o reward budget → DPO; verifiable reward → GRPO; max quality → RLHF). |
+| [[concepts/security-and-governance/ai-safety-military-governance-claude]] | 390 B | ~5.5 KB | **Cluster index**. Tag pile `ai-safety, military, governance, claude`. Joined the two halves usually reported separately — Claude's wargame win over trained military personnel, and Anthropic's Feb-2026 "supply chain risk" blacklisting for refusing the **"any lawful use"** clause — into one claim: **a usage policy on a frontier model is a pricing decision, not a control**. Evidence: the clause is the falsifiability fork; the blacklisted vendor's best model (Mythos) still reached NSA classified use via the DOD CTO "separate national security moment" exception; OpenAI signed hours after the blacklist (Altman: "opportunistic and sloppy"). |
+
+### Verification performed
+
+- **Git history checked** for all 6 files before writing: all had exactly one substantive commit (the 2026-08-15 bulk stub creation) — no richer historical version existed to restore.
+- **Every wikilink target verified to exist** via `ls` before committing the pages; 4 broken targets found and fixed during the pass (`context-engineering` → `context-engineering/index`, `bitter-lesson` → `bitter-lesson-harnessing`, `llm-evaluation-harness` → `evaluation/llm-evaluation-harness`, `responsible-scaling-policy` and `agent-skill-supply-chain-attacks` → `security-and-governance/` prefixed, `model-provenance` → `ai-supply-chain-security`).
+- **No new SCHEMA tags required** — every tag used (`ai-safety`, `alignment`, `interpretability`, `methodology`, `redirect`, `evaluation`, `coding-agents`, `mcp`, `automation`, `harness-engineering`, `governance`, `anthropic`, `controversy`, `memory-systems`, `ai-agents`, `context-engineering`, `reinforcement-learning`) was already registered.
+
+### Backlinks added (bidirectional, so the hubs are not orphans)
+
+- [[concepts/security-and-governance/ai-safety]] ← safety hub
+- [[concepts/ai-alignment]] ← safety hub
+- [[concepts/evaluation/evals-for-ai-agents]] ← eval/coding-agent hub
+- [[concepts/memory-systems-bitter-lesson]] ← memory hub
+- [[concepts/ai-military]] ← military governance index
+- [[concepts/post-training/rlhf]] ← preference-optimization alias
+
+### Files touched
+
+`wiki/index.md` (6 descriptions rewritten from mangled Title-Case tag-piles into real summaries), `concepts/security-and-governance/_index.md` (3), `concepts/post-training/_index.md` (1), the 6 page files, 6 backlink patches.
+
+### Pattern notes worth keeping
+
+- **A stub whose title is a tag pile is almost never a missing concept.** The tags always already have homes. Creating a page that covers all the tags duplicates existing work; the useful artefact is a routing table plus the one cross-cutting question the separate pages leave unasked. The hub must still *earn its keep* — here via the 2×2 oversight frame, the composite-quality equation, and the usage-policy-as-pricing argument.
+- **Duplicate stubs on sibling slugs**: collapse one to a hub and the other to a lean alias. Do not maintain two empty entry points into the same cluster, and do not delete either (both have inbound links).
+- **Inbound count ≠ priority for *content*, but it is priority for *repair*.** The military-governance stub had ~0 inbound and still got a full synthesis page, because it joined two facts the wiki reported separately. Inbound links tell you where broken navigation hurts; keyword relevance tells you where knowledge is thin.
+
+### Next-run candidates
+
+`concepts/colin` (1.6 KB, `concepts/` misplacement — probably belongs in `entities/`), `concepts/brendanh0gan` (2.8 KB), `concepts/bozavlado` (2.4 KB), `concepts/alex-hall` (1.7 KB), `concepts/jay-v` (1.6 KB) — all person pages sitting under `concepts/` rather than `entities/`, i.e. placement fixes + enrichment. Then `concepts/proprietary-context-ai-era-governance-diamond-chart`, `concepts/javascript-runtimes-for-ai-agents`, `concepts/llm-inference-optimization-performance`, `concepts/token-pooling`, `concepts/olmo-open-language-model`.
+
+Prior run: [[queries/2026-12-05-skeleton-enrich-stub-action]].
+
+# Wiki Log
+
+_Log of all wiki changes. Newest entries at top._
+
 
 
 ## [2026-12-06] health-fix | auto-fix clean run + log.md header-burial repair
