@@ -2,6 +2,17 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-07] ingest | blog-ingest: 21 new, 15 script-saved + 4 agent-recovered, 1 unsaved
+
+**Job**: `blog-ingest`. Script saved 15/20 candidates; agent stage recovered 4 of 5 `unsaved_articles`. `scan.blogs_scanned=0` is the known blogwatcher quirk (populated list = healthy scan).
+
+- **Recovered — simonwillison.net** "Datasette Apps" (Advent Day 6): sandboxed HTML+JS apps querying attached DBs, iNaturalist dashboard demo. `raw/articles/simonwillison.net--2026-dec-6-datasette-apps--4b1fe618.md`. AI-adjacent (Datasette × LLM tooling).
+- **Recovered — Ramp Engineering** "Browser Automation as a Code Optimization Problem": saved as **link-card stub** (client-rendered SPA; OG description only). Browser agent writes code instead of clicking, other agents optimize it. `raw/articles/builders.ramp.com--post-browser-automation-as-a-code-optimization-problem--a54b158e.md`.
+- **Recovered — LWN.net** ×2 (Kernel prepatch 7.4-rc6; Five more stable kernel updates): saved raw-only, kernel release notes, low AI relevance. `lwn.net--articles-1111669--b0aea197.md`, `lwn.net--articles-1111654--c94a494b.md`.
+- **Left unsaved — AI Engineer YouTube** "Machine Trust — CJ Avilla, Anthropic": YouTube transcript handled by `youtube-content` skill, not the HTML extractor.
+
+Checkpoint `latest.json` + archive updated to 19 saved / 1 unsaved with `recovered_by_agent: True` markers. Scan report: `inbox/scan-reports/blog-ingest-2026-12-07.md`. No Layer-2 page edits at ingest stage — triage owns coverage. **High-relevance for triage**: LLM UI Smells (no `concepts/llm-ui*` page yet), Sierra multilingual voice agents, Ramp browser automation.
+
 ## [2026-12-06] ingest | x-accounts-scan: 1 new post (log-only)
 
 **Job**: `x-accounts-scan`. Budget-limited rotation: 11 of 84 tracked accounts scanned (cursor 8→19, 73 skipped for budget, `with_errors: 0` — rotation continues, nothing dropped). `source_posts: 0` but `new_posts[]` carried 1 linked post (trusting the per-post array over the aggregate counter).
