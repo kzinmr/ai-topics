@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-07] x-accounts-scan | 1 new post (11/84 scanned, budget rotation) — rip-grep.com reaction layer
+
+x-accounts-scan picked up one substantive new post: **@BEBischof** re-recommended **rip-grep.com** in a reply to @tadasayy ("You may enjoy …"). rip-grep is Bischof's own technology-death-claim index — already fully documented on his entity page (`## Core Ideas → R.I.P. grep`, `## Key Work → R.I.P. grep`), so no new concept page was warranted. The amplification is the new knowledge.
+
+- **Scraped** the live site (status 200, JS SPA — chrome text + meta only) → `raw/articles/2026-12-07_rip-grep.com_rip-grep-index.md`: tagline "Real tweet volume for 'X is dead' across AI buzzwords", log-scale toggle, X/Twitter data since 2023.
+- **Updated** `entities/bryan-bischof.md` — `## Core Ideas → R.I.P. grep` gained a dated (2026-12-07) recent-activity note on the recommendation + site mechanic; frontmatter `updated: 2026-12-07` and the new raw source appended. No new SCHEMA tags introduced.
+
+No other accounts surfaced external-link posts this run (73 skipped on request budget, cursor 19→30; coverage continues next run). 0 errors.
+
 
 ## [2026-12-07] dreaming wiki-ingest | upstream render failed (truncation); recovered via checkpoint + archive-index probe — 2 references enriched
 

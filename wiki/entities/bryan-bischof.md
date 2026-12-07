@@ -3,7 +3,7 @@ title: Bryan Bischof
 type: entity
 handle: "@BEBischof"
 created: 2026-04-10
-updated: 2026-11-14
+updated: 2026-12-07
 tags:
   - person
   - x-account
@@ -16,6 +16,7 @@ tags:
 sources:
   - transcripts/2026-05-15_vanishing-gradients_show-us-your-agent-skills-ep2.md
   - raw/articles/2026-11-14_github_theoryventures-subtext-skills.md
+  - raw/articles/2026-12-07_rip-grep.com_rip-grep-index.md
 ---
 
 
@@ -122,6 +123,8 @@ R.I.P. grep (hosted at rip-grep.com) is Bischof's satirical-yet-serious project 
 The project's insight is that **declaration of death is itself a signal**. When a technology is declared dead but continues to be widely used, it suggests the declaration is premature or ideological rather than empirical. R.I.P. grep provides a data-driven counterpoint to hype cycles.
 
 > "Every cycle leaves behind an elephant graveyard of abandoned ideas. If you want to understand what matters, study what people say is dead."
+
+**Recent activity (2026-12-07):** Bischof re-recommended rip-grep.com in a reply (to @tadasayy), surfacing the site's core mechanic — real X/Twitter post volume (since 2023) for "X is dead" claims across AI buzzwords, with a log-scale toggle to compare the relative magnitude of competing death claims. Raw: `raw/articles/2026-12-07_rip-grep.com_rip-grep-index.md`.
 
 ### AI Engineering as Production Engineering
 
