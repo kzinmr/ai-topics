@@ -2,7 +2,7 @@
 title: "AI Bubble Economics"
 type: concept
 created: 2026-04-10
-updated: 2026-12-03
+updated: 2026-12-07
 tags:
   - economics
   - company
@@ -464,6 +464,10 @@ In "Game over, man," written four days after the NVIDIA CEO transition ([[events
 Consistent with the November bubble-signal cluster (Anthropic S-1, off-balance-sheet debt doubling to ~$3.2T, Economist crash editorial) above; the new primary signal is the WSJ-sourced Nvidia financing pullback.
 
 Source: [[raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md]]
+
+## Dec 2026 Update: "ARR" stands for "Fraud" — annualized run-rate as a bubble tell (HN 222p)
+
+A Dec 6 essay (maddo.xxx, HN 222p) argues **Annualized Run-Rate (ARR) is the brightest red flag of the AI boom**, using the same-day OpenAI CFO reveal ("$3B ad run rate" = one Cyber Monday ×365) as its proof case: "marking-to-market the single best day in company history for the next year ... when you have objective data contradicting it" is, the author says, **fraud**. It points out Anthropic **stopped using ARR after going public**. The HN thread anchors on the **Enron mark-to-market analogy** (ARR today ≈ MTM before Enron proved its limits) and on whether labs "going off script" from GAAP is intentional subterfuge to be positioned "too big to fail" and bailed out. Counterweights in-thread: ARR is a legitimate leading indicator for subscription businesses, and the defensible core narrows to *"annualize one unrepresentative day and publish without the caveat → deceptive."* Page: [[concepts/arr-run-rate-fraud-dec-2026]]. Raw: `raw/articles/maddo.xxx--2026-12-07-arr-stands-for-fraud--f2b83a6d.md`. HN: https://news.ycombinator.com/item?id=50789142
 
 ## Related Concepts
 

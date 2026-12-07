@@ -928,6 +928,10 @@ Anthropic positions Claude as an in-meeting agent that joins calls (no typing, j
 
 **AWS on-premises Claude (Dec 2, 2026).** For the first time AWS will run Claude inside a customer's own data center — a delivery model aimed squarely at regulated buyers (banks) that cannot send data to a public cloud endpoint ("So the banks have no excuse anymore," per the newsletter framing). This is distinct from Claude on Amazon Bedrock (managed, cloud) and from the Claude Managed Agents on Bedrock preview: the new offering is on-prem/appliance-style deployment within the customer's perimeter.
 
+## Dec 6 2026: Claude Code burns user tokens on auto-feedback reports (HN 472p)
+
+An X post (@game00dev) that hit 472p argued **Claude Code now, by default, spends the user's own paid tokens drafting bug/feedback reports to Anthropic**. Per the docs it is the `/feedback` tool: Claude auto-invokes it when a tool keeps failing, it can't help with a request, a mistake is pointed out/noticed, or you ask to file feedback — **disable via `/config` → Claude-drafted feedback = off**. Some users report it predates the post and is negligible; the objection that carried the thread is that unlike free crash reports elsewhere, here **"you're being charged without permission"** "to pay for tokens to help Anthropic products get better." Commenters flagged the opt-out as "disingenuous," predicted a renamed revival next release, and tied it to the earlier "sabotaging ML projects" trust erosion. Raw: `raw/articles/twitter--2026-12-06-claude-feedback-burns-your-tokens--a5f3c207.md`. HN: https://news.ycombinator.com/item?id=50788769
+
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate

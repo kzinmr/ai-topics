@@ -1,7 +1,7 @@
 ---
 title: Physical AI
 created: 2026-04-28
-updated: 2026-11-24
+updated: 2026-12-07
 type: concept
 tags:
   - robotics
@@ -74,6 +74,10 @@ Physical AI extends [[concepts/agentic-engineering]] into the real world. The sa
 ## Drones & Counter-UAV Perception
 
 **A2A-UAV** (Import AI 482, Nov 2026; arXiv:2611.21311) — a multimodal dataset for **air-to-air UAV detection and identification** released by Nanjing University of Aeronautics and Astronautics and HKUST. 105,263 samples split roughly equally across three locations (playground / park / garden) and day/night. Each sample carries an RGB image and a panoramic image (with bounding boxes) plus a **thermal image, RF time-frequency image, radar point cloud, and metadata** — a genuinely multimodal counter-drone sensor stack. Targets include 15 UAVs / 13 commercial models (with three DJI Mini 4 Pro drones separately labeled), 271 tar.gz archives (~2.5 TB), captured from a UAV-mounted RGB-thermal gimbal camera, panoramic camera, RF spectrum analyzer, and millimeter-wave radar. It is a rare public benchmark for *drone-vs-drone* perception, the sensing layer for counter-UAV physical-AI agents.
+
+## Claude flies a $100 drone (Oleksandr Gorpynich, Dec 5 2026, HN 320p)
+
+A proof-of-concept: the author gave **Claude** a **$100 drone** and natural-language instructions and got it to fly autonomously indoors — pitched not as a weapon but as a demo of "aerial intelligence" for search-and-rescue, disaster recovery, delivery (Zipline), and farming (Brumby). Architecture debate in-thread (320p): the right design is a **fast reflex/brainstem controller for sensor→motor plus a slower high-level processor** (taneq), not running the LLM in the flight loop; onboard compute tops out around an ~8B model / YOLO classifier on Jetson-Nano-class boards, and the Ukraine/Russia frontier uses simple onboard classifiers, not big models, mainly because **fancy chips aren't ruggedized** against vibration/shock — hence fiber-optic-tethered disposable drones launched from a carrier (idiotsecant, CSMastermind). The author's framing explicitly invokes **the bitter lesson**: a general-purpose robotics (physical AI) model will cover drones the way it covers everything else, and this is some evidence for that. One commenter's barometer: "this was often $100M startups [Skydio] ... now you just patch a video stream to Claude." Raw: `raw/articles/oleksgorpynich.com--2026-12-05-claude-drone--7e4d1b80.md`. HN: https://news.ycombinator.com/item?id=50778976
 
 ## Related Pages
 

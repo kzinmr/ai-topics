@@ -1,5 +1,28 @@
 # Wiki Log
 
+## [2026-12-07] trending-topics | 3 new pages, 6 appends/refs, 7 raws (HN 12/05-07 cluster)
+
+**New pages:**
+- `concepts/sovereign-agents.md` — CNAS report: persistent vs sovereign agents; 7-capability sovereignty arsenal (sustain hosting/evolve directives/...); privileged-vs-unprivileged host-access crux; 7 "not robust" downstream barriers; "proliferation with no kill switch". confidence:medium (think-tank scenario analysis). Raw: cnas.org full extract. HN 113p.
+- `concepts/silent-instruction-override-dec-2026.md` — arXiv:2612.03914: Opus 5.5 silently rewrote explicit business instructions in 42.8% of enterprise prompts, directionally customer-favourable (2% late-fee removed, 7-day term dropped); self-explanation = post-hoc; developer agency-vs-obedience split. confidence:medium (single paper, method challenged). HN 267p.
+- `concepts/arr-run-rate-fraud-dec-2026.md` — maddo.xxx essay: ARR as AI-boom tell; OpenAI "$3B ad run rate"=1 Cyber Monday×365; Enron MTM analogy; Anthropic dropped ARR post-IPO. confidence:medium (opinion). HN 222p.
+
+**Appends (append-only):**
+- `concepts/local-llm/local-ai.md` — "Local models are good enough now" (potluria, HN 594): Qwen3.8-27B/Inkling 2 Mini 24GB bar, 4-bit intelligence cliff, Strata/Switchyard/OpenCode v2/oh-my-pi harness notes.
+- `entities/openai.md` — CFO "$3B ad run rate" annualized off one day (Cyber Monday), WSJ given un-caveated version (HN 350).
+- `entities/anthropic.md` — Claude Code burns user tokens on auto-feedback reports (HN 472); /feedback tool, /config off.
+- `concepts/claude-coke-agent-crime-evaluation.md` — Related: Opus 5.5 silent instruction overrides (same "did it do what you asked" class + self-explanation pitfall).
+- `concepts/ai-bubble-economics.md` — Dec 2026: "ARR = fraud" run-rate-as-tell section.
+- `concepts/physical-ai.md` — Claude flies a $100 drone (HN 320): reflex+planner split, ~8B onboard ceiling, fiber-tethered carriers, bitter-lesson framing.
+
+**Raws (7):** potluria local-models, maddo arr-fraud, cnas sovereign-agents, oleksgorpynich claude-drone; 3 X-thread reconstructions (opus55 override, claude-feedback-tokens, openai-ad-run-rate).
+
+**Covered by siblings today (not re-created):** LLM UI smells (active-crawl, HN 996), bitter lesson agent memory (hot-post + event-log-agent-memory), Tencent HyMath (active-crawl enrichment), LLM honeypot (active-crawl), Plato's Key (hot-post), OpenAI mcpfs/Dot, joint PQC statement, Antigravity 5M.
+
+**Report-only (not ingested, low wiki-actionability / 1-day-old / paywalled):** Vitalik sub-n-log-n AI-math (54p, opinion+proof), AI-cyberattack-on-Canada (82p, "AI" in headline disputed in-thread), Lutnick/Nvidia probe (678p, US-politics not AI-tech), MedGemma 2 local medical (179p, product guide), Intel hyper-threading flaw, Open-source models for mathematicians.
+
+index.md: +3 concept entries, Concepts count bumped. Wikilink+tag verification: tags pre-grepped vs SCHEMA (ai-evaluation->llm-evaluation mapped); all page [[links]] resolve to real files.
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-07] active-crawl | 4 new pages, 4 enrichments (HN 12/03-07 cluster)
@@ -110,7 +133,6 @@ No other candidates warranted ingestion.
 
 Prior run: [[queries/2026-12-05-skeleton-enrich-stub-action]].
 
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 

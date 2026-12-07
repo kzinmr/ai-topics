@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-12-06
+updated: 2026-12-07
 tags:
   - company
   - model
@@ -649,6 +649,10 @@ Anthropic confirmation; HN was sceptical that A/B testing and marketing leaks ar
 
 On 2026-12-04 the WSJ reported OpenAI is **missing internal revenue targets** for Q4 2026: November annualised revenue settled around **$50bn**, roughly flat vs September and ~20% below the Q4 internal forecast, attributed to the weak GPT-6.2 launch. The reporting triggered a global tech sell-off (KOSPI -5.2%, Nikkei -2.7%) and reinforced the "air has come out of the bubble" framing from the Futurism follow-up. Balance-sheet cash is $130bn+; the latest funding round was **cut**, with the target valuation reduced to **$1.25T**. ChatGPT advertising was earlier reported at ~$3bn annualised. This event is paired with the same-week PQC advisory (see [[concepts/ecc-ai-rediscovery]]) and Anthropic's $1.6T-market-cap IPO in a single "AI-trade wobble" week. Full analysis: [[concepts/openai-revenue-stall-dec-2026]]. Sources: Guardian 2026-12-04 (HN 50760716), Futurism 2026-12-04 (HN 50756365).
 
+
+## Dec 6 2026: CFO's "$3B ad run rate" was annualized off one day (Cyber Monday)
+
+HN (350p, Dec 6) surfaced a clip in which OpenAI CFO **Sarah Friar** disclosed that the **"$3B ad run rate"** OpenAI had fed to the WSJ was **annualized from a single day — Cyber Monday**, one of the highest e-commerce days of the year, ×365. Fair-minded readers note she explicitly disclaimed it as one day not expected to be consistent short-term, and quoting an annualized rate is conventional unit-normalization. The damaging part (SpicyLemonZest, citing WSJ): **OpenAI gave the WSJ the same number the prior week with no such caveat**, which "raises serious doubts about the veracity of all their annualized numbers." Read alongside the Dec-4 "$50B annualized, flat 2 months" stall above and [[concepts/arr-run-rate-fraud-dec-2026]] (the same-day "ARR = fraud" essay this episode inspired). Raw: `raw/articles/twitter--2026-12-06-openai-cfo-ad-run-rate-one-day--c6e18b42.md`. HN: https://news.ycombinator.com/item?id=50784182
 
 ## Related Concepts
 - [[concepts/openai/agents-sdk]] — OpenAI's agent development framework

@@ -7,7 +7,7 @@ aliases:
   - local-llm-state
   - state-of-local-ai
 created: 2026-04-25
-updated: 2026-07-01
+updated: 2026-12-07
 tags:
   - concept
   - local-llm
@@ -278,6 +278,14 @@ Ahmad Osman's workshop reinforces and extends the [[concepts/local-llm/local-ai]
 
 ### Raw Articles
 - [[raw/articles/2026-05-07_x-andrewchen-local-ai-home-lab-state]] — Andrew Chen's full post
+
+## "Local models are good enough now" (Alec Potluri, Dec 6 2026, HN 594p)
+
+A widely-discussed (594p) practitioner essay arguing the "good enough" bar for local agents crossed in 2026. The author shirked his Claude subscription after **Qwen3.8-27B** — the first open-weight model that, anecdotally, solves nearly every task in his problem space — and now treats any model benching above it (disregarding benchmaxxing) as "good enough at cheaper rates". **Inkling 2 Mini** is called a "good enough" *American* option.
+
+Traits he says define a "good enough" small model: **quantized builds run on a 24GB card, vision input, and an 8-bit quantized KV-cache fitting >200K tokens**; intelligence barely drops until below 4-bit (Inkling 2 Mini's card claims minimal loss at 3-bit); and a ~$1000 AMD/Intel card (not Nvidia) is the affordable entry if you forgo speed. His 24GB recommendation is sociological, not technical — labs target 24GB and there is durable consumer-card momentum behind it.
+
+HN color: the 70B+ MoE class on big RAM pools (docshock); **Qwen 3.8 Flash Next** rated very capable at 64GB RAM/12GB VRAM via **Strata**, and faster than 27B on dual 5060 Ti (~85 tok/s); hybrid routing via **NVIDIA Nemo Switchyard** (a LiteLLM plugin) to back a local model with cloud; harness debate centered on **OpenCode v2** (token efficiency caught up), minimal **Pi/Hermes**, and **oh-my-pi**'s local-model "advisor" + compaction. Sentiment: "they have been good enough for almost a year now" — the convinced don't need convincing. Raw: `raw/articles/potluria.com--2026-12-06-local-models-are-good-enough-now--3a9c2e14.md`. HN: https://news.ycombinator.com/item?id=50783316
 
 ## See Also
 
