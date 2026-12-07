@@ -94,6 +94,7 @@ A systematic guide to AI agent evaluation by Anthropic. "Without evals, you can 
 
 ## See Also
 
+- [[concepts/evaluation-coding-agents-mcp-automation-harness-engineering]] — Hub for evaluating the model × harness × tools × eval-construction composite (routing table across eval, coding-agent, MCP and harness pages)
 - [[concepts/building-effective-agents]] — Building effective agents (redirects to harness-engineering)
 - [[concepts/ai-benchmarks/swe-bench]] — SWE-bench coding benchmark
 - [[concepts/ai-benchmarks/ai-resistant-evaluations]] — AI-resistant evaluation design

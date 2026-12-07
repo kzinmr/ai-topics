@@ -65,6 +65,7 @@ A 2-year-old startup founded by former Google DeepMind researchers, backed by Nv
 
 ## Related Debates
 
+- [[concepts/security-and-governance/ai-safety-military-governance-claude]] — Cluster index joining the wargame result to the "any lawful use" refusal, and the usage-policy-as-pricing argument
 - Should frontier AI models be restricted from military use?
 - How to enforce corporate AI usage policies when models are deployed?
 - What oversight is needed for AI in national security contexts?

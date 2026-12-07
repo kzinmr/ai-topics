@@ -30,13 +30,13 @@ Inner alignment, model behavior, and existential risk concerns. These pages addr
 ### Core Safety
 
 - [[concepts/security-and-governance/ai-safety]] — AI safety overview
-- [[concepts/security-and-governance/ai-safety-and-alignment]] — AI safety and alignment
-- [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] — Alignment, RLHF, scalable oversight, interpretability
+- [[concepts/security-and-governance/ai-safety-and-alignment]] — Alias → the alignment/RLHF/oversight hub
+- [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] — Hub: 6 canonical safety pages + alignment/control/oversight/interpretability frame
 - [[concepts/security-and-governance/open-model-safety]] — Open model safety
 
 ### Military and Policy
 
-- [[concepts/security-and-governance/ai-safety-military-governance-claude]] — Military governance (Claude)
+- [[concepts/security-and-governance/ai-safety-military-governance-claude]] — Cluster index: Claude wargame win ↔ "any lawful use" refusal & blacklist
 
 ### Alignment Techniques (→ evaluation/)
 

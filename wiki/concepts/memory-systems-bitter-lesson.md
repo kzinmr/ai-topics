@@ -63,6 +63,7 @@ Applying the Bitter Lesson to memory systems is debatable:
 
 ## Related Concepts
 
+- [[concepts/gpt/chatgpt-memory-bitter-lesson-extended]] — Hub routing this page, the ChatGPT case study, and the context/memory cluster
 - [[concepts/claude/perfect-memory]] — File-based memory in practice
 - [[concepts/company-ai-pilled]] — AI adoption maturity model
 - [[entities/autoreason]] — Self-improving reasoning

@@ -44,7 +44,7 @@ Post-training encompasses all techniques applied after pre-training to adapt a l
 ### Preference Optimization (RLHF, DPO, ORPO, KTO)
 - [[concepts/post-training/rlhf]] — RLHF overview
 - [[concepts/post-training/rlhf-dpo-preference]] — RLHF, DPO, ORPO, KTO methods
-- [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] — Preference optimization techniques
+- [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] — Alias → rlhf / rlhf-dpo-preference; adds the method selection guide
 - [[concepts/post-training/rlhf-reinforcement-learning-from-human-feedback]] — RLHF deep dive
 
 ### RLVR & Verifiable Rewards

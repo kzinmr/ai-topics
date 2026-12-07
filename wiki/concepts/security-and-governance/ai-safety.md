@@ -138,6 +138,7 @@ The exodus created two camps:
 
 ## Related Concepts
 
+- [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] — Routing hub over this page + alignment / RLHF / interpretability / control, with the four-position division-of-labour frame
 - [[concepts/post-training/rlhf]] — Primary alignment technique
 - [[concepts/reasoning-models]] — Process supervision and step-by-step verification
 - [[concepts/evaluation/ai-evals]] — Evaluation as a safety mechanism

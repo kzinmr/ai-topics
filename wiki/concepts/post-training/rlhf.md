@@ -184,6 +184,7 @@ A critical distinction:
 
 - [[concepts/post-training/llm-as-policy]] — LLM-as-Policy paradigm: unifying view connecting RLHF's RM+Critic architecture to DPO/GRPO's implicit modeling
 - [[concepts/post-training/rlhf-dpo-preference]] — Detailed comparison of each method
+- [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] — Alias entry point (bulk-stub slug) + quick method selection guide
 - [[concepts/post-training/grpo-rl-training]] — GRPO/RL reasoning training
 - [[concepts/reasoning-models]] — Reasoning models (DeepSeek R1, o1, etc.)
 - [[concepts/harness-engineering]] — Positioning of Preference Optimization in the context of Harness Engineering
