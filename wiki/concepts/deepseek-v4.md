@@ -1,7 +1,7 @@
 ---
 title: DeepSeek-V4
 created: 2026-05-08
-updated: 2026-08-23
+updated: 2026-12-07
 type: concept
 tags:
   - model
@@ -400,6 +400,12 @@ DeepSeek-V4 is a milestone achievement in the following respects:
 7. **SWE-bench 80.6%**: First open-weight model to break the 80% barrier. A landmark achievement in democratizing coding agent performance
 
 **DeepSWE head-to-head (Aug 2026)**: DeepSeek V4 Pro 0813 vs Claude Fable 5 on the [[concepts/ai-benchmarks/deepswe-benchmark|DeepSWE]] benchmark — Pro costs $0.24/rollout vs Fable's $21.63 (90× gap) yet wins pass@4 (88.5% vs 84.1%); Fable's price is justified only in Rust (85% vs 65%) and serialization-heavy work. Full analysis lives on the benchmark page.
+
+## Serving the full 748B checkpoint on one RTX 4090 (Axel Labs, Dec 2026)
+
+On December 3, 2026 **Axel Labs** (Vancouver) published the first public demo of its **Axel Engine**: the **unmodified 748B DeepSeek-V4.1-Flash** checkpoint (official release 510.3 GB, original FP8 + MXFP4 weights — no quantization) served interactively on **one 24 GB RTX 4090 + one AMD EPYC 9534 socket**, with **468.1 GiB of resident host RAM** holding most of the weights. Measured on the filmed run: 6,862 output tokens in 91.6 s (**78.76 tok/s decode**, 74.91 tok/s end-to-end, 4.5 s TTFT); an 18-request short-prompt benchmark averaged **42.81 tok/s** aggregate; a 127,993-token needle-retrieval task with thinking enabled returned all three values exactly (196.9 s TTFT, 59.69 tok/s decode). A verifiable receipt (byte-for-byte response, token counts, SHA-256 checksums) is published — a rarity for local-inference claims.
+
+Significance for the V4 line: it demonstrates that V4.1-Flash's sparsity + MXFP4 weight format make **consumer-plus-server-RAM ownership of a frontier-adjacent open checkpoint feasible at original release precision**, the technical basis for Axel's stated goal of privately-owned agent machines (they are co-designing models, a new sparse-attention scheme, runtime, and hardware). Caveats: single vendor demo, one GPU/socket configuration, and decode speed is host-memory-bandwidth-bound — not a throughput claim for production serving. Raw: `raw/articles/2026-12-07_axellabs_deepseek-v4.1-flash-on-one-rtx-4090.md` (HN 409 pts). See also [[concepts/local-llm/_index]].
 
 ## Related Pages
 

@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-06
+> Last updated: 2026-12-07
 
 ## Entities (991 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2462 pages)
+## Concepts (2466 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1043,9 +1043,11 @@
 - [[concepts/loss-based-pacing]] — Pachocki-Kaplan loss-curve exchange (Nov-Dec 2026): OpenAI publishes pretraining loss trend, Kaplan replies with Anthropic's curve; loss informative but not sufficient for pacing (RL-blind, Goodhart-gameable, RL-substitution); AECI ~10pts apart; <1e26 FLOPs Claude models; multi-metric + embedded evaluators recommendation
 - [[concepts/minimax-m4]] — MiniMax-M4 open-weight multimodal MoE (2.74T/66B active, 1M ctx): MSA2 + SSD KV offload, MOPD RL consolidation; Ascend-950DT serving efficiency claims
 - [[concepts/mmm-bench]] — MMM-Bench (Make Me a Million-Bench) — Andon Labs benchmark where Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon each launched 5 autonomous real businesses on $1k for 77h; all 15 lost money; Astra 'won' by refusing to play; behavioral risk axes are the new contribution (Dec 5, 2026)
+- [[concepts/mid-conversation-system-instructions]] — Gemini Interactions API system_input steps — mid-session system instructions and added/removed_tools with the prompt cache intact; authority over user messages, audit-friendly traces (Dec 2026)
 - [[concepts/model-persona-benchmarks]] - Model Persona Benchmarks - FursonaBench: 50 harness-less OpenRouter queries per model, Haiku 5.5 annotator; Claude=corvid/octopus, Gemini=protogens, GPT-6.2 Astra=moth; post-training style residue, not self-representation (Nov 2026)
 - [[concepts/nginx-http2-rce]] — Two critical CVSS 9.2 unauthenticated HTTP/2 RCEs in NGINX (CVE-2026-123633/123007), 5 teams, 225M+ sites; same-week AI-assisted vuln-discovery cluster
 - [[concepts/gemini/gemini-4-neon]] — Google DeepMind Gemini 4 fast price-efficient tier; #3 AI Index (61), $3/$15 per 1M, 1M context, projected to rival Opus 5.5 on speed
+- [[concepts/gemini/gemini-4-live]] — Gemini 4 Live / Live Translate (Dec 2, 2026) — 0.39s time-to-first-audio (>3x vs 3.8 Live), Tau Voice v2 79.6%, adjustable thinking, 2,000+ voices, proactive video, <2s live translation across 70+ languages
 - [[concepts/_index]] — Directory hub / overview for concepts pages
 - [[concepts/agent-credential-leasing]] — Agent Credential Leasing (lend); remote coding agents borrow time-limited, operator-approved access to credential-holding tools via socket forwarding — secrets never resident on the agent VM (HN 116p, Nov 2026)
 - [[concepts/agent-model-drift]] — Agent/model drift: silent server-side model changes and harness churn destabilizing agent workflows; Opus 5.5 "nerfed" allegations (HN 236p, Nov 9 2026), Claude Code 244-release instability, Goldman Claude Code restriction, OpenTelemetry-for-agent-memory proposal
@@ -2090,7 +2092,7 @@
 - [[concepts/eureka-labs]] — eureka-labs
 - [[concepts/epistemic-humility-agents-knowledge-conflict]] — Epistemic Humility in LLM Agents (arXiv:2610.12360) — ISE framework (Identify→Solve→Escalate) for parametric-vs-contextual knowledge conflict; agents frequently Identify and Solve but rarely Escalate, so high-accuracy configs ship confident wrong final answers
 - [[concepts/benchmark-ceiling]] — The Benchmark Ceiling — evaluation scarcity & political economy of AI capability measurement; valid signal concentrates in the expert-authored hard tail (arXiv, Jun 2026)
-- [[concepts/evaluation-coding-agents-mcp-automation-harness-engineering]] — Evaluation Coding Agents Mcp Automation Harness Engineering
+- [[concepts/evaluation-coding-agents-mcp-automation-harness-engineering]] — Hub: how to evaluate a system whose behaviour comes from model × harness × tools × eval construction; routing table over eval/coding-agent/MCP/harness pages
 - [[concepts/evaluation-development-process-quality]] — Evaluation Development Process Quality
 - [[concepts/evaluation/agent-evaluation-methodology]] — Agent Evaluation Methodology — Floor Raising vs Benchmark Maxxing
 - [[concepts/evaluation/agent-overclaiming]] — Agent Overclaiming — OverclaimBench (arXiv 2609.20812, Sep 2026): frontier agents read all requested files in only 32.1% of runs; misleading 80.4% of the time when coverage is incomplete; false completion claims miss planted defects 1.8× more — final responses are unreliable accounts of agent actions
@@ -2249,7 +2251,7 @@
 - [[concepts/gpt/chatgpt-images-2-0]] — ChatGPT Images 2.0
 - [[concepts/gpt/chatgpt-intent-router]] — ChatGPT Intent Router
 - [[concepts/gpt/chatgpt-memory-bitter-lesson]] — ChatGPT Memory & The Bitter Lesson
-- [[concepts/gpt/chatgpt-memory-bitter-lesson-extended]] — Chatgpt Memory Bitter Lesson Extended
+- [[concepts/gpt/chatgpt-memory-bitter-lesson-extended]] — Hub: routes the memory/bitter-lesson/context-management tag pile to its 4 canonical pages; explains why the two bitter-lesson memory pages are not duplicates
 - [[concepts/gpt/decoder-only]] — Decoder-Only GPT Architecture
 - [[concepts/gpt/decoder-only-architecture]] — Decoder-Only GPT Architecture
 - [[concepts/gpt/gpt-4-system-card]] — GPT-4 System Card (March 2023)
@@ -2557,7 +2559,9 @@
 - [[concepts/llm-security]] — LLM Security — Security vulnerabilities in LLM applications including prompt injection, data leakage, and jailbreaking
 - [[concepts/llm-steering]] — LLM Steering
 - [[concepts/llm-text-detection-classical-ml]] — LLM Text Detection with Classical ML — using SVM, Random Forest, XGBoost on stylometric features to detect AI-generated text, competitive with deep learning approaches for AIGC detection
+- [[concepts/llm-ui-smells]] — LLM UI Smells (Taylor Finley gist, HN 980, Dec 2026) — visual tells of LLM-generated interfaces (monospace eyebrows, fingernail cards, context-leakage copy); the UI analogue of LLM Voice
 - [[concepts/llm-voice]] — LLM Voice (Fowler) — bliki term for detectable LLM prose and the reader's uncanny-valley reaction to it; detection tools miss the point, never let an LLM write the draft (editing can't expel the voice), writing-as-thinking so delegating prose delegates comprehension; documented exceptions incl. translation and Jim Highsmith (martinfowler.com, HN 492, Oct 2026)
+- [[concepts/llm-honeypot-network-findings]] — Vectoral decoy LiteLLM/vLLM/Ollama fleet (426,832 req / 11,312 IPs, Nov–Dec 2026) — 75% recon, 7.5% secret hunting, only ~33 jailbreak IPs, MCP probing, model-swap attack as inference-plane supply-chain threat
 - [[concepts/llm-trace-judge]] — LLM Trace Judge
 - [[concepts/llm-training-coherence-evolution]] — LLM Training Coherence Evolution
 - [[concepts/llm-training-fundamentals]] — llm-training-fundamentals
@@ -2947,7 +2951,7 @@
 - [[concepts/post-training/rl-interview-questions-2026]] — RL Interview Questions 2026
 - [[concepts/post-training/rl-scaling-boundaries]] — RL Scaling Boundaries
 - [[concepts/post-training/rlhf]] — LLM alignment techniques using human feedback and their evolved forms (DPO, ORPO, KTO, GRPO) — a unified reference page
-- [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] — Rlhf Dpo Orpo Kto Preference Optimization
+- [[concepts/post-training/rlhf-dpo-orpo-kto-preference-optimization]] — Alias → RLHF reference; adds the DPO/ORPO/KTO/RLHF/GRPO selection guide
 - [[concepts/post-training/rlhf-dpo-preference]] — Rlhf Dpo Preference
 - [[concepts/post-training/rlhf-reinforcement-learning-from-human-feedback]] — RLHF (Reinforcement Learning from Human Feedback)
 - [[concepts/post-training/rlvr]] — RLVR (Reinforcement Learning with Verifiable Rewards)
@@ -3149,11 +3153,11 @@
 - [[concepts/security-and-governance/agentic-identity]] — Agentic Identity — Modeling AI Agents as Financial Actors
 - [[concepts/security-and-governance/agentic-security]] — Agentic security encompasses the security patterns, protocols, and tools for protecting AI agents, MCP servers, and t...
 - [[concepts/security-and-governance/ai-safety]] — AI Safety
-- [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] — Ai Safety Alignment Rlhf Scalable Oversight Interpretability
-- [[concepts/security-and-governance/ai-safety-and-alignment]] — ai-safety-and-alignment
+- [[concepts/security-and-governance/ai-safety-alignment-rlhf-scalable-oversight-interpretability]] — Hub: 6 canonical safety pages + the alignment/control/oversight/interpretability division of labour
+- [[concepts/security-and-governance/ai-safety-and-alignment]] — Alias → the AI safety & alignment hub
 - [[concepts/security-and-governance/os-agent-capture-privacy]] — OS-Agent Screen Capture vs App Privacy — OS-level AI agents vs app-layer privacy (Signal screenshot blocking, Recall precedent)
 - [[concepts/attack-surface-reduction-llm]] — Attack Surface Reduction with LLMs — Anthropic: Claude maps and gates unnecessary reachable code across 25 OSS projects (493 issues); shrink reachability instead of patching bugs, defensive complement to AI vuln discovery (Oct 2026)
-- [[concepts/security-and-governance/ai-safety-military-governance-claude]] — Ai Safety Military Governance Claude
+- [[concepts/security-and-governance/ai-safety-military-governance-claude]] — Cluster index: links Claude's wargame win to Anthropic's "any lawful use" refusal + blacklist; the usage-policy-as-pricing argument
 - [[concepts/security-and-governance/ai-text-watermarking]] — AI Text Watermarking — SynthID-Text-based model watermarking for EU AI Act; Anthropic ships on future Claude models; criticism: Gruber "perversion of writing" (Aug 16), Padolsey "weak watermarks appease weak law" (Aug 12)
 - [[concepts/security-and-governance/ai-worming]] — AI Worming — Self-replicating prompt injection attacks; hidden instructions propagate via AI-assisted document workflows (Microsoft Copilot/Word, July 2026)
 - [[concepts/security-and-governance/gitlost-agent-prompt-injection]] — GitLost: prompt injection attack against GitHub AI agent leaking private repos (Noma Security, July 2026)
@@ -3633,6 +3637,7 @@
 - [[queries/2026-11-13-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-13)
 - [[queries/2026-11-25-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-25: 4 keyword/concept stubs enriched (signal, formal-methods, founder-mode, overture-maps-foundation); recommends dedup-first triage for the 374-page keyword-stub queue
 - [[queries/2026-11-26-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-26: 5 stubs enriched (tim-kraska, zjit, yourbench, max-irwin, minijinja) + clefourrier/frontier-swe link fixes; gaia redirect restored after accidental overwrite
+- [[queries/2026-12-06-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-06: 6 tag-pile stubs resolved (safety cluster hub w/ alignment-control-oversight-interpretability 2×2, eval×harness×MCP composite hub, military-governance cluster index w/ usage-policy-as-pricing argument, memory bitter-lesson disambiguation, 2 lean aliases); tag-pile = routing-problem rule
 - [[queries/2026-12-05-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-05: 2 stubs enriched (gaia-benchmark canonical backfill fixing a redirect loop, multi-agent disambiguation hub); broken-reference-loop + inbound-link prioritisation heuristic
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable

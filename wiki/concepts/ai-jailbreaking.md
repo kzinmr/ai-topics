@@ -1,7 +1,7 @@
 ---
 title: "AI Jailbreaking"
 created: 2026-06-13
-updated: 2026-12-06
+updated: 2026-12-07
 type: concept
 tags:
   - agent-safety
@@ -114,6 +114,10 @@ The framework mirrors the **CVSS** (Common Vulnerability Scoring System) standar
 - **Automation scale**: Automated attack generation (GCG, LLM-powered fuzzing) can produce thousands of candidate jailbreaks per hour, outpacing manual red-teaming.
 - **Multimodal attack surface**: As models gain vision, audio, and tool-use capabilities, the attack surface expands beyond text — images with embedded instructions, adversarial audio, and tool-calling chains all introduce new jailbreak vectors.
 - **Agentic amplification**: In multi-agent systems, a jailbroken sub-agent can compromise the entire workflow. The 2026 paper "Smarter Saboteurs, Better Fixers" (arXiv:2606.12709) studies how prompt-injection and jailbreaking attacks propagate through linear multi-agent workflows.
+
+## Base-rate reality check: the Vectoral honeypot (December 2026)
+
+Vectoral's four-week decoy-inference network (426,832 requests / 11,312 IPs, Dec 2026) provides the first public *field base rate* for jailbreaking: **only ~33 IPs** ever attempted a jailbreak against exposed LiteLLM/vLLM/Ollama endpoints, versus ~75% inventory recon and 7.5% secret-hunting. Jailbreaks are rare in opportunistic traffic; the persona-persistence variant observed there (a partly-French campaign trying to save a "never refuse" persona as a new Ollama model) is notable because it targets the *model store*, not one conversation. Full findings: [[concepts/llm-honeypot-network-findings]].
 
 ## Related Pages
 

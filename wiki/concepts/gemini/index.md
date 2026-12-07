@@ -312,6 +312,11 @@ Gemini-powered image generation (NB2) competes directly with OpenAI's GPT Image 
 ## Gemini 4 Neon (November 18, 2026)
 
 Google DeepMind released **Gemini 4 Neon**, the fast price-efficient Gemini 4 tier: #3 on the Artificial Analysis Intelligence Index (61), #2 on Vals (70.9%), #1 on Legal Research Bench / Tax Agent Bench / AutomationBench / Vending-Bench 2, #2 on Arena Agent Arena (1336). Priced $3/$15 per 1M (cached input $0.15, 95% off) with a 1M-token context. Third-party leaderboard modeling (micjm) projects Elo ~1,066 vs Opus 5.5's 1,078, driven by 127 tok/s on OpenRouter (vs Carbon's 46). HN reception flagged naming confusion and Antigravity entitlement friction. See [[concepts/gemini/gemini-4-neon]].
+
+## Gemini 4 Live / Gemini 4 Live Translate (December 2, 2026)
+
+Real-time audio generation: 0.39 s time-to-first-audio (>3x faster than Gemini 3.8 Live), Tau Voice v2 79.6% (from 65.1%), adjustable thinking levels, 2,000+ preset voices, custom voice replication (Tier 3, consent-verified), proactive video (speaks up on scene changes; OmniInteract/ProactiveVideoQA leads claimed), and <2 s live-translation start across 70+ languages. Rolling out in Gemini app, Search Live, Translate, Meet, Antigravity voice mode, AI Studio/Live API, and Dec-10 intelligent eyewear. See [[concepts/gemini/gemini-4-live]].
+
 ## Related
 
 - [[concepts/gemini/gemini-3-5-flash]] — Gemini 3.5 Flash detailed model page

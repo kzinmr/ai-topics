@@ -1,7 +1,7 @@
 ---
 title: "AI for Mathematical Theorem Proving and Theoretical Computer Science"
 created: 2026-08-01
-updated: 2026-11-30
+updated: 2026-12-07
 type: concept
 tags:
   - model
@@ -15,6 +15,7 @@ tags:
 sources:
   - raw/articles/2026-08-01_openai_ten-advances-mathematics-tcs.md
   - raw/articles/garymarcus.substack.com--p-levent-alpoge-has-solved-the-riemann--f15f14f8.md
+  - raw/articles/2026-12-07_hn-discussion_tencent-hymath.md
 ---
 
 # AI for Mathematical Theorem Proving and Theoretical Computer Science
@@ -97,6 +98,24 @@ The useful reality check came from the thread's complexity accounting: against G
 the new algorithm needs ~10^2572 for a 4096-bit RSA key, so "the only improvement here is that this is
 guaranteed to work for arbitrary numbers" (vlovich123). See
 [[concepts/google-cogentic-proof-discovery]].
+
+## Tencent HyMath / HyProver (December 2026)
+
+On December 6, 2026 **Tencent Hy** published a research report, "Making open-source models reliable
+research assistants for mathematicians" (HN 50784883, 921 pts), claiming its **HyProver** system solved
+**five previously unsolved open problems** — with the striking framing that the Chinese open-weight
+models involved (Hy4, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4-Max, GLM-5.4) were run under honest,
+explicitly *non-benchmaxxed* conditions, and the report self-criticizes its own evaluation. Commenters
+praised the uncommon candor ("a level of honesty rarely seen in major LLM labs") while flagging the
+weakness of **model-as-judge** grading and arguing proofs should be verified in Lean/other formal
+systems — the same formalization bar OpenAI's Astra results set (see [[concepts/cross-llm-representation-transfer]]
+for the same-week Hazy Research result on transferring representations between these models). The Hy
+models' modest standing on the Artificial Analysis Intelligence Index (~35) was cited as evidence that
+math-proof performance is a poor barometer for general reasoning. Caveat: the primary page is a
+client-rendered SPA behind an auth-gated API and could not be captured at ingest; this section rests on
+the HN thread (raw: `2026-12-07_hn-discussion_tencent-hymath.md`) — confidence low-to-medium pending the
+full paper. If the five open-problem claims survive Lean formalization, this becomes the first
+open-weight-led open-problem milestone; watch for a formalization announcement or arXiv preprint.
 
 ## Related Pages
 

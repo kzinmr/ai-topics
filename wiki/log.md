@@ -2,6 +2,26 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-07] active-crawl | 4 new pages, 4 enrichments (HN 12/03-07 cluster)
+
+**New pages:**
+- `concepts/gemini/gemini-4-live` — Gemini 4 Live / Gemini 4 Live Translate (Dec 2): 0.39s TTFA (>3x vs 3.8 Live), Tau Voice v2 79.6% (from 65.1%), adjustable thinking levels, 2,000+ preset voices + consent-gated voice replication, proactive video (OmniInteract/ProactiveVideoQA leads, self-reported), <2s live translation 70+ langs; Antigravity native voice mode; Dec-10 eyewear. Raw: full blog.google extract (15.4K). confidence:medium (all vendor numbers).
+- `concepts/mid-conversation-system-instructions` — Gemini Interactions API `system_input` steps (Dec preview): mid-session system instructions + added/removed_tools with prompt cache intact; authority-over-user-message (injection-surface hardening), audit-friendly step traces, function-tools-only caveat, orchestration-not-authorization posture. Raw: full extract (8.9K). confidence:high (first-party docs).
+- `concepts/llm-honeypot-network-findings` — Vectoral decoy LiteLLM/vLLM/Ollama network: 426,832 req / 11,312 IPs / 4 weeks; 75% recon, 7.5% secret hunting, 6.4% irrelevant exploits, 2,161 MCP probes, only ~6% used the model, ~33 jailbreak IPs; novel model-swap attack (tool-call rewriting => inference-plane supply chain). Raw: full extract (6.0K). confidence:medium (single vendor).
+- `concepts/llm-ui-smells` — Taylor Finley gist (HN 980, Dec 6) + Willison additions: monospace eyebrows, fingernail cards/card inception, context-leakage copy; UI analogue of [[concepts/llm-voice]]. Raw: gist full text (21.2K) + Simon Willison link post (blog-ingest). confidence:medium (folklore taxonomy).
+
+**Enrichments (append-only):**
+- `concepts/ai-mathematics-theorem-proving` — new "Tencent HyMath / HyProver (Dec 2026)" section: 5 claimed open-problem solves by Hy4/Kimi K3.1 Pro/DeepSeek V4.1 Flash/Qwen4-Max/GLM-5.4 under honest non-benchmaxxed conditions (HN 921). Primary page is SPA behind auth-gated API (401) => HN-thread raw, confidence low-medium, formalization watch.
+- `concepts/deepseek-v4` — new "748B on one RTX 4090 (Axel Labs)" section: unmodified FP8+MXFP4 checkpoint, 468.1 GiB host RAM, 78.76 tok/s decode, verifiable receipt.
+- `concepts/ai-jailbreaking` — honeypot base-rate section (jailbreaks ~33 IPs vs mass recon).
+- `concepts/gemini/index` — Gemini 4 Live release section.
+
+**Dedup drops** (log/raw grep, siblings today): joint PQC statement, OpenAI Dot CWC, minimax-m4, dwarkesh internal-models, antigravity 5M, openai-mcpfs, matrix-lower-bound/New Scientist, loss-based-pacing, Plato's Key, LLM UI Smells raw (blog-ingest saved Willison link post; created page from full gist instead — primary).
+
+**Skipped**: SubQSavant 4M context (65p, product landing page only); Qe self-written inference engine (40p, single repo); LLM-honeypot entity page (vendor, covered as concept).
+
+index.md: +4 concept entries (2462->2466), header date bumped. Wikilink+tag verification: 0 issues on touched pages (4 pre-existing broken bare-slug links in deepseek-v4 Related left as-is).
+
 ## [2026-12-07] newsletter-wiki-ingest | run 20261206T101026Z | recovery: upstream wiki-ingest died on HTTP 503 (local LLM busy); triage was valid, takes applied now
 
 **Root cause:** The 2026-12-06 10:53 UTC `newsletter-wiki-ingest` (a1f4d9c3e672) run failed with `HTTP 503: Local LLM server is busy`; the same-day watchdog did report-only triage and never re-dispatched. Today's pre-run (10:30) also failed to parse the `newsletter-triage` output, but `triage_latest.json` (run 20261206T101026Z, 39 decisions) was intact and valid, so downstream proceeded from the checkpoint per the fallback path.
