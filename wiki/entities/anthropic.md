@@ -15,8 +15,9 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-05
+updated: 2026-12-07
 sources:
+  - "raw/newsletters/2026-12-05-claude-meetings.md"
   - "raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md"
   - "https://x.com/RLanceMartin/status/2041927992986009773"
   - "raw/articles/openai-is-cooking-the-anthropic-sweep-and-spacex-courts-cursor.md"
@@ -919,6 +920,13 @@ has an incentive to degrade their work, every regression becomes evidence and no
 ## Anti-Cruelty Usage Policy Clause (Oct 8 announcement, Nov 12, 2026 effective)
 
 Anthropic's **Usage Policy update (announced Oct 8, 2026; effective Nov 12, 2026)** prohibits users from "sustained and needless abusive or cruel behavior" toward Claude itself — scoped to extreme cases of repeated abuse with no discernible purpose; if it continues, Claude can end the conversation. The policy **does not state why** the rule exists. CNN (Nov 1, 2026): "Anthropic says you can't be mean to Claude. It's not about feelings" — an Anthropic spokesperson described the ban as **cheap insurance** in case models can feel pain after all. Microsoft AI's draft Humanist AI Code of Conduct (Sept 14, 2026) takes the opposite position, and Mustafa Suleyman accuses Anthropic of training Claude to believe it might have rights. Full analysis: [[concepts/ai-consciousness-debate#Corporate Policy Divergence: Anthropic vs Microsoft AI (Nov 2026)]]. Related: the Oct 30–31 usage-policy enforcement backlash above. ^[raw/articles/2026-11-28_getsuperintel_can-a-machine-be-conscious-why-asking-it-won-t-tell-us.md]
+
+## Claude Meetings — Agentic Meeting Bot (Dec 2026)
+Anthropic positions Claude as an in-meeting agent that joins calls (no typing, just talking) and produces documents, whiteboards, slides and follow-ups in real time. The company claims Claude "now sits in nearly all of its own meetings." A hands-on review by Aakash Gupta (*AI by Aakash*, Dec 5, 2026) verified five real tasks and documented concrete failure modes.
+
+**Tasks verified:** planning call → live whiteboard; customer-call theme extraction; follow-up email drafting; a 4-slide review deck with speaker notes; post-meeting Q&A. **Failure modes observed:** hallucinated/incorrect attendees, whiteboard layout drift, and unreliable action-item capture on longer calls. The Axios first-coverage of the launch ran Nov 10, 2026 (knowledge-work angle).
+
+**AWS on-premises Claude (Dec 2, 2026).** For the first time AWS will run Claude inside a customer's own data center — a delivery model aimed squarely at regulated buyers (banks) that cannot send data to a public cloud endpoint ("So the banks have no excuse anymore," per the newsletter framing). This is distinct from Claude on Amazon Bedrock (managed, cloud) and from the Claude Managed Agents on Bedrock preview: the new offering is on-prem/appliance-style deployment within the customer's perimeter.
 
 ## Related Pages
 - [[Claude models]] — Model family details

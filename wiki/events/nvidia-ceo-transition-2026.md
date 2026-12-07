@@ -1,7 +1,7 @@
 ---
 title: "NVIDIA CEO Transition (November 2026)"
 created: 2026-11-13
-updated: 2026-12-05
+updated: 2026-12-07
 type: event
 tags:
   - nvidia
@@ -13,6 +13,7 @@ tags:
   - governance
   - ceo
 sources:
+  - raw/newsletters/2026-12-05-claude-meetings.md
   - raw/articles/nvidianews.nvidia.com--news-nvidia-announces-ceo-transition--d22abd9c.md
   - raw/articles/techcrunch.com--2026-11-12-jensen-huang-agrees-to-testify-before-congress--d574a06f.md
   - raw/articles/garymarcus.substack.com--p-jensen-huang-resigns--4a2c07c7.md

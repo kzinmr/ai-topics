@@ -2,6 +2,29 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-07] newsletter-wiki-ingest | run 20261206T101026Z | recovery: upstream wiki-ingest died on HTTP 503 (local LLM busy); triage was valid, takes applied now
+
+**Root cause:** The 2026-12-06 10:53 UTC `newsletter-wiki-ingest` (a1f4d9c3e672) run failed with `HTTP 503: Local LLM server is busy`; the same-day watchdog did report-only triage and never re-dispatched. Today's pre-run (10:30) also failed to parse the `newsletter-triage` output, but `triage_latest.json` (run 20261206T101026Z, 39 decisions) was intact and valid, so downstream proceeded from the checkpoint per the fallback path.
+
+**Takes applied (3):**
+- `entities/anthropic.md` — new **Claude Meetings — Agentic Meeting Bot (Dec 2026)** section (Aakash Gupta hands-on review: 5 verified tasks, concrete failure modes) + **AWS on-premises Claude (Dec 2, 2026)** sub-paragraph. grep confirmed zero prior coverage of "Claude Meetings" / "on-premises".
+- `concepts/ai-agents.md` — new **Personal knowledge agents (2027 roadmap)** section: Liz Reid internal roadmap (Business Insider / Search Engine Roundtable, Nov 30) — Search → proactive personal agent "from finding to doing", 2027. grep confirmed zero prior "personal knowledge agent" coverage.
+
+**References applied (3):**
+- `entities/anthropic.md` — Axios (Nov 10) + TechCrunch on-prem + Aakash main article captured as sources of the new section.
+- `concepts/openai-dot-autonomous-discovery.md` — new **Distribution & pricing (Dec 2026)** section: Dots to ChatGPT Plus $20 (from $100), 100M+ paying subscribers.
+- `concepts/amazon-ergo.md` — new **Pricing (Bedrock)** section: $1/M input tokens corroborated from the AI by Aakash digest.
+
+**Reference → skip (already captured):**
+- KPBS Huang congressional testimony (Dec 1–2): the `events/nvidia-ceo-transition-2026.md` "Closed-door congressional testimony (December 1–2, 2026)" section already covers the closed-door House committees under oath, "broke no laws", and the public Senate Banking appearance in full. Newsletter added only as a corroborating source (no body edit).
+
+**Reference → deferred:**
+- Google DeepMind **CellGemma** open-source release: 0 wiki hits, but the newsletter carried only a one-line intro and blog.google primary was not fetched. Logged as a durable lead for active-crawl to capture the primary source.
+
+**Frontmatter:** `updated: 2026-12-07` on all 5 touched pages; `raw/newsletters/2026-12-05-claude-meetings.md` added to their `sources`.
+**Archive:** skip+reference subset archived via `archive_triage.py newsletter --keep-reference`.
+
+
 ## [2026-12-07] ingest | blog-ingest: 21 new, 15 script-saved + 4 agent-recovered, 1 unsaved
 
 **Job**: `blog-ingest`. Script saved 15/20 candidates; agent stage recovered 4 of 5 `unsaved_articles`. `scan.blogs_scanned=0` is the known blogwatcher quirk (populated list = healthy scan).

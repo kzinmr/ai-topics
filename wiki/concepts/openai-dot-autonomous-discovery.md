@@ -5,7 +5,7 @@ created: 2026-12-05
 updated: 2026-12-05
 tags: [openai, autonomous-agents, ambient-agents, proactive-agent, ai-discovery, mathematics, combinatorics, controversy]
 confidence: high
-sources: ["[[raw/articles/2026-12-05_echo_openai-dot-cwc-discovery]]"]
+sources: ["[[raw/articles/2026-12-05_echo_openai-dot-cwc-discovery]]", "raw/newsletters/2026-12-05-claude-meetings.md"]
 ---
 
 # OpenAI Dot Autonomous Discovery (Constant-Weight Code A(32,12,15))
@@ -37,6 +37,10 @@ The owner independently reconstructed and verified the result and confirmed the 
 ## Reproduction / verification
 
 The owner followed the Dot's patch instructions and independently reconstructed the code, demonstrating A(32,12,15) ≥ 633 as claimed. There is no third-party publication yet — the artifact is a hex patch quoted in the post plus a description of the enumeration. As of 2026-12-05 no academic verification thread has appeared, in contrast to (e.g.) the lsernau Lean re-verification of the OpenAI GRH proof.
+
+## Distribution & pricing (Dec 2026)
+
+Dots was folded into the standard ChatGPT subscription tiers: OpenAI expanded the Dots agent to **ChatGPT Plus ($20/mo)** subscribers, down from a standalone **$100/mo** price point, and added new features (reported by The AI Insider, Dec 4, 2026, via *AI by Aakash*). The move lands against OpenAI's claim of **100M+ paying ChatGPT subscribers** — Dots shifts from a premium add-on to a mass-market agent capability rather than a separate SKU.
 
 ## Related
 

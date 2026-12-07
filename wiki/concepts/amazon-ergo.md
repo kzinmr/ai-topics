@@ -2,7 +2,7 @@
 title: "Amazon Ergo"
 type: concept
 created: 2026-12-02
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [open-weight, amazon, model-release, aws, model-economics, open-source, business-model, us-china-ai-race]
 confidence: medium
 related: ["[[concepts/open-source-ai]]", "[[concepts/open-weight-vs-closed-llm-gap]]", "[[concepts/open-weights-licensing-tightening]]", "[[concepts/open-weight-ai-regulation]]"]
@@ -52,6 +52,10 @@ SemiAnalysis's Re:Invent deep dive adds the silicon-side picture the official po
 Ergo is also the launch model for **Trainium3SR (Trn3SR)**, Amazon's new SRAM-based decode chip (4 GB SRAM/package, ~400 TB/s, 2,200 tok/s/user = 5x Trn3 alone; UltraSpeed vs UltraEfficient/AFD modes). Amazon is now selling Annapurna silicon externally on a merchant basis (Trainium + Graviton5). Full hardware breakdown: [[concepts/custom-ai-silicon#Annapurna Goes Merchant: Re:Invent 2026 Deep Dive (SemiAnalysis, December 2026)]].
 
 (Source: raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md)
+
+## Pricing (Bedrock)
+
+Amazon lists Ergo at **$1 per million input tokens** on Bedrock — aggressively cheap, consistent with the strategic reading that the open-weight release is a Bedrock-margin play (draw workloads onto Amazon inference rather than the frontier-lab APIs). Corroborated by the *AI by Aakash* digest (Dec 5, 2026) noting "it's $1 per million input tokens on Bedrock, cheap."
 
 ## Related Pages
 
