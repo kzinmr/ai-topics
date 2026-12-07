@@ -2,7 +2,7 @@
 title: "ElevenLabs"
 type: entity
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-07
 tags:
   - company
   - voice-ai
@@ -39,6 +39,7 @@ sources:
   - raw/articles/2026-11-17_elevenlabs_autotorino-agents.md
   - raw/articles/2026-11-26_elevenlabs_fixing-front-door-government.md
   - raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication.md
+  - raw/articles/2026-12-07_elevenlabs_introducing-audio-effects.md
 ---
 
 # ElevenLabs
@@ -635,6 +636,20 @@ ElevenLabs published a definitions/orientation post (Jack Limebear, Nov 27, 2026
 Strategic read: a definitions post, so low novelty on A2A/MCP themselves - its wiki value is the *negative* disclosure that a leading voice-agent vendor routes multi-agent coordination through proprietary transfer/Workflows primitives instead of A2A, plus the voice-specific latency constraint on MCP backends. Related: [[concepts/a2a-agent-protocol]], [[concepts/multi-agents/agent-communication-protocols]], [[concepts/mcp]], [[concepts/llm-voice]], [[concepts/voice-agent-evaluation]].
 
 **Source:** [[raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication]]
+
+## Audio Effects in ElevenCreative (Dec 7, 2026)
+
+ElevenLabs shipped **Audio Effects** inside ElevenCreative (Daniel Wei, Dec 7, 2026), collapsing a step that previously required exporting clean generated speech into a separate DAW. The pitch: "A voice is only as believable as the world around it... Your listeners hear the space before they hear the words." Five stackable controls, applied at generation time with no plugins or mixing knowledge:
+
+- **Filter** — what the voice comes *through* (phone call, walkie-talkie, old radio, PA system, laptop mic)
+- **Noise** — what's happening *around* the speaker (keyboard clatter, cafe chatter, crowds, traffic, rain)
+- **Space** — the room (tight closet to concert hall / cathedral)
+- **Distance** — how far the speaker is from the mic (intimate close-up to across-the-room)
+- **Panning** — left/right stereo placement (exposed via API)
+
+The controls **layer within a single generation** (e.g. a phone filter + busy-street noise + distance together). Wiki significance: this extends ElevenCreative from the Flows Agent *orchestration* layer (see ElevenCreative Flows Agent, June 2026) into **acoustic-scene synthesis** — spatial/environmental realism was previously outside the TTS product and required post-production, so it competes with DAW-native and audio-effects tooling rather than only voice-cloning rivals. The API surface on panning signals these effects are composable programmatically, not just a UI affordance. Related: [[concepts/llm-voice]], [[concepts/speech-audio-asr-tts-voice]], [[concepts/multimodal]], [[concepts/ai-for-customer-and-voice-work]].
+
+**Source:** [[raw/articles/2026-12-07_elevenlabs_introducing-audio-effects]]
 
 ## Related
 - [[entities/openai]] — Competitor via GPT-4o voice and TTS capabilities

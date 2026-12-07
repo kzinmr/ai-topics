@@ -3,6 +3,19 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-07] dreaming wiki-ingest | upstream render failed (truncation); recovered via checkpoint + archive-index probe — 2 references enriched
+
+Upstream dreaming-group (18:00 UTC) hit `RuntimeError: Response truncated due to output length limit` before rendering clusters; only the echoed prompt + checkpoint survived in the output file. Recovered by reading `latest.json` (run 20261207T180029Z, ok:true) directly + running `check_archive_index_absence.py` (36 never-archived raws).
+
+**Takes: 0** (checkpoint pool = 3 articles: crypto joint statement already in `concepts/anthropic-lattice-cryptography-result.md` lines 36-61; datasette-agent Dec 5 is a link-blog stub over an existing 160-line page; LWN errata non-AI). The 11:07 raws (tencent-hymath, llm-ui-smells, deepseek-4090, llm-honeypot, gemini-4-live, gemini-midconv) were created by today's active-crawl/trending-topics — already-covered false positives.
+
+**References enriched (2):**
+- `entities/elevenlabs.md` — new section "Audio Effects in ElevenCreative (Dec 7, 2026)": five stackable scene-synthesis controls (Filter/Noise/Space/Distance/Panning), extends ElevenCreative from Flows-Agent orchestration into acoustic-scene synthesis. Raw `2026-12-07_elevenlabs_introducing-audio-effects.md`.
+- `entities/sierra.md` — new section "Natural multilingual conversations (Dec 7, 2026)": multi-model STT ensemble + judge-model language detection, false-switch suppression via primary-language memory; the deployment-side mechanism absent from the τ-i18n/τ-Entity score sections. Raw `sierra.ai--blog-natural-multilingual-conversations--aa47539c.md`.
+
+Both pages: frontmatter `sources` + `updated: 2026-12-07`, all wikilinks `[ -f ]`-verified (dropped nonexistent `concepts/multilingual`), no new SCHEMA tags introduced. Ramp browser-automation raw is a JS-SPA link-card stub (OG-only, not rescuable). 34-decision triage saved; archived 30 new URLs (total 3655).
+
+
 ## [2026-12-07] watchdog | auto-fix run — recovered uncommitted skeleton-enrich output; pipeline alerts triaged
 
 ### Auto-fixed
@@ -154,9 +167,6 @@ No other candidates warranted ingestion.
 `concepts/colin` (1.6 KB, `concepts/` misplacement — probably belongs in `entities/`), `concepts/brendanh0gan` (2.8 KB), `concepts/bozavlado` (2.4 KB), `concepts/alex-hall` (1.7 KB), `concepts/jay-v` (1.6 KB) — all person pages sitting under `concepts/` rather than `entities/`, i.e. placement fixes + enrichment. Then `concepts/proprietary-context-ai-era-governance-diamond-chart`, `concepts/javascript-runtimes-for-ai-agents`, `concepts/llm-inference-optimization-performance`, `concepts/token-pooling`, `concepts/olmo-open-language-model`.
 
 Prior run: [[queries/2026-12-05-skeleton-enrich-stub-action]].
-
-
-
 
 
 ## [2026-12-06] health-fix | auto-fix clean run + log.md header-burial repair
@@ -348,8 +358,6 @@ Batch: 13 blog candidates + 7 unsaved articles. Pre-run reported a JSON parse fa
 **Next-run candidates** (highest-scoring remaining stubs with TODO, AI-relevant): `concepts/evaluation-coding-agents-mcp-automation-harness-engineering` (484 B, likely a tag-pile duplicate — check for canonical page before enriching), `concepts/javascript-runtimes-for-ai-agents`, `concepts/writing-effective-tools-for-ai-agents`, `concepts/llm-inference-optimization-performance`, `concepts/prompt-caching-strategies`, `concepts/token-pooling`, `concepts/olmo-open-language-model`.
 
 Prior run: [[queries/2026-11-30-skeleton-enrich-stub-action]].
-
-
 
 
 ## [2026-12-05] watchdog | Wiki health auto-fix: no changes needed

@@ -1,7 +1,7 @@
 ---
 title: "Sierra"
 created: 2026-05-05
-updated: 2026-12-05
+updated: 2026-12-07
 type: entity
 tags:
   - company
@@ -38,6 +38,7 @@ sources:
   - raw/articles/sierra.ai--blog-jpmorganchase-hall-of-innovation--3856e7f1.md
   - raw/articles/sierra.ai--blog-accelerators--3122018d.md
   - raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525.md
+  - raw/articles/sierra.ai--blog-natural-multilingual-conversations--aa47539c.md
 ---
 
 # Sierra
@@ -338,6 +339,17 @@ The four lessons, with the durable numbers:
 Forward stance: "We have less of a technology gap today than we have a process change gap" (Bavor) — which underwrites Sierra's **outcome-based pricing** (an appointment booked, a prior authorization approved, a bill paid) and its stated goal: "a named advisor for every patient." This section extends the existing healthcare touchpoints on this page (Horizon prior-authorization use case, Accelerators' healthcare pack, Anon's loan-origination/prior-auth fit) into a full vertical, alongside the regulated-finance evidence (JPMorganChase Hall of Innovation, Compliance Console).
 
 Source: [[raw/articles/sierra.ai--blog-ai-agents-healthcare-hlth-2026--f1e95686.md]]
+
+## Natural multilingual conversations — code-switching voice agents (Dec 7, 2026)
+
+Sierra shipped **language detection and switching** for its voice agents (Dec 7, 2026), attacking two failure modes of prior voice IVR: the language-selection menu ("Press 1 for English") that locks a caller in, and agents that switch languages on a *spurious* trigger (a misheard word, a brand name, a passing "okay"). The post's contribution to the wiki is the **architecture**, which earlier sections on this page (τ-i18n/τ-Entity scores, Accelerators' "multilingual interaction" bullet) only alluded to:
+
+- **Multi-model ensemble + judge, not one model**: at call start Sierra runs the caller's speech through **several STT models**, each best suited to one supported language — because "the best model for one language is rarely the best for another," and for languages like **Cantonese or Tagalog** the strongest are often from specialist providers. A separate **judge model** compares the candidates and passes the most accurate transcript to the agent, then — seeing the whole conversation — also recommends which language the agent should *reply* in (so a Tagalog caller drifting into English is followed without being asked). Provider-agnostic by design.
+- **False-switch suppression via primary-language memory**: the agent fixes the caller's **primary language early** and evaluates each turn *in context of earlier turns* rather than in isolation, so a few foreign words (an English product name inside a Cantonese sentence) don't flip the whole call. An explicit user request to switch is honored immediately, even if phrased in the current language.
+
+Framing: "the conversation becomes the interface, one customers don't have to learn or direct because it learns them" — i.e. the language-selection menu is retired. This is a concrete instance of the broader "conversation-as-interface" thesis on this page and complements Sierra's multilingual *evaluation* work (τ-Entity's Korean/Mandarin Pass³ collapse, Nov 2026) with the deployment-side mechanism. Related: [[concepts/llm-voice]], [[concepts/speech-audio-asr-tts-voice]], [[concepts/voice-agent-evaluation]], [[concepts/ai-for-customer-and-voice-work]].
+
+**Source:** [[raw/articles/sierra.ai--blog-natural-multilingual-conversations--aa47539c.md]]
 
 ## Significance
 
