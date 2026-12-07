@@ -66,7 +66,7 @@ topics:
   - concepts/openai-symphony
   notes: '横方向: 分散システム理論との接点、consensus protocol等'
   added: 2026-04-14
-  last_crawled: '2026-06-14'
+  last_crawled: '2026-12-07'
 - slug: agent-swarms
   title: Agent Swarms (Emergent Behavior)
   crawl_policy: laterals
@@ -93,7 +93,7 @@ topics:
   - concepts/ai-benchmarks/hyper-tau-bench
   notes: '横方向: LLM-as-judge, offline evaluation, regression testing等'
   added: 2026-04-14
-  last_crawled: '2026-10-28'
+  last_crawled: '2026-12-07'
 - slug: dspy
   title: DSPy / Declarative LM Programming
   crawl_policy: deepdive
@@ -120,7 +120,7 @@ topics:
   - concepts/local-llm/vllm
   notes: '階層化済み: GGUF, llama.cpp, vLLMの各サブページ。最新ベンチマーク、新モデル対応を追跡'
   added: 2026-04-14
-  last_crawled: '2026-10-28'
+  last_crawled: '2026-12-07'
 - slug: ai-memory-systems
   title: AI Memory Systems
   crawl_policy: prerequisites
@@ -159,9 +159,10 @@ topics:
   - concepts/agent-credential-leasing
   - comparisons/agent-sandboxing
   - concepts/capability-based-security
-  notes: '横方向: capability-based security, seccomp, Firecracker等。2026-10-24: frontier training environment security + Omnara sandbox mesh追加。2026-11-01: ChatGPT HTML Preview sandbox escape→account takeover (Parameter Labs)。2026-11-17: agent-credential-leasing (lend, HN 116p) 追加'
+  - concepts/llm-honeypot-network-findings
+  notes: '横方向: capability-based security, seccomp, Firecracker等。2026-10-24: frontier training environment security + Omnara sandbox mesh追加。2026-11-01: ChatGPT HTML Preview sandbox escape→account takeover (Parameter Labs)。2026-11-17: agent-credential-leasing (lend, HN 116p) 追加。2026-12-07: Vectoral LLM honeypot network (exposed inference/management plane attack surface)'
   added: 2026-04-14
-  last_crawled: '2026-11-17'
+  last_crawled: '2026-12-07'
 - slug: neurosymbolic-ai
   title: Neurosymbolic AI
   crawl_policy: prerequisites
