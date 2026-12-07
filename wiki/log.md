@@ -1,5 +1,28 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-07] watchdog | auto-fix run — recovered uncommitted skeleton-enrich output; pipeline alerts triaged
+
+### Auto-fixed
+- **Committed orphaned skeleton-enrich-daily 2026-12-06 output** (job errored on tool-iteration limit after doing all edits): 14 modified wiki pages (tag-pile stub resolutions: safety cluster hub, eval×harness×MCP composite hub, military-governance cluster index, memory bitter-lesson disambiguation, 2 aliases + 6 backlinks), `queries/2026-12-06-skeleton-enrich-stub-action.md` (already indexed), 17 pending raw articles from today's blog-ingest. Commit `d611f2ef2`, pre-commit hooks passed.
+- **index.md Queries header count** 71 → 74 (recomputed from actual `- [[queries/` section lines).
+
+### Pipeline alert triage (report-only, no action)
+- `blog chain broken: triage_ok_but_wiki_ingest_failed`: today's blog-wiki-ingest (9a7d1e3c4b20) failed with `RuntimeError: Response truncated due to output length limit` — chronic, recurring issue (1-2 occurrences in each of the last 4 runs, 12-04/05/07). triage_latest.json (10:26) intact; today's LLM UI Smells take was already ingested via active-crawl. Residual takes (Sierra multilingual, Borretti, Goedecke, Diallo hiring) are marginal — triage summary itself judged Datasette Apps already-covered. Recurrence pattern suggests blog-wiki-ingest needs a per-run article cap or max_tokens bump. NEEDS-HUMAN (config change).
+- `skeleton_enrich error_status`: yesterday's run (12-06 19:19) errored AFTER completing edits — root cause was the uncommitted worktree, now resolved by this run's commit. Expected to self-clear tonight 19:00 UTC.
+- `wiki_health job disabled`: by design (unified into wiki-health-fix 17:50).
+
+### Verified clean (no action needed)
+- index.md: 0 pipe-prefix, 0 line-number prefix, 0 triple-bracket, 0 double-pipe; validate_index.py exit 0 (3656 lines).
+- L2 pipe-prefix scan (entities/+concepts/): 0. Empty-wikilink residual: 0.
+- log.md: single `# Wiki Log` header at top (no burial), no orphan `###` timestamp lines needing repair.
+- wiki_health.py --json: orphan_count 0, 0 skeleton entities, only 2 pre-existing long-slug warnings.
+- Weekly graph analysis (12-04) open items are human-review class (549 orphans → hub-linking campaign, 3,839 broken refs → path-normalization pass, 6 same-namespace fork merges, ~55 topic-tree relocations) — all 10+ file scale, correctly left for human-scheduled passes.
+
+---
+
 ## [2026-12-07] trending-topics | 3 new pages, 6 appends/refs, 7 raws (HN 12/05-07 cluster)
 
 **New pages:**
@@ -23,7 +46,6 @@
 
 index.md: +3 concept entries, Concepts count bumped. Wikilink+tag verification: tags pre-grepped vs SCHEMA (ai-evaluation->llm-evaluation mapped); all page [[links]] resolve to real files.
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-07] active-crawl | 4 new pages, 4 enrichments (HN 12/03-07 cluster)
 
@@ -134,7 +156,6 @@ No other candidates warranted ingestion.
 Prior run: [[queries/2026-12-05-skeleton-enrich-stub-action]].
 
 
-_Log of all wiki changes. Newest entries at top._
 
 
 
