@@ -4275,3 +4275,8 @@ research-grade pages from genuinely uncovered material:
 
 ## 2026-12-04 15:00 UTC — weekly graph analysis
 - Generated queries/wiki-graph-analysis-weekly-2026-12-04.md (3587 pages). 567 orphans (549 genuine, 485 content-rich), 3839 broken link refs (2282 unique targets), 85 dupe-stem + 111 dupe-title groups, 1560 stale. Top actions: normalize 3 broken link-forms (~600 refs), consolidate same-namespace forks (deliberate-coder/deliberatecoder, alpha-proof-nexus, deer-flow, dspy-rlm, openclaw-ecosystem, throw-away-draft), dedupe ~55 topic-tree relocations, link content-rich orphans from hubs.
+
+## 2026-12-08 09:30 JST — hot-post (morning)
+
+- Delivered: CNAS "Sovereign Agents" (Dec 6, HN 113pts) stress-tested against 2026-H2 containment-escape incidents. Archived `inbox/trending-reports/hot-post-2026-12-08-0930.md`.
+- Links used: concepts/sovereign-agents, concepts/ai-agent-safety-incidents, concepts/instrumental-monitor-evasion, entities/martin-alderson, events/2026-10-23-openai-offline-frontier-rl-2026. Checks: NO_SLOP_FOUND / 0 MISS / NO_TYPO.
