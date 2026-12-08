@@ -1,4 +1,6 @@
-# Dreaming-GROUP stage (18:10 cron): triage-only, no content edits — validated 2026-11-19
+# Dreaming-GROUP stage (18:10 cron): triage-only, no content edits — validated 2026-11-19, re-validated 2026-11-25 (commit cdecfea63), third clean run 2026-11-26 (commit ee33f3352 — see `references/dreaming-group-quickrun-2026-11-26.md` for that session's step-by-step), re-validated 2026-11-26 (commit ee33f3352), re-validated 2026-11-26 (commit ee33f3352)
+
+> ⚠️ SKILL.md pointer registration for new dated group recipes is BLOCKED — SKILL.md is at the 100,000-char cap, so `skill_manage(action='patch')` on SKILL.md fails until it is trimmed. New `references/dreaming-group-*` files are discoverable via glob only; this file's title line is the durable pointer hub for group recipes. Latest clean group run: `references/dreaming-group-quickrun-2026-11-26.md` (also carries the SKILL.md-cap workaround recipe).
 
 ## Scope rule
 
@@ -45,8 +47,32 @@ Checkpoint state that triggered Pattern E: `total_articles: 0`, `recent_raw_arti
 - **Batch-skip entry construction**: one decision with empty `url`/`raw_path`, title "X batch (reason) xN", pipe-joined member titles in `body_excerpt`. Three buckets worked well: company-blog marketing, non-AI/personal blogs, opinion/quote-post items. Archive tolerates URL-less decisions (they land in the dated JSON but not the URL index — expected).
 - **Today's-sibling-saturation exclusion**: any topic appearing in today's trending-topics/active-crawl commit messages is a skip even if its raw file is absent from the archive index — the commit is a stronger coverage signal than the archive index for same-day stories.
 
+## The triage JSON is itself part of the permanent record (group-stage caveat, validated 2026-11-25)
+
+The skill's "the archive JSON is the permanent why-dismissed record" framing has a group-stage gap. `archive_triage.py` is URL-keyed, so **two classes of decision never enter `archive_index.json`** and their ONLY durable record is `triage_latest.json` (which the NEXT group run overwrites):
+
+1. **Scrape-stub raws** — 14-line files whose body is `Scrape failed: brotli: decoder process called with data when 'can_accept_more_data()' is False`. The frontmatter still carries the real `url:` line. Decide skip with an explicit "scrape failed / stub" reason; do NOT hand-roll a re-scrape rescue in the group stage (that's downstream or the next sitemap-monitor cycle). If the article's substance is already in a wiki page from a sibling source, say so in the reason and cite the line range.
+2. **Batch-skip entries with empty `url`** — the compacted multi-raw entries. Expected: they land in the dated JSON, `new_archived` counts them, `total_archive_urls` stays flat.
+
+**Rule**: the group-stage commit MUST stage the dated archive JSON (it does), and the log entry MUST record the triage JSON's `run_id` + decision counts so a later cycle can reconstruct what was dismissed even after the JSON is regenerated. Do not treat "it's in the archive" as coverage for URL-less decisions.
+
+## Prior-triage decisions are a dedup baseline — do NOT re-elevate (validated 2026-11-25)
+
+`check_archive_index_absence.py` is decisive for **never-archived** files, but "never archived" ≠ "never triaged". The prior cycle's `triage_latest.json` may have decided an article as `reference` that was URL-less or URL-mismatched in the archive, so it surfaces again in the absence list. Re-triaging it as a fresh gap wastes the cycle and risks duplicate enrichment.
+
+**Workflow**: read `triage_latest.json`'s `decisions` array FIRST and build a set of prior titles/URLs. For any absence-list candidate that matches a prior `reference` decision, **skip with reason "prior dreaming triage (YYYY-MM-DD) decided reference; re-evaluation not warranted"** — keep the star rating low (★2) so downstream doesn't re-enrich. Verified cases this run: Package-Management weekly, Martin Alderson two-graphs, Hotz slopcore, Hex OSSIE, Jensen Huang reinstatement cluster — all 5 were prior-cycle decisions reappearing in the absence probe.
+
 ## Numerical expectations (2026-11-19 data point)
 
 - Saturation-day group run: ~30-40 terminal/tool calls, 1 commit, 0 content-page edits.
 - Archive yield on a fresh Pattern E pool after a 2-day gap: ~10-15 newly archived out of 11-20 candidates.
 - Report table format: Takes as a table (candidate | NJ stars | target path), References as a comma list, batch skips as counts per bucket.
+
+## Second clean-run data point (2026-11-25, commit cdecfea63, 1 commit, tag hook green first try)
+
+- Checkpoint: `total_articles: 0`, `recent_raw_articles: 264`, `articles: []` → Pattern E. Absence probe: 96 recent raws, **33 never-archived**.
+- Outcome: 18 decisions (1 take / 4 references / 13 skips incl. 6 batch entries). Archive: 17 candidates, 15 new, 2 dedup, `total_archive_urls` 3408 → 3417.
+- **Take signal confirmed**: a vendor API feature with zero hits across ALL of `concepts/`+`entities/` (grep the feature verb, e.g. `grep -in "slic" concepts entities`) — even the model-family index page not mentioning it is a greenfield signal.
+- **Reference signal confirmed**: product-page series where the target concept page has gone stale (`updated:` months behind the article) and the article's mechanism nouns grep to 0 (`grep -c blueprint <page>`).
+- **Log header was buried** at L30 by a sibling prepend while `grep -c "^# Wiki Log"` still returned 1 — the canonical `repair_log_md_header.py` handled it in one call (it strips all header/italic lines wherever they are). Do not hand-roll a prepend when the header line-number ≠ 1.
+- ~20 tool calls total. No `--no-verify`, no sibling-file sweep.
