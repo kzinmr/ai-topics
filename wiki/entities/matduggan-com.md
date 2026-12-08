@@ -3,7 +3,7 @@ title: "Mat Duggan"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-08
 type: entity
 ---
 
@@ -179,6 +179,10 @@ His blog is built on **Ghost CMS** with a custom minimal Handlebars theme. He ch
 - **Climate and tech**: Long-term thinking about the industry's future
 - **Content publishing**: Ghost CMS, custom themes, RSS feeds
 - **AI impact**: How LLMs are changing the information ecosystem
+
+## "So all software is free as in money now?" (December 2026, 604 pts)
+
+Duggan's Dec 7, 2026 essay "So all software is free as in money now?" hit the HN front page (604 pts, HN 50792816), arguing that LLM agents now produce "good enough" reverse-engineered and vibe-coded equivalents of niche commercial tools, collapsing the price floor for paid utility software. The thread is a useful sentiment sample for his audience: agreement for simple tools ("I replaced my password manager with basically a single Claude prompt" [ryanbrunner]) but strong pushback on the generalization — Lightroom/LightCraft adoption reality ([fg137]), the "open-source equivalent" argument's 10-year failure history ([serial_dev]), and the HFT/proprietary-algorithm exception ([rvz], tying it to the SWE job market). A contrarian sub-thread argues closed-source desktop software is structurally doomed while open source + agent-modifiability is strictly strengthened ([hellohello2]), and several commenters question whether copyright survives "the greatest copyright violation in history" as a moat ([vincent-uden], [pluc]). One of the strongest 2026 data points for the AI-impact-on-software-themes section of this page. HN: https://news.ycombinator.com/item?id=50792816
 
 ## Related
 

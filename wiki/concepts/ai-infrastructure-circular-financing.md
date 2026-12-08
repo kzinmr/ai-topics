@@ -1,7 +1,7 @@
 ---
 title: "AI Infrastructure Circular Financing"
 created: 2026-07-13
-updated: 2026-11-15
+updated: 2026-12-08
 type: concept
 tags:
   - hardware
@@ -129,6 +129,12 @@ On **November 14, 2026**, following Jensen Huang's resignation, a *Wall Street J
 **HN reception**: a large contingent argued this is ordinary, legal *vendor financing* (Cisco did the same in 1998-2000 before crashing); the counter-position is that unlike a repayable loan, Nvidia took **equity**, so recorded cash flow is partly its own cash returning — plus unverified reports of sold chips sitting unused in warehouses (possible channel-stuffing) and take-it-now-or-lose-next-gen pressure. Both threads explicitly invoke Enron comparisons (which Huang and Kress had defended against) and the 2001 Cisco parallel.
 
 Raw: `raw/articles/2026-11-15_wsj-nvidia-circular-financing-kress.md`
+
+## December 2026: ai-circular-economy.com interactive map
+
+On Dec 4, 2026 Will Francis published **ai-circular-economy.com** (HN 50802529, 55 pts), a sourced, interactive map of circular-financing flows categorized as Equity / Compute / Partnerships / Venture / M&A, distinguishing signed-or-completed deals (solid) from letters-of-intent/paused (dashed). Its headline discipline point: **headline and contract can differ by half a trillion dollars** — the "$600B Nvidia–OpenAI financing" reported in July 2026 became a signed $105B guarantee in August. The site includes a bubble index and a deal log.
+
+The HN thread replays the "isn't all money circular?" objection ([pokstad]) and its standard answers, with two comments worth preserving for this page's analysis: ([torben-friis]) formalizes the circularity-as-number-cooking loop (Nvidia invests $1B in OpenAI → OpenAI buys Microsoft cloud → Microsoft buys Nvidia hardware; "the product itself could have 0 market fit, and the process still works"); ([Rury)] argues the more precise mechanism is **debt on-loading via proxy SPVs** — big tech invests in neoclouds/labs, who pledge big-tech customers themselves as collateral for VC/private-credit debt, letting big tech report the flow as revenue while commitments sit off-book. The steelman ([treebeard901]): what makes it bubble-like is that valuations are priced off revenue expectations requiring historically unprecedented growth (Anthropic alone needs hundreds-of-billions→trillion revenue by 2030). A map worth citing as the canonical visual artifact of the circular-financing debate. Raw: `raw/articles/2026-12-08_willfrancis-ai-circular-economy-map.md`. HN: https://news.ycombinator.com/item?id=50802529
 
 ## Related Concepts
 

@@ -1,3 +1,10 @@
+## [2026-12-08] trending-topics | 2026-12-08 scan
+
+- 1 new concept page: `concepts/cohere-transcribe-2.md` (Apache-2.0 open-weight ASR, Open ASR LB top open model; minted `speech-recognition` tag on SCHEMA Models line)
+- 4 appends: vibe-coding (reef-conservationist field vibecoding, HN 50797510), ai-cryptographic-vulnerability-discovery (NSA weighing AI-crypto research restrictions, HN 50787397), ai-infrastructure-circular-financing (ai-circular-economy.com map, HN 50802529), matduggan-com (software-free-as-money essay, HN 50792816)
+- 3 raws: cohere transcribe-2 launch post, fig.blue vibecoding-in-the-field (+HN quotes), HN comment tree for NSA/Reuters 401
+- Report: `inbox/rss-scans/daily-scan-2026-12-08-trending.md`
+- Covered-by-siblings today (no action): HyMath/HyProver (active-crawl 12-07), local-models-good-enough (local-ai.md), LLM UI smells, llm-honeypot, mid-conversation instructions, sovereign agents, ARR=fraud, Horizon Labs + Higgs-Multilingual (newsletter-wiki-ingest 10:10)
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._

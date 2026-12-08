@@ -4,7 +4,7 @@ type: concept
 aliases:
   - vibe-coding
 created: 2026-04-12
-updated: 2026-11-12
+updated: 2026-12-08
 tags:
   - concept
   - agentic-engineering
@@ -260,6 +260,15 @@ The thread is a compact map of the vibe-coding blame debate:
 - **Reviewability limit** ([throwaw12]): vibe coding "allows you to produce so much code that it's not viable to carefully review each line/module."
 
 The fail-open permission bug is the most transferable artifact in the thread: it is the security-shaped instance of the general agent-verification problem — an LLM that optimizes for satisfying the request rather than preserving the invariant — and it pairs directly with the merge-gate/adversarial-review-agent answer AWS articulated the same day ([[entities/aws-emulator]]).
+## Case: reef conservationists vibecoding in the field (December 2026)
+
+At Reef Futures (Dec 6, 2026), a marine-tech practitioner reported that underfunded reef conservationists — "most have never written a line of code in their life," often working without reliable electricity — are using AI agents (Claude) to build their own software: coral-health tagging/annotation systems, fundraising and merchandising sites, and integrations of university-published GitHub models (e.g. a disease classifier run on the day's GoPro dive footage). The post (586 pts, HN 50797510) generalizes the pattern beyond scientists to any scrappy non-programmer ("expect your mom to be vibecoding like a reef ecologist soon") and draws two consequences for software vendors ([Nathan, fig.blue]):
+
+1. Building the *right* thing matters more than ever — users who can't get it will "just go to Claude or whatever and get something that's good enough."
+2. **Being the system of record with a good API (or MCP) is the surviving moat**: "everyone is building user interfaces now, but they need to pull in data to be useful. Agents will be steering people towards APIs that are cheap and accessible."
+
+The HN thread converged on the API/MCP takeaway ([joshstrange]: "Having an API/MCP is now mandatory for many tools — they might not know it yet"), extended into a broader argument that the data layer is becoming the durable asset while the interface goes fluid/JIT-generated ([ex-aws-dude]), and that MCP-served agents are lighter on vendors' systems than page-scraping agents. It is the constructive, non-blame side of the vibe-coding discourse this page otherwise documents via failures (Humble Bundle above). Raw: `raw/articles/2026-12-08_fig-blue-vibecoding-in-the-field.md`. HN: https://news.ycombinator.com/item?id=50797510
+
 ## Related Concepts
 
 - [[concepts/agentic-engineering]] — Contrasting development style
