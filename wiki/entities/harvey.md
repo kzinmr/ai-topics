@@ -2,7 +2,7 @@
 title: "Harvey"
 type: entity
 created: 2026-05-08
-updated: 2026-12-04
+updated: 2026-12-08
 tags:
   - security
   - company
@@ -61,6 +61,8 @@ sources:
   - raw/articles/2026-11-14_harvey_building-ethical-wall-enforcement-into-harvey.md
   - raw/articles/2026-11-17_harvey_law-firm-technology-budget.md
   - raw/articles/2026-12-04_harvey_fine-tuning-retrieval-models-for-legal-research.md
+  - raw/articles/2026-12-08_harvey_building-excel-understanding-for-harveys-agents.md
+  - raw/articles/2026-12-08_harvey_building-differentiation-on-harvey.md
 ---
 
 # Harvey
@@ -1140,4 +1142,29 @@ Context: this lands two days after the Ethical Wall deep-dive (above) and extend
 ## Vertical-AI-apps acquisition prediction — labs moving up the stack (Nov 2026)
 
 A post circulating on X in late November 2026 predicted that **Anthropic and OpenAI will start buying vertical AI applications such as Harvey (AI for lawyers) and Hebbia (AI for finance) in 2027** — i.e. frontier labs vertically integrating into the application layer built on their models. This is an unverified prediction, not an announced deal, so it is recorded here as a *structural thesis* rather than a fact, but the surrounding facts reported alongside it in The Signal (2026-11-29) make the direction plausible: **Anthropic added ready-made legal tools to Claude in October** (see [[entities/anthropic]]), **SpaceX–xAI acquired Cursor for ~$60B**, and **Latham & Watkins bought its own Nvidia servers to run open models in-house** — the labs moving in while some firms go local. The durable takeaway for a company like Harvey is Banks's framing: whoever *builds on top of* the models must own the **customer relationship and the data** to stay acquirable rather than commoditized. Same theme as Claude Ship undercutting CodeRabbit at the developer-tools layer. See [[concepts/agent-generated-software]]. ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
+
+## Excel Understanding: sandboxed spreadsheet subagent + per-cell agentic loop (Dec 8, 2026)
+
+Harvey detailed how it moved spreadsheet Q&A off vector search onto agents that open the original workbook. The old path indexed workbooks like PDFs — each sheet became a flattened markdown table chunked into small windows, keeping each cell's *saved value* but dropping the *formulas*, so a model saw a total but not how it was built; spreadsheets were a small share of files yet most of the chunks and embedding cost (rows of numbers = many tokens, every chunk repeating the sheet name and header). Two architectures, matched to the two products:
+
+- **Harvey Agent — a dedicated spreadsheet subagent in the per-turn sandbox.** A prototype that ran analysis in the main agent beat vector search on every eval question type (especially large sheets) but cost ~2× as much, because the main agent carries the whole conversation and all tools into each step. The fix was a **subagent** that receives only the workbooks + reading tools and runs on a smaller, cheaper model, restricted to Excel/CSV (Word contracts stay with the main agent, which combines results). The subagent drives a **workbook helper** — a small CLI that lists sheets, reads ranges, searches cells, counts values, shows formulas, and prints each value with its cell location — and writes its own Python for other calculations. Citations give file/sheet/cell range; the citation pipeline validates each reference names a turn file + well-formed range before highlighting. Production result: **+~6% answer completeness** on spreadsheet questions, **−~7% cost per query**.
+- **Review Tables — a short agentic loop per cell, not per-cell sandboxes.** Giving each of 30,000 cells (30 cols × 1,000 docs) its own sandbox did not scale, so each cell runs a bounded loop choosing reads via read-only tools (`get_workbook_overview`, `read_cell_range`, `search_cells`) that return cell values with addresses. A cell routes to the agent only when its row/column context includes an Excel/CSV file; formulas come back with saved values so totals trace to inputs. Because a table runs thousands of loops, **each read has an output budget** (hit budget → tells the agent the next range), and the agent must answer in a fixed turn count or leave the cell blank. On the Applied Legal Research eval set it **matched vector-search accuracy and was ~8% more faithful** to reference answers.
+
+**Engineering trade-offs** (the transferable part): agents opening the real workbook answer better but are slower/heavier. Levers used — parallel tool calls + batched reads + shorter helper output cut Harvey-Agent median time **33%** (21% fewer turns, ~same quality); capping each read and returning sheet rows (not cells) cut Review-Tables prompt tokens **60%**; **delegation** — the main agent skipped the subagent when document search returned raw spreadsheet text, so search was changed to return only a short summary pointing to the subagent (hand-offs 12→15 of 18); **memory** — skipping blank cells cut 16 table cells from 12 GB → 0.7 GB, plus per-worker memory caps and concurrency limits so one large/sparse workbook can't OOM a shared worker; **file size** limit skips oversized Excel and names the skipped workbook. Roadmap: one short workbook summary at upload instead of thousands of chunks; share per-worker parsing so cells stop re-parsing the same workbook; raise the size limit. Engineering team credited: Rengarajan, Lan, Cai, Hariharan, Rice.
+
+This is a concrete instance of the subagent-for-cost discipline and read-only-tool agent loops seen elsewhere in the harness literature — the same "cheap subagent + budgeted tool reads + citation-validating pipeline" pattern as [[concepts/subagents-parallel-ai-agent-delegation]] and [[concepts/coding-agents/async-coding-agents]]. Related: [[concepts/harness-engineering/agent-native-architecture]], [[concepts/ai-agents]].
+
+**Source:** [[raw/articles/2026-12-08_harvey_building-excel-understanding-for-harveys-agents]]
+
+## Harvey APIs — the "headless Harvey" platform play (Dec 8, 2026)
+
+Harvey positioned **Harvey APIs** as the answer to firms wanting AI that is both differentiated and their own: *"anything you can do in Harvey, you should be able to do through our APIs."* The explicit template is **Salesforce's headless pivot** — everything on the platform available as API, MCP tool, or CLI call agents can use (Parker Harris: *"Why should you ever log into Salesforce again?"*), so an agent inherits the approval chains, business rules and permissions a company already built — "being securely governed the same way a human user is." The legal stakes: the rules that travel with the work are ethical walls, client confidentiality, retention policies and matter numbers, so a custom tool that drops them "isn't a differentiator, it's a risk."
+
+**Why building from scratch is the hard part** (Harvey's anti-commoditization argument): the interface is the easy part; the invisible work is processing documents at scale (folder structure preserved), routing across models as new ones ship every few months, respecting governance on every call, tying work to client matter numbers, showing citations, and connecting to DMS/billing/time. A firm rebuilding those "is spending its engineering budget on plumbing its competitors also have, instead of on the expertise only it has."
+
+**A spectrum of ways to build on Harvey:** (1) custom agents packaged in Spaces (firm playbook drafting agent, side-letter markup workflow); (2) purpose-built tools for a practice area with Harvey as engine (due-diligence red-flag generator, S-1 assembler); (3) a full front end — a single internal legal portal with Harvey powering document processing, model routing, context, knowledge and governance underneath; (4) bring-your-own-context via the firm's **own MCP servers** reaching knowledge repos, DMS, billing/time and firm-built tools outside Harvey's connector library. Named customers: **A&O Shearman's ContractMatrix** (contract drafting/negotiation with firm-designed risk management on Harvey APIs), **Addleshaw Goddard's co-development program** (buy-and-build). Value buckets: adoption (single portal / in-system summaries), differentiation (packaged playbooks competitors can't copy), scale (continuous work replacing headcount queues).
+
+Read alongside the Vertical-AI-apps acquisition prediction above and the ethical-wall enforcement architecture (Nov 13) — Harvey's durable moat is framed as *governance + earned context*, not the model. Same agent-native / headless-platform thesis as [[concepts/harness-engineering/agent-native-architecture]], [[entities/salesforce-headless-360]], [[concepts/headless-ai-services]], [[concepts/mcp]].
+
+**Source:** [[raw/articles/2026-12-08_harvey_building-differentiation-on-harvey]]
 

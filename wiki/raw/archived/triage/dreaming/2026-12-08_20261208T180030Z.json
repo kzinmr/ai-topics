@@ -1,0 +1,140 @@
+{
+  "archived_at": "2026-12-08T18:28:26.863497+00:00",
+  "triage_run_id": "20261208T180030Z",
+  "source": "dreaming",
+  "summary_ja": "checkpoint pool 3件は上流 dreaming-group が全skip・archive済み。下流で archive-index absence probe を実行し、06:00/10:00 バッチの未アーカイブ31件を発見。Harvey×2（Excel subagent アーキテクチャ / Harvey APIs headless プラットフォーム）を entities/harvey.md に reference 強化。ElevenLabs payments guide は既存 entity で網羅の marketing、Parallel×2 は brotli スタブ、Willison×3・nesbitt・marcus は既存カバー/非AI、残りは非AIバッチ skip。Takes=0（強化のみ）。",
+  "decisions": [
+    {
+      "item_id": "dreaming-harvey-excel",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "How We Built Excel Understanding for Harvey's Agents",
+      "url": "https://www.harvey.ai/blog/building-excel-understanding-for-harveys-agents",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-08_harvey_building-excel-understanding-for-harveys-agents.md",
+      "recommended_action": "reference",
+      "reason_ja": "**** Harvey Agent spreadsheet subagent (sandbox, workbook helper, 2x-cost prototype->cheap subagent) + Review Tables per-cell agentic loop (read-only tools, output budget). +6% completeness / -7% cost; 33% latency cut, 60% token cut, 12GB->0.7GB memory. Genuine gap: entity page had zero Excel-subagent coverage. Enriched entities/harvey.md.",
+      "candidate_wiki_path": "entities/harvey.md",
+      "body_excerpt": "# How We Built Excel Understanding for Harvey's Agents\n**Source**: [https://www.harvey.ai/blog/building-excel-understanding-for-harveys-agents](https://www.harvey.ai/blog/building-excel-understanding-for-harveys-agents)\n:Harvey:\nProducts\nSolutions\nCustomers\nSecurity\nResources\nCompany\nPlatform\nOvervi"
+    },
+    {
+      "item_id": "dreaming-harvey-diff",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Building Differentiation on Harvey",
+      "url": "https://www.harvey.ai/blog/building-differentiation-on-harvey",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-08_harvey_building-differentiation-on-harvey.md",
+      "recommended_action": "reference",
+      "reason_ja": "**** Harvey APIs headless-platform play: 'anything you can do in Harvey via APIs', Salesforce headless-360 template, governance-inherited agents, spectrum (Spaces/purpose-built/full front end/BYO-MCP-context), A&O Shearman ContractMatrix + Addleshaw Goddard. Enriched entities/harvey.md.",
+      "candidate_wiki_path": "entities/harvey.md",
+      "body_excerpt": "# Building Differentiation on Harvey\n**Source**: [https://www.harvey.ai/blog/building-differentiation-on-harvey](https://www.harvey.ai/blog/building-differentiation-on-harvey)\n:Harvey:\nProducts\nSolutions\nCustomers\nSecurity\nResources\nCompany\nPlatform\nOverview\n→\nOne platform for all legal AI work\nAgen"
+    },
+    {
+      "item_id": "dreaming-elevenlabs-payments",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "AI In Payments: Voice Agents For Merchants And Support",
+      "url": "https://elevenlabs.io/blog/ai-in-payments",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-08_elevenlabs_ai-in-payments.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Marketing/guide: 4 value areas, 4-step secure DTMF payment flow, PCI DSS v4.0.1 note, Razorpay 35k Hinglish calls (28% connect), Customers Bank. ElevenLabs entity page already holds extensive government/voice-agent + Razorpay-style metrics; payments guide is generic marketing, no new architectural concept.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# AI In Payments: Voice Agents For Merchants And Support\n**Source**: [https://elevenlabs.io/blog/ai-in-payments](https://elevenlabs.io/blog/ai-in-payments)\nBlog\nResources\nAI in payments: How voice agents support the merchant lifecycle\nWritten by\nJack\nLimebear\nPublished\nDec 7, 2026\nLast updated\nDec 8"
+    },
+    {
+      "item_id": "dreaming-parallel-stub1",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "search-is-the-new-bottleneck",
+      "url": "https://parallel.ai/blog/search-is-the-new-bottleneck",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* Brotli scrape failed - 0-char body stub. Not recoverable from raw; would need urllib re-fetch (deferred to active-crawl).",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Brotli scrape failed - 0-char body stub. Not recoverable from raw; would need urllib re-fetch (deferred to active-crawl)."
+    },
+    {
+      "item_id": "dreaming-parallel-stub2",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "the-web-as-ground-truth",
+      "url": "https://parallel.ai/blog/the-web-as-ground-truth",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* Brotli scrape failed - 0-char body stub. Not recoverable from raw.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Brotli scrape failed - 0-char body stub. Not recoverable from raw."
+    },
+    {
+      "item_id": "dreaming-simons-transcribe2",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Simon Willison on transcribe-2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-7-transcribe-2--c7acab19.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Cohere Transcribe-2 covered by concepts/cohere-transcribe-2.md (created trending-topics today). Willison quote-post adds no new fact.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# A web app for running live transcription through Cohere Transcribe 2\nSource: https://simonwillison.net/2026/Dec/7/transcribe-2/\nA web app for running live transcription through Cohere Transcribe 2\n7th December 2026\nCohere\nreleased their new Transcribe 2 family\nof speech-to-text models this morning"
+    },
+    {
+      "item_id": "dreaming-simons-llm",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Simon Willison on llm",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-7-llm--a698975d.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Willison link-blog release note; entities/simon-willison + concepts/datasette-llm already track the tooling line.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nSource: https://simonwillison.net/2026/Dec/7/llm/\n7th December 2026 - Link Blog\nThe LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\n. I'"
+    },
+    {
+      "item_id": "dreaming-simons-datasette-llm-2",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Simon Willison on datasette-llm 2",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-7-datasette-llm-2--b7c75c3f.md",
+      "recommended_action": "skip",
+      "reason_ja": "* datasette-llm v0.2a0 already added to concepts/datasette-llm.md by an earlier pipeline (log L384).",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# datasette-llm 0.3a0\nSource: https://simonwillison.net/2026/Dec/7/datasette-llm-2/\nUsers with the new\nmanage-llm-models\npermission can choose the default model for each purpose, and which models are allowed or blocked, at\n/-/llm\n. Settings in\ndatasette.yaml\ntake priority. Changes are stored in Data"
+    },
+    {
+      "item_id": "dreaming-nesbitt-lockfiles",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "In Defence of Lockfiles",
+      "url": "https://nesbitt.io/2026-12-07-in-defence-of-lockfiles.html",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/nesbitt.io--2026-12-07-in-defence-of-lockfiles-html--5b4a0658.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Andrew Nesbitt source-control/packaging essay - non-AI-core; Nesbitt entity tracks source-control weekly line, no AI/LLM content.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# In Defence of Lockfiles\nSource: https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html\nI got nerd sniped by Mike McQuaid last week and I’ve been thinking about it all weekend, mostly while walking the dogs. He\nposted\n:\nFor the manyth time this year, upgrading your dependencies is a good idea.\n"
+    },
+    {
+      "item_id": "dreaming-marcus-huang-trump",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Could the Huang-Trump affair turn...",
+      "url": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/garymarcus.substack.com--p-could-the-huang-trump-affair-turn--3f0f4813.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Political commentary on Jensen Huang/Trump AI-industry affair. entities/gary-marcus.md already carries the reinstatement-as-politically-procured thesis (L584) + no-moat / circular-financing framing.",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Could the Huang-Trump Affair turn out to be the worst scandal in American history?\nSource: https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn\nYou already know that the Jensen Huang\n–\nAlice Huang affair was a very bad idea.\nThe CEO of one of America’s leading companies—one with tre"
+    },
+    {
+      "item_id": "dreaming-batch-nonai-0600-1000",
+      "source": "dreaming",
+      "source_name": "sitemap-monitor / blog-ingest (never-archived set)",
+      "title": "Non-AI batch (retrocomputing, math, personal essays, product PR, distro errata)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 非AIバッチ: leancrew/dfarq/jim-nielsen/shkspr(スマート時計)/nytco(Letterboxd PR)/refactoringenglish(書籍)/oldnewthing/dragas/johndcook(math)/coredump(theremin)/geerling(Piラズパイ)/troyhunt(週次)。AI/LLM/agent 該当なし。対象URL: leancrew.com/all-this/2026/12/down-the-drain/, dfarq.homeip.net/what-happened-to-compusa, blog.jim-nielsen.com/2026/netlitics/, shkspr.mobi/blog/2026/12/gadget-review-smart-clock, nytco.com/press/letterboxd/, refactoringenglish.com/blog/tech-stack-first-book/, devblogs.microsoft.com/oldnewthing/20261207-00, it-notes.dragas.net/2026-12-08/the-links-we-leave-behind/, johndcook.com/blog/2026-12-07/goldilocks-solinas/, blog.coredump.cx/p/lets-make-a-theremin, jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/, troyhunt.com/weekly-update-533/",
+      "candidate_wiki_path": null,
+      "body_excerpt": "retro/personal/math/PR chrome; no AI relevance"
+    }
+  ]
+}

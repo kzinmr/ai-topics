@@ -23,6 +23,25 @@ No new pages, no index.md changes (all pages already indexed). `updated: 2026-12
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-08] dreaming wiki-ingest | Pattern E — 2 reference enrichments (Harvey Excel subagent + Harvey APIs headless) from never-archived sitemap batch
+
+**Upstream status:** dreaming-group (18:00, run 20261208T180030Z) rendered a full saturation report in its cron output but pre-run reported `ok:false` (JSON render fail). It triaged only the 3-article checkpoint pool (crypto joint statement, Datasette Agent Day4, LWN errata — all skip, already committed `d6675033d`).
+
+**Downstream independent check (Pitfall #21 variant):** ran `check_archive_index_absence.py` — the decisive never-triaged signal. Found **31 never-archived raws** from today's 06:00 sitemap + 10:00 blog batches that the upstream saturation pass never evaluated. Same-day `log.md` grep confirmed Gemini 4 Live, mid-conversation, llm-ui-smells, Step-5, Cohere Transcribe-2, datasette-llm v0.2a0, ElevenLabs Audio Effects were already applied by trending-topics / active-crawl / blog-wiki-ingest / a prior dreaming pass.
+
+**Genuine gaps → 2 reference enrichments (`entities/harvey.md`, +2 sections, ~28 lines):**
+- **Excel Understanding (Dec 8)** — Harvey Agent sandboxed spreadsheet **subagent** (workbook helper CLI, 2×-cost prototype → cheaper dedicated subagent, +6% completeness / −7% cost) + Review Tables **per-cell agentic loop** (read-only tools `get_workbook_overview`/`read_cell_range`/`search_cells`, per-read output budget, ~8% more faithful). Transferable eng trade-offs: 33% latency cut, 60% prompt-token cut, delegation fix (12→15/18 hand-offs), blank-cell skip 12GB→0.7GB, file-size limit.
+- **Harvey APIs — headless Harvey (Dec 8)** — "anything you can do in Harvey, via APIs"; Salesforce headless-360 template (Parker Harris quote); governance-inherited agents; build spectrum (Spaces / purpose-built / full front end / BYO-MCP-context); A&O Shearman ContractMatrix + Addleshaw Goddard. Moat = governance + earned context, not the model.
+
+New raws added to frontmatter `sources`; `updated:` bumped to 2026-12-08. Wikilinks verified on disk (`concepts/harness-engineering/agent-native-architecture`, `entities/salesforce-headless-360`, `concepts/headless-ai-services`, `concepts/subagents-parallel-ai-agent-delegation`, `concepts/coding-agents/async-coding-agents`, `concepts/mcp`, `concepts/ai-agents`). Tags unchanged (all already in SCHEMA).
+
+**Skips (9, archived):** ElevenLabs *AI in Payments* (marketing guide; Razorpay 35k Hinglish calls / PCI DSS note — entity page already carries voice-agent + Razorpay-style metrics), Parallel Web Systems ×2 (brotli 0-char stubs — defer re-fetch to active-crawl), Simon Willison ×3 (transcribe-2 / llm / datasette-llm — all covered by today's pages), Nesbitt *In Defence of Lockfiles* (non-AI packaging), Gary Marcus *Huang-Trump affair* (reinstatement-as-politically-procured thesis already at gary-marcus.md L584), + 1 non-AI batch row (retrocomputing/math/personal-essays/PR ×12).
+
+**Archive:** `archive_triage.py dreaming --keep-reference` → 11 candidates, 11 new_archived, 0 dedup, total_archive_urls 3,658 → 3,668. Triage JSON saved to `cron/data/dreaming/triage_latest.json` (source: dreaming).
+
+**Takes=0** — no new pages, no index.md changes (Harvey already indexed). Index/log integrity verified (single H1 via watchdog-managed burial, validate_index clean). Staged selectively: harvey.md + log.md + dated archive JSON + archive_index.json only.
+
+
 ## [2026-12-08] dreaming group | saturation — checkpoint pool 3 articles, all skip, Takes=0
 
 **Checkpoint** (run 20261208T180030Z, range 12-01..12-08): 3 articles only, no newsletters, 245 recent raws.
