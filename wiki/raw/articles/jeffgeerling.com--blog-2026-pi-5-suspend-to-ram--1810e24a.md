@@ -1,0 +1,77 @@
+---
+title: "The Raspberry Pi 5 can FINALLY go to sleep"
+url: "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/"
+fetched_at: 2026-12-08T10:00:22.020430+00:00
+source: "jeffgeerling.com"
+tags: [blog, raw]
+---
+
+# The Raspberry Pi 5 can FINALLY go to sleep
+
+Source: https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/
+
+The Raspberry Pi 5
+finally
+has sleep—more specifically,
+Suspend to RAM
+. It's in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712.
+This has been
+possible
+since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023. They told me it wasn't a priority at the time. Apparently 2026 is when it became a priority, and I tested how it works.
+This blog post is an edited transcript from today's video, which you can watch below:
+Before - no sleep
+To observe power draw, I plugged a Raspberry Pi 27W USB-C PD power adapter into port 1 on the
+Dr. PD
+, a USB-C protocol analyzer. t76 sent me a unit to test, and it's expensive but quite useful if you do a ton of work with USB-C Power Delivery.
+During boot, my Pi got up to 3-4 watts, with spikes into 5 or 6 watts while bringing up networking. But it settled in around 2.3 watts idle, booted up to the Pi OS desktop:
+If I shut it down, it goes down to 1.3 watts, which is still a lot. And that's because
+by default
+, the Pi is configured to work with HATs that need some power even when shut down, for compatibility reasons. I actually have a blog post showing you how to go from 1.3 watts to practically nothing, just by
+changing a couple settings in the EEPROM
+.
+How to enable suspend to RAM
+Following the directions in the Raspberry Pi blog post, I updated everything on the Pi 5 using
+apt
+, rebooted, then went into
+raspi-config
+and enabled Beta access under 'Advanced'.
+Then another
+apt full-upgrade
+pulled in some newer packages. I rebooted, and now I have a 'Suspend' option if I choose to shut down from the Pi menu, or I can enter the command
+systemctl suspend
+.
+It works fine, and takes maybe 2s or so to suspend. Wake takes less than 1s, but there are a few quirks—it's not sleep/hibernate like a Mac or Windows PC:
+The power LED on the Pi just goes off. It doesn't do any pulsing or go into amber or anything like that, it's just off (this could change once it's out of beta).
+HDMI output goes away (though plugging in a display or HDMI-CEC commands could trigger a wake)
+The network connection (wired and WiFi) is switched off
+USB devices lose power and can't wake the Pi (so no 'hit spacebar to wake')
+The main way to wake a Pi in this state is via the power button (pressing it once wakes the Pi). You can also work with GPIO, I think, to wake the Pi, but firmware modification may be required for some things to work (since it goes through the RP1 chip).
+You can also set a real-time clock (RTC) timer on the Pi's PMIC to wake the Pi, as their 5-second timelapse camera example does in the announcement blog post.
+More sleep state quirks
+In terms of Wake on LAN, since Ethernet is disabled during suspend, you can't do that, but you could work around that with something like
+Fakewake
+and a little hardware hacking, or you could use the built-in RTC to trigger it to wake up again after a period of time.
+One strange quirk I found: if I log in over SSH, I can stay logged in through a suspend and wake cycle if I don't type anything in while it's sleeping. But if I try doing anything, it'll disconnect—which is fine. Just note that you can't wake the Pi over the network, you
+have
+to trigger it at the Pi.
+One thing I
+haven't
+tested is PCI Express. Raspberry Pi says this works with NVMe SSDs, so it
+should
+just work, but if you boot from USB, that might not work; you'd have to test and see.
+I also tried suspending the Pi while it was playing a YouTube video, and even doing that a couple times, the video picked right back up where it left off, WiFi reconnected... it seems like it's working fine.
+In terms of power, my Pi 5 locked in right at 150 milliwatts, which is even lower than what Raspberry Pi measured,
+and
+lower than when the Pi's shut down, at least with the defaults. But in either case, that's pretty good!
+According to Raspberry Pi engineers, their testing showed some Pis drawing more power, likely due to the silicon lottery—some BCM2712 chips pull more power than others.
+But this power draw makes use cases like a solar-powered timelapse camera even easier, because you don't need as big of a battery. You can put it to sleep between pictures, as long as you're not taking them too frequently.
+Conclusion
+This is a first step. I think if they can get this working here, maybe they can optimize the
+next
+Pi even more, and get USB and Wake on LAN working. Right now the feature is in beta on the Pi 5, and they have
+a forum post where you can put your feedback or get help
+if something's not working right.
+Update
+: Apparently
+Hibernate support
+is also planned, where it can write the RAM contents to disk for a much deeper sleep, at the expense of writing a bunch of data to storage each time.
