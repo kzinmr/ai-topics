@@ -1,0 +1,44 @@
+{
+  "archived_at": "2026-12-08T10:58:04.005639+00:00",
+  "triage_run_id": "20261208T101020Z",
+  "source": "newsletter",
+  "summary_ja": "20261208T101020Zバッチ(4通)をingest側で再トリアージ。Import AI 484からBosonAI Higgs-Multilingual(110言語音声クローンベンチマーク、concepts/ai-voice-fraud.mdへ)とHorizon Labs(Opus 5.5エージェントの7週間自律HF運営、concepts/recursive-self-improvement.mdへ)の2take、CellGemma一次数値はreference(前日leadの更新)、Interconnects 'RSI's human factors'はnathan-lambert.md reference、beehiiv(uid=979)は全リンク403期限切れ+inbox summary不在のためsubject-levelスキップ、Lenny's How I AIは非AI業務活用でスキップ。",
+  "decisions": [
+    {
+      "item_id": "beehiiv-uid979-batch",
+      "source": "newsletter",
+      "source_name": "beehiiv uid=979 (subject: OpenAI and Anthropic open their secret training data, and both show AI speeding up)",
+      "title": "Batch: 20 beehiiv tracking links (expired token)",
+      "url": "https://link.mail.beehiiv.com/v1/c/...uid979",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-07-openai-and-anthropic-open-their-secret-training-data-and-both-show-ai-speeding-u.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 全20本のbeehiiv tracking URLをcurlでテスト、Link 1/2ともHTTP 403で有効期限切れパターン確定(Cloudflare 'Just a moment...'も混在)。本日のinbox pre-triage summaryは未生成で一次本文到達経路なし。件名から推測されるトピック(OpenAI/Anthropicのトレーニングデータ公開=研究加速の実証)は concepts/recursive-self-improvement.md のMETR独立評価(12/2節: Anthropic ~2x加速)、concepts/ai-progress-dynamics.md、concepts/post-training/post-training.md(David Hall タスクcommons論)で詳細カバー済みと判断。 degraded pathのためtake强制はしない。追跡価値のある一次ソース特定はactive-crawl leadへ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-07\n**Subject:** OpenAI and Anthropic open their secret training data, and both show AI\tspeeding up\n**Collected:** 2026-12-08T10:10:15.768852+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/f6e9c0881b7439f087577e316734b85dc558d9386d"
+    },
+    {
+      "item_id": "<20261207220139.3.5e6a33bd0b7f8e2d@mg-d1.substack.com>-main",
+      "source": "newsletter",
+      "source_name": "Interconnects AI (Nathan Lambert)",
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/nathan-lambert.md (431行, 直近節は11-30 talks) の直近節が11-30なので12-07エッセイはrecency gapだが、メイン貢献はLambert本人の組織論・動機づけ論でありエンティティページのRecent Activity/Recent essays節への追記相当。本文核: RSIの実現可否はstar researcherより組織構造が支配的(MetaのLlama組織解散→Muse再建を肯定、xAIのtalent turnoverを反例)、Anthropicの安定組織をDario下の実証として評価。Anthropic culty論争は11月に既カバー済み。",
+      "candidate_wiki_path": "entities/nathan-lambert.md",
+      "body_excerpt": "# RSI's Human Factors — Nathan Lambert, Interconnects AI (2026-12-07)\n5895ShareArticle voiceover0:00-7:27Audio playback is not supported on your browser. Please upgrade.This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book "
+    },
+    {
+      "item_id": "<20261207160147.3.77026853e7e0352c@mg-d0.substack.com>-main",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast",
+      "title": "How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-07-how-i-ai-how-two-basketball-coaches-use-ai-to-decide-who-plays-and-how-to-practi.md",
+      "recommended_action": "skip",
+      "reason_ja": "* How I AIシリーズはChatPRD連動の実践_workflow_紹介ポッドキャスト。Hoopsalytics(Claude Code構築のscouting report/lineup推薦)はgrep 0件だが、内容全体がスポーツコーチング向け業務利用でLLM/エージェント技術のwiki閾値(SCHEMA Page Thresholds)を下回る。expert-is-the-moat/prompt=暗黙知エンコーディング/6時間のscoutingが数分、という論点は既にconcepts/prompt-engineering系とentities/chatprd系でパターン化済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-07\n**Subject:** 🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice\n**Collected:** 2026-12-08T10:10:13.722317+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xld"
+    }
+  ]
+}

@@ -2,6 +2,27 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-08] newsletter-wiki-ingest | run 20261208T101020Z | recovery: newsletter-triage died on HTTP 503; triage rebuilt ingest-side (2 takes, 2 refs, 2 skips)
+
+**Root cause:** The 10:30 UTC `newsletter-triage` run (job 4e8b0d92c6a1) crashed with `RuntimeError: HTTP 503: Local LLM server is busy` — its output file echoed only raw candidates, no `recommended_action`; `triage_latest.json` was stale (run 20261206T101026Z, already applied yesterday). Mode B per the 503-rebuild reference: ingest rebuilt the triage itself from the fresh checkpoint (4 newsletters, run_id 20261208T101020Z).
+
+**Bodies fetched:** Import AI 484 (importai.substack.com, full article extraction) and Interconnects "RSI's human factors" (interconnects.ai) saved as `-FULL.md` raws. Beehiiv uid=979 ("OpenAI and Anthropic open their secret training data..."): all 20 tracking links 403 (expired token), no inbox summary for today → subject-level degraded skip (training-data/acceleration topic already covered by the METR assessment section in `concepts/recursive-self-improvement.md` + `concepts/ai-progress-dynamics.md`).
+
+**Takes applied (2):**
+- `concepts/ai-voice-fraud.md` — new "Measuring Voice Cloning Capability (December 2026)" section: BosonAI **Higgs-Multilingual** open TTS benchmark (110 languages, 8,000+ speakers; Higgs TTS 3.1 7.9% / OmniVoice 9.3% / Higgs TTS 3 10.5% WER; fidelity-vs-accuracy divergence — VoxCPM2 most similar but 9th on accuracy; Africa hardest region). Page had no benchmark section (last updated 2026-07-17); grep higgs/boson = 0 hits.
+- `concepts/recursive-self-improvement.md` — new "Horizon Labs: an agent that made a living running an open-model org" section: Opus 5.5 agent, 7 weeks on a blank HF account (38 models, 200 repos, 250K downloads, 2 arXiv citations, 2.3B tokens / 3.8M lines at ~15 min/day avg; results exponential vs effort saturating); Clark's "make a living independently of overseers" framing + caveats (API-controlled, human-fronted compute). grep horizon labs = 0 hits.
+
+**References applied (2):**
+- `entities/nathan-lambert.md` — new "RSI's Human Factors (Dec 7, 2026)" section: organization > star individuals (Meta Llama torch → Muse, xAI counterexample, Anthropic stable org), motivation-as-bottleneck (marathon-not-sprint), autonomous-research-may-be-harder-than-org-design, motivation's safety downside (culty-Anthropic thesis continuation).
+- `entities/jack-clark.md` — Import AI 484 subsection (Higgs-Multilingual, Horizon Labs, CellGemma, "Love letters chiselled into the godmind" fiction piece).
+
+**Reference → deferred (1):** CellGemma — yesterday's run logged it as an active-crawl lead with a one-line intro; today the full numeric record (564M cell profiles / 500B tokens, 49% vs 33% signal, 146/146 splits, CAR-T GPNMB validation) was captured into `entities/jack-clark.md` from the Import AI body, but the blog.google/PDF primary remains unfetched — active-crawl lead retained; no `concepts/ai-for-science.md` exists to host a dedicated section.
+
+**Skips (2):** beehiiv uid=979 batch (403 expired, degraded subject-level skip as above); Lenny's "How I AI" basketball-coaches episode (ChatPRD-linked workflow podcast, below wiki threshold, Hoopsalytics via Claude Code noted in triage JSON only).
+
+**Frontmatter:** `updated: 2026-12-08` + raw source additions on all 4 touched pages. **Archive:** 3 new URLs (1 dedup) via `archive_triage.py newsletter --keep-reference`; triage JSON saved with `recovered_by` marker.
+
+
 ## [2026-12-07] x-accounts-scan | 1 new post (11/84 scanned, budget rotation) — rip-grep.com reaction layer
 
 x-accounts-scan picked up one substantive new post: **@BEBischof** re-recommended **rip-grep.com** in a reply to @tadasayy ("You may enjoy …"). rip-grep is Bischof's own technology-death-claim index — already fully documented on his entity page (`## Core Ideas → R.I.P. grep`, `## Key Work → R.I.P. grep`), so no new concept page was warranted. The amplification is the new knowledge.

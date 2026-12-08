@@ -2,12 +2,13 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-03
+updated: 2026-12-08
 type: entity
 aliases:
   - natolambert
   - nathan-lambert
 sources:
+  - raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md
   - raw/newsletters/2026-11-14-open-source-ai-without-jensen-body.md
   - raw/newsletters/2026-10-30-was-i-wrong-about-open-models-cyber-risks.md
   - raw/newsletters/2026-10-25-interconnects-podcast-kimi-k3-1-pro-new-cyber-reality-muse-musings.md
@@ -403,6 +404,17 @@ and Fireworks Forge on how open models win economically (convergence on "open po
 products, fragmented economics). The talks close with his reflections on **RSI** — how academics should react,
 which of his projects are near-automatable, what parts of science are lasting, and how his job changed.
 Raw: `raw/newsletters/2026-11-30-my-recent-talks-on-the-state-of-post-training-open-models.md`.
+
+## "RSI's Human Factors" (Dec 7, 2026)
+
+Interconnects essay arguing the AI industry has a blindspot for the **human factors** of frontier progress: RSI-style acceleration depends as much on organizational structure and human motivation as on model capability. Core claims from the body:
+
+- **Organization > star individuals**: the consensus that Google was doomed after Jeff Dean / Noam Shazeer departures was wrong; **Meta was right to torch the politically infighting Llama org** to reboot on the "more fruitful path with Muse," while **xAI is the counterexample** — one too many talent-turnover batches. If Anthropic keeps winning, he weights "their brilliant, stable organizational structure downstream of Dario" over individual researchers.
+- **Motivation as bottleneck**: status, personal competition, and long consistent hours drive progress more than money (already solved for most frontier researchers) — the Altman–Amodei rivalry and the Gemini team's post-SemiAnalysis "doom consensus" motivation are his examples; building AI success is "a marathon, not a sprint," four years in.
+- **Autonomous-research may be harder than org design**: integrating autonomous agents for RSI-style improvement "may prove a harder problem at scale than designing a productive organization for humans building models" — expect token spend to rise with linear/diminishing returns. He rejects the software-only-singularity-next-year picture: researchers' "feet up in 12 months" gets very low probability.
+- **Motivation's safety downside**: the desire to win degrades calibration and safety — his earlier "Anthropic is less safe than OpenAI/Gemini" argument (narrow belief distribution, "calling Anthropic a cult is not crazy") is the same thesis continued; the competitive curse makes pacing/coordination messier.
+
+Raw: `raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md` (post: interconnects.ai/p/rsis-human-factors). See [[concepts/recursive-self-improvement]] for the capability-side RSI record this essay counterpoints.
 
 ## Related
 

@@ -1,7 +1,7 @@
 ---
 title: "Jack Clark"
 created: 2026-05-05
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
 tags: [person, company, anthropic, safety, prediction, governance]
 sources:
@@ -11,6 +11,7 @@ sources:
   - raw/newsletters/2026-08-03-import-ai-467-self-sustaining-ai-viruses-pacing-ai-progress-confusion-about-ai-a.md
   - raw/newsletters/2026-08-10-import-ai-468-23-rsi-ideas-posttrainbench-and-how-trust-and-transparency-interpl.md
   - raw/newsletters/2026-10-19-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun.md
+  - raw/newsletters/2026-12-07-import-ai-484-FULL.md
 ---
 
 # Jack Clark
@@ -125,6 +126,17 @@ Core argument — **the Singularity has already begun**, because AI now operates
 Clark also foregrounds his own **dual role** — as "a narrator of what is happening in AI, a principal agent behind what is happening in AI, and a translator between many communities" — and stresses he takes that responsibility "extremely seriously." This self-positioning as narrator/agent/translator is a recurring motif in his 2026 writing and situates the speech within his pacing/collective-action themes ([[events/2026-07-29-rsi-pace-letter]]).
 
 See [[raw/newsletters/2026-10-19-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun.md]] and the primary post at [importai.substack.com](https://importai.substack.com/p/import-ai-477-in-which-i-tell-the).
+
+### Import AI 484 (Dec 7, 2026): autonomous research, voice cloning, cell LLMs
+
+Issue 484 (shorter than usual, family illness) covers three research stories plus a fiction piece:
+
+- **BosonAI Higgs-Multilingual** — open TTS benchmark for zero-shot voice cloning in 110 languages (8,000+ speakers); Clark frames it as a "phisher's paradise" capability indicator. Captured in [[concepts/ai-voice-fraud]].
+- **Horizon Labs 8-week case study** — an Opus 5.5 agent autonomously ran a Hugging Face org (38 models, 250K downloads, working ~15 min/day); Clark's read: a proxy for AI systems "making a living" independently of human overseers, toward "a sustainably independent superintelligence." Captured in [[concepts/recursive-self-improvement]].
+- **Google DeepMind CellGemma** — a small open-weights LLM simulating single-cell transcriptional responses (564M cell profiles / 500B tokens) for drug discovery, validated in the lab on CAR-T sensitization via GPNMB upregulation; Clark ties it to accelerating science toward the singularity.
+- **"Love letters chiselled into the godmind"** — a fiction piece (inspired by *This Is How You Lose the Time War*) about lovers smuggling letters into a frontier model's pre-training corpus to make it empathize with them — an illustration of how small amounts of pre-training data can steer model behavior.
+
+Raw: `raw/newsletters/2026-12-07-import-ai-484-FULL.md` (post: importai.substack.com/p/import-ai-484-semi-autonomous-ai).
 
 ## Writing Style
 Clark writes with a distinctive combination of technical precision and literary flair. His newsletter intros often set context through historical analogies or science fiction references before diving into data. He is notably willing to make concrete, falsifiable predictions with explicit probability estimates.

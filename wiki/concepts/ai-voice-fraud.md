@@ -1,10 +1,10 @@
 ---
 title: "AI Voice Fraud"
 created: 2026-07-17
-updated: 2026-07-17
+updated: 2026-12-08
 type: concept
 tags: [security, voice-ai, safety, deepfakes, fraud]
-sources: [raw/articles/2026-07-15_ai-voice-fraud-three-second-theft.md]
+sources: [raw/articles/2026-07-15_ai-voice-fraud-three-second-theft.md, raw/newsletters/2026-12-07-import-ai-484-FULL.md]
 contradictions: []
 ---
 
@@ -76,6 +76,20 @@ Defences against AI voice fraud are evolving but remain partial:
 - **AI Detection Tools**: Real-time deepfake audio detection is an active research area, but detectors face an arms race against improving synthesis models.
 - **Banking Safeguards**: Banks are beginning to train staff to recognise voice fraud patterns and implement cooling-off periods for large cash withdrawals.
 - **Public Awareness**: The most effective near-term defence is education — making people aware that any voice on a call can be synthetic, and that emotional urgency is a red flag.
+
+## Measuring Voice Cloning Capability (December 2026)
+
+Capability-side measurement of the cloning threat arrived in December 2026 via Import AI #484: **Higgs-Multilingual**, an open-source text-to-speech benchmark from startup **BosonAI** for zero-shot voice cloning across **110 languages** with reference recordings from **8,000+ speakers** — the largest language coverage combined with a healthy per-language clip diversity (rivals cover fewer languages at equivalent scale, or equal languages with fewer clips). Task: given a short recording of a speaker, generate a new sentence in that voice; scored on word error rate (WER) and speaker similarity.
+
+Key findings (from the BosonAI blog post as summarized by Jack Clark):
+
+- **WER ranking is mostly language coverage**: the top three — Higgs TTS 3.1 (7.9%), OmniVoice (9.3%), Higgs TTS 3 (10.5%) — support nearly all 110 languages.
+- **Every model degrades on lower-resource languages**, supported or not; Africa (home to most of the benchmark's lowest-resource languages) is one of the two hardest regions for every model.
+- **Cloning fidelity and accuracy diverge**: OmniVoice and VoxCPM2 sound most like the reference speakers, yet VoxCPM2 ranks ninth on accuracy — a model can impersonate convincingly while producing wrong content.
+
+Why it matters for this page: benchmarks like this quantify how widely available voice-spoofing capability has become — a few seconds of reference audio now suffices to clone an identifiable voice across most major languages, which is the raw material for every attack vector above. Clark frames it explicitly as a "phisher's paradise" indicator of how easily criminals can mimic a target with relatively few recordings.
+
+Sources: BosonAI blog (https://www.boson.ai/blog/higgs-multilingual), arXiv:2610.03448; Import AI #484 (Jack Clark, 2026-12-07), `raw/newsletters/2026-12-07-import-ai-484-FULL.md`.
 
 ## Broader AI Safety Context
 

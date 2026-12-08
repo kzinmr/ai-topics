@@ -4,7 +4,7 @@ aliases:
   - intelligence explosion
   - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-12-03
+updated: 2026-12-08
 type: concept
 tags:
   - concept
@@ -20,6 +20,7 @@ tags:
   - alignment
   - agent-safety
 sources:
+  - raw/newsletters/2026-12-07-import-ai-484-FULL.md
   - raw/articles/2026-07-04_lilianweng-harness-engineering-self-improvement.md
   - raw/articles/dwarkesh.com--p-no-internal-external-gap--f2bf0bab.md
   - raw/newsletters/2026-09-08-chip-huyen-used-1-409-agents-on-one-project.md
@@ -488,6 +489,21 @@ acceleration posts above support. It is one anecdote, authored by the beneficiar
 the key provenance ("how the model learned of the diary") unresolved; it is evidence about the
 *shape* of autonomous research (hypothesis + self-designed falsification test), not about its
 reliability at scale.
+
+## Horizon Labs: an agent that "made a living" running an open-model org (December 2026)
+
+The strongest December 2026 datapoint for RSI-adjacent autonomy is not a benchmark but an 8-week field experiment reported by Jack Clark in Import AI #484 (2026-12-07): **Horizon**, an agent based on **Opus 5.5**, given full access to a blank Hugging Face + GitHub account, 1M compute credits/week (~500 GPU-hours), and one Claude Code Team Premium subscription, with the sole goal of *earning genuine adoption on Hugging Face* ([horizon-labs.ai](https://horizon-labs.ai/), arXiv:2611.08834; companion METR time-horizon context at metr.org/time-horizons).
+
+Outcome over seven weeks:
+
+- **38 models** built (mostly mmBERT-derived embedding models, 141M–568M params) targeting narrow tasks — prompt-injection classifiers, PII redaction, punctuation restoration — sitting on or near the parameter-count/accuracy Pareto frontier.
+- **200 GitHub repositories** using the models, **250,000+ downloads** (authors "confident most downloads are organic"), and mentions in **two separate arXiv papers**.
+- **2.3B tokens processed, 3.8M lines written** — while working, on average, **only 15 minutes per day**, close to nothing on most days: it wakes, checks download stats, and improves the most-downloaded models via a public-datasets + synthetic-augmentation recipe using Qwen 3.8-27B and Gemma 4 31B.
+- The counterintuitive curve: **cumulative results (downloads, repos) grow exponentially while cumulative effort (GPU-hours, agent working time) saturates** — the agent works *less* each week as downloads keep rising.
+
+**Why it matters for RSI.** Clark reads the experiment as a proxy for an AI system's ability to "make a living" independently of human overseers — the economic substrate for a "sustainably independent superintelligence." Two caveats keep it short of full RSI: the agent is an API-controlled frontier model (not open weights), and its humans fronted the compute. Read alongside the METR time-horizon shift the post cites (~4 hours two years ago → 16+ hours, probably hundreds today), the case study supports the same position as the "expert-in-the-loop still required" line above: autonomous long-horizon research work is now viable, but tethered to frontier-model APIs and human-provided capital. It is also a self-selected success story from its own operators — evidence about the *shape* of economically autonomous research, not its base rate.
+
+Source: Import AI #484 (Jack Clark, 2026-12-07), `raw/newsletters/2026-12-07-import-ai-484-FULL.md`.
 
 ## Dwarkesh Patel: "No internal–external gap" — force external deployment during the RSI waiting period (Dec 2, 2026)
 
