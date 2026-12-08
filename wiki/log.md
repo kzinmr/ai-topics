@@ -4357,3 +4357,8 @@ research-grade pages from genuinely uncovered material:
 
 - Delivered: CNAS "Sovereign Agents" (Dec 6, HN 113pts) stress-tested against 2026-H2 containment-escape incidents. Archived `inbox/trending-reports/hot-post-2026-12-08-0930.md`.
 - Links used: concepts/sovereign-agents, concepts/ai-agent-safety-incidents, concepts/instrumental-monitor-evasion, entities/martin-alderson, events/2026-10-23-openai-offline-frontier-rl-2026. Checks: NO_SLOP_FOUND / 0 MISS / NO_TYPO.
+
+## 2026-12-08 22:30 UTC — x-accounts-scan
+- Scanned 11/84 tracked X accounts (request budget 12); 1 new substantive post: Philipp Schmid (@_philschmid) pointing at https://huggingface.co/j-raghavan/s1-gemma4-26b-decision.
+- Saved raw model card to `raw/articles/huggingface.co--j-raghavan-s1-gemma4-26b-decision--b3f1c0a2.md`.
+- Updated `concepts/system-one-models.md`: new section "s1: an open calibrated System One on Gemma 4 (2026-12-07, community)" — Gemma 4 26B-A4B-it LoRA on 101,470 typed decision rows; JevBench 0.808/0.817 vs closed Jev 1.13 0.835/0.856; 45/53 prompt injections caught with 0 false alarms; McNemar p=0.0005 vs untuned base; vLLM FP8 median 27 ms/decision.

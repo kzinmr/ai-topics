@@ -1,7 +1,7 @@
 ---
 title: "System One Models (Fast Structured-Decision LLMs)"
 created: 2026-09-20
-updated: 2026-11-29
+updated: 2026-12-08
 type: concept
 tags: [model, structured-outputs, inference-speed, classifiers, model-routing, token-economics, small-models, decision-centric, probabilistic, real-time, sgnt, jev, ai-industry-economics, evaluation]
 sources:
@@ -16,6 +16,7 @@ sources:
   - raw/articles/2026-10-19_cloudflare-clairic-extraction-model.md
   - raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-your-llm-judge-is-hallucinating-too--DQwcuXgA.md
   - raw/articles/youtube.com--watch-2026-nov-28-ai-engineer-autocomplete-for-actions-system-one--5hhlNHRV.md
+  - raw/articles/huggingface.co--j-raghavan-s1-gemma4-26b-decision--b3f1c0a2.md
 confidence: medium
 ---
 
@@ -169,6 +170,39 @@ System-Two. This is a useful counterweight to the "no moat" skepticism above —
 agentic workflows into 11k orgs, the binding constraint is *per-step latency and unit cost across millions
 of routine actions*, where a single-pass decision model beats any prefill trick wrapped in bespoke
 serving code.
+
+## s1: an open calibrated System One on Gemma 4 (2026-12-07, community)
+
+Philipp Schmid surfaced **s1-gemma4-26b-decision** (j-raghavan, Hugging Face) while replying to a Google
+DeepMind / Gemma thread — "Seems like the community is already training some." It is the most rigorous
+open reproduction so far of the Jev contract on an *open base model*: **Gemma 4 26B-A4B-it** (MoE, 26B total /
+~4B active) LoRA-fine-tuned on **101,470 typed decision rows** and merged. Unlike the openjev-sglang retrofit
+(which fakes decision behaviour with a prefill + logprob trick), s1 is genuinely trained for calibrated
+single-pass decisions, and reports the three question types of the Jev interface — `choice`, `noul` (yes/no),
+`score` — returning a probability per option in one forward pass.
+
+Reported held-out results (JevBench 1,700-case subset, raw / dev-calibrated):
+
+| System | JevBench | Custom structured | Prompt injections caught / false alarms |
+|---|---|---|---|
+| **s1** (bf16) | **0.808 / 0.817** | **0.971 / 0.981** | **45/53, 0** |
+| Gemma 4 26B-A4B untuned | 0.770 / 0.799 | 0.948 / 0.960 | 35/53, 0 |
+| s1, Ollama int4 (laptop) | 0.801 / 0.804 | 0.966 / 0.981 | 46/53, 0 |
+| Jev 1.13 (closed) | 0.835 / 0.856 | — | — |
+
+Methodological details worth noting: McNemar p = 0.0005 against the untuned base; calibrators fitted on dev
+splits only; raw ECE 0.083 vs Jev's 0.081; FP8-through-vLLM and int4-through-Ollama are both evaled against
+bf16 with paired tests (differences "under about ±1.5 points are within noise"). Per-decision latency: median
+27 ms (FP8) / 39 ms (bf16) on one RTX PRO 6000. The card also documents two easy footguns: the prompt **must
+start with `<bos>`** (−3 pts otherwise) and must be loaded with `Gemma4ForConditionalGeneration`, not a plain
+causal-LM class.
+
+Positioning: s1 closes the calibration gap that Goedecke identified as the one place a bespoke model beats a
+wrapper (his Qwen clone degraded on high-cardinality tasks where Jev "benefits from being specifically trained
+to give confidence estimates"), yet still trails closed Jev by ~3 pts on JevBench. Code, training data and
+leaderboard are all Apache-2.0/open ([repo](https://github.com/j-raghavan/s1-decision-model)), making it the
+strongest available starting point for teams that want a self-hosted decision model instead of a hosted API.
+Source: [[raw/articles/huggingface.co--j-raghavan-s1-gemma4-26b-decision--b3f1c0a2]].
 
 ## Related
 - [[entities/typesafe-ai|TypeSafe AI]] — the lab behind Jev
