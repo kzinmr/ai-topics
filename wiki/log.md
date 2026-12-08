@@ -23,6 +23,22 @@ No new pages, no index.md changes (all pages already indexed). `updated: 2026-12
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-08] dreaming group | saturation — checkpoint pool 3 articles, all skip, Takes=0
+
+**Checkpoint** (run 20261208T180030Z, range 12-01..12-08): 3 articles only, no newsletters, 245 recent raws.
+
+**Duplicate check**: all 3 candidates verified as already handled by sibling jobs; no gaps to fill.
+
+| Candidate | Status | Details |
+|-----------|--------|---------|
+| OpenAI+Anthropic joint statement on cryptography (Dec 5) | Already covered | blog-wiki-ingest (log L367) added full Dec-5 section to `concepts/nsa-post-quantum-migration-advisory.md` (independent weakness discovery, NIST-PQC unaffected, H1-2027 migration pull-forward, Goldwasser quote); `concepts/anthropic-lattice-cryptography-result.md`, `ai-cryptographic-vulnerability-discovery`, `cryptographic-capability-concealment` cover the thread |
+| Datasette Agent advent Day 4 (Willison, Dec 5) | Already covered | 160-line `entities/datasette-agent.md` exists; raw is a link-blog video-intro stub (Datasette Charts annotation mention only), no new technical facts |
+| LWN "Security updates for Friday" | Skip — non-AI | Routine distro security errata table |
+
+**Triage**: 3-decision skip JSON saved to `cron/data/dreaming/triage_latest.json` (source: dreaming).
+**Archive**: `archive_triage.py dreaming --keep-reference` → "All items already archived (dedup)", archived: 0 — all 3 URLs confirmed present in umbrella `archive_index.json` (3,658 URLs). Absolute saturation; no wiki changes this cycle.
+
+
 ## [2026-12-08] newsletter-wiki-ingest | run 20261208T101020Z | recovery: newsletter-triage died on HTTP 503; triage rebuilt ingest-side (2 takes, 2 refs, 2 skips)
 
 **Root cause:** The 10:30 UTC `newsletter-triage` run (job 4e8b0d92c6a1) crashed with `RuntimeError: HTTP 503: Local LLM server is busy` — its output file echoed only raw candidates, no `recommended_action`; `triage_latest.json` was stale (run 20261206T101026Z, already applied yesterday). Mode B per the 503-rebuild reference: ingest rebuilt the triage itself from the fresh checkpoint (4 newsletters, run_id 20261208T101020Z).
