@@ -1,3 +1,17 @@
+## [2026-12-08] watchdog | blog chain recovery — 3 Dec-7 triage takes applied (seangoedecke/borretti/diallo)
+
+**Alert:** pipeline_watchdog flagged blog chain `ingest_ok_but_triage_failed`. Root cause: 10:20 UTC blog-triage (job 58c2f4a7e1bd) crashed on `HTTP 503: Local LLM server is busy` (one-off, same class as today's newsletter 503 already recovered); downstream blog-wiki-ingest then died on `Response truncated due to output length limit` while processing the echoed malformed output.
+
+**Recovery:** triage_latest.json was stale (run 20261207T101013Z, 6 take / 3 reference / 10 skip, never applied by the crashed ingest). Status check of the 6 takes: llm-ui-smells (active-crawl 12-07), Sierra multilingual (entities/sierra + dreaming), Ramp browser-automation (log link-card stub) = covered. The remaining 3 takes were applied watchdog-side:
+
+- `entities/seangoedecke-com.md` — Timeline row + sources + References line for "Relentless positivity in big tech companies" (Dec 7): positivity-as-reflex (boxer shell-up), the senior-VP positive-"no" template, strategic positivity-slips, self-alienation-vs-professionalism tradeoff. Companion to the existing "You should never be angry at work" section.
+- `entities/fernando-borretti.md` — Timeline row + sources for "Born Against" (Dec 7): Antigone/Sophocles anti-fatalism argument against AI-inevitability discourse (Greer lack-of-agency quote, passive-voice lab culture, handoverism-as-surrender, duty-to-ancestors). Cross-noted vs the distinct Michael Fogus "Born Against" already on concepts/anti-llm-sentiment-hobby-programming.
+- `entities/ibrahim-diallo.md` — New Core Ideas subsection "We Are Still Trying to Hire Software Engineers" (Dec 7): hiring-side rebuttal to AI-junior-replacement narrative, Claude-subscription refraction, exhaustion mechanism, self-critical capability concession. Sources + References entry.
+
+No new pages, no index.md changes (all pages already indexed). `updated: 2026-12-08` on all 3 pages. 0 SCHEMA tag changes. Index/log verified clean pre-run (validate_index.py exit 0, single H1, no orphan ### lines). 2 NYT unsaved articles (Daring Fireball relays) remain non-actionable paywall skips.
+
+---
+
 ## [2026-12-08] trending-topics | 2026-12-08 scan
 
 - 1 new concept page: `concepts/cohere-transcribe-2.md` (Apache-2.0 open-weight ASR, Open ASR LB top open model; minted `speech-recognition` tag on SCHEMA Models line)

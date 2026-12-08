@@ -10,6 +10,7 @@ sources:
   - https://x.com/dialloibu
   - raw/articles/idiallo.com--blog-how-many-tokens-did-you-burn-today--4c0adac9.md
   - raw/articles/idiallo.com--byte-size-buying-ai-for-your-company--ff4b5be1.md
+  - raw/articles/idiallo.com--blog-we-are-still-hiring-software-engineers--e6fa3b4d.md
 ---
 
 # Ibrahim Diallo
@@ -93,6 +94,11 @@ Beyond writing, Diallo is a working lead software engineer:
 - **SimplyFrame** — A web framework he's used for every project over 5-6 years
 - **Multiple projects in PHP, JavaScript, and web development**
 - **Raspberry Pi project** — A client-side app tracking his kids' daily schedule and motivating chores
+
+### "We Are Still Trying to Hire Software Engineers" (Dec 7, 2026)
+
+Diallo's rebuttal to the "AI replaces junior developers" narrative, written from the hiring side: **"AI didn't take your job, we are doing it ourselves."** His argument is structural, not capability-based — on an aging product he doesn't need fast typing, he needs someone who can own the product and understand its risks, and the job description gets "refracted right back to us as a Claude subscription" after passing through layers of excited managers. The exhaustion mechanism: when the junior is replaced, the senior does the junior's job with AI; when the senior isn't hired, the remaining engineer does the senior's job with AI; when the manager automates himself, his AI-generated documents must be fed back into an AI to decipher. "All the time gained is used to do the job we aren't hiring you for." Notably self-critical on capability: he concedes everything a junior — and arguably a senior — does can now be done with AI; the bottleneck is responsibility and experience, plus the metrics-vs-reality gap (a junior's layoff looked impact-free to management but tanked resolved-ticket productivity).
+Source: [[raw/articles/idiallo.com--blog-we-are-still-hiring-software-engineers--e6fa3b4d.md]]
 
 ## Entrepreneurial Ventures
 
@@ -233,4 +239,5 @@ See above — Diallo's "How Many Tokens Did You Burn Today" essay (May 2026) dra
 - ["How Many Tokens Did You Burn Today"](https://idiallo.com/blog/how-many-tokens-did-you-burn-today) (May 2026)
 - ["We Are Not Going to Agree on AI"](https://idiallo.com/blog/we-are-not-going-to-agree-on-ai) (May 2026)
 - ["Editing my LLM assisted Articles"](https://idiallo.com/byte-size/editing-llm-assisted-articles) (May 2026)
+- ["We Are Still Trying to Hire Software Engineers"](https://idiallo.com/blog/we-are-still-hiring-software-engineers) (Dec 2026)
 - [idiallo.com/aboutme](https://idiallo.com/aboutme.html)

@@ -2,12 +2,13 @@
 title: "Sean Goedecke"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-04
+updated: 2026-12-08
 type: entity
 sources:
   - raw/articles/seangoedecke.com--what-requirements-dont-you-have--b9347116.md
   - raw/articles/seangoedecke.com--software-is-slow-because-of-bad-design-not-slow-languages--4c48f523.md
   - raw/articles/seangoedecke.com--you-should-never-be-angry-at-work--943567d1.md
+  - raw/articles/seangoedecke.com--relentless-positivity-in-big-tech-companies--31b90793.md
   - raw/articles/seangoedecke.com--how-to-keep-thinking--faf73de6.md
   - raw/articles/seangoedecke.com--the-just-say-no-engineer-was-a-zirp-phenomenon--542e9446.md
   - raw/articles/seangoedecke.com--prompts-are-technical-debt-too--2bd50f80.md
@@ -88,6 +89,7 @@ His writing philosophy is evident in his book's distribution model: **print at c
 || **2026-07-06** | Publishes "C2PA only works if everything is signed" — companion piece to text watermark analysis. PKI-based C2PA signing examined through 6 critical lenses: all-image signing catch-22 (only 600/900K images signed/year), social media manifest stripping (tens-to-hundreds KB overhead per file), 26-certificate trust list bottleneck, local key management problem, safety theater risk for technically naive audiences, and non-image content applicability limits. Concludes C2PA is structurally sound but useless until universal camera+SNS adoption is achieved. → [[concepts/synthid#C2PA Limitations and Critique — Sean Goedecke's Analysis]] |
 | **2026-06-27** | Publishes "AI inference is obviously profitable" — A100 cost calculation ($1/M tokens), 70-80% gross margin analysis, rebuttal to VC-subsidy thesis. → [[concepts/ai-industry-financial-sustainability]] ||
 | **2026-06-14** | Publishes "AI GPUs live longer than three years" — thorough debunking of the "GPUs only last three years" meme. Oak Ridge Summit supercomputer 95%+ survival at 3 years; AWS has never retired an A100. Draws critical distinction between physical and economic lifespan. → [[concepts/ai-industry-financial-sustainability]] |
+| **2026-12-07** | Publishes "Relentless positivity in big tech companies" — positivity as reflex, defense mechanism, and political tactic: boxers "shell up" analogy, heart-emoji reacts on "oh my god" messages, the senior-VP positive-"no" template (all affirmations vague: "hope"/"explore"/"next year"), strategic positivity-slips for rapport, and the "deliberate self-alienation vs professionalism" tradeoff. Companion piece to "You should never be angry at work". |
 |
 ## Core Ideas
 
@@ -747,3 +749,4 @@ Source: [[raw/articles/seangoedecke.com--ai-mathematics-does-not-rely-on-brute-f
 - seangoedecke.com--build-agents-not-pipelines--43a57b4a
 - seangoedecke.com--llms-reward-expertise--30a0ed12
 - seangoedecke.com--ai-inference-is-obviously-profitable--ac8d2cd6.md
+- seangoedecke.com--relentless-positivity-in-big-tech-companies--31b90793

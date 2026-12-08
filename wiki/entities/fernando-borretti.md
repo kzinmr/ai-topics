@@ -1,9 +1,9 @@
 ---
 title: "Fernando Borretti"
 tags: [person]
-sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md]
+sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md, raw/articles/borretti.me--article-born-against--dd407501.md]
 created: 2026-04-24
-updated: 2026-12-01
+updated: 2026-12-08
 type: entity
 ---
 
@@ -58,6 +58,7 @@ His blog is built with **Emacs, Jekyll, and Sass** on GitHub Pages — a classic
 | 2026 | Publishes "Some Data Should Be Code" — critique of DSL-in-data-format anti-pattern |
 | 2026 | Publishes "There Is No New Aesthetics" — cultural/philosophical essay |
 | 2026 | Publishes "Taking AI Seriously" — essay on the AGI-pilled concept and the Tlön metaphor |
+| **2026-12-07** | Publishes "Born Against" — Antigone/Sophocles reading as an anti-fatalism argument against AI-inevitability discourse: "it was always going to be this way" framing as clean-conscience passivity (Tanner Greer's lack-of-agency observation, passive-voice lab culture, handoverism disavowals as already-surrendered); Antigone vs Ismene as the only two paths; duty to 120 billion ancestors as the reason to resist; "handover is death — the euthanasia of mankind". NOTE: distinct from Michael Fogus's identically-titled "Born Against" (see [[concepts/anti-llm-sentiment-hobby-programming]]). |
 
 ## Core Ideas
 
