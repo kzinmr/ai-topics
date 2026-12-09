@@ -1,7 +1,7 @@
 ---
 title: "AI for Mathematical Theorem Proving and Theoretical Computer Science"
 created: 2026-08-01
-updated: 2026-12-07
+updated: 2026-12-09
 type: concept
 tags:
   - model
@@ -83,6 +83,10 @@ Key points relevant to this concept:
 - **DeepBlue analogy.** Marcus frames it like 1997's Deep Blue vs Kasparov — an amazing but *special-purpose* brute-force result that did not generalize.
 
 This contrasts with the OpenAI Astra results above (single-model, model-generated arguments + Lean certificates) and with [[concepts/claude-fable-jacobian-conjecture|Claude Fable's Jacobian Conjecture]] work. The recurring lesson across all three: Lean/mathlib-style machine-checkable verification is what lets frontier models contribute to math, and that same verifiability is scarce outside formal domains.
+
+### "After Riemann, now abc?" (Dec 8, 2026)
+
+A Dec 8, 2026 beehiiv newsletter in the same AI-skeptic commentary lane reported that **Alpöge says Claude also helped crack the abc conjecture** — the second claimed Claude-assisted open-conjecture solve in under three weeks, while the first remains unverified. Sourcing is degraded: all 20 click-tracker links were expired beehiiv tokens (HTTP 403), so the claim rests on the subject line and the ingest pre-triage summary; **confidence very low**. No peer review, preprint, or Lean/mathlib check has been reported for the abc claim, and the Lean+mathlib infrastructure argument above is only *presumed* to extend to it. The episode sharpens this page's core theme once more: an unverifiable proof is epistemically closer to a benchmark claim than to a theorem — verification, not generation, is the product. See the Dec 8 follow-up section in [[events/2026-11-20-alpoge-riemann-hypothesis-claude]]. ^[raw/newsletters/2026-12-08-after-riemann-now-abc-alp-ge-says-claude-helped-crack-it.md]
 
 ## Cogentic: the multi-agent harness pattern (2026-11-25)
 

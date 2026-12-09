@@ -1925,6 +1925,7 @@
 - [[concepts/context-engineering/context-repositories]] — Context Repositories (Git-based Agent Memory)
 - [[concepts/context-engineering/context-rot]] — Context Rot — LLM degradation over long context; Chroma findings + Paul Hoekstra mechanistic 3-cause model
 - [[concepts/context-engineering/context-routing]] — Context Routing — Query-Based Context Distribution
+- [[concepts/context-engineering/context-portability-standards]] — Context Portability Standards — the Interoperable Context letter (Dec 7, 2026): OpenAI/Microsoft/NVIDIA/Notion commit to MCP / AGENTS.md / Agent Skills / Agent Plugins as the shared substrate for portable agent context, with an explicit memory/personalization privacy carve-out
 - [[concepts/context-engineering/context-window-management]] — Context Window Management
 - [[concepts/context-engineering/index]] — Context Engineering
 - [[concepts/contextmaxxing]] — Contextmaxxing — Better Memory Over Burning More Tokens
@@ -3511,7 +3512,7 @@
 
 ## Events (60 pages)
 
-- [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] — Alpöge–Claude Riemann Hypothesis proof claim (Nov 2026): Levent Alpöge reportedly proves RH with Claude over months; 250K pages, human-driven, leans on Lean + mathlib (2M+ lines); Marcus's DeepBlue analogy, Kahn/Krier 'no margin impact', market unmoved; confidence low (no peer review)
+- [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] — Alpöge–Claude Riemann Hypothesis proof claim (Nov 2026): Levent Alpöge reportedly proves RH with Claude over months; 250K pages, human-driven, leans on Lean + mathlib (2M+ lines); Marcus's DeepBlue analogy, Kahn/Krier 'no margin impact', market unmoved; confidence low (no peer review); Dec 8 2026 follow-up: Alpöge claims Claude also cracked the abc conjecture (unverified, very low confidence)
 - [[events/2026-11-22-pequalnp-agent-fleet]] — pequalnp.com — live coordinated AI agent fleet attacking P vs NP; paste-in prompt for Claude Code/Cursor/Codex/Gemini CLI, one assigned step per agent, every proof through one Lean checker; refuted/ruled-dead tracks public (HN 153, Nov 22 2026)
 - [[events/2026-11-24-sparseup-v2-release]] — SPARSEUP-v2 (Linkup Research, Nov 24 2026) — new SOTA learned-sparse encoder under 150M params: 57.2 nDCG@10 on BEIR-15 matching late-interaction LateOn, best MTEB(eng,v2) sparse score 59.71, ~7× cheaper than SlideOn; three ingredients = sparse contrastive pretraining on 665M pairs + cross-encoder distillation + Matryoshka; Apache 2.0, ModernBERT-base, 8192 tokens. Amplified by Tom Aarsen
 - [[events/anthropic-nasdaq-debut-2026]] — Anthropic Nasdaq debut (ANT, Nov 19 2026) — priced $83/share above range, $81.3B raised ($107.3B incl. greenshoe per Bloomberg), largest IPO ever topping SpaceX, ~$1.5T valuation; HN 1,095p: engineered-pop, lockup-watch, 2.7% of US market cap vs Google's 0.16% at IPO; same-week 'Not a Safe AI Company' coalition + no-bailout protests; Nov 21 S-1 deep read (The Signal): day-one peak $111.53, RSP AI-acceleration threshold 'met' in 8 days, NRR ~900%, SpaceX $120.5B compute, 'Anthropic Direct', ~$132B cash

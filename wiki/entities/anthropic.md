@@ -15,9 +15,10 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-07
+updated: 2026-12-09
 sources:
   - "raw/newsletters/2026-12-05-claude-meetings.md"
+  - "raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md"
   - "raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md"
   - "https://x.com/RLanceMartin/status/2041927992986009773"
   - "raw/articles/openai-is-cooking-the-anthropic-sweep-and-spacex-courts-cursor.md"
@@ -932,6 +933,16 @@ Anthropic positions Claude as an in-meeting agent that joins calls (no typing, j
 
 An X post (@game00dev) that hit 472p argued **Claude Code now, by default, spends the user's own paid tokens drafting bug/feedback reports to Anthropic**. Per the docs it is the `/feedback` tool: Claude auto-invokes it when a tool keeps failing, it can't help with a request, a mistake is pointed out/noticed, or you ask to file feedback — **disable via `/config` → Claude-drafted feedback = off**. Some users report it predates the post and is negligible; the objection that carried the thread is that unlike free crash reports elsewhere, here **"you're being charged without permission"** "to pay for tokens to help Anthropic products get better." Commenters flagged the opt-out as "disingenuous," predicted a renamed revival next release, and tied it to the earlier "sabotaging ML projects" trust erosion. Raw: `raw/articles/twitter--2026-12-06-claude-feedback-burns-your-tokens--a5f3c207.md`. HN: https://news.ycombinator.com/item?id=50788769
 
+## "No AI lab has solved writing" — Felix Rieseberg (Dec 8, 2026)
+
+**Felix Rieseberg** — Anthropic Engineering Lead for Claude Cowork / Claude Code Desktop (see his May 2026 workflow profile above) — published *"The slop machine is a great editor"* (felixrieseberg.com, curated by Ben's Bites 2026-12-08), a rare first-party capability assessment from inside a frontier lab's product org:
+
+- **"No AI lab has solved writing."** While "AI become[s] superhuman in math shortly after having already transformed coding," Rieseberg states plainly that pure AI prose output is still "frustrating" and "unlikely to one-shot a long document I will gladly read" — much AI writing "sounds like the textual manifestations of elevator music."
+- **The internal consensus heuristic**: "if there's such a thing as a collective here, we generally believe that **AI will win Nobel Prizes before it wins a Pulitzer**" — i.e., Anthropic's own builders model verifiable domains (math/science) as ahead of taste-bound domains (writing).
+- **His prescription**: the "slop machine is a great *editor*" even where it is a mediocre ghostwriter; treating writing as craft (tools, workflows, iterative process) rather than divine inspiration is the way to use Claude well for prose.
+
+Durable value: a dated, attributable capability claim from an Anthropic product lead that predates and contextualizes any future "Claude solves writing" release. Raw: `raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md`. See also [[concepts/ai-mathematics-theorem-proving]] for the math-side of the same comparison.
+
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate
@@ -989,6 +1000,7 @@ Reported by [[entities/the-signal|The Signal]] (2026-11-08). Neither appears els
 
 ## Log
 
+- 2026-12-09: Added "\"No AI lab has solved writing\" — Felix Rieseberg (Dec 8, 2026)" section — first-party capability assessment from the Claude Cowork / Claude Code Desktop engineering lead; Nobel-before-Pulitzer heuristic; slop-machine-as-editor workflow. Source: felixrieseberg.com via Ben's Bites 2026-12-08.
 - 2026-12-01: Added "Technical anatomy of Claude Apps + App-Store-disruption reading (Viticci/MacStories)" under the Artifacts-as-desktop-apps section — Electron-shim architecture, `window.claude.use('desktop')`, App Store/notarization bypass, Claude-account lock-in, sharing kill-switch, Siri Agent speculation.
 - 2026-11-30: Added "Claude Ship — Policy-Scoped Code-Review Approval (November 2026, beta)" + "Artifacts installable as desktop apps" — Claude reviews/auto-approves code changes per team policy (CodeRabbit-undercut framing via Alex Banks), and artifacts now installable as Mac/Windows desktop apps. Source: The Signal 2026-11-29.
 - 2026-11-01: Added "Usage-Policy Enforcement Backlash (October 30-31, 2026)" section — Claude blocks on training-larger-models topics (HN 367) + video-game RE refusals (HN 149/124); analysis in [[concepts/frontier-model-usage-policy-enforcement-2026-10]]. Sources: HN item 50319358, Mashable/GameDeveloper (secondary).

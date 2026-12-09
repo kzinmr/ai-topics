@@ -1,57 +1,9 @@
 {
-  "archived_at": "2026-12-09T10:39:41.269237+00:00",
+  "archived_at": "2026-12-09T10:59:48.828986+00:00",
   "triage_run_id": "20261209T101108Z",
   "source": "newsletter",
   "summary_ja": "4ニュースレター（Ben's Bites / Lenny's Newsletter / beehiiv AI懐疑系 / Simon Willison）を判定。take 1件: beehiivの After Riemann, now abc? は2026-11-20のAlpoe-Claude Riemann仮説イベントの直接の続報で、既存イベントページ（69行、11月23日で停止）にabc予想の記載が皆無のため既存ページ更新として採用（全beehiivリンクは403、 inbox要約と件名で判定）。reference 3件: Simon WillisonのCohere Transcribe 2ライブ文字起こしアプリは2026-12-07付記事のSubstack再送であり本文はraw保存済み・概念ページも作成済みのため下格付け（著者エンティティへの追記価値のみ）、Ben's Bites経由のInteroperable Context letterはwiki全文字検索で0ヒットの実質greenfield、 Felix Riesebergのslop-machine論考はAnthropic中核開発者による文章能力評価としてentities/anthropic.mdを強化。skip: Ben's Bites本体のWhamageddon趣味エッセイ、 Lenny'sのマネージャー教育論（AIスコープ外）、 およびSubstack / beehiivトラッカーノイズを集約。",
   "decisions": [
-    {
-      "item_id": "<20261208140242.3.dad0939e97babd2a@mg-d1.substack.com>-2",
-      "source": "newsletter",
-      "source_name": "Ben's Bites (bensbites.com, Substack pub 4379299, Ben Tossell)",
-      "title": "Interoperable Context letter (industry commitment on agent-context portability)",
-      "url": "https://interoperable-context.org/letter",
-      "raw_path": "wiki/raw/newsletters/2026-12-08-i-dunno-why-i-make-some-things.md",
-      "recommended_action": "reference",
-      "reason_ja": "(***) 本文をbensbites.com直ドメインのcurlで復元し、メール内20リンクのうち実体を特定した（UI/トラッカー除く実リンクは9本）。Interoperable Context letterは、エージェントが使う習慣・設定・ドキュメント・指示・スキルをMCP / AGENTS.md / Agent Skills / Agent Pluginsといった既存標準で相互運用可能にし、企業は新しいエージェントを導入する際に既存の指示・スキル・成果物を再作成しなくて済むようにする、というエージェント制作側企業のコミットメントレター。全文をcurlで取得済み（冒頭引用参照）。 wiki横断grepで interoperable-context / Interoperable Context はentities/concepts/events/raw全て0ヒット。concepts/context-engineering/ と concepts/mcp は存在するが、エージェント間のコンテキスト移植性への業界コミットという軸を持たないため実質greenfield。新規conceptsページ（標準互換・ロックイン論・署名企業リスト）を作成する価値あり。署名主体は本文冒頭が示す通りagent標準コミュニティ系なので出典は下流で再確認のこと。",
-      "candidate_wiki_path": "concepts/context-engineering/context-portability-standards.md",
-      "body_excerpt": "# Newsletter Digest - 2026-12-08\n**Subject:** I dunno why I make some things\n**Collected:** 2026-12-09T10:10:57.650320+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYmVuc2JpdGVzLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249Z"
-    },
-    {
-      "item_id": "<20261208140242.3.dad0939e97babd2a@mg-d1.substack.com>-3",
-      "source": "newsletter",
-      "source_name": "Ben's Bites (bensbites.com, Substack pub 4379299, Ben Tossell)",
-      "title": "The slop machine is a great editor (Felix Rieseberg)",
-      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
-      "raw_path": "wiki/raw/newsletters/2026-12-08-i-dunno-why-i-make-some-things.md",
-      "recommended_action": "reference",
-      "reason_ja": "(***) AnthropicでClaude Cowork / Claude Code DesktopのEngineering Leadを務めるFelix Riesebergによる、LLMと文章作成の論考。本文をcurlで全文取得。AIコーディング系の中核開発者の一人が AIは文章ではまだ人間の作家に勝てていない と公言する希少な一次資料で、AIの文章能力評価という観点でwiki上のGapを実証的に埋める。 entities/anthropic.md には同氏のClaude Cowork哲学セクション（May 2026）があるが本論考の記載なし。",
-      "candidate_wiki_path": "entities/anthropic.md",
-      "body_excerpt": "# Newsletter Digest - 2026-12-08\n**Subject:** I dunno why I make some things\n**Collected:** 2026-12-09T10:10:57.650320+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYmVuc2JpdGVzLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249Z"
-    },
-    {
-      "item_id": "<20261208140242.3.dad0939e97babd2a@mg-d1.substack.com>-1",
-      "source": "newsletter",
-      "source_name": "Ben's Bites (bensbites.com, pub 4379299)",
-      "title": "Main post: I dunno why I make some things",
-      "url": "https://bensbites.com/p/i-dunno-why-i-make-some-things",
-      "raw_path": "wiki/raw/newsletters/2026-12-08-i-dunno-why-i-make-some-things.md",
-      "recommended_action": "skip",
-      "reason_ja": "(**) bensbites.comのHTMLをcurlし、メインポスト本文を実読した。 Ben Tossellのクリスマス遊びエッセイで、 Whamageddon（WhamのLast Christmasを12月25日までに聴かないゲーム）のWhamされた位置情報マップ、 GTA風マップ、 自作StumbleUpon、 イールが叩くインタラクション、 elf on the shelf用の小物アプリ制作についての趣味の記録。AIは AIにキャラクターの質感（clay / latex / felt）を作らせた 程度の言及のみで、 LLM / agent技術の恒久的事実を含まない。 inbox summaryのlow判定と実本文が一致。",
-      "candidate_wiki_path": null,
-      "body_excerpt": "# Newsletter Digest - 2026-12-08\n**Subject:** I dunno why I make some things\n**Collected:** 2026-12-09T10:10:57.650320+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYmVuc2JpdGVzLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249Z"
-    },
-    {
-      "item_id": "<20261208143117.3.64e4140e2c332014@mg-d1.substack.com>-2",
-      "source": "newsletter",
-      "source_name": "Lenny's Newsletter (lenny.beehiiv.com / Substack pub 10845, Nightingales)",
-      "title": "The management training you never got",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "raw_path": "wiki/raw/newsletters/2026-12-08-the-management-training-you-never-got.md",
-      "recommended_action": "skip",
-      "reason_ja": "(*) 本文をcurlで復元して実読。 Johnathan / Melissa Nightingale夫妻（Mozilla出身）によるマネージャー教育論で、Lennyの tech worker sentiment survey（2025 / 2026）でマネージャーが従業員幸福度の最大のレバーだと判明し、それは悪意ではなく教育を受けていないからだという導入から、 専門職からマネージャーに昇進する典型ストーリーを語るキャリア／組織論の記事。LLM / AI Agent技術の恒久的情報は含まれず wikiスコープ外。 inbox summaryのlow判定と一致。 末尾は有料記事。",
-      "candidate_wiki_path": null,
-      "body_excerpt": "# Newsletter Digest - 2026-12-08\n**Subject:** The management training you never got\n**Collected:** 2026-12-09T10:10:59.399340+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdX"
-    },
     {
       "item_id": "batch-bensbites-ui-noise",
       "source": "newsletter",

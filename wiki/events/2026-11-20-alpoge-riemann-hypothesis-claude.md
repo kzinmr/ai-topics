@@ -2,7 +2,7 @@
 title: "Alpöge–Claude Riemann Hypothesis Proof Claim (Nov 2026)"
 type: event
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-09
 date: 2026-11-20
 tags:
   - event
@@ -14,6 +14,7 @@ tags:
   - reasoning
 sources:
   - raw/articles/garymarcus.substack.com--p-levent-alpoge-has-solved-the-riemann--f15f14f8.md
+  - raw/newsletters/2026-12-08-after-riemann-now-abc-alp-ge-says-claude-helped-crack-it.md
 ---
 
 # Alpöge–Claude Riemann Hypothesis Proof Claim (Nov 2026)
@@ -58,6 +59,15 @@ This is a **distinct event** from prior math milestones on the wiki:
 ## Caveats / Verification Status
 
 - **confidence: low.** The account is sourced to Gary Marcus's commentary; no primary peer-review confirmation, preprint, or Lean-check of the ~250,000-page proof is cited. Marcus himself frames the result as "appears to have proven" and emphasizes what it does *not* mean. Treat the proof's validity as unverified.
+
+## Follow-up: "After Riemann, now abc?" (Dec 8, 2026)
+
+Two and a half weeks after the RH claim, a beehiiv newsletter in the same **Gary Marcus AI-skeptic analysis lane** (uid=983, 2026-12-08) reported that **Alpöge says Claude helped crack the abc conjecture** — subject line: *"After Riemann, now abc? Alpöge says Claude helped crack it."* The abc conjecture (Oesterlé–Masser; associated with Granville, Distler and others in number theory) is a second, unrelated open problem, making this the **second claimed Claude-assisted open-conjecture solve in under three weeks**.
+
+- **confidence: very low — treat as an unverified claim.** All 20 click-tracker links in the newsletter were expired `link.mail.beehiiv.com/v2/c/` tokens returning HTTP 403, so the article body could not be retrieved; this entry rests on the subject line and the ingest pre-triage summary only.
+- **No evidence of verification**: no peer review, preprint, or Lean/mathlib formalization check has been reported for either the RH proof or this abc claim. The infrastructure argument above (Lean + mathlib) is *presumed* to apply again but has not been confirmed for the abc result.
+- **Pattern reading**: if taken at face value, the sequence RH → abc suggests Alpöge is using Claude as a standing collaborator across number-theory conjectures rather than for one isolated problem; if taken skeptically (the newsletter's own lane), the speed of successive "cracked it" claims — the first still unverified — is itself the story, echoing the Deep Blue analogy above.
+- Raw: `raw/newsletters/2026-12-08-after-riemann-now-abc-alp-ge-says-claude-helped-crack-it.md`
 
 ## Related Pages
 

@@ -1,3 +1,15 @@
+## [2026-12-09] newsletter-wiki-ingest | run 20261209T101108Z (1 take, 3 references)
+
+**Take — events/2026-11-20-alpoge-riemann-hypothesis-claude.md**: added "After Riemann, now abc? (Dec 8, 2026)" follow-up section — a beehiiv newsletter in the Gary Marcus AI-skeptic lane reports Alpoge claims Claude also helped crack the abc conjecture. All 20 beehiiv click-tracker links returned 403 (expired tokens), so the section is sourced from the subject line + inbox pre-triage summary and marked confidence: very low / unverified. Cross-noted in concepts/ai-mathematics-theorem-proving.md as a dated subsection reinforcing the verification-is-the-product theme.
+
+**References applied**:
+- concepts/context-engineering/context-portability-standards.md (NEW page) — the Interoperable Context letter (interoperable-context.org, Dec 7, 2026) curated by Ben's Bites: OpenAI/Microsoft/NVIDIA/Notion (confirmed by alt text; 12 logos unread, Anthropic+Google absent from confirmed set) commit to MCP / AGENTS.md / Agent Skills / Agent Plugins as the shared substrate for portable agent context, with a privacy carve-out for memory/personalization. Read as the coalitional mirror image of context lock-in. Raw saved to raw/articles/interoperable-context.org--letter.md.
+- entities/anthropic.md — "No AI lab has solved writing" (Felix Rieseberg, Dec 8, 2026): Nobel-before-Pulitzer heuristic, slop-machine-as-editor. Raw saved to raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md.
+- entities/simon-willison.md — Dec 7 Cohere Transcribe 2 live-transcription web app note (Claude Opus 5.5 via Remote Control, mostly phone-driven, pause-detection + 20s re-processing trick, simonw/cohere-transcribe-ui); the Substack "new" post was a resend of the Dec 7 blog post already raw-captured by blog-ingest.
+
+**Skips archived**: Ben's Bites main post (Christmas hobby essay), Lenny's management-training career piece, plus batched Substack/beehiiv UI noise from the 4 newsletters.
+
+
 ## [2026-12-08] watchdog | blog chain recovery — 3 Dec-7 triage takes applied (seangoedecke/borretti/diallo)
 
 **Alert:** pipeline_watchdog flagged blog chain `ingest_ok_but_triage_failed`. Root cause: 10:20 UTC blog-triage (job 58c2f4a7e1bd) crashed on `HTTP 503: Local LLM server is busy` (one-off, same class as today's newsletter 503 already recovered); downstream blog-wiki-ingest then died on `Response truncated due to output length limit` while processing the echoed malformed output.
