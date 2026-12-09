@@ -1,0 +1,89 @@
+{
+  "run_id": "20261209T101108Z",
+  "triaged_at": "2026-12-09T10:11:08+00:00",
+  "checkpoint_path": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 4,
+  "newsletters": [
+    {
+      "message_id": "<20261208140242.3.dad0939e97babd2a@mg-d1.substack.com>",
+      "subject": "I dunno why I make some things",
+      "date": "2026-12-08",
+      "source_label": "uid=981",
+      "raw_path": "wiki/raw/newsletters/2026-12-08-i-dunno-why-i-make-some-things.md",
+      "publisher": "Ben's Bites (bensbites.com, Substack pub 4379299)",
+      "importance": "low",
+      "wiki_relevant": false,
+      "reason": "Ben's Bites is an AI-product roundup newsletter; the main post title ('I dunno why I make some things') is a maker/lifestyle-style piece, not core LLM/agent content. All 12 content links (Link 9-20) are Substack click-tracker redirects that cannot be resolved from the checkpoint data, so no specific article targets can be extracted or scored. Low durable-wiki value.",
+      "articles": [],
+      "action": "skip"
+    },
+    {
+      "message_id": "<20261208143117.3.64e4140e2c332014@mg-d1.substack.com>",
+      "subject": "The management training you never got",
+      "date": "2026-12-08",
+      "source_label": "uid=982",
+      "raw_path": "wiki/raw/newsletters/2026-12-08-the-management-training-you-never-got.md",
+      "publisher": "Lenny's Newsletter (lenny.beehiiv.com / Substack pub 10845, Jonathan & Melissa Nightingale)",
+      "importance": "low",
+      "wiki_relevant": false,
+      "reason": "Product-management / people-management career advice (The Nightingales via Lenny's Newsletter). 'Management training' topic is outside the LLM/AI Agent scope of this wiki. All content links (Link 10-20) are Substack click-tracker redirects that cannot be resolved from checkpoint data. No durable AI/LLM facts.",
+      "articles": [],
+      "action": "skip"
+    },
+    {
+      "message_id": "<20261208.190914.caae6dd6@mta17>",
+      "subject": "After Riemann, now abc? Alpöge says Claude helped crack it",
+      "date": "2026-12-08",
+      "source_label": "uid=983",
+      "raw_path": "wiki/raw/newsletters/2026-12-08-after-riemann-now-abc-alp-ge-says-claude-helped-crack-it.md",
+      "publisher": "beehiiv-hosted newsletter (Gary Marcus / AI-skeptic analysis line; same click-tracker family as prior 'History made: math's biggest problem solved, with Claude's help' items)",
+      "importance": "critical",
+      "wiki_relevant": true,
+      "reason": "AI-for-math / Anthropic-Claude capability claim: reports that Levent Alpöge says Claude helped crack the abc conjecture, sequenced 'After Riemann' (following the Nov 2026 Riemann Hypothesis claim). This is a NEW follow-on to an already-documented event and directly relevant to the wiki's ai-in-science / formal-verification / claude coverage. Update events/2026-11-20-alpoge-riemann-hypothesis-claude.md with the abc-conjecture follow-up (contested: 'says Claude helped', no peer review) and/or link a new events page. Related cluster: concepts/ai-mathematics-theorem-proving, concepts/claude-fable-jacobian-conjecture, concepts/erdos-unit-distance-problem.",
+      "articles": [],
+      "scrape_blocker": "All 20 links are link.mail.beehiiv.com/v2/c/ click-tracker redirects that return HTTP 403 to non-recipient scrapers; targets cannot be resolved or scraped from checkpoint data. Ingest via subject-line context + web research against the existing event page rather than raw scrape.",
+      "action": "ingest",
+      "suggested_targets": [
+        "events/2026-11-20-alpoge-riemann-hypothesis-claude.md (add abc-conjecture follow-up section, date 2026-12-08)",
+        "concepts/ai-mathematics-theorem-proving.md",
+        "entities/levent-alpoge.md (create if absent)",
+        "entities/anthropic.md (Claude-for-math capability thread)"
+      ]
+    },
+    {
+      "message_id": "<20261209041345.3.2ffcbac5780240ae@mg-d1.substack.com>",
+      "subject": "A web app for running live transcription through Cohere Transcribe 2",
+      "date": "2026-12-09",
+      "source_label": "uid=984",
+      "raw_path": "wiki/raw/newsletters/2026-12-09-a-web-app-for-running-live-transcription-through-cohere-transcribe-2.md",
+      "publisher": "Simon Willison (simonwillison.net, Substack pub 1173386, @simonw)",
+      "importance": "high",
+      "wiki_relevant": true,
+      "reason": "Core AI tooling / open-weight ASR coverage: Simon Willison builds a web app for live transcription using Cohere Transcribe 2 (Apache-2.0 open-weight ASR that tops the Open ASR Leaderboard — already documented at concepts/cohere-transcribe-2.md, minted 2026-12-08). This is a hands-on practical-application datapoint (live/streaming use of the model) worth adding as a follow-up note to the existing concept page and to entities/simon-willison.md. Author entities already exist (entities/simon-willison.md, entities/cohere.md).",
+      "articles": [
+        {
+          "link_index": 7,
+          "title": "A web app for running live transcription through Cohere Transcribe 2 (main post)",
+          "url": "https://simonwillison.net/2026/Dec/9/cohere-transcribe-2/",
+          "importance": "high",
+          "relevance": "Open-weight ASR / Cohere Transcribe 2 / live transcription web app / practical LLM tooling",
+          "scrape_note": "Checkpoint only exposes Substack click-tracker redirects; resolve canonical URL via simonwillison.net (Simon mirrors every Substack post to his own site). Use readability fallback if 403.",
+          "suggested_targets": [
+            "concepts/cohere-transcribe-2.md (add 'live transcription web app' usage note)",
+            "entities/simon-willison.md (new project note)",
+            "entities/cohere.md (Transcribe 2 practical-usage mention)"
+          ]
+        }
+      ],
+      "action": "ingest"
+    }
+  ],
+  "summary": {
+    "critical": 1,
+    "high": 1,
+    "low": 2,
+    "wiki_relevant": 2,
+    "skipped": 2,
+    "notes": "Critical: Alpöge/Claude abc-conjecture follow-up (extends documented Nov 2026 Riemann event). High: Simon Willison live-transcription web app on Cohere Transcribe 2 (extends Dec-8 cohere-transcribe-2 concept page). Skipped: Ben's Bites maker/lifestyle roundup (unresolvable redirects, non-core) and Lenny's/Nightingales management-training career piece (out of AI scope)."
+  }
+}
