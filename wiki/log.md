@@ -1,5 +1,18 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-09] auto-fix | wiki-health-fix scan — clean, no changes
+
+### Changes
+- wiki_health.py --json: orphan_count=0, index_corruption clean, page_name_policy 2 warns (long slugs, no action)
+- Independent index scan: pipe/line-number/triple-bracket/space-prefix = 0; validate_index.py pass (3665 lines)
+- Ghost entries (recursive scan, dir-hubs counted): 0; orphans: 0
+- No remediation needed; no commit.
+
+---
+
 ## [2026-12-09] watchdog | blog-chain 503 recovered-by-siblings; active-crawl/skeleton-enrich 503 (report-only)
 
 **Pre-run alerts (pipeline-watchdog 12:00 UTC):** `blog` chain broken `ingest_ok_but_triage_failed`, `active_crawl` error, `skeleton_enrich` error, `wiki_health` disabled.
@@ -67,7 +80,6 @@ No new pages, no index.md changes (all pages already indexed). `updated: 2026-12
 - Report: `inbox/rss-scans/daily-scan-2026-12-08-trending.md`
 - Covered-by-siblings today (no action): HyMath/HyProver (active-crawl 12-07), local-models-good-enough (local-ai.md), LLM UI smells, llm-honeypot, mid-conversation instructions, sovereign agents, ARR=fraud, Horizon Labs + Higgs-Multilingual (newsletter-wiki-ingest 10:10)
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-08] dreaming wiki-ingest | Pattern E — 2 reference enrichments (Harvey Excel subagent + Harvey APIs headless) from never-archived sitemap batch
 
