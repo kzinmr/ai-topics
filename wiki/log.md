@@ -1,3 +1,18 @@
+## [2026-12-09] trending-topics | 2026-12-09 scan
+
+**7 new concept pages** (all CJK-clean, tags SCHEMA-validated, `lean4` minted on Engineering line):
+- `concepts/nano-banana-3.md` - Google Gemini image model gen 3 (HN #1, 1118pts); framed as the "death of photographic evidence" HN debate + open-weight photorealism (Krea2/MOSS).
+- `concepts/cryptanalysis-research-restrictions.md` - Anthropic Dec 8 Claude cryptanalysis usage-policy ban + Paul Grubbs "NSA wins the Crypto War without firing a shot" rebuttal + abliteration reality check (Cyber-Frost-35B). The industry-restriction side of the NSA post-quantum episode.
+- `concepts/copilot-fusion.md` - GitHub per-turn model orchestration; #1 on Artificial Analysis Coding Agent Index at ~1/3 Claude Code+Opus 5.5 cost; 71.2% Terminal-Bench 4.1; HN opacity critique.
+- `concepts/anneal.md` - Google Lean 4 formal verification for Rust; HN "Rust guarantees pointless if Lean verifies C" debate.
+- `concepts/eu-chat-control.md` - EU client-side-scanning/encryption-backdoor fight (HN 934pts); AI angle = on-device/local-AI premise vs mandated backdoors.
+- `concepts/open-weights-local-llm.md` - "local is good enough for coding" thesis (Qwen4 35B A3B), VRAM reality check, sovereignty-vs-optimal split, weights-restriction/1A subthread.
+- `concepts/knuth-and-claude.md` - Knuth "Claude and TAOCP" lecture; thread dominated by clickbait/mortality-framing debate (primary 403, HN-tree reconstructed).
+
+**6 appends**: nano-banana-2 (successor note), nsa-post-quantum-migration-advisory (Anthropic safeguard link), formal-verification-llm-agents (Anneal), model-routing (Copilot Fusion), coding-agents (orchestration+cost frontier), github-copilot-agent-platform (Copilot Fusion).
+
+**13 raw files** to `raw/articles/` (6 primaries + 7 HN comment-tree discussion files), sha256 over body-after-frontmatter. Index: 7 concept inserts. Both pre-commit hooks green. Sibling jobs (newsletter-wiki-ingest, daily RSS scan, hot-post) had already covered the day's OpenAI NemesIIS/Daybreak, Modal Rubin, Sierra fleming-1, and Ed Zitron stories; these HN lead topics were the genuine gaps.
+
 ## [2026-12-09] newsletter-wiki-ingest | run 20261209T101108Z (1 take, 3 references)
 
 **Take — events/2026-11-20-alpoge-riemann-hypothesis-claude.md**: added "After Riemann, now abc? (Dec 8, 2026)" follow-up section — a beehiiv newsletter in the Gary Marcus AI-skeptic lane reports Alpoge claims Claude also helped crack the abc conjecture. All 20 beehiiv click-tracker links returned 403 (expired tokens), so the section is sourced from the subject line + inbox pre-triage summary and marked confidence: very low / unverified. Cross-noted in concepts/ai-mathematics-theorem-proving.md as a dated subsection reinforcing the verification-is-the-product theme.

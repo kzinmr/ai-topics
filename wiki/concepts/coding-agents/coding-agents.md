@@ -4,7 +4,7 @@ type: concept
 aliases:
   - coding-agents
 created: 2026-04-25
-updated: 2026-07-19
+updated: 2026-12-09
 tags:
   - concept
   - coding-agents
@@ -79,6 +79,9 @@ The counter-argument from [[entities/eleanor-berger]]: her Hermes agent Fnord ru
 | 2024-2025 | Interactive pair-programming | Real-time collaborator | Claude Code, Cursor |
 | Early 2026 | Background async execution | Reviewer of agent output | AMP, Codex Desktop |
 | Emerging | Autonomous cloud agents | Architect/verifier | Fnord, speculative |
+
+## 2026-12 orchestration & cost frontier
+Two December 2026 developments bear on coding-agent economics: (1) GitHub **Copilot Fusion** ([[concepts/copilot-fusion]]) reached #1 on the Artificial Analysis Coding Agent Index at ~1/3 the per-task cost of Claude Code + Opus 5.5 via per-turn model orchestration; (2) the **"local is good enough"** thesis ([[concepts/open-weights-local-llm]]) - open-weight models like Qwen4 35B A3B now carry routine agentic coding for developers willing to buy the VRAM, competing on price+control rather than peak capability.
 
 ## Related Pages
 - [[concepts/harness-engineering]] — Design philosophy for agent-driven development environments

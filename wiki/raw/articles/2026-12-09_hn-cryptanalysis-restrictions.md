@@ -1,0 +1,21 @@
+---
+title: HN discussion: cryptanalysis research restrictions (items 50813672, 50811208)
+source: https://news.ycombinator.com/item?id=50813672
+date: 2026-12-09
+type: raw
+sha256: cd2e86d62d29f3041507ae5ab8ca9d920a91099933067de31276e13684aa560d
+---
+
+paulgrub-crypto (id=50813672, 375pts) title='Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad'
+[dang] Related ongoing thread. Others? Updates to our Usage Policy and cyber safeguards for cryptanalysis - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50811208
+[karlgkk] I actually really disagree. I think that it should be restricted at least for a while. It should be only handed out to accredited researchers and trusted organizations who use it to improve the state of the art By the time open weight models are capable of this sort of functionality, the majority of low-hanging fruit already have been identified So I think I’m perfectly fine with these restrictions for the next couple of years, but that they should be voluntary.
+[asdfsa32] Yes, because as we have learned from the "war" on drugs, it is really practical to restrict global access to things. The cat is out of the bag as they say, there is trillions of flops of GPUs out there, restricting access means giving blackhats an edge. That is all.
+[LPisGood] Information wants to be free. Realistically, these tools are out there and restricting them is extremely difficult. Open models and closed-but-allow-research models are available and improving quickly.
+[Klonoar] Nobody believes these will be restricted long term; there is some value in delaying the inevitable in this case.
+[Kostchei] ArTex doesn't need Claude, and it is making enough of a mess as it stands. The only thing that might change is 14 year olds coming up with novel attacks in their basement, democratization of novel attacks. I am a security guy and I am not in favor of any restriction. The vuln are already there. And the NSA itself gets pawned by lady chinese spy, cybersec irrelevant
+[Bender] I suspect that as with any restriction that would result in law abiding people to be locked out unable to use the tools to defend themselves and criminals being criminals have access to anything they want.
+[alfalfasprout] who said that open weight models aren't capable already of doing this kind of research? Most security researchers working on this stuff are working with frontier labs so they wouldn't have had a need to spend a lot of time with 'lesser' models.
+[JoshTriplett] > I actually really disagree. I think that it should be restricted at least for a while. It should be only handed out to accredited researchers and trusted organizations who use it to improve the state of the art I agree that it should be restricted to the trusted cyber research programs. The current proposal seems to be to not even allow it there, and that's not reasonable.
+[JoshTriplett] If possible, it would be nice to distinguish between analyzing new cryptography and analyzing established and widely used cryptography. In any case, buying a few months to fix what will almost certainly take far more than a few months seems worthwhile.
+[keeganryan] There is no reasonable way to distinguish between these. Is studying the algebraic structure of lattices okay because they're used by theoretical FHE schemes, or is it too close to ML-KEM, which is deployed? What about Paillier-based threshold schemes, or is that too close to RSA? Maybe the q-strong Diffie-Hellman assumption in ZKPs isn't widely used when compared to TLS, but ECDH certainly is. Essentially any research into constructively proving the security of new cryptography will use the same mathematical tools
+[tptacek] I think the bigger problem is with the implications of your proposal here even if it could work. It sets up a strange set of incentives. If you make it easy to research cryptography that nobody uses, but difficult to research the stuff everyone uses, then grad students (the grunts who drive cryptanalytic research) will work on the "easy" projects to the exclusion of the difficult ones. This is already apparently a phenomenon in academic cryptography research, which rewards "constructive" research more than offensiv

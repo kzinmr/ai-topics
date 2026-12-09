@@ -2,7 +2,7 @@
 title: "Formal Verification for LLM Agents"
 type: concept
 created: 2026-04-21
-updated: 2026-10-24
+updated: 2026-12-09
 tags:
   - concept
   - safety
@@ -217,6 +217,9 @@ surface reduction]], shrinks what's reachable while proofs eliminate bug classes
 together they form the lab's full cyberdefense portfolio. Watch for: x86/ARM
 semantics coverage, multi-threaded support, Theorem's hosted pipeline adoption,
 and the public Claude verification skill's uptake.
+
+## Anneal: Lean 4 formal verification for Rust (Dec 2026)
+**Anneal** (Google, [github.com/google/anneal](https://github.com/google/anneal)) is a Lean 4 framework for formally verifying **Rust** programs; it hit the HN front page December 9, 2026 (407 pts). The thread's central objection - "what is the purpose of Rust if Lean 4 can verify C?" - is the recurring tension between free compile-time guarantees and expensive machine-checked proofs. See [[concepts/anneal]].
 
 ## Related Concepts
 

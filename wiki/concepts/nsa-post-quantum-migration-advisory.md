@@ -2,7 +2,7 @@
 title: "NSA Post-Quantum Migration Advisory (Dec 2026)"
 type: concept
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-09
 tags: [post-quantum-crypto, cryptography, quantum-computing, ai-discovery, cybersecurity, policy]
 confidence: medium
 related: ["[[concepts/anthropic-lattice-cryptography-result]]", "[[concepts/ai-cryptographic-vulnerability-discovery]]", "[[concepts/cryptographic-capability-concealment]]", "[[concepts/ecc-ai-rediscovery]]"]
@@ -46,6 +46,9 @@ Three days after the 8-company statement, **OpenAI and Anthropic published their
 ## Relation to the AI angle
 
 The advisory is the first major security-policy event whose timing is inseparable from an AI capability discovery. See [[concepts/ai-cryptographic-vulnerability-discovery]] and [[concepts/anthropic-lattice-cryptography-result]] for the Anthropic result and the CIRG independent assessment; the community consensus (CIRG, mswphd) is that the attack is "galactic"/theoretical, but it visibly moved policy.
+
+## Industry self-restriction: Anthropic cryptanalysis safeguards (Dec 8, 2026)
+Two days after the joint statement, the AI-lab side of the episode moved from endorsing migration to restricting research: on **December 8, 2026 Anthropic updated the Claude Usage Policy** to prohibit using Claude to develop novel or improved methods to break widely used cryptography, with expanded safeguards on Opus 5.5 / Fable 5.2 / Mythos 5.2. Michigan professor **Paul Grubbs** published a direct rebuttal the same day warning this lets "the NSA win the next Crypto War without firing a shot, all in the name of AI safety." This is the industry-restriction counterpart to the government advisory analyzed here. Full treatment: [[concepts/cryptanalysis-research-restrictions]].
 
 ## Open questions
 

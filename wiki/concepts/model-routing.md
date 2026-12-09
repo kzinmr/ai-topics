@@ -2,7 +2,7 @@
 title: "Prompt-based model routing with DSPy + Jev"
 type: concept
 created: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-09
 tags:
   - model-routing
   - dspy
@@ -42,6 +42,9 @@ The `DescribePrompt` signature instructs the model to **judge only the work the 
 - It is a concrete, small implementation of Breunig's [[concepts/dspy|DSPy]] "separate task description from model choice" philosophy.
 - Structured routing (task kind + depth + answerability) is a lightweight countermeasure to [[concepts/prompt-debt|prompt debt]] — routing logic stays in auditable code with named thresholds rather than being buried in an imperative prompt.
 - Complements infrastructure-level routing approaches (e.g. KV-cache-aware routing) with a **semantics-first** router that runs on the initial prompt alone.
+
+## Copilot Fusion: per-turn orchestration (Dec 2026)
+GitHub's **Copilot Fusion** (GA December 7, 2026) is a production case of per-turn model orchestration: it picks the workflow, models, and reasoning effort for every turn of an agentic coding task, ranking #1 on the Artificial Analysis Coding Agent Index at ~1/3 the per-task cost of Claude Code + Opus 5.5. It grew out of Project HydraFusion and uses an ordered decision table with root-model stickiness (52%->37% root changes) and a 95% cache hit rate. HN critique echoed the opacity concern already noted for routing: users "couldn't see what the agents were doing" and found model choice inconsistent. See [[concepts/copilot-fusion]].
 
 ## Related
 

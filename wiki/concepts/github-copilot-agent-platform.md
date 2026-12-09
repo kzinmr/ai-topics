@@ -1,7 +1,7 @@
 ---
 title: "GitHub Copilot Agent Platform"
 created: 2026-06-03
-updated: 2026-07-29
+updated: 2026-12-09
 type: concept
 tags: [github-copilot, coding-agent, developer-tooling, ai-agents, microsoft, agent-platform]
 sources:
@@ -108,6 +108,9 @@ Burke Holland ([@burkeholland](https://x.com/burkeholland), GitHub developer adv
 - **Harness literacy over tool accumulation**: Deep understanding of the built-in harness yields more consistent gains than constantly adopting new MCPs, skills, and configurations
 
 Source: [[raw/articles/2026-07-28_burkeholland_the-harness-is-all-you-need-mostly.md]] — Burke Holland, "The harness is all you need (mostly)", July 2026
+
+## Copilot Fusion (Dec 2026)
+**Copilot Fusion** (GA December 7, 2026) is the platform's per-turn model-orchestration system: the developer picks an effort level (Standard/High/Max) and Fusion chooses models + workflow + reasoning effort each turn. #1 on the Artificial Analysis Coding Agent Index at ~1/3 the per-task cost of Claude Code + Opus 5.5; 71.2% on Terminal-Bench 4.1. Full detail and the opacity critique: [[concepts/copilot-fusion]].
 
 ## Related Pages
 

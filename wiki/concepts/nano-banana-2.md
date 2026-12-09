@@ -6,7 +6,7 @@ aliases:
   - nano-banana-pro
   - google-nano-banana
 created: 2026-04-25
-updated: 2026-05-26
+updated: 2026-12-09
 tags:
   - concept
   - image-generation
@@ -64,6 +64,9 @@ Google's official prompting guide recommends the following framework:
 - **SynthID**: DeepMind's invisible watermarking technology (copyright/responsible AI)
 - **Vertex AI**: Enterprise deployment API
 - **Hugging Face**: Community model distribution
+
+## Nano Banana 3 (successor, Dec 2026)
+Google released **Nano Banana 3** on December 8, 2026 ([blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)), the third generation of the Nano Banana image line built on the Gemini 3 family. It continues this model's capability set (local editing, photo compositing, in-image text, aspect-ratio control, SynthID watermarking) at higher photorealism. The launch became the day's #1 HN story (1118 pts) not for benchmarks but for the "death of photographic evidence" debate it triggered. See [[concepts/nano-banana-3]] for the full treatment and the HN thread.
 
 ## Related Concepts
 
