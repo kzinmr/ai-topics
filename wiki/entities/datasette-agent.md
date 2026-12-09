@@ -23,6 +23,7 @@ sources:
   - raw/articles/simonwillison.net--2026-oct-31-datasette-llm--d7ef0b33.md
   - raw/articles/simonwillison.net--2026-nov-15-datasette-agent--00814a21.md
   - raw/articles/simonwillison.net--2026-nov-15-datasette-apps--d02e796b.md
+  - raw/articles/simonwillison-net-2026-dec-8-the-datasette-json-api--dfd26292.md
 related: []
 ---
 
@@ -127,6 +128,12 @@ Datasette Agent has already informed the **LLM 0.32a0 refactor**, a major rework
 - **Personal AI assistant (Claw-like)**: Building a personal AI assistant around data imported from different parts of digital life, revisiting the Dogsheep family of tools
 - **Datasette Cloud integration**: Rolling out to Datasette Cloud users
 - **Additional plugins**: More prototype plugins beyond the initial three
+
+## Datasette JSON API & scoped API keys (Dec 8, 2026)
+
+Datasette Advent Day 8 introduced (via a video walkthrough) the **Datasette 1.0 alpha JSON API** for both *reading* and *modifying* data programmatically. The security-relevant addition is a new **API-key interface**: data modifications require an API key, and the new flow lets you mint a key that can act on your behalf using **all or only a subset of your account's permissions** — scoped, least-privilege machine credentials rather than an all-or-nothing token. This is the authorization substrate that makes write-access safe to hand to agents and scripts, complementing the `POST /-/agent/ask` read endpoint (see API & Query History) and the broader agent-facing surface of Datasette. It also connects to dbshare.town-style publishing (see [[concepts/at-protocol]]) where Datasette Lite reads content-addressed SQLite blobs from a decentralized PDS.
+
+Source: raw/articles/simonwillison-net-2026-dec-8-the-datasette-json-api--dfd26292.md
 
 ## Related
 

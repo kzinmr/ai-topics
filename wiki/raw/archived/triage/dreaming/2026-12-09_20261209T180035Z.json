@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-09T18:23:15.197693+00:00",
+  "triage_run_id": "20261209T180035Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming 18:00 周期: 13記事(全てRSS)。OpenAI/Anthropic 暗号共同声明は nsa-post-quantum-migration-advisory.md が完全網羅でスキップ。本日の watchdog が未収録と明記した4件のギャップ(Earshot→cohere-transcribe-2, dbshare.town→at-protocol, Datasette JSON-API→datasette-agent, Willison リリース→simon-willison)を reference として適用。残9件はスキップ。",
+  "decisions": [
+    {
+      "item_id": "dr-earshot",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "raw_path": "raw/articles/simonwillison-net-2026-dec-8-earshot--de77ce4e.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★★☆ Robert Wittams が Opus 5.5 で Cohere Transcribe 2 Nano を ONNX・4bit量子化(~933MB→~290MB)し Mobile Safari で実時間文字起こし。concepts/cohere-transcribe-2.md に Nano browser セクションが無く完全なギャップ。local-ai 論拠としても価値高。",
+      "candidate_wiki_path": "concepts/cohere-transcribe-2.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-dbshare",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-9-dbshare-town--7016ac87.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★★☆ Alex Garcia の dbshare.town が SQLite DB を AT Protocol PDS の blob に公開保存、Spaces で非公開対応、Datasette Lite で照会。concepts/at-protocol.md は stub で dbshare 記述ゼロ。watchdog も未収録を明記。",
+      "candidate_wiki_path": "concepts/at-protocol.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-jsonapi",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "raw_path": "raw/articles/simonwillison-net-2026-dec-8-the-datasette-json-api--dfd26292.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ Datasette 1.0 alpha JSON API(読取+書込)と、アカウント権限の部分認可スコープ付き API key の新インターフェース。entities/datasette-agent.md は agent/ask のみで JSON API/scoped key 記述なし=実ギャップ。",
+      "candidate_wiki_path": "entities/datasette-agent.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-releases",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "datasette 0.65.7 / 1.0a48 release notes",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-8-datasette--cfe0f2ee.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★☆☆☆ 0.65.7 は canned query POST 例外修正(#3172)、1.0a48 は 1.0 alpha スプリント継続。単体では trivia だが Willison の継続作業ログとして entities/simon-willison.md 12月節に追記。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-anthropic-quote",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "A quote from Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "raw_path": "raw/articles/simonwillison-net-2026-dec-8-anthropic.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ 引用ポスト。本文取得できず、既存 Anthropic 群(concepts/anthropic/index, anthropic)で文脈カバー済み。単独ページ不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-borretti",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Thought-Terminating Copes",
+      "url": "https://borretti.me/article/thought-terminating-copes",
+      "raw_path": "raw/articles/borretti-me-article-thought-terminating-copes--880b047e.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ AI言説批判('merge with AI' を思考停止語として)。entities/fernando-borretti.md(410行, 12-08更新)が著者のAI批判論を蓄積済み。本記事は追加の一般論で概念ページ生成水準に未達。",
+      "candidate_wiki_path": "entities/fernando-borretti.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-zitron",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "The Great SiliConspiracy",
+      "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ Ed Zitron の論評。entities/ed-zitron.md が論評を蓄積する定型パターン(作者エンティティ集約)。単独ページは Page Thresholds 未達、author entity で十分。",
+      "candidate_wiki_path": "entities/ed-zitron.md",
+      "body_excerpt": "Ed Zitron commentary (saved base run) — accumulated under author entity page."
+    },
+    {
+      "item_id": "dr-krebs",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ Krebs の定例月例パッチ/Exchange 0day 通報。AI/LLM 中核関連は薄く、既に trending-topics 側で OpenAI バルネラビリティ対応関連はカバー。単独ページ不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Microsoft Patch Tuesday 1,300+ flaws, Exchange zero-day warning."
+    },
+    {
+      "item_id": "dr-mastroianni",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "raw_path": "raw/articles/www-experimental-history-com-p-life-has-seven-secrets-but-i---076e3159.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ Adam Mastroianni の人生エッセイ(Erik Hoel の夢/物語論を含む)。「AI/LLM/エージェント」中核と無関係な一般教養エッセイ。entities/adam-mastroianni.md の一般教養文脈で十分、wiki take 基準未達。",
+      "candidate_wiki_path": "entities/adam-mastroianni.md",
+      "body_excerpt": ""
+    }
+  ]
+}

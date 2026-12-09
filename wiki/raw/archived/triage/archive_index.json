@@ -220,6 +220,7 @@
     "https://borretti.me/article/on-vulgar-materialism",
     "https://borretti.me/article/re-riemann",
     "https://borretti.me/article/review-job-less-utopia",
+    "https://borretti.me/article/thought-terminating-copes",
     "https://boyter.org/2013/01/code-for-a-search-engine-in-php-part-1/",
     "https://boyter.org/2017/05/identify-software-licenses-python-vector-space-search-ngram-keywords/",
     "https://boyter.org/posts/abusing-aws-to-make-a-search-engine/",
@@ -1024,6 +1025,7 @@
     "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
     "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
     "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "https://kuber.studio/blog/Reflections/Humanising-LLM-Outputs-is-Actually-Dumb",
     "https://langchain.dev/blog/building-100x-cheaper-trace-judge-fireworks",
     "https://lapcatsoftware.com/articles/2026/6/5.html",
@@ -2142,6 +2144,11 @@
     "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
     "https://simonwillison.net/2026/Dec/7/llm/",
     "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "https://simonwillison.net/2026/Dec/8/earshot/",
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "https://simonwillison.net/2026/Dec/9/datasette/",
+    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
     "https://simonwillison.net/2026/Jul/10/nilay-patel/#atom-everything",
     "https://simonwillison.net/2026/Jul/10/openai/#atom-everything",
     "https://simonwillison.net/2026/Jul/11/sqlite-utils/#atom-everything",
@@ -2976,6 +2983,7 @@
     "https://www.espn.com/nba/story/_/id/48686303/steve-kerr-decision-return-coach-golden-state-warriors-steph-curry",
     "https://www.experimental-history.com/p/everything-i-know-about-writing",
     "https://www.experimental-history.com/p/incentives-are-for-losers",
+    "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
     "https://www.experimental-history.com/p/only-insane-people-use-the-internet",
     "https://www.experimental-history.com/p/stop-eating-lady-gagas-oreos",
     "https://www.experimental-history.com/p/the-decline-of-deviance-2",
@@ -3535,6 +3543,7 @@
     "https://www.wheresyoured.at/running-dry/",
     "https://www.wheresyoured.at/the-ai-demand-bubble/",
     "https://www.wheresyoured.at/the-ai-industry-is-losing/",
+    "https://www.wheresyoured.at/the-great-siliconspiracy/",
     "https://www.wheresyoured.at/the-more-you-buy-the-more-you-lose/",
     "https://www.wheresyoured.at/the-openai-bubble/",
     "https://www.wheresyoured.at/the-revenge-of-the-business-idiot/",
@@ -3673,5 +3682,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-09T10:59:48.829759+00:00"
+  "updated": "2026-12-09T18:23:15.198496+00:00"
 }

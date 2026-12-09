@@ -2,6 +2,19 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-09] dreaming wiki-ingest | RSS gap-fill (12 triage: 0 takes, 4 refs, 8 skips)
+
+**Duplicate check**: OpenAI/Anthropic joint cryptography statement already comprehensively in `concepts/nsa-post-quantum-migration-advisory.md` (joint-statement section, 4 concrete claims + raw source) — skipped. Anthropic quote-post (no body) and borretti/zitron/krebs/mastroianni/lwn skipped (author-entity accumulation / non-AI / low relevance).
+
+**References applied** (4 genuine gaps — all named by today's watchdog as un-recorded):
+- `concepts/cohere-transcribe-2.md` — Earshot: Robert Wittams ported Cohere Transcribe 2 Nano to ONNX, 4-bit quantized 933MB→~290MB, real-time transcription in Mobile Safari on iPhone.
+- `concepts/at-protocol.md` — dbshare.town (Alex Garcia): public SQLite DBs on AT Protocol PDS blobs, Spaces for private DBs, Datasette Lite query; stub→active.
+- `entities/datasette-agent.md` — Datasette 1.0a48 JSON API (read/write) + scoped account-permission API keys (Dec 8 JSON-API video).
+- `entities/simon-willison.md` — Dec 8-9 sprint: datasette 0.65.7 (canned-query POST fix #3172), 1.0a48, Earshot, dbshare.town, JSON-API coverage.
+
+Archive: 12 candidates, 9 newly archived, 3 dedup-skipped (total_archive_urls=3681). Wikilink sweep clean (bluesky ghost → retargeted to concepts/webmcp-protocol). Both pre-commit hooks pass.
+
+
 
 ## [2026-12-09] auto-fix | wiki-health-fix scan — clean, no changes
 

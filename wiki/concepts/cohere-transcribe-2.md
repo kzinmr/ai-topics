@@ -12,6 +12,7 @@ tags:
   - multimodal
 sources:
   - raw/articles/2026-12-08_cohere_transcribe-2-open-weight-asr.md
+  - raw/articles/simonwillison-net-2026-dec-8-earshot--de77ce4e.md
 related:
   - "[[concepts/speech-audio-asr-tts-voice]]"
   - "[[concepts/openai/whisper-asr]]"
@@ -38,6 +39,12 @@ related:
 | vLLM serving (single H100, long audio) | 4,310x RT | 8,120x RT |
 
 Other properties: trained on 14 languages with automatic language detection (WER cost <= 0.37pp), configurable verbatim/clean transcription, native word-level timestamps that top the FA-Bench leaderboards (forced alignment and ASR-with-timestamps) among open-weight and commercial systems, and a 2.5x vLLM throughput optimization for the `cohere-transcribe-2.0` architecture. Human head-to-head evaluations preferred Transcribe 2 in every open-weight comparison and over several proprietary models. Weights are on Hugging Face; day-one ecosystem adoption in dictation apps (Superwhisper, Handy, Spokenly, TypeWhisper, OpenWhispr, Whisper Memos).
+
+## Nano in the browser: Earshot (Dec 8, 2026)
+
+The Nano variant's edge story reached a new floor: Robert Wittams (whose earlier **Earshot** port Willison had covered) used **Claude Opus 5.5** to port Transcribe 2 Nano to **ONNX** and quantize it to **4 bits**, collapsing the model from ~933 MB to **~290 MB** — small enough to run real-time speech-to-text inside a browser tab. The Hugging Face Spaces demo reportedly loaded and ran live transcription in **Mobile Safari on an iPhone**, with no server round-trip. Willison's framing ("...or so I thought") directly extends the day-1 "too big for WebAssembly" observation: an Apache-2.0 frontier-adjacent ASR model is now a browser-native, on-device capability. This is a concrete data point for the [[concepts/local-llm/local-ai]] "local is good enough" thesis (and for the broader on-device / no-cloud premise in [[concepts/eu-chat-control]], where client-side inference is the argument against mandated backdoors).
+
+Source: raw/articles/simonwillison-net-2026-dec-8-earshot--de77ce4e.md
 
 ## Reception (HN 50799662, 379 pts)
 
