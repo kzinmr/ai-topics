@@ -1,3 +1,23 @@
+# Wiki Log
+
+## [2026-12-09] watchdog | blog-chain 503 recovered-by-siblings; active-crawl/skeleton-enrich 503 (report-only)
+
+**Pre-run alerts (pipeline-watchdog 12:00 UTC):** `blog` chain broken `ingest_ok_but_triage_failed`, `active_crawl` error, `skeleton_enrich` error, `wiki_health` disabled.
+
+**Triage — all closed, 0 wiki content changes:**
+- **blog chain** — ROOT CAUSE one-off `HTTP 503: Local LLM server is busy` (same class as the 2026-12-08 recovered newsletter 503). blog-triage (`58c2f4a7e1bd`) + blog-wiki-ingest (`9a7d1e3c4b20`) both errored on 503. **Work landed anyway via sibling jobs:** blog-ingest (`1bf4c6492c1e`) succeeded (run 20261209T100033Z, 20 scanned / 27 saved); 58 raws hit disk today; trending-topics commit `3ccb58a6a` minted nano-banana-3 / copilot-fusion / knuth-and-claude / open-weights-local-llm (+6 appends); daily-RSS-scan commit `dc43ae41d` recovered 4 unsaved + 7 supplemental. Cohere Transcribe 2 note already on entities/simon-willison. The genuinely-uncaptured residuals (dbshare.town, datasette 1.0a48/JSON-API, Earshot) are low-priority Simon Willison dev-tooling notes → deferred to the next scheduled blog-wiki-ingest (no manual rerun; 503 is transient).
+- **active-crawl** — `0 11 * * *` daily, errored on the same 503, 1.0h ago. First consecutive failure → report-only; self-heals on tomorrow's run.
+- **skeleton-enrich-daily** — `19:00 UTC` daily, errored 2026-12-08 "Response truncated due to output length limit" (16.9h old = today's run simply not yet due). Report-only.
+- **wiki_health disabled** — expected (unified into wiki-health-fix job).
+
+**Wiki structural health (live grep, not report):** index.md 0 pipe / 0 triple-bracket / 0 line-number corruption; `validate_index.py` clean (3665 lines); entities 984 / concepts 1866.
+
+**2026-12-04 weekly graph report** (122h old): top 3 actions all >10-file judgment work — path-normalization pass (~600 refs across 3 link-forms), merge 6 same-namespace forks, link 485 content-rich orphans via hub `_index` pages. OUT of watchdog auto-fix scope; needs human.
+
+No changes made ⇒ no wiki commit.
+
+---
+
 ## [2026-12-09] trending-topics | 2026-12-09 scan
 
 **7 new concept pages** (all CJK-clean, tags SCHEMA-validated, `lean4` minted on Engineering line):
@@ -46,7 +66,6 @@ No new pages, no index.md changes (all pages already indexed). `updated: 2026-12
 - 3 raws: cohere transcribe-2 launch post, fig.blue vibecoding-in-the-field (+HN quotes), HN comment tree for NSA/Reuters 401
 - Report: `inbox/rss-scans/daily-scan-2026-12-08-trending.md`
 - Covered-by-siblings today (no action): HyMath/HyProver (active-crawl 12-07), local-models-good-enough (local-ai.md), LLM UI smells, llm-honeypot, mid-conversation instructions, sovereign agents, ARR=fraud, Horizon Labs + Higgs-Multilingual (newsletter-wiki-ingest 10:10)
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 
