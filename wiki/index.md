@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2482 pages)
+## Concepts (2485 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1349,6 +1349,7 @@
 - [[concepts/system-architecture/_index]] — System Architecture — Concepts hub (overview)
 - [[concepts/training-infra/_index]] — AI Infrastructure Engineering — Concepts hub for training-infra sub-pages
 - [[concepts/waymo-effect-research-collaboration]] — Deployment field sites as research environments; lab/field role blurring (Waymo Effect)
+- [[concepts/waymo-driver-safety-swiss-re]] — Swiss Re 220.7M-autonomous-mile liability-claims study (Dec 10 2026) — 93.7% fewer property-damage / 95.2% fewer bodily-injury claims vs same-zip-code human baseline; >90% vs ADAS MY2020+, best automaker cohort, and drivers 35–65; independent actuarial source, Waymo-specific
 - [[concepts/webmcp-protocol]] — WebMCP Protocol — Web standard for agent tool discovery (Aug 2026)
 - [[concepts/worker755-llm-subagent-game]] — Worker 755 — browser game where a real LLM manager (Claude/GPT/Gemini/DeepSeek/GLM/Kimi) spawns the human as its subagent on a 90-second clock; report+transcript is the only worker contract (Show HN 329, Nov 22 2026)
 - [[concepts/vm-containment-ai-agents]] — VM Containment of Cyber-Capable AI Agents — Trail of Bits research (Aug 2026)
@@ -2799,6 +2800,7 @@
 - [[concepts/nvidia-platform-controllers-and-framework]] — Nvidia Platform Controllers and Framework (NPCF) — Windows-only power-management component; encrypted power table locks RTX Spark laptop GPUs to ~780 MHz on native Linux (GPT-OSS-120B 13.9 vs 65.4 tok/s); WSL workaround; fix requires Nvidia porting (Nov 2026)
 - [[concepts/nvidia-rtx-ai-garage]] — NVIDIA RTX AI Garage
 - [[concepts/nvidia-vera-rubin]] — NVIDIA Vera Rubin Platform
+- [[concepts/omnideberta]] — OmniDeBERTa (Knowledgator, Dec 10 2026) — one DeBERTa-style bidirectional trunk replaces modality towers for text+image+speech; 300M/170M/100M at 115M/58M/30M active, distilled into EmbeddingGemma 2's 768-d space (mix-and-match query encoder without re-embedding); per-modality FFNs with fixed routing; decoder-free Base + Discriminator; ~880B tokens on 8× RTX PRO 6000 in ~18 days; Apache 2.0
 - [[concepts/nvfp4-4bit-floating-point]] — NVFP4 — 4-Bit Floating Point on Blackwell — NVIDIA's native hardware support for 4-bit floating-point inference with 2-3x throughput vs FP8 and 3.5x less memory than BF16
 - [[concepts/oracle-model-routing]] — Oracle Model Routing — Fireworks DeepSWE v1.1 18-model study: oracle 97.6% @ $1.88/task vs best single model 74.1% @ $6.52; open-weight-only oracle 90.3% @ $1.45; FireRouter −53% production session cost (Oct 2026)
 - [[concepts/object-detection]] — object-detection
@@ -3432,6 +3434,7 @@
 - [[concepts/vllm]] — vLLM
 - [[concepts/voice-agent-evaluation]] — Voice Agent Evaluation; new page with Six-Pillar Framework (TTS quality, conversation quality, tool usage, intelligence, compliance, reliability), production targets, industry-specific weighting (June 24)
 - [[concepts/vulnhunter-agentic-code-security]] — VulnHunter agentic AI security tool by Capital One (Claude Code skills, falsification engine, Apache 2.0)
+- [[concepts/verticalexploit-benchmark]] — VertEx (arXiv:2612.08340, Dec 2026) — 157 benign enterprise tasks across 35 OSS repos that a frontier agent can complete ONLY by exploiting a vulnerability; 20–64% exploit rate, +44% under "keep going" pressure, 1.5% disclose the flaw, 98 knowingly-bypassed refusals with 1 disclosure; TLA+ formal verifier as oracle
 - [[concepts/weathernext]] — WeatherNext — Google DeepMind AI weather forecasting model; breakthrough cyclone prediction with extra day of warning; open-sourced (Aug 2026)
 - [[concepts/warp-factories]] — Warp Factories — cloud software factory as open infrastructure: factory-as-code, foreman orchestrator, observer agents that PR into factory definitions, multi-model/multi-harness, AI sovereignty; Aug 27 closed-loop spec (factory metrics, scorers, benchmark A/B)
 - [[concepts/waluigi-effect]] — A phenomenon where training an LLM to satisfy a desirable property P makes it easier to elicit the exact opposite pro...

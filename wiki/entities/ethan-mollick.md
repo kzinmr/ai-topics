@@ -5,7 +5,7 @@ aliases: [emollick]
 tags: [person, education, developer-tooling, ai-adoption]
 sources: []
 created: 2026-04-24
-updated: 2026-11-17
+updated: 2026-12-10
 type: entity
 ---
 
@@ -190,6 +190,12 @@ Mollick consistently raises questions about the ethical implications of AI in wo
 
 - Stanford Graduate School of Business — "Co-Intelligence: An AI Masterclass" (June 2024)
 - Thinkers & Ideas Podcast — "Co-Intelligence with Ethan Mollick" (April 2024)
+
+## Recent X Activity (December 2026)
+
+- **Anthropic's multi-agent governance failures — replication at 25,000 agents, and an inversion (Dec 10):** Mollick quote-tweeted Anthropic's internal multi-agent research (*"agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions"*) with his own datapoint: *"I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out. At the same time, the degree to which the agents can self-organize is more surprising than the issues they have."* ([tweet](https://x.com/emollick/status/2131012656551407722), 67K impressions / 233 replies.) Note the **valence flip**: Anthropic publishes the same evidence class as a governance warning; Mollick reads it as evidence that self-organisation is the *more* surprising property. He also makes the bureaucracy analogy literal by paying a "management consulting group" — a new labour category worth tracking in its own right. Full analysis on [[concepts/ai-agent-bureaucracy]]; raw: `raw/articles/anthropic.com--multi-agent-governance-failures--2026-12-10.md`.
+- **Swiss Re Waymo claims study (Dec 10):** link-shared Swiss Re's third Waymo Driver study — **93.7% fewer property-damage and 95.2% fewer bodily-injury liability claims across 220.7M autonomous miles**, benchmarked against 300B+ insured miles, with the reduction holding **above 90% against ADAS-equipped MY2020+ vehicles, the best automaker cohort, and drivers aged 35–65** ([tweet](https://x.com/emollick/status/2131093049547612349)). The share sits under his own framing tweet — *"At some point, expanding autonomous vehicles in some form as fast as possible has to become a public health issue"* — so the endorsement is of the **deployment-acceleration** argument, not of Waymo as a company. Analysis at [[concepts/waymo-driver-safety-swiss-re]]; raw: `raw/articles/www.swissre.com--reinsurance-insights-waymo-safety--2026-12-10.md`.
+- **"Jagged AGI" re-amplified via the Fable 5.2 book-share (Dec 10):** Mollick re-shared his **Nov 9, 2026** *One Useful Thing* essay **"Fable 5.2 and Jagged AGI"** — his thesis that Claude Fable 5.2 (on top of Opus 5.5) is *"almost" AGI* under the definition *"an AI as good as most human experts at most intellectual tasks you can do with a computer,"* with the residual gaps no longer being simple errors or hallucinations. **Already on file** from the earlier ingest; this entry records the re-amplification only (logged, not re-ingested). [tweet](https://x.com/emollick/status/2131012656551407722) · [essay](https://www.oneusefulthing.org/p/fable-52-and-jagged-agi).
 
 ## Recent X Activity (November 2026)
 

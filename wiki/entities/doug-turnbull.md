@@ -2,7 +2,7 @@
 title: Doug Turnbull
 type: entity
 created: 2026-04-10
-updated: 2026-12-02
+updated: 2026-12-10
 tags:
   - person
   - developer-tooling
@@ -411,6 +411,9 @@ optimization loops (agents overfit whatever eval they can see) and fix it struct
 **hidden holdout** the agent never observes, rather than by asking the agent to behave. This
 is the agent-era re-instatement of the train/test split as an *adversarial* control. Pair with
 [[concepts/llm-evaluation]] and the benchmaxxing/eval-gaming literature.
+
+- **Re-amplification (Dec 10, 2026):** Turnbull re-promoted the talk with a distinct, sharper framing aimed at professional identity rather than method: *"Don't expect in 2027, you, the search engineer is the one coming up with even the ideas for the big retrieval experiment ideas"* ([tweet](https://x.com/softwaredoug/status/2131042593857302965), 1.4K impressions / 32 bookmarks — his highest-bookmarked post of the cluster). The claim is not "agents automate ranking work" but that **idea generation itself is being agentified**: the 2027 search engineer's remaining contribution is proposing which retrieval experiments deserve to exist, with agents running them. That is the hidden-holdout argument's endpoint — once the *running* of experiments is cheap and guarded against eval-gaming, the scarce input is the hypothesis. Talk page: https://relevancefactory.com/let-s-build-a-search-relevance-factory-dec-2026/ (renders as *"Voyage rerank-3 over ANN + BM25 · 243.14 ms · NDCG@10 0.44762"*).
+- **Flash sale: Build Your Own Vector Database (Dec 10, 2026):** last-minute **$150-off** Maven promo, *"Ends 5PM — Come hang out with me tomorrow and lets code some vector retrieval :)"* ([tweet](https://x.com/softwaredoug/status/2131044867702980632), 120 impressions, 0 likes — a low-reach utility post). [Course page](https://maven.com/softwaredoug/vectordb). Logged as promo; the course itself is the practical companion to the relevance-factory talk — one teaches building the index, the other teaches agent-driven ranking experiments. Folded here rather than given a section.
 
 ### AI as scientific method for climate problems (Nov 30, 2026)
 

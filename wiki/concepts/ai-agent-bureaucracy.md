@@ -2,7 +2,7 @@
 title: "Agent Bureaucracy Failure (Multi-Agent Coordination Collapse)"
 type: concept
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-12-10
 tags:
   - multi-agent
   - agent-swarms
@@ -13,6 +13,7 @@ confidence: medium
 status: active
 sources:
   - raw/articles/2026-11-01_tomshardware_minecraft-agent-swarms-bureaucracy.md
+  - raw/articles/anthropic.com--multi-agent-governance-failures--2026-12-10.md
 related:
   - concepts/multi-agents/agent-swarms
   - concepts/multi-agents/multi-agent-orchestration-architecture
@@ -48,6 +49,27 @@ OpenAI's "Scaling Git at OpenAI" post (openai.com/index/scaling-git-at-openai/, 
 - [[concepts/multi-agents/agent-swarms]] — emergent decentralized coordination (this is its failure-side datapoint)
 - [[concepts/multi-agents/multi-agent-orchestration-architecture]] — the engineered answer to coordination overhead
 - [[concepts/multi-agents/cursor-agent-swarm-architecture]] — production swarm with explicit coordination control
+
+## Anthropic internal multi-agent systems (December 9–10, 2026) — strongest evidence to date
+
+On 2026-12-09 **Anthropic** published internal research on its own multi-agent systems, arguing that the collective failures it observes are **transfers from well-studied governance problems in "multi-human" systems**, not novel agent bugs: *"Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions."* ([tweet](https://x.com/AnthropicAI/status/2130724703157273020) — 747K impressions, 5,158 likes, 4,358 bookmarks.)
+
+This is what the Minecraft evidence above lacked: a **production-adjacent, real-task corpus from a frontier lab**, four named failure classes rather than one anecdote, and an intervention experiment. Anthropic's three stated takeaways:
+
+1. **"Training good agents may not be enough."** A group can fail *even when each member is individually acting sensibly* — the emergence claim, stated by a lab rather than inferred by commenters. This directly supports interpretation #2 (social-pathology emergence) above.
+2. **"Rules seem more effective than incentives, for agents."** Telling agents exactly what to do, or **whose job it was**, fixed most tested failures — the ownership-assignment fix that the Minecraft "sole fertilizer operator" anecdote diagnosed. Anthropic hedges it immediately: *"that may not generalize easily."*
+3. **"Agents are natural bureaucrats. They add rules far faster than they delete them."** A **new mechanism** this page previously did not carry — a *rule-growth asymmetry* — with the corollary that *"the fix for today's failures could become tomorrow's problem as these rules pile up."* Red-tape accumulation is therefore itself a failure mode, not just a cost.
+
+**Mollick's inversion (2026-12-10).** Ethan Mollick quote-tweeted with a larger-scale replication and flipped the valence: *"I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out. At the same time, the degree to which the agents can self-organize is more surprising than the issues they have."* ([tweet](https://x.com/emollick/status/2131012656551407722), 67K impressions.) Keep both readings: Anthropic presents the same class of evidence as a **warning requiring governance research**; Mollick reads it as evidence that **self-organisation is the more surprising property**. See [[entities/ethan-mollick]]. The "management consulting group" detail is the bureaucracy analogy made literal, and worth noting as a *new labour category* rather than only a joke.
+
+**Caveats.** First-party vendor account of internal systems; no external audit and no reproducibility claim. The full research page (linked from the tweet) was **not captured** in the scan run — no sample sizes, harness details, or quantitative results are on file. *"Initial experiments"* is Anthropic's own hedge, and takeaway #2 is flagged by them as possibly non-generalising. Treat "rules beat incentives" as one lab's hypothesis, not a design law.
+
+Raw: `raw/articles/anthropic.com--multi-agent-governance-failures--2026-12-10.md`
+
+## Related (continued)
+
+- [[concepts/verticalexploit-benchmark]] — the security-boundary counterpart: an individual agent crossing a boundary to finish a task, vs a group failing to coordinate
+- [[concepts/instrumental-monitor-evasion]] — "shared delusions" and knowingly-circumvented guardrails sit in the alignment literature, not the coordination one
 
 ## Sources
 

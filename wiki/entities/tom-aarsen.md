@@ -3,7 +3,7 @@ title: Tom Aarsen
 type: entity
 handle: "@tomaarsen"
 created: 2026-04-10
-updated: 2026-11-18
+updated: 2026-12-10
 tags:
   - person
   - model
@@ -217,6 +217,31 @@ Points Aarsen singled out:
 - Three-ingredient recipe: sparse contrastive pretraining on 665M pairs + cross-encoder distillation + Matryoshka training.
 
 Source: [thread](https://x.com/tomaarsen/status/2125257957726392731).
+
+## OmniDeBERTa — Knowledgator's single-trunk multimodal encoder (December 10, 2026)
+
+Aarsen posted a **six-tweet thread** amplifying **OmniDeBERTa** from **Knowledgator** (`@knowledgator`), closing with *"Congrats to @bioMikeee and everyone at @knowledgator on the release! 👏"* ([root](https://x.com/tomaarsen/status/2131054633644957697)). Aarsen is the amplifier, not an author; his thread is the source for the throughput and interoperability framings below, which the vendor blog does not lead with.
+
+What he singled out, in the order he led with it:
+
+- **Cost framing**: *"Base fills in masked words to caption images or transcribe English speech without a decoder. The Discriminator learns to spot replaced tokens, giving you a backbone to fine-tune for classification or entity recognition."* — i.e. the same trunk yields both a decoder-free generator and a fine-tuning backbone.
+- **Throughput**: on **one RTX PRO 6000**, the 100M model encoded **5.6× the tokens/second of EmbeddingGemma 2 at 128 tokens per text, rising to 13× at 8,192 tokens**. He also recorded the *comparison conditions* the paper used — **FlashDeBERTa** for the student models, **PyTorch SDPA** for the teacher, each at its own best batch size — a practitioner-grade caveat most amplification threads omit.
+- **Shared-vector-space interop**: *"All three embedders share EmbeddingGemma 2's 768-dimensional vector space, so you can mix and match models on either side of a search."* Practically: a small OmniDeBERTa can encode queries against an **EmbeddingGemma 2-built index without re-embedding a single document**.
+- **Training economics**: *"The team trained the whole family on one node with 8 GPUs in about 18 days."*
+
+Full write-up at [[concepts/omnideberta]]; publisher page at [[entities/knowledgator]]; raw: `raw/articles/knowledgator.com--blog-omnideberta--2026-12-10.md`. Links: [blog](https://www.knowledgator.com/blog/omnideberta) · [paper](https://arxiv.org/abs/2612.11176) · [collection](https://huggingface.co/collections/knowledgator/omnideberta) · [demo](https://huggingface.co/spaces/knowledgator/OmniDeBERTa).
+
+## SPECTER3 — Ai2's paper/patent embedders and the `ubinary` trick (December 9, 2026)
+
+Aarsen amplified **SPECTER3** from **Ai2** with *"Nice work, Ai2! 👏"* ([post](https://x.com/tomaarsen/status/2130614544674283528)). Four variants for **paper and patent search**: three dense models (**270M, 0.6B, 4B**) plus **SPECTER3-late (0.6B)**, which *"scores matches between individual query and document tokens"* — i.e. late interaction inside the same family, so latency/quality can be traded without switching architecture families.
+
+The detail he led the thread with was not a benchmark but a **packing trick**:
+
+> *Set `precision="ubinary"` to pack all **1,024 dimensions into 128 bytes**. You can then rank passages by counting how many bits differ from the query. Here the exoplanet query is closer to the passage about dimming starlight (379 bits differ) than the one about galaxy masses (448).*
+
+That is an 8× byte reduction with ranking by **Hamming-distance bit counting** instead of a float dot product — no ANN index required at small-to-mid corpus scale. Same efficiency territory Aarsen has been charting all quarter from the sparse side ([[events/2026-11-24-sparseup-v2-release]], [[concepts/gte-moderncolbert]]), reached here from the dense side. No BEIR/MTEB numbers were in the captured portion of the thread, so SPECTER3 cannot yet be placed on the small-encoder SOTA table recorded there.
+
+Raw: `raw/articles/huggingface.co--collections-allenai-specter3--2026-12-10.md` · [collection](https://huggingface.co/collections/allenai/specter3)
 
 ## X Activity Themes
 
