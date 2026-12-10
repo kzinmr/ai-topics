@@ -2,6 +2,19 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-10] blog-triage | run 20261210T100009Z (20 decisions: 6 takes pre-applied, 2 references applied here, 12 skips)
+
+**Same-day duplicate check**: this batch's checkpoint (10:00 UTC) was triaged and wiki-ingested by a prior run in the same day (commit `eb167b6fc`, 10:09 UTC). Verified via `git show --stat` + grep that all four AI-relevant takes were genuinely applied, not just logged: `entities/sierra.md` (Full-Stack AI joint report: LAB 57-criteria all-or-nothing grading, Linnaeus/Darwin -75% search cost/latency), `entities/harvey.md` (Tenet ~2x LAB completions), `entities/anildash.md` (gacha-game Core Ideas section), `entities/simon-willison.md` (datasette-llama-server 0.1a0 / -mac 1.1.1a0 release notes + Claude Model 4 "Gaberil" monitorability-evasion quote), plus `concepts/ai-benchmarks/legal-agent-benchmark` and `tau-knowledge`. No duplicate takes created.
+
+**Reference gap-fill (2)** — items the prior run swept into a blanket skip; bodies read and confirmed as genuine gaps:
+- `entities/andrew-nesbitt.md` — the page accumulates the *This Week in Package Management* digests (Nov 7/14/21/28) in detail but had nothing from the Dec 9 *This Week in Source Control*. Added a section on William Woodruff's LLM-generated-PR-spam argument: a GitHub ban closes one account/org while the banned actor still opens PRs in the maintainer's other orgs where they hold no moderation rights; proposal = subscribable shared blocklists (with `vouch` as the best-known per-project precedent), and the recorded counter-risk that a blocklist degenerates into a dislike-list excluding newcomers without an advocate. Governance-layer counterpart to Nesbitt's slopsquatting / fake-maintainer-recruitment work; cross-linked to [[concepts/agent-slop]], which frames slop as a detection problem.
+- `entities/jim-nielsen.md` — "Becoming" (1.4KB but fully LLM-themed) added as a Core Ideas subsection: LLMs collapsed his practical veto ("no time, not important") because "the LLM will always brute force *something* into existence", making "Can I make this?" an ineffective question; replacement filter is identity ("What will making this help me become?") plus the sandcastle framing. Positioned as complement to [[concepts/ai-slop-productivity-paradox]] and to his existing *Code as a Tool of Process* / *A(I)rt-Directed Blog Posts* sections.
+
+Skipped (12): johndcook x3 (determinants/permanents/immanants, Oppenheim & Chollet inequalities, Erdos-Evans-Welsh finite partial plane — pure math), pluralistic x2 (parasitism/spam economics; 2027 public domain + DRAC bill — copyright policy, not AI-specific), shkspr.mobi self-sovereign OpenBadges (0 AI-term hits despite 8.6KB), jeffgeerling macOS System Settings, dfarq VA Linux IPO retrospective, NASA Roman Space Telescope first images, 6abc Philadelphia bridge closure, Willison PSF fundraiser + Datasette-release-notes-to-Markdown tooling note.
+
+Archive: 14 skip+reference items archived (see `raw/archived/triage/blog/`). Triage JSON: `cron/data/blog_ingest/triage_latest.json`.
+
+
 ## [2026-12-10] blog-ingest triage | 20 saved raw (4 AI-relevant ingested)
 
 - **Sierra × Harvey "Full-Stack AI: Building and Evaluating Agentic Products"** (Dec 10): new sections on `entities/sierra` (full 3-finding writeup: LAB 57-criteria all-pass grading, τ-Knowledge ~40% first-try even with exact documents, AI-judge reasoning endorsed by lawyers only ~64%, Linnaeus/Darwin −75% search cost/latency, Harvey Tenet ~2× LAB completions) + `entities/harvey` (legal-side datapoints) + append-only notes on `concepts/ai-benchmarks/legal-agent-benchmark` and `concepts/ai-benchmarks/tau-knowledge`. Source raw: `sierra.ai--blog-full-stack-ai--2af1a1e3.md`.

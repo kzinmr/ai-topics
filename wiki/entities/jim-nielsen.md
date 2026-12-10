@@ -2,7 +2,7 @@
 title: Jim Nielsen
 type: entity
 created: 2026-04-09
-updated: 2026-12-03
+updated: 2026-12-10
 tags:
   - person
   - developer-tooling
@@ -151,6 +151,16 @@ The analogy: AI is like the person who prides themselves on their independence �
 
 Source: [[raw/articles/blog.jim-nielsen.com--2026-tide-lifts-all-boats--e619bcd4.md]]
 
+### "Becoming" — the LLM made "Can I make this?" the wrong question (December 2026)
+
+A short essay on how LLMs inverted his filter for starting software projects. Previously the veto was practical — "I don't have the time for that, and it's not that important, so I'm not gonna do it." That veto has collapsed: because "the LLM will always brute force *something* into existence," every passing idea now sounds buildable, so "Can I make this?" has stopped being an effective question.
+
+His replacement filter is identity rather than feasibility: "**What will making this help me become?**" He reports it is much easier to decline a prompt once he asks it, because it shows him he does not want to spend attention that way. Closing frame: making software is like making sandcastles — fun, then washed away; "What remains is what *you* became while making it. May as well optimize for that."
+
+Reads as the complement to [[concepts/ai-slop-productivity-paradox]] and to his "A(I)rt-Directed Blog Posts" abandonment above: the cost of frictionless generation is not wasted output but misallocated attention. Same authorial line as *Code as a Tool of Process* — coding valued for what it does to the coder, not for the artifact.
+
+Source: `raw/articles/blog.jim-nielsen.com--2026-becoming--1fda32e6.md` (Dec 10, 2026)
+
 ### A(I)rt-Directed Blog Posts — an abandoned LLM experiment (December 2026)
 
 Nielsen revisited a decade-old decision — he had quit "art-directed" blog posts (a bespoke design per post) because design work gated publishing — and asked whether LLMs changed the calculus: *"With LLMs, might it be worth trying art-directed posts again? I could let the LLM do most of the 'work', and I just nudge it in the right direction?"* He ran two experiments on three of his own recent posts, generating three HTML variants each.
@@ -215,3 +225,4 @@ Source: [[raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c9
 
 - blog.jim-nielsen.com--2026-collective-speed-isnt-the-sum-of-individual-speed--5ba65187
 - blog.jim-nielsen.com--2026-collective-speed-isnt-the-sum-of-individual-speed--f3bd5712
+- raw/articles/blog.jim-nielsen.com--2026-becoming--1fda32e6.md

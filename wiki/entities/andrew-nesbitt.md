@@ -3,7 +3,7 @@ title: "Andrew Nesbitt"
 tags: [person]
 sources: [raw/articles/nesbitt.io--2026-08-04-brew-install-actions-checkout-html--7762f317.md, raw/articles/nesbitt.io--2026-08-13-supplier-security-questionnaire-html--5f6fc9cf.md, raw/articles/nesbitt.io--2026-10-23-one-small-bug-html--9b2510ec.md, raw/articles/nesbitt.io--2026-10-24-this-week-in-package-management-html--b6c5a952.md, raw/articles/nesbitt.io--2026-10-30-signing-and-attestations-across-package-registrie--fb28e540.md, raw/articles/nesbitt.io--2026-11-07-this-week-in-package-management-html--37800db7.md, raw/articles/nesbitt.io--2026-11-14-this-week-in-package-management-html--06956290.md, raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md, raw/articles/nesbitt.io--2026-11-28-this-week-in-package-management-html--d0529bfd.md]
 created: 2026-04-24
-updated: 2026-12-02
+updated: 2026-12-10
 type: entity
 ---
 
@@ -636,6 +636,16 @@ Mechanics: GitHub/email signing with GitLab/Codeberg/Gitea profile verification,
 
 Source: [[raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md]]
 
+## LLM-Generated PR Spam Needs Collective Moderation Primitives (Dec 9, 2026)
+
+In the *This Week in Source Control* digest of 9 December, Nesbitt relayed **William Woodruff's** argument that per-account bans are structurally inadequate once pull requests are cheap to manufacture. Banning a GitHub account closes one account or one organisation; the banned actor can still open pull requests in the maintainer's *other* organisations, where the maintainer frequently holds no moderation rights at all. Woodruff's proposal is **shared blocklists** that users and organisations subscribe to, each maintained as its own project with its own standards — with `vouch` cited as the best-known per-project tool of that shape.
+
+The counter-risk Nesbitt's relay preserves rather than elides: a blocklist's purpose drifts into "a general list of people its maintainers dislike," and the failure mode Woodruff fears most is the **newcomer without an advocate** being added to a list and thereby excluded from every project that subscribes. That is the moderation-layer counterpart to Nesbitt's own slopsquatting / fake-maintainer-recruitment line of work — where the earlier posts argued automated review can be socially fooled, this one argues the *sanction* side cannot be scoped to a single repo either.
+
+Relevant to [[concepts/agent-slop]]: the spam is a governance problem, not a detection problem, and a centralized trust-list "fix" reintroduces exactly the advocate-less-exclusion risk that agentic-agent submissions amplify.
+
+Source: `raw/articles/nesbitt.io--2026-12-09-this-week-in-source-control-html--1d7d34f2.md` (Dec 9, 2026)
+
 ## References
 
 - raw/articles/nesbitt.io--2026-06-03-skills-registry-threat-models-html--63b9387d.md
@@ -665,3 +675,4 @@ Source: [[raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fd
 - raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md
 - raw/articles/nesbitt.io--2026-11-28-this-week-in-package-management-html--d0529bfd.md
 - raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md
+- raw/articles/nesbitt.io--2026-12-09-this-week-in-source-control-html--1d7d34f2.md
