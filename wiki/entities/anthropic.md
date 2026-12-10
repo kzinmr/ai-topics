@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-09
+updated: 2026-12-10
 sources:
   - "raw/newsletters/2026-12-05-claude-meetings.md"
   - "raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md"
@@ -1068,3 +1068,7 @@ Federico Viticci's hands-on teardown of the **"Install as app"** beta (announced
 ## Sources
 
 - The Signal (Alex Banks), "Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up" (2026-11-29) — https://thesignal.substack.com/p/jensen-huang-returns-elon-musk-goes (Claude Ship beta, Artifacts-as-desktop-apps; raw: `raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md`)
+
+## Amodei admits approving LibGen torrenting — music publishers' amended complaint (Dec 2026)
+
+In the second music-publishers suit (Universal Music Publishing Group, Concord, ABKCO — filed Jan 2026, naming CEO Dario Amodei and co-founder Benjamin Mann as personal defendants), an **amended complaint** filed 2026-12-05 cites a **requests-for-admission** answer in which Dr. Amodei admitted he *"had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting."* This follows Judge Eumi Lee's November dismissal of the direct-infringement claim against Amodei (on the ground he didn't personally copy anything); the publishers now argue he *"directly caused the unlawful torrenting by planning and approving it."* They seek statutory damages up to **$150,000 per work** across **714 works**, and cite Reddit posts where users say Claude helped them pirate. Anthropic already paid a **$1.5B** settlement with book authors over the LibGen / Pirate Library Mirror bulk downloads. ([TorrentFreak](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/); HN 50826766, 1025 pts). Cross-ref [[concepts/cryptanalysis-research-restrictions]] for the same-week cyber-safeguard policy story.

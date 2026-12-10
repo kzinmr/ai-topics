@@ -1,5 +1,14 @@
 # Wiki Log
 
+## [2026-12-10] trending-topics — Theta weight-space FM, Meta Universal Brain Model, Safe AI Act, Amodei LibGen admission
+
+- Created [[concepts/theta-foundation-model-of-neural-networks]] (HN 561) — first foundation model of neural networks (3B VAE over 50k HF model weights).
+- Created [[concepts/meta-universal-brain-model]] (HN 253) — one encoder for EEG/MEG/iEEG/fMRI/fNIRS, 113k hours pretraining.
+- Appended Amodei LibGen-torrenting admission to [[entities/anthropic]] (TorrentFreak, HN 1025).
+- Appended Safe AI Act (Rep. Sara Jacobs federal frontier-AI oversight bill) to [[concepts/ai-regulation-2026]] (HN 356).
+- New raw: weightspacelabs-theta, facebookresearch-universal-brain, torrentfreak-amodei-libgen-admission, hn-safe-ai-act.
+- Report: inbox/rss-scans/daily-scan-2026-12-10-trending.md
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-10] newsletter-wiki-ingest | run 20261210T101124Z (triage rebuilt after newsletter-triage 503 crash; 4 newsletters: 2 takes applied, 1 reference noted, 1 skip)

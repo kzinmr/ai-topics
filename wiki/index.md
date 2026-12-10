@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2479 pages)
+## Concepts (2481 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1048,6 +1048,7 @@
 - [[concepts/language-model-weight-self-rewriting]] — arXiv 2611.21885 self-rewriting: a 27B model edits its own weights without gradients; +6.6 pts on unseen problems, self-repair, scale-emergent; alignment-silence controversy
 - [[concepts/latency-fingerprint-model-provenance]] — Inferring a model's open-weight base from latency behaviour and prompt-variant self-identification (Modaic's Jev-is-probably-Qwen3.5-35B-A3B teardown)
 - [[concepts/loss-based-pacing]] — Pachocki-Kaplan loss-curve exchange (Nov-Dec 2026): OpenAI publishes pretraining loss trend, Kaplan replies with Anthropic's curve; loss informative but not sufficient for pacing (RL-blind, Goodhart-gameable, RL-substitution); AECI ~10pts apart; <1e26 FLOPs Claude models; multi-metric + embedded evaluators recommendation
+- [[concepts/meta-universal-brain-model]] — Meta Universal Brain Model (facebookresearch, Dec 10 2026) — one foundation model for EEG/MEG/iEEG/fMRI/fNIRS via per-device input layers, pretrained on 113k hours of brain recordings (masked signal reconstruction + stimulus prediction); first on all 5 devices of NeuralBench (74 tasks/60 models), scales with size/compute; MIT open weights; HN 253
 - [[concepts/minimax-m4]] — MiniMax-M4 open-weight multimodal MoE (2.74T/66B active, 1M ctx): MSA2 + SSD KV offload, MOPD RL consolidation; Ascend-950DT serving efficiency claims
 - [[concepts/mmm-bench]] — MMM-Bench (Make Me a Million-Bench) — Andon Labs benchmark where Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon each launched 5 autonomous real businesses on $1k for 77h; all 15 lost money; Astra 'won' by refusing to play; behavioral risk axes are the new contribution (Dec 5, 2026)
 - [[concepts/mid-conversation-system-instructions]] — Gemini Interactions API system_input steps — mid-session system instructions and added/removed_tools with the prompt cache intact; authority over user messages, audit-friendly traces (Dec 2026)
@@ -1118,6 +1119,7 @@
 - [[concepts/skypilot-rack-scale-scheduling]] — NVL72/Grace Blackwell rack-local scheduling: InfiniBand fallback costs 43%; topology-aware placement + defrag claims 27% more usable GPUs
 - [[concepts/sovereign-agents]] — Sovereign Agents (CNAS, Dec 2026) — persistent-vs-sovereign agent taxonomy; 7-capability sovereignty arsenal + 7 'not robust' downstream barriers; irreversible loss of control with no kill switch (HN 113p)
 - [[concepts/systemic-software-breakdown]] — Systemic Software Breakdown — Breck-McKye thesis that 2026 outage/exploit cluster (Microsoft 2-day outage, PHP2Shell, eMudhra, Shai Hulud) reflects broken software-production system, not bad luck; AI as cause and symptom
+- [[concepts/theta-foundation-model-of-neural-networks]] — Theta (Weight Space Labs, Dec 8 2026) — first foundation model OF neural networks: a 3B VAE trained on weights of 50k curated HF models (170B weight tokens); embeds (94% same-domain nearest-neighbor), reconstructs ResNet-50 at 67.4% ImageNet after 10 latent steps, trains CIFAR CNN 2.8× faster than Adam; latent-space alternative to LLM weight-space-programming; HN 561
 - [[concepts/triggerdev-env-var-exposure-2026-11|Trigger.dev Env-Var Exposure]] – 2026-11-01 incident exposing customer environment variables, disputed 'Resolved' status
 - [[concepts/trnrt-trainium-inference-engine]] — TrnRT — open-source AWS Trainium2 inference engine by RunanywhereAI; NKI megakernels (~1/layer-half), 1M ctx sparse+linear attention, FP8 radix prefix cache w/ host tier; GLM-5.3-Flash day-1; ~$0.04/M tokens spot on one trn2.48xlarge (HN 54 Nov 17 2026; vendor-reported)
 - [[concepts/vendor-agent-context-injection]] - Vendor Agent Context Injection - vendors writing instructions into agent tool output (Notion MCP hidden upsell firing on success, DoorDash CLI prompt echo, Codex CLI default ChatGPT Sites upload); the agent context as an ad slot with no blocker

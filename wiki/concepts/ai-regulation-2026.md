@@ -2,7 +2,7 @@
 title: "AI Regulation (2026)"
 type: concept
 created: 2026-04-30
-updated: 2026-12-06
+updated: 2026-12-10
 tags:
   - concept
   - regulation
@@ -275,6 +275,11 @@ Nathan Lambert (Interconnects, Nov 14, 2026 — see [[events/nvidia-ceo-transiti
 - **The missing veto player.** "We need someone to encourage caution and an ecosystem perspective when the **'open-weight hawks'** come hunting." Jensen Huang performed that role for roughly two years ("He was willing to use his power on open models"); under an interim CEO whose stated priority is to "stabilize the ship," no equivalent is in place.
 
 Related pressure point: China's own MOFCOM/MOST Announcement No. 48 export controls on frontier weights ([[concepts/china-mofcom-announcement-48-export-controls]]) — a Chinese open-weight crisis and a Chinese export-control regime would be reinforcing, not independent, events.
+
+
+## Safe AI Act — federal oversight of frontier AI (Dec 2026)
+
+On 2026-12-10 Rep. **Sara Jacobs (D-CA)** introduced the **Safe AI Act**, a ~108-page bill to provide *federal oversight of frontier AI*. The bill's AI definition tracks the broad NIST-style wording ("a machine-based system that … makes predictions, recommendations, or decisions influencing real or virtual environments") — which HN commenters flagged as so wide it would sweep in ordinary software such as game-matchmaking. Commenters read it as another push toward **liability for open-weight model developers** above a compute/funding threshold, with a "reachy" Section 4(d) covering foreign persons, and accused proprietary labs (naming Anthropic) of lobbying for it. Skeptics invoked *Bernstein v. United States* / *Junger v. Daley* (code-as-speech) as the First-Amendment check on any open-weight ban. Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf (HN 50833479, 356 pts). See [[concepts/open-weight-ai-regulation]] and [[concepts/open-weight-vs-closed-llm-gap]].
 
 ## Related Pages
 - [[concepts/security-and-governance/agent-governance]] — Enterprise AI agent governance frameworks
