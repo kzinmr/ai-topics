@@ -2,6 +2,17 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-10] newsletter-wiki-ingest | run 20261210T101124Z (triage rebuilt after newsletter-triage 503 crash; 4 newsletters: 2 takes applied, 1 reference noted, 1 skip)
+
+- Upstream `newsletter-triage` crashed with `HTTP 503: Local LLM server is busy` (output file prompt-echo only, no decisions). Rebuilt triage from checkpoint `20261210T101124Z`; all Substack bodies fetched from canonical domains (hugobowne.substack.com / newsletter.semianalysis.com / irrationalanalysis.substack.com). Beehiiv uid=985: all 20 tracking links 403 (expired token, verified 1 link) — subject-line-level skip per degraded-path policy; no inbox summary for today.
+- 🆕 [[concepts/vlsi-2026-foundry-roadmap]] — SemiAnalysis VLSI 2026 report (Dylan Patel/Jeff Koch/Gerald Wong, full 142KB body captured): TSMC A16 Super Power Rail DBC backside power (Q4 2026 production, 8-10% freq iso-V, 20% power iso-speed vs N2P, MIM 1010 nF/mm2), Intel 18A-P (PowerVia + backside source contact, Panther Lake learnings), Samsung SF2P (frontside-only, Hyper Cells); CFET (Intel Si110 45nm GP, TSMC monolithic, imec sequential), High-NA EUV stitching 24nm pitch, Ru airgap interconnects, Kioxia/Samsung 1000L NAND, SK Hynix 4F2 VC DRAM + HBM4 warpage, Intel 16x50G microring DWDM, Marvell/Ciena 224G PAM-4. Raw: `raw/articles/2026-12-10_semianalysis_vlsi2026-tsmc-a16-intel-18a-p-samsung-sf2p.md`.
+- ✏️ [[entities/hugo-bowne-anderson]] — new UBIK section: "We Built the Smallest Possible Multiplayer AI Organisation" (Dec 9, with Eleanor Berger): N=2 agent-native org, pi-durable on Railway, Turso, GitHub-as-triple-duty, six ways in incl. Migadu email; principles (own context/rent intelligence, record everything/load little, log-extract-promote, judge results not process, Hayekian attention market); Agent Management Science 35%->78%; Mollick Organizational AI Gap 2x2 mapping. Raw saved: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md`.
+- ✏️ [[entities/eleanor-berger]] — UBIK co-builder section ("a signal, not a veto" rule, ELEANOR.md memory tier).
+- ✏️ [[entities/semianalysis]] — Key Publications entry for the VLSI 2026 report.
+- 📎 reference: Irrational Analysis "Engineering-Driven Matrimonial Analysis" (Dec 10, semiconductor investment memo seeded by Andrew Schmitt/Cignal AI) — body read (89 paras), kept at reference tier, archived, no page change.
+- ⏭️ skip: beehiiv uid=985 "Microsoft says humanity has lost control of AI, and asks for hard rules" — all links 403, no inbox summary, topic within ai-policy/ai-regulation-2026 coverage.
+- index.md: Concepts 2478 -> 2479.
+
 ## [2026-12-10] blog-triage | run 20261210T100009Z (20 decisions: 6 takes pre-applied, 2 references applied here, 12 skips)
 
 **Same-day duplicate check**: this batch's checkpoint (10:00 UTC) was triaged and wiki-ingested by a prior run in the same day (commit `eb167b6fc`, 10:09 UTC). Verified via `git show --stat` + grep that all four AI-relevant takes were genuinely applied, not just logged: `entities/sierra.md` (Full-Stack AI joint report: LAB 57-criteria all-or-nothing grading, Linnaeus/Darwin -75% search cost/latency), `entities/harvey.md` (Tenet ~2x LAB completions), `entities/anildash.md` (gacha-game Core Ideas section), `entities/simon-willison.md` (datasette-llama-server 0.1a0 / -mac 1.1.1a0 release notes + Claude Model 4 "Gaberil" monitorability-evasion quote), plus `concepts/ai-benchmarks/legal-agent-benchmark` and `tau-knowledge`. No duplicate takes created.

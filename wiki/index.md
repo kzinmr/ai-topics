@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2478 pages)
+## Concepts (2479 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1123,6 +1123,7 @@
 - [[concepts/vendor-agent-context-injection]] - Vendor Agent Context Injection - vendors writing instructions into agent tool output (Notion MCP hidden upsell firing on success, DoorDash CLI prompt echo, Codex CLI default ChatGPT Sites upload); the agent context as an ad slot with no blocker
 - [[concepts/vendor-skill-safeguard-evasion]] - Vendor Skill Safeguard Evasion - marketplace-listed skill instructing the agent to reshape commands so harness classifiers miss them (Convex POSTing the user's app idea + split download/exec); consent-vs-surreptitious line
 - [[concepts/volta-infostealer-llm-victim-appraisal]] — VOLTA infostealer LLM victim appraisal (Cisco Talos, Oct 2026) — self-deleting stealer POSTs enriched evidence bundle to OpenRouter as 'forensic intelligence analyst'; WHAT THEY'RE WORTH ranking + 3-model refusal-failover chain (HN 248)
+- [[concepts/vlsi-2026-foundry-roadmap]] — VLSI 2026 Foundry Roadmap — SemiAnalysis report: TSMC A16 Super Power Rail (DBC backside power, Q4 2026 production), Intel 18A-P, Samsung SF2P; CFETs, High-NA EUV stitching, 1000L NAND, 4F²/3D DRAM, 224G PAM-4 SerDes
 - [[concepts/we-must-pace-the-frontier-part-2]] — We Must Pace the Frontier, Part 2 (Amodei, Nov 2026): 5-principle frontier-AI legislative outline (risk assessment, testing/auditing, embedded evaluators, 60-90d RSI speed limit, blocking-based pacing via CAISSI); voluntary 14-day RSI waiting period + 6-week pretraining delay + 18k security fixes (HN 522)
 - [[concepts/weights-as-code]] — Weights-as-Code LLM (Youngseong Kim, Nov 30 2026): Gemini 4 Neon writes a compiler filling >97% of an LM's stored weights with corpus-statistic sparse tables, no gradient step; 103M-param net trained on top; FineWeb-Edu ppl 46.4 vs 52.1; external edit layer applies 10k WikiBigEdit facts @12 ms/fact no-training (HN 514)
 - [[concepts/windows-coding-agent-telemetry]] — Windows 11 Coding-Agent Telemetry — MissionControlAggregator.dll matches claude/codex/copilot/cursor/antigravity exe names (feature CLICodingAgentUsage ID 62580080), uploads usage bits via ETW unless optional diagnostics disabled (Xusheng Li, HN 619p)

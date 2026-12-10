@@ -2,7 +2,7 @@
 title: Eleanor Berger
 type: entity
 created: 2026-05-29
-updated: 2026-08-06
+updated: 2026-12-10
 tags:
   - person
   - ai-agents
@@ -102,6 +102,10 @@ She limits internet access as much as possible and keeps the agent segregated on
 - Primary: Codex app + GPT-5.5 + Warp Terminal
 - Experimenting with Zed for lighter editing
 - Python usage dropped significantly — harder to work with agents in Python
+
+## UBIK co-builder (December 2026)
+
+Together with [[entities/hugo-bowne-anderson|Hugo Bowne-Anderson]], Eleanor co-built **UBIK**, the "smallest possible multiplayer AI organisation" (announced Dec 9, 2026): two people ten hours apart (Sydney/Zurich), two personal agents, and one shared always-on agent holding the middle. Her documented contributions in the post: the group-chat etiquette rule that addressing each other is *"a signal, not a veto"* (after early UBIK over-participated with unsolicited critiques), per-person memory tier **ELEANOR.md**, and her verification-first habits (running configurations and inspecting what they create) feeding UBIK's "judge results, not process" principle. Full write-up: [[entities/hugo-bowne-anderson#UBIK: The Smallest Possible Multiplayer AI Organisation (Dec 9, 2026)]]. Raw: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md`.
 
 ## Related
 - [[entities/matthew-honnibal]] — spaCy founder; Episode 3 co-guest; security discussion on HTML smuggling in skills

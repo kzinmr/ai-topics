@@ -1,0 +1,32 @@
+{
+  "archived_at": "2026-12-10T11:02:29.618367+00:00",
+  "triage_run_id": "20261210T101124Z",
+  "source": "newsletter",
+  "summary_ja": "4通のニュースレター（beehiiv AI-skeptic、Hugo Bowne-Anderson、SemiAnalysis VLSI 2026、Irrational Analysis）を再トリアージ。SemiAnalysisのVLSI 2026レポート（TSMC A16/Intel 18A-P/Samsung SF2P/CFET/High-NA EUV/1000L NAND/3D DRAM、本文273段落）が最大の追加価値で新規conceptページ创建相当。Hugo Bowne-AndersonのUBIK multiplayer AI organisation記事はentityページ更新相当。Irrational Analysisは半導体投資memoでreference。Microsoft「humanity lost control」beehiivは全文403のためsubject-levelでskip判定。",
+  "decisions": [
+    {
+      "item_id": "20261210T101124Z-irrationalanalysis-matrimonial",
+      "source": "newsletter",
+      "source_name": "Irrational Analysis (irrationalanalysis.substack.com, pub 1509468)",
+      "title": "Engineering-Driven Matrimonial Analysis",
+      "url": "https://irrationalanalysis.substack.com/p/engineering-driven-matrimonial-analysis",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-engineering-driven-matrimonial-analysis.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ 本文89段落を直接取得。半導体業界にヘビーに投資する投資memo（Cignal AIのAndrew Schmittとの往復書簡から着想、光モジュール/オプティクス系示唆）。AI間接関連だが本質は金融・投資分析で、wikiの一次対象外。Irrational Analysisはqueries/2026-10-25-morning-hotpost-distillation-revenueと複数のraw/newsletters既有（Marvell/OCP/SMTC recap）で追跡済み。既存ai-bubble-economics関連の傍証として参照に留め、新規ページ不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** Engineering-Driven Matrimonial Analysis\n**Collected:** 2026-12-10T10:11:22.607784+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pcnJhdGlvbmFsYW5hbHlzaXMuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291cmNl"
+    },
+    {
+      "item_id": "20261210T101124Z-beehiiv-microsoft-lost-control",
+      "source": "newsletter",
+      "source_name": "beehiiv AI-skeptic newsletter (uid=985)",
+      "title": "Microsoft says humanity has lost control of AI, and asks for hard rules",
+      "url": "https://link.mail.beehiiv.com/v2/c/1e32e85f086af8131bc4d33f46e40d5d... (expired tracking token)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-09-microsoft-says-humanity-has-lost-control-of-ai-and-asks-for-hard-rules.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ 全20リンクがlink.mail.beehiiv.com/v2/c/クリックトラッカーでHTTP 403（受信者セッション限定トークン期限切れ、1リンク検証済み・全リンク共通）。inbox summary不在（当日分なし）。Subject-lineレベル評価：MicrosoftのAIガバナンス/ハードルール要求は既存 concepts/ai-policy.md, concepts/ai-regulation-2026.md, concepts/ai-governance-political-pressure.md のカバレッジ範囲内で、具体的な本文データは取得不能なためtake不可。Degraded path方針に従いskip（本日日付で再評価可能なようarchived保存）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-09\n**Subject:** Microsoft says humanity has lost control of AI, and asks for hard rules\n**Collected:** 2026-12-10T10:11:15.321540+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/1e32e85f086af8131bc4d33f46e40d5d3c43618b469a76f45706f"
+    }
+  ]
+}

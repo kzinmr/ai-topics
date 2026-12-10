@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-03
+updated: 2026-12-10
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -25,6 +25,7 @@ sources:
   - raw/newsletters/2026-07-28-how-to-build-an-effective-agent-harness.md
   - raw/newsletters/2026-08-03-if-developers-build-on-chinese-open-weight-models-who-leads-ai.md
   - raw/articles/hugobowne.substack.com--p-the-rise-of-the-ai-scientist--de93df34.md
+  - raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md
 ---
 
 
@@ -409,6 +410,28 @@ Links to [[entities/simon-willison]]'s lethal-trifecta and Honnibal's "Looming A
 the Nov-25 **verification-driven development** framing above. Raw:
 `raw/newsletters/2026-12-01-verification-driven-development-how-do-you-know-your-agent-got-it-right.md`.
 
+## UBIK: The Smallest Possible Multiplayer AI Organisation (Dec 9, 2026)
+
+With **Eleanor Berger** ([[entities/eleanor-berger]]) — Hugo in Sydney, Eleanor in Zurich, ten hours apart — the pair built **UBIK**, an agent-native organisation run by two personal agents plus one shared always-on agent. Motivation: "Ten thousand private AI accounts still leave an organisation stuck in single-player mode when context stays trapped in individual threads," citing Ethan Mollick's *The Organizational AI Gap* ("a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage") and John Gall's law (*Systemantics*, 1975): complex working systems evolve from simple working systems — so they started at **N = 2**, the opposite route from large-company retrofits (Block, Ramp, Replit, LangChain, Databricks).
+
+**Architecture** ("How UBIK is wired"): Railway runtime with the always-on agent built on **pi-durable** (durable agent loop that resumes after restart); model currently DeepSeek v4.1 Flash via OpenCode Go, swappable by one config line; Gemini as fast System-1 decision model (speak-in-chat gating, prompt-injection scanning of external pages/PDFs, risk review) plus embeddings for a hybrid BM25+vector search index; GitHub triple duty (app code, permanent Markdown record with YAML frontmatter, GitHub Issues task tracker); Turso for live working state; six ways in (Telegram, web app, GitHub @ubik-bot, MCP, REST, and a Migadu mailbox with allowlist + 1-click-yes gating); writes restricted to five folders (context/, notes/, links/, routines/, artifacts/) with AGENTS.md and deploy config locked. The agent's anatomy is framed as brain/body/senses/reflexes/hands/heartbeat/skin/notebook.
+
+**Principles of agentic organisations** (provisional, as listed in the post):
+- **Own your context, rent your intelligence** — when everyone rents the same frontier models, the moat is the organisation's written-down context (echoes Jeff Huber's 12-factor companies; Horowitz & McGuiness on Databricks: "ownership alone is not a moat").
+- **Record everything, load little** — full searchable log, only four short context files injected per turn (citing [[concepts/components-of-agent-memory]], Lance Martin).
+- **Context is active** — log → extract → promote loop; background "dreaming" passes; a skill curator prunes unpinned skills unused for 100 days.
+- **Decisions become artifacts**; **turn individual wins into shared capability** ("One person's breakthrough should become everyone's baseline" — Seb Goddijn on Ramp's Glass).
+- **Agents execute in parallel while humans review in series** → human judgment/attention is the real bottleneck ("Anything an agent can do, a human shouldn't"; StrongDM's "Code must not be written by humans" kōan).
+- **Judge results, not process** — cite Stanford/Northeastern *Agent Management Science*: separate exploration/proving/verification teams jumped accuracy 35% → 78%, while agents reading each other's work too early fall into groupthink 3× as often.
+- **Write down the principle behind each decision** — only 51-49 "Supreme Court cases" escalate to a human; reasoning recorded in MEMORY.md/UBIK.md.
+- **Treat human attention as a scarce market** — Hayekian internal attention budgets; humans shift from labor suppliers to capital allocators.
+- **Try teaching an agent before hiring.**
+- **Identity & trust**: personal chief-of-staff agents vs a shared agent under its own bot account; memory split shared (MEMORY.md) vs per-person (HUGO.md, ELEANOR.md); "know who the agent acts for" (Harrison Chase's "thorniest and trickiest problem"); limits grow with trust ("Security must scale with autonomy" — Amjad Masad); build headless, agent-native foundations (Dan Shipper's Agent-Native Architectures: parity, granularity, composability, emergent capability).
+
+Named after Philip K. Dick's *Ubik* (ubique = "everywhere") — it fights entropy to hold a decaying shared reality together and refuses to sit in one category. Mapped onto Mollick's 2×2, UBIK sits disruptive-right and spans both axes (teammate *and* infrastructure). Social friction documented: early UBIK over-participated in group chat → "restraint by default" directive; Eleanor's rule that addressing each other is "a signal, not a veto."
+
+Raw: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md`.
+
 ## Key Quotes
 
 > *"You're not launching a product: You're launching a hypothesis."*
@@ -452,6 +475,7 @@ the Nov-25 **verification-driven development** framing above. Raw:
 
 ## Log
 
+- **2026-12-10**: Added UBIK section — "We Built the Smallest Possible Multiplayer AI Organisation" (Dec 9, 2026, with Eleanor Berger): N=2 agent-native org, shared always-on agent on pi-durable/Railway/Turso/GitHub, principles list incl. "own your context, rent your intelligence", Agent Management Science 35%→78% result.
 - **2026-11-24**: X Activity Log — Nov 19 Grok Bot real-time recap-page demo (agent-as-publisher).
 - **2026-11-16**: X Activity Log — Nov 7 amplifications of Anthropic components-of-agent-memory (Lance Martin) and Block "From Hierarchy to Intelligence" (Jack Dorsey).
 - **2026-11-03**: Added X Activity Log entry for Show Us Your Agent Skills Ep. 7 promotion (Greg Ceccarelli / SpecStory).

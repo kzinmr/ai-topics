@@ -2,7 +2,7 @@
 title: "SemiAnalysis"
 type: entity
 created: 2026-05-20
-updated: 2026-12-05
+updated: 2026-12-10
 tags:
   - company
   - lab
@@ -31,6 +31,7 @@ sources:
   - raw/newsletters/2026-08-07-gemini-is-cooked-but-gcp-is-cooking.md
   - raw/articles/2026-11-07_semianalysis-we-visited-chinas-stargate-inner-mongolia.md
   - raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md
+  - raw/articles/2026-12-10_semianalysis_vlsi2026-tsmc-a16-intel-18a-p-samsung-sf2p.md
   - https://semianalysis.com/
 ---
 
@@ -193,8 +194,17 @@ US-China chip-war deep dive (Jordan Nanos, Dylan Patel, Simi Sherman, Chaim Eise
 section *"GPU Smuggling Is Undeniable"* documents *"GPUs Without Borders"*: **1.5 GW+ of restricted NVIDIA
 chips reaching China**, a **75x Taiwan–China trade-statistic discrepancy**, **~$11B of AI server value at
 risk in 2026**, BIS IFR policy implications, and the RASA/MATCH legislative track, set against US
-escalation across chips/fabs/models. Predictions on US-China next steps are behind the paywall (not
-ingested). Full treatment: [[concepts/gpu-smuggling]]. · [article](https://open.substack.com/pub/semianalysis/p/no-red-flags-jensen-is-back-but-things) · raw: `raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md`
+chips/fabs/models. Predictions on US-China next steps are behind the paywall (not
+ingested). Full treatment: [[concepts/gpu-smuggling]]. · [article](https://open.substack.com/pub/semianalysis/p/no-red-flags-jensen-is-back-but-things-have-changed) · raw: `raw/newsletters/2026-12-04-no-red-flags-jensen-is-back-but-things-have-changed.md`
+
+### VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV (December 10, 2026)
+
+Dylan Patel, Jeff Koch, Gerald Wong. Full VLSI 2026 conference report: all three foundries' GAA half-node
+derivatives (TSMC A16 Super Power Rail with DBC, Intel 18A-P PowerVia + backside source contact, Samsung
+SF2P frontside-only), CFET papers (Intel Si(110) 45nm gate pitch, TSMC monolithic, imec sequential),
+High-NA EUV stitching at 24 nm pitch, post-copper Ru airgap interconnects, 1000L multi-bonded NAND,
+SK Hynix 4F² vertical-channel DRAM, HBM4 warpage, Intel 16×50G microring DWDM, Marvell/Ciena 224G PAM-4
+SerDes. Full treatment: [[concepts/vlsi-2026-foundry-roadmap]]. · [article](https://newsletter.semianalysis.com/p/vlsi2026) · raw: `raw/articles/2026-12-10_semianalysis_vlsi2026-tsmc-a16-intel-18a-p-samsung-sf2p.md`
 
 ## Industry Influence
 
