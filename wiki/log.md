@@ -35,6 +35,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-10] dreaming-group | run 20261210T180028Z (9 decisions: 0 takes, 0 references, 9 skips — full saturation)
+
+**Duplicate check**: all 21 checkpoint articles already processed by adjacent jobs. Willison Datasette Advent cluster (10 items, Dec 5-10) covered by prior dreaming cycle run 20261209T180035Z (4 refs: Earshot->cohere-transcribe-2, dbshare.town->at-protocol, JSON-API->datasette-agent, releases->simon-willison, commit `b74a92400`) + today's daily RSS scan `eb167b6fc` (datasette-llama-server 0.1a0 / -mac 1.1.1a0 + Claude Model 4 Gaberil monitorability-evasion quote). Sierra x Harvey Full-Stack AI and anildash gacha-game applied today by `eb167b6fc` (entities/sierra, entities/harvey, legal-agent-benchmark, tau-knowledge, entities/anildash). OpenAI/Anthropic cryptography joint statement comprehensively in `concepts/nsa-post-quantum-migration-advisory.md`.
+
+**Skips (archived, 3 new URLs / 6 dedup)**: borretti Thought-Terminating Copes (author-entity accumulation `entities/fernando-borretti.md`, adjacent to anti-llm-sentiment-hobby-programming), zitron Great SiliConspiracy (author accumulation + ai-bubble/ai-subprime corpus), mastroianni seven-secrets (non-AI essay), krebs Exchange zero-day (Patch Tuesday errata), LWN errata, plus the Willison/Sierra/anildash/crypto items as already-covered record.
+
+Takes=0 is the intended post-saturation state — no gaps found; no enrichment needed. Archive: `wiki/raw/archived/triage/dreaming/2026-12-10_20261210T180028Z.json` (total_archive_urls 3700).
+
+
 ## [2026-12-10] newsletter-wiki-ingest | run 20261210T101124Z (triage rebuilt after newsletter-triage 503 crash; 4 newsletters: 2 takes applied, 1 reference noted, 1 skip)
 
 - Upstream `newsletter-triage` crashed with `HTTP 503: Local LLM server is busy` (output file prompt-echo only, no decisions). Rebuilt triage from checkpoint `20261210T101124Z`; all Substack bodies fetched from canonical domains (hugobowne.substack.com / newsletter.semianalysis.com / irrationalanalysis.substack.com). Beehiiv uid=985: all 20 tracking links 403 (expired token, verified 1 link) — subject-line-level skip per degraded-path policy; no inbox summary for today.

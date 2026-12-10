@@ -1,0 +1,44 @@
+{
+  "archived_at": "2026-12-10T18:16:50.469773+00:00",
+  "triage_run_id": "20261210T180028Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming 18:00 shuki (run 20261210T180028Z): 21kiji (miete RSS). Zenken ga honjitsu/menichi no adjacent job de shori-zumi. Willison Datasette Advent cluster 10ken wa zen shuki dreaming (12-09) no 4henko + honjitsu daily scan (eb167b6fc) de tekizo. Sierra x Harvey Full-Stack AI to anildash gacha wa honjitsu daily scan de tekizo. Anngo kodo sremei wa nsa-post-quantum-migration-advisory ga mousha. Nokori wa author accumulation (borretti/zitron), non-AI (mastroianni/lwn), security errata (krebs) de skip. Takes=0, References=0 kanzen houwa.",
+  "decisions": [
+    {
+      "item_id": "dreaming-willison-datasette-cluster",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "Simon Willison Datasette Advent cluster (Dec 5-10: Datasette Agent Day4, datasette 1.0a48/0.65.7, dbshare.town, JSON API Day8, Earshot, local Qwen Day9, datasette-llama-server, Claude Model 4 Gaberil quote, release-notes tooling, PSF fundraiser)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-9-running-local-llms--1dfbd6e2.md",
+      "recommended_action": "skip",
+      "reason_ja": "* prior dreaming cycle (run 20261209T180035Z) applied all 4 references: Earshot->cohere-transcribe-2, dbshare.town->at-protocol, JSON-API->datasette-agent, releases->simon-willison. Daily RSS scan (commit eb167b6fc) applied datasette-llama-server + Gaberil quote. All covered.",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-sierra-harvey-fullstack",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "Full-stack AI: Why the whole system matters (Sierra x Harvey joint report)",
+      "url": "https://sierra.ai/blog/full-stack-ai",
+      "raw_path": "raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md",
+      "recommended_action": "skip",
+      "reason_ja": "* daily scan commit eb167b6fc applied full writeup to entities/sierra, entities/harvey, legal-agent-benchmark, tau-knowledge. Verified in log.md L64.",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-anildash-gacha",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "AI Makes Your Job a Gacha Game (Anil Dash)",
+      "url": "https://anildash.com/2026-12-09/ai-makes-your-job-a-gacha-game/",
+      "raw_path": "raw/articles/anildash.com--2026-12-09-ai-makes-your-job-a-gacha-game--f5e7cf07.md",
+      "recommended_action": "skip",
+      "reason_ja": "* daily scan commit eb167b6fc applied Core Ideas section to entities/anildash (prompting-as-loot-box, whale economics, exit via deterministic ML / system-one).",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    }
+  ]
+}
