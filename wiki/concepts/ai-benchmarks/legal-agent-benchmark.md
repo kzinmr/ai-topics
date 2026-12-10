@@ -1,7 +1,7 @@
 ---
 title: "Legal Agent Benchmark (LAB)"
 created: 2026-05-27
-updated: 2026-11-01
+updated: 2026-12-10
 type: concept
 tags:
   - evaluation
@@ -18,6 +18,7 @@ related:
 sources:
   - raw/articles/2026-05-26_harvey-ai-initial-results-legal-agent-benchmark.md
   - raw/articles/2026-10-30_harvey_legal-agent-bench-us-case-law.md
+  - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
   - https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark
   - https://github.com/harveyai/harvey-labs
 ---
@@ -114,6 +115,18 @@ The first expansion of the "benchmark expansion" direction above: **LAB: USCL** 
 - **Result shift vs May 2026 baseline**: where the initial LAB run had frontier models completing <10% of tasks all-pass, LAB: USCL finds a small group of frontier models can now produce complete first-draft briefs in a single shot with no attorney guidance — while still failing strategically: unnecessary concessions, abandoned arguments, reliance on overruled precedent, unexamined deference to non-binding authority.
 - **Elo spread**: ~**700 Elo points** separate top and bottom models; top-rated **Opus 5.5** beats the lowest tier >95% of the time. Rankings are stable across open- vs closed-book, indicating strength comes from converting materials into complete structured briefs, not from search-tool skill.
 - **Why the grading switch**: earlier evals could answer "is this a brief?" in seconds (too short, no structure). Once models clear that bar, binary all-pass grading saturates — hence pairwise GRM competition. Harvey plans to open-source environment-building cookbooks in partnership with Grubel (state courts / SCOTUS, i.e. non-PACER coverage, are the stated expansion frontier).
+
+## Full-Stack AI joint report datapoints (Dec 10, 2026)
+
+Sierra × Harvey **"Full-Stack AI: Building and Evaluating Agentic Products"** puts LAB at the center of its "grade the whole assignment" argument: an agent receives an assignment, matter files, and expert-written requirements, and **one task carries 57 criteria — passing requires meeting every one**. Agents that *went back to the evidence and revised their drafts* outperformed those that didn't. Two additional Harvey evaluation results reported jointly:
+
+- **BigLaw Bench: Arena** — tens of thousands of expert preference votes per month (lawyers compare outputs, explain preferences) drive Harvey's improvement loop.
+- **AI-judge fidelity study** — AI judges often matched lawyers on the winning output, but lawyers endorsed the judges' **reasoning only ~64% of the time**, and some judges under-weighted critical factual errors; hazardous because such judgments feed next-model training.
+- **Harvey Tenet** (first legal-native model, trained on realistic legal environments graded by expert rubrics): on LAB assignments **excluded from training, completed almost 2× as many as its base model** at stable inference cost — LAB used as held-out proof that the training layer compounds gains.
+
+Full writeup: [[entities/sierra#Full-Stack AI — joint report with Harvey (Dec 10, 2026)]].
+
+**Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
 
 ## Future Directions
 

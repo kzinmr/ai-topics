@@ -1,7 +1,7 @@
 ---
 title: "Sierra"
 created: 2026-05-05
-updated: 2026-12-07
+updated: 2026-12-10
 type: entity
 tags:
   - company
@@ -39,6 +39,7 @@ sources:
   - raw/articles/sierra.ai--blog-accelerators--3122018d.md
   - raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525.md
   - raw/articles/sierra.ai--blog-natural-multilingual-conversations--aa47539c.md
+  - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
 ---
 
 # Sierra
@@ -350,6 +351,18 @@ Sierra shipped **language detection and switching** for its voice agents (Dec 7,
 Framing: "the conversation becomes the interface, one customers don't have to learn or direct because it learns them" — i.e. the language-selection menu is retired. This is a concrete instance of the broader "conversation-as-interface" thesis on this page and complements Sierra's multilingual *evaluation* work (τ-Entity's Korean/Mandarin Pass³ collapse, Nov 2026) with the deployment-side mechanism. Related: [[concepts/llm-voice]], [[concepts/speech-audio-asr-tts-voice]], [[concepts/voice-agent-evaluation]], [[concepts/ai-for-customer-and-voice-work]].
 
 **Source:** [[raw/articles/sierra.ai--blog-natural-multilingual-conversations--aa47539c.md]]
+
+## Full-Stack AI — joint report with Harvey (Dec 10, 2026)
+
+Sierra and Harvey published **"Full-Stack AI: Building and Evaluating Agentic Products"**, a joint report arguing that agent reliability is a whole-system property — model, tools, information, and evaluation layers all matter. Three headline findings:
+
+1. **Grade the whole assignment.** There is a large gap between an agent that *sounds* right and one that *completes the task*. Harvey's [[concepts/ai-benchmarks/legal-agent-benchmark|LAB]] gives an agent an assignment, matter files, and expert-written requirements — one task has **57 criteria and only passes if every one is met**; agents that revisited evidence and revised drafts outperformed those that didn't. [[concepts/ai-benchmarks/tau-bench|τ-bench]] applies the same principle to customer interactions: did the agent actually complete the action while following policy (not just *say* it cancelled the flight). In [[concepts/ai-benchmarks/tau-knowledge|τ-Knowledge]], agents given the **exact documents they needed still succeeded on the first try only ~40% of the time** — finding information was only part of the job.
+2. **Expert judgment is hard to automate.** Harvey's **BigLaw Bench: Arena** collects tens of thousands of expert preference votes per month (lawyers compare outputs and explain preferences). Harvey's study of AI judges: they often agree with lawyers on the *winner*, but lawyers endorsed the judges' **reasoning only ~64% of the time**, and some judges under-weighted critical factual errors — dangerous when those judgments feed training ("if the AI judge rewards the wrong things, the model learns to optimize for them"; cf. [[concepts/evaluation/llm-as-judge]]). On voice: word-error-rate is the wrong metric — missing an "um" ≠ mishearing a digit in a phone number — hence **μ-bench** (meaning-changing errors) and [[concepts/ai-benchmarks/tau-voice|τ-voice]] (full call incl. interruptions/turn-taking), plus blind listening tests for naturalness.
+3. **Gains come from every layer.** Sometimes the fix isn't the model: Sierra found one company's knowledge base didn't distinguish its brands, and simply reorganizing the information fixed it. Sierra built **Linnaeus and Darwin** retrieval models that use the *whole conversation* rather than a short query — in production, **>75% cuts in search cost and latency while improving resolution rates** (mirroring the [[entities/pinecone]]-style retrieval thesis). Harvey's counterpart: **Harvey Tenet**, its first legal-native model, trained in realistic legal environments graded by expert rubrics — **~2× the LAB assignments completed** vs its base model on held-out assignments, at stable inference cost.
+
+Practical takeaway for adopters: the question isn't *which model* is best, but whether **the whole system** can do the job to the required standard — an extension of Sierra's context-as-bottleneck and [[concepts/evaluation/evals-for-ai-agents|agent-eval]] theses on this page.
+
+**Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
 
 ## Significance
 

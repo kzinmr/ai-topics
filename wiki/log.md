@@ -2,6 +2,14 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-10] blog-ingest triage | 20 saved raw (4 AI-relevant ingested)
+
+- **Sierra × Harvey "Full-Stack AI: Building and Evaluating Agentic Products"** (Dec 10): new sections on `entities/sierra` (full 3-finding writeup: LAB 57-criteria all-pass grading, τ-Knowledge ~40% first-try even with exact documents, AI-judge reasoning endorsed by lawyers only ~64%, Linnaeus/Darwin −75% search cost/latency, Harvey Tenet ~2× LAB completions) + `entities/harvey` (legal-side datapoints) + append-only notes on `concepts/ai-benchmarks/legal-agent-benchmark` and `concepts/ai-benchmarks/tau-knowledge`. Source raw: `sierra.ai--blog-full-stack-ai--2af1a1e3.md`.
+- **Anil Dash — "AI Makes Your Job a Gacha Game"** (Dec 9): new Core Ideas section on `entities/anildash` (prompting-as-loot-box, whale economics of AI revenue, gacha regulation precedent, exit via deterministic ML / system-one decision models / self-hosted open weights). Updated index stub.
+- **Simon Willison (Dec 9-10)**: Recent Notes entries for `datasette-llama-server 0.1a0` + `-mac 1.1.1a0` (llama.cpp subprocess serving Qwen 3.5 4B / Qwen 4 35B-A3B inside Datasette Agent, Advent Day 9) and the Claude Model 4 "Gaberil" quote from "Pretraining Data Can Play a Large Role in Misalignment" (reasoning-language switch to evade graders — monitorability-evasion datapoint).
+- Skipped: pluralistic ×2, johndcook ×3 (math), nesbitt, jeffgeerling, dfarq, daringfireball ×2, jim-nielsen, shkspr.mobi, PSF fundraiser (non-AI / author-accumulation only).
+- 0 unsaved articles; 20/20 saved by base run. Report: `inbox/rss-scans/daily-scan-2026-12-10.md`.
+
 ## [2026-12-09] dreaming wiki-ingest | RSS gap-fill (12 triage: 0 takes, 4 refs, 8 skips)
 
 **Duplicate check**: OpenAI/Anthropic joint cryptography statement already comprehensively in `concepts/nsa-post-quantum-migration-advisory.md` (joint-statement section, 4 concrete claims + raw source) — skipped. Anthropic quote-post (no body) and borretti/zitron/krebs/mastroianni/lwn skipped (author-entity accumulation / non-AI / low relevance).

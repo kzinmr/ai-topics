@@ -2,7 +2,7 @@
 title: "Harvey"
 type: entity
 created: 2026-05-08
-updated: 2026-12-08
+updated: 2026-12-10
 tags:
   - security
   - company
@@ -63,6 +63,7 @@ sources:
   - raw/articles/2026-12-04_harvey_fine-tuning-retrieval-models-for-legal-research.md
   - raw/articles/2026-12-08_harvey_building-excel-understanding-for-harveys-agents.md
   - raw/articles/2026-12-08_harvey_building-differentiation-on-harvey.md
+  - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
 ---
 
 # Harvey
@@ -1167,4 +1168,15 @@ Harvey positioned **Harvey APIs** as the answer to firms wanting AI that is both
 Read alongside the Vertical-AI-apps acquisition prediction above and the ethical-wall enforcement architecture (Nov 13) — Harvey's durable moat is framed as *governance + earned context*, not the model. Same agent-native / headless-platform thesis as [[concepts/harness-engineering/agent-native-architecture]], [[entities/salesforce-headless-360]], [[concepts/headless-ai-services]], [[concepts/mcp]].
 
 **Source:** [[raw/articles/2026-12-08_harvey_building-differentiation-on-harvey]]
+
+## Full-Stack AI — joint report with Sierra (Dec 10, 2026)
+
+Harvey co-authored **"Full-Stack AI: Building and Evaluating Agentic Products"** with [[entities/sierra|Sierra]], contributing the legal-side evaluation evidence to a three-part "whole system" thesis (full writeup on the Sierra page):
+
+- **Harvey's LAB in the joint framing**: an agent gets an assignment, matter files, and expert-written requirements; one task carries **57 criteria and passes only if every one is met**. Agents that *went back to the evidence and revised their drafts* outperformed those that didn't — iterative grounding beats single-pass generation. See [[concepts/ai-benchmarks/legal-agent-benchmark]].
+- **BigLaw Bench: Arena** — tens of thousands of expert preference votes per month; lawyers compare outputs and explain which they prefer and why, feeding Harvey's improvement loop.
+- **AI-judge fidelity study**: AI judges frequently agreed with lawyers on the *winner*, but lawyers endorsed the judges' **reasoning only ~64% of the time**, and some judges under-weighted critical factual errors. Because such judgments are used to train the next model, mis-weighted rewards propagate ("if the AI judge rewards the wrong things, the model learns to optimize for them") — connects to the [[concepts/evaluation/llm-as-judge|llm-judge-hallucination]] lineage on this wiki.
+- **Harvey Tenet**, the company's first legally-native model, was trained in realistic legal environments graded by expert rubrics; on **LAB assignments excluded from training it completed almost twice as many as its base model while keeping inference cost stable** — the report's flagship evidence that the *training layer* (not just prompting/routing) yields gains, mirroring Sierra's Linnaeus/Darwin retrieval-model results.
+
+**Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
 

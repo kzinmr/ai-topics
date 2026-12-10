@@ -5,7 +5,7 @@ aliases:
   - tau-knowledge
   - τ-Knowledge
 created: 2026-05-08
-updated: 2026-08-11
+updated: 2026-12-10
 tags:
   - benchmark
   - fintech
@@ -15,6 +15,7 @@ sources:
   - raw/papers/2026-03-04_2603.04370_tau-knowledge-unstructured-knowledge.md
   - raw/articles/sierra.ai--blog-tau-knowledge--5dda7a09.md
   - raw/articles/2026-08-11_pinecone_the-ceiling-was-never-the-model.md
+  - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
 ---
 
 # τ-Knowledge
@@ -155,6 +156,12 @@ The new evaluation axis τ-Knowledge adds is "knowledge discovery," an essential
 - Development of domain-specific embedding models and retrieval pipelines
 - Methods to explicitly train and evaluate multi-hop reasoning
 - Exploration of retrieval architectures to close the gap with oracle conditions (the retrieval bottleneck)
+
+## Full-Stack AI joint report datapoint (Dec 10, 2026)
+
+In the Sierra × Harvey **"Full-Stack AI: Building and Evaluating Agentic Products"** report, τ-Knowledge is cited for its sharpest "retrieval ≠ usage" result: agents given the **exact documents they needed succeeded on the first try only ~40% of the time** — "finding the information was only part of the job." The report pairs this with Harvey's LAB all-or-nothing rubric grading as evidence for its "grade the whole assignment" principle (response-correctness vs task-completion). Full writeup: [[entities/sierra#Full-Stack AI — joint report with Harvey (Dec 10, 2026)]].
+
+**Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
 
 ## Related Pages
 

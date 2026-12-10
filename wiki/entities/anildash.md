@@ -2,7 +2,7 @@
 title: Anil Dash
 type: entity
 created: 2026-04-09
-updated: 2026-09-04
+updated: 2026-12-10
 tags:
   - person
   - blogger
@@ -138,6 +138,15 @@ In "Becoming Skilled at Making Documents" (Jul 24, 2026), Dash published a `skil
 
 The skill either generates new documents following these rules or reviews existing ones for compliance. This is notable as a practical, real-world implementation of the agent skills concept — Markdown files that teach LLM tools (Claude, Codex) new capabilities — which Dash has made free and open source.
 
+### AI Makes Your Job a Gacha Game (December 2026)
+
+In "AI Makes Your Job a Gacha Game" (Dec 9, 2026), Dash extends his economic-extraction lens ([[#Cancer Capital: VC as Extraction Engine (September 2026)|Cancer Capital]]) from VC to LLM vendors, via the **loot-box / gacha analogy**:
+
+- **Prompting as pulling a slot machine.** The common LLM coding workflow — prompt, check output, if unsuitable "pull the lever" with a slightly modified prompt — has exactly the gambling structure gamers despise: intermittent, inconsistent rewards you can't time or control, with a "house" whose incentive is to keep you feeding tokens indefinitely with no predictable budget.
+- **Whale economics.** Dash maps the gacha-industry "whale" dynamic onto AI revenue: "a very small percentage of companies account for a disproportionate percentage of revenues for the AI companies, but those customers are pretty consistently seeing underwhelming results" — addicted spenders convinced the jackpot is one pull away. This is the enterprise-AI counterpart to the wiki's [[concepts/ai-bubble]] revenue-concentration critique.
+- **Regulatory precedent.** Gacha mechanics are facing game-market regulation precisely because they are "destructively addictive and unfairly misleading" — a frame Dash implies applies to usage-metered LLM products, and a "pay to win" fairness problem versus competitors willing to overspend.
+- **Getting out of the casino.** His exit path mirrors his [[#Platform War Against Big AI (June 2026)|platform-war]] tactics but sharpens the technical side: power-user coders are returning to **deterministic, predictable, cost-manageable classical ML** for tasks "too hasty to delegate to LLMs"; **small "decision models" for narrow choices** (cheaper/faster than an LLM call — cf. [[concepts/system-one-models]]); and at-scale organizations adopting **open-weight models on their own infrastructure** to kill "the meter running," plus the data-privacy/sovereignty upside. Closing argument: businesses control risk through documented, replicable processes — the exact traits LLM vendors' business model is "in tension with."
+
 ## Key Quotes
 
 > *"You must imagine Sam Altman holding a knife to Tim Berners-Lee's throat. It's not a pleasant image. Sir Tim is, rightly, revered as the genial father of the World Wide Web. But all the signs are pointing to the fact that we might be in endgame for 'open' as we've known it."*
@@ -177,7 +186,8 @@ The skill either generates new documents following these rules or reviews existi
 - [500,000 tech workers have been laid off since ChatGPT was released](https://anildash.com/2026/01/06/500k-tech-workers-laid-off/) (Jan 2026)
 - [Why We Speak](https://anildash.com/2026/01/26/why-we-speak/) (Jan 2026)
 - [How we'll fight the platform war against Big AI](https://anildash.com/2026/06/23/fight-ai-platform-war/) (Jun 2026)
-- [Becoming Skilled at Making Documents](https://anildash.com/2026/07/24/make-better-documents-skill/) (Jul 2026)
+- [Becoming Skilled at Making Documents](https://anildash.com/2026-07-24/make-better-documents-skill/) (Jul 2026)
+- [AI Makes Your Job a Gacha Game](https://anildash.com/2026-12-09/ai-makes-your-job-a-gacha-game/) (Dec 2026)
 
 ## References
 
@@ -185,3 +195,4 @@ The skill either generates new documents following these rules or reviews existi
 - anildash.com--2026-04-30-artemis-photos-flickr--69a418b9
 - anildash.com--2026-06-23-fight-ai-platform-war--1a272a96
 - anildash.com--2026-07-24-make-better-documents-skill--01e4bc99
+- anildash.com--2026-12-09-ai-makes-your-job-a-gacha-game--f5e7cf07

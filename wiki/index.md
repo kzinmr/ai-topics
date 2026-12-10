@@ -69,7 +69,7 @@
 - [[entities/andriy-burkov]] — Andriy Burkov
 - [[entities/andy-nguyen]] — Founder & CEO of ByteRover, building an agentic memory layer for coding agents
 - [[entities/association-for-human-mathematics]] — Association for Human Mathematics (AHM) — mathematicians' advocacy group; Oct 7 2026 statement condemning OpenAI's 700-file AI-math dump as "a demonstration of power, not scholarship"
-- [[entities/anildash]] — Anil Dash; enriched with "How we'll fight the platform war against Big AI" — 4 tactics (disintermediation, provider portability, economic value destruction, channel anger) (June 24)
+- [[entities/anildash]] — Anil Dash; enriched with "How we'll fight the platform war against Big AI" — 4 tactics (disintermediation, provider portability, economic value destruction, channel anger) (June 24); "AI Makes Your Job a Gacha Game" — LLM prompting as loot-box gambling, whale-concentration in AI revenue, exit via deterministic ML / decision models / self-hosted open weights (Dec 2026)
 - [[entities/ankur-goyal]] — Ankur Goyal
 - [[entities/anorth-chen]] — Ziyao 'North' Chen (@anorth_chen)
 - [[entities/anthropic]] — AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Clau...
