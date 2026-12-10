@@ -73,3 +73,5 @@ A16's backside-power gains (power/area/speed at matched design IP) land just as 
 - [[entities/semianalysis]] — publisher; prior VLSI coverage: Intel 18A details, DRAM 4F2 vs 3D, China's FlipFET (VLSI 2025 report, Jul 2025)
 - [[concepts/nvidia-blackwell-architecture]]
 - [[concepts/compute-scaling-bottlenecks]]
+- [[concepts/kv-cache-memory-wall]] — the inference-side memory wall (KV cache bandwidth) that the 3D DRAM / 1000L NAND / 3D SRAM papers respond to
+- [[concepts/openai-jalapeno-inference-chip]] — custom inference silicon as a node-selection consumer
