@@ -1,5 +1,29 @@
 # Wiki Log
 
+## [2026-12-10] watchdog | auto-fix — context-engineering hub redirect stub
+
+### Pipeline health
+- **No actionable pipeline failures.** `wiki_health` report was null; `pipeline-watchdog` (5.6 h) reported 0 alerts.
+- **Self-recovery false positives (no action):** `newsletter-ingest` + `newsletter-triage` flagged `error` in jobs.json at 10:11/10:30 UTC (HTTP 503 Local LLM busy), but downstream `newsletter-wiki-ingest` rebuilt triage and ingested today's 4 newsletters (`latest.json` ok=True, `recovered_by` present). Matches known self-recovery-FP class.
+- **Transient (report-only):** `active-crawl` errored 11:04 UTC today (LLM 503), retries 2026-12-11 11:00. `x-accounts-scan`/`skeleton-enrich-daily` (yesterday 503), `Weekly AI digest`/`jp-to-en-translation`/`llm-pricing-monitor` (pre-weekly, retry scheduled), `raw-backlog-ingest` (paused since 2026-08-19). All report-only.
+
+### Index / log
+- index.md structurally clean: 0 pipe / line-number / triple-bracket / double-pipe corruption; `validate_index.py` exit 0. log.md single `# Wiki Log` H1, 0 orphan `###` timestamps.
+
+### Graph analysis (2026-12-04 report, 6 d stale) — HIGH-priority action taken
+- **FALSE POSITIVE corrected:** the report's "~600 broken refs from 3 link-forms" claim is wrong for 2 of the 3. `[[entities/_index]]` (379 refs) and `[[concepts/local-llm/_index]]` (65 refs) **resolve** — the `_index.md` files exist; the weekly scanner failed to build dir-hub `_index` targets into its `existing` set (known scanner pitfall). No action taken.
+- **GENUINE fix:** 42 exact bare links `[[concepts/context-engineering]]` were dead-ends — `concepts/context-engineering/` is a directory whose hub is `_index.md`, and no redirect stub existed. Created `concepts/context-engineering.md` redirect stub (status: redirect → `[[concepts/context-engineering/_index]]`), matching the `concepts/claude.md` house pattern. Registered in index.md (Concepts 2481 → 2482). The 152 `[[concepts/context-engineering|Display]]` pipe-links were left untouched (Obsidian resolves bare slug+pipe to the dir index note — working as-is).
+
+### Scope discipline
+- Initial bulk regex over-reached into `queries/` (WIP snapshot, weekly graph reports) and mid-file `log.md` historical entries. All reverted via `git checkout`; final diff is exactly the redirect stub + one index.md line.
+
+### Needs human review (unchanged, carried from weekly report)
+- 549 genuine orphans (485 content-rich) — link from hub `_index` pages, do not create new pages.
+- 6 same-namespace forks to merge (`deliberate-coder`/`deliberatecoder`, etc.) and ~55 topic-tree relocations to canonicalize.
+
+---
+
+
 ## [2026-12-10] trending-topics — Theta weight-space FM, Meta Universal Brain Model, Safe AI Act, Amodei LibGen admission
 
 - Created [[concepts/theta-foundation-model-of-neural-networks]] (HN 561) — first foundation model of neural networks (3B VAE over 50k HF model weights).

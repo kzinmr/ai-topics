@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2481 pages)
+## Concepts (2482 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1920,6 +1920,7 @@
 - [[concepts/content-understanding]] — Content Understanding
 - [[concepts/context-as-memory-hierarchy]] — Context as Memory Hierarchy (L1/L2/L3)
 - [[concepts/context-policy-evolution]] — Context Policy Evolution (ContextEvo) — evolving *how* a harness decides what context stays visible (not just skills/memory) as the long-horizon bottleneck; self-evolving context-management policies (arXiv:2609.34649, Sept 2026)
+- [[concepts/context-engineering]] — Context Engineering (redirect → [[concepts/context-engineering/_index]])
 - [[concepts/context-engineering/_index]] — Context Engineering — Concepts hub for context-engineering sub-pages (context rot, compression, compaction, …)
 - [[concepts/context-engineering/context-anxiety]] — Context Anxiety
 - [[concepts/context-engineering/context-compaction]] — Context Compaction
