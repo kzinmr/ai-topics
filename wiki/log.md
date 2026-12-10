@@ -4465,6 +4465,9 @@ research-grade pages from genuinely uncovered material:
 ## 2026-12-04 15:00 UTC — weekly graph analysis
 - Generated queries/wiki-graph-analysis-weekly-2026-12-04.md (3587 pages). 567 orphans (549 genuine, 485 content-rich), 3839 broken link refs (2282 unique targets), 85 dupe-stem + 111 dupe-title groups, 1560 stale. Top actions: normalize 3 broken link-forms (~600 refs), consolidate same-namespace forks (deliberate-coder/deliberatecoder, alpha-proof-nexus, deer-flow, dspy-rlm, openclaw-ecosystem, throw-away-draft), dedupe ~55 topic-tree relocations, link content-rich orphans from hubs.
 
+## 2026-12-10 21:30 JST — hot-post (night)
+- Drafted `inbox/trending-reports/hot-post-2026-12-10-2130.md`: contrarian reading of the 72-hour pair [[concepts/theta-foundation-model-of-neural-networks]] (561pt/183c, 3B params / 50k models / 170B weight tokens) × [[concepts/meta-universal-brain-model]] (253pt/146c, 113k hours, 5 device modalities) as "weights and brain recordings demoted to data modalities". Theta benchmarked against [[concepts/weight-space-programming]] (38k tokens / 31.8% vs 2.8× fewer steps / 66%; ResNet-50 67.4% vs 76.3%). Argued the HN RSI three-camp split re-enacted the 11/2 WSP thread verbatim, with auditability ([[concepts/mechanistic-interpretability]], [[concepts/rome-weight-tampering-attacks]]) as the real novelty and the missing arXiv PDF as the asymmetry vs Willison's WSP replication. T1 slop grep: NO_SLOP_FOUND; wikilink MISSes: 0; typo check: NO_TYPO.
+
 ## 2026-12-08 09:30 JST — hot-post (morning)
 
 - Delivered: CNAS "Sovereign Agents" (Dec 6, HN 113pts) stress-tested against 2026-H2 containment-escape incidents. Archived `inbox/trending-reports/hot-post-2026-12-08-0930.md`.
