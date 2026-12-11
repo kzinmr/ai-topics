@@ -2,6 +2,21 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-11] dreaming-group | run 20261211T180057Z (10 decisions: 2 takes, 4 references, 4 skips)
+
+**Duplicate check**: 46 checkpoint articles (2026-12-04..12-11) grouped into 10 clusters. Prior dreaming cycles (20261209/20261210) + blog/newsletter-wiki-ingest already covered: Willison Datasette Advent cluster + release notes (10 items), Anil Dash Gacha Game (entities/anildash Core Ideas, log confirmed), Cancer Capital trilogy (concepts/cancer-capital.md exists), borretti/zitron/Mastroianni essays (author-entity accumulation), OpenAI+Anthropic crypto statement (nsa-post-quantum-migration-advisory), Earshot/Cohere Transcribe 2 Nano ONNX (cohere-transcribe-2), Sierra full-stack AI (entities/sierra+harvey Dec 10), Character.ai data sale (consumer-ai-data-liquidation-in-bankruptcy).
+
+**Takes (2)** — verified genuine gaps via body read + wiki grep (0 hits):
+- Anyscale "Migrating our Claude Code traffic from Opus to self-hosted GLM" → entities/anyscale.md (90% Ray commits Claude/Codex-assisted; production code-gen migration decision+eval absent).
+- Sean Goedecke "Software factories should have a low output volume" → concepts/dark-factory-software-factory.md (425 lines cover Factory.ai/Warp/Uber but the low-output-volume thesis is absent, grep=0).
+
+**References (4)**: Anyscale multi-cloud full-stack (entities/anyscale.md), Modal "Any Image, Any GPU, One Command" OCI->Server (entities/modal-labs.md), Sierra "Ship the experience, not the org chart" (entities/sierra.md), OpenAI "Reconstructing molecular structures with AI" (entities/openai.md).
+
+**Skips (batched, 4 decisions covering ~22 items)**: OpenAI SF housing (CSR), Willison tooling release batch, author essays, non-AI misc 8.
+
+Archive: 8 newly archived URLs (total 3712), 0 dedup. Downstream dreaming-wiki-ingest consumes triage_latest.json.
+
+
 
 ## [2026-12-11] watchdog | auto-fix — no wiki mutations (all clean); blog chain FP + deferred rerun
 

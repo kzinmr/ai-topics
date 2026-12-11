@@ -1,0 +1,104 @@
+{
+  "archived_at": "2026-12-11T18:17:38.503341+00:00",
+  "triage_run_id": "20261211T180057Z",
+  "source": "dreaming",
+  "summary_ja": "46記事(2026-12-04〜12-11)を10クラスタに整理。重複チェック: Willison Datasette Advent/リリース群・anildash(Gacha/Cancer Capital)・borretti/zitron/Mastroianni/Hillel Wayneエッセイ・OpenAI+Anthropic暗号化共同声明・Earshot(Cohere Transcribe 2 Nano ONNX)等はprior dreaming cycle(20261209/20261210)とblog/newsletter-wiki-ingestで処理済み→skip。新規take 2件: AnyscaleのClaude Code(Opus)→self-hosted GLM移行の一次事例、Sea Goedecke「ソフトウェア工場は低出力であるべき」(dark-factoryページに未収録の中核テーゼ)。reference 4件: Anyscaleマルチクラウド全栈、Modal OCIイメージ即デプロイ、Sierra org-chartでなく体験で切るマルチエージェント、OpenAI分子構造再構築。非AI 8件はskip。",
+  "decisions": [
+    {
+      "item_id": "dreaming-anyscale-multicloud",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "We're staying independent to build a full-stack AI cloud",
+      "url": "https://anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/anyscale-com-blog-building-a-multi-cloud-full-stack-ai-platf--85c5ccd7.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Anyscaleの独立路線宣言+マルチクラウド全栈戦略。既存entities/anyscale.mdのRay/Anyscale Platform記述に対して事業戦略レイヤー(独立維持・マルチクラウド全栈)が欠落。単独では企業PR寄りなのでreference tier。",
+      "candidate_wiki_path": "entities/anyscale.md",
+      "body_excerpt": "We’re staying independent to build a full-stack AI cloud | Anyscale Early Access: We’re going full-stack Learn More Anyscale Product Use Cases Developers Customers Pricing Log in $500 in Credits for KubeRay Home Blog Blog Detail We’re staying independent to build a full-stack AI cloud By Robert Nish"
+    },
+    {
+      "item_id": "dreaming-modal-any-image-any-gpu",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Any Image, Any GPU, One Command",
+      "url": "https://modal.com/blog/any-image-any-gpu",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/modal-com-blog-any-image-any-gpu--bea2ab49.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Modalが既存OCIイメージをCLI一発でModal Server化(Registry直指し)する発表。既存modal-sandboxes/modal-labsはサンドボックス実行中心で、Serverlessコンテナデプロイ/レジストリ直結という配布面の発表は未収録。既存Modalページへの追記で十分。",
+      "candidate_wiki_path": "entities/modal-labs.md",
+      "body_excerpt": "Blog posts Product December 10, 2026 Any Image, Any GPU, One Command Thomas Fan Member of Technical Staff @thomasjpfan C Claudia Zhu Member of Technical Staff Servers are Modal’s serverless compute primitive behind Endpoints, optimized for low-latency HTTP, WebSocket, and gRPC traffic.\n We’re introd"
+    },
+    {
+      "item_id": "dreaming-sierra-org-chart",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Ship the experience, not the org chart: multi-agent systems",
+      "url": "https://sierra.ai/blog/ship-the-experience-not-the-org-chart",
+      "raw_path": "",
+      "recommended_action": "reference",
+      "reason_ja": "*** マルチエージェントシステムを組織構造でなくユーザー体験で切り出す設計論。full-stack-ai(Sierra×Harvey)はDec10にingest済みだが本記事は別記事で未判定。future-of-the-firm-org-chart.mdと重なるが「体験単位でエージェントを切る」という製品設計論は追加価値あり。",
+      "candidate_wiki_path": "entities/sierra.md",
+      "body_excerpt": "Sierra argues that multi-agent systems should be organized around the customer experience rather than mirroring the company org chart, avoiding agent decomposition that reproduces internal departmental boundaries."
+    },
+    {
+      "item_id": "dreaming-openai-molecular",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/openai-com-index-reconstructing-molecular-structures-with-ai--4009cd96.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** OpenAIの分子構造再構築(AI for Science)発表。既存の科学系ページ(claude-science, gpt-rosalind)は他社/別モデル文脈で、OpenAI側の当該発表は未収録。既存openai関連ページへの1節追加が妥当。",
+      "candidate_wiki_path": "entities/openai.md",
+      "body_excerpt": "December 10, 2026\n Research Publication Reconstructing molecular structures with AI Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.\n Read the preprint (opens in a new window) "
+    },
+    {
+      "item_id": "dreaming-openai-sf-housing",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/openai-com-index-investing-in-san-francisco-housing--41662e5a.md",
+      "recommended_action": "skip",
+      "reason_ja": "* OpenAIのSF住宅への投資発表。AI/LLM/agent技術とは無関係な企業CSR・不動産ニュース。SCHEMA Page Thresholdsに達しないためskip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "December 10, 2026\n Global Affairs Investing in San Francisco Share San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI. Today, we’re building on those efforts with a commitme"
+    },
+    {
+      "item_id": "dreaming-willison-tooling-batch",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Willison Datasette/sqlite-utils release notes batch (10 items)",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "** Datasette Advent Day4/8/9/10、datasette 1.0a48/0.65.7、datasette-llama-server(+mac)、sqlite-utils 4.3/migrations、release-notes-to-Markdown、PSF fundraiser、dbshare.town。Willisonの個人ツール系リリースノートはentities/simon-willison.md+entities/datasette-agent.mdがリリース表として既に追記運用中。orjson未パッチ脆弱性はAI/LLM技術でなく、Pythonパッケージのセキュリティ一般(similar to distro errata)。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "Datasette Advent calendar daily entries and short release-note posts (datasette 1.0a48, 0.65.7, sqlite-utils 4.3, datasette-llama-server 0.1a0/-mac 1.1.1a0) — release-note depth, already accumulated as table rows on the Willison entity page."
+    },
+    {
+      "item_id": "dreaming-opinion-essays-batch",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Already-covered author essays (7 items)",
+      "url": "",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "** anildash Gacha Game(entities/anildashにCore Ideasセクション追加済み)、AnilDash Cancer Capital 3部作(concepts/cancer-capital.md+entities/anildash.md既存)、borretti Thought-Terminating Copes(entities/fernando-borretti.md蓄積)、zitron Great SiliConspiracy(entities/ed-zitron.md)、Mastroianni seven secrets(non-AIエッセイ)、Hillel Wayne Formal Methods Theater(entities/hillel-wayne.md蓄積)、Character.AI $10M data sale(concepts/consumer-ai-data-liquidation-in-bankruptcy.md既存)。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Author-entity accumulation pages already carry these posts; the remaining items are non-AI essays or covered by dedicated concept pages."
+    },
+    {
+      "item_id": "dreaming-nonai-misc-batch",
+      "source": "dreaming",
+      "source_name": "dreaming-rss-scan",
+      "title": "Non-AI general tech/misc (8 items)",
+      "url": "",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "* LWN security errata table、Microsoft 1300 flaws/Exchange 0-day(Krebs一般セキュリティ、AI特化でない)、Old New Thing undefined opcode/fault(Windows歴史)、Video Toaster 1990(計算機史)、iPhone Duo(製品ニュース)、Flyrail font(タイポグラフィ)、Talk Show Ep459(podcast)、Backblaze tracking pixel(プライバシー一般)、NASA気候スパイラル。いずれもAI/LLM/agentと無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "General technology, retrocomputing, product and podcast content with no AI/LLM/agent relevance; below the wiki inclusion threshold."
+    }
+  ]
+}
