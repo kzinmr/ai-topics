@@ -1,5 +1,18 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-11] watchdog | auto-fix — no wiki mutations (all clean); blog chain FP + deferred rerun
+
+- Pipeline alert `blog chain broken: ingest_ok_but_triage_failed` diagnosed: blog-triage (58c2f4a7e1bd) died on HTTP 503 (local LLM serial-gate busy, fallback provider same 503); blog-wiki-ingest (9a7d1e3c4b20) then died on `Response truncated due to output length limit` while handling the pre-run `ok:false` fallback.
+- Class-2c recovery check: yesterday's (20261210T100009Z) triage already consumed; today's 23 saved raws (16 dated 2026-12-11, incl. 6 overflow recoveries by ingest @ 5ce122e78) unwritten to L2.
+- `hermes cron run 58c2f4a7e1bd` fired at 17:37 but never dispatched (scheduler busy with wiki-health-fix @17:50 + dreaming chain @18:00-18:20). Deferred to tomorrow's 10:20 UTC schedule — blog-wiki-ingest @10:40 will consume today's checkpoint then. Known transient 503 class: report-only, no force-rerun loop.
+- Wiki structural scan (independent, per watchdog-healthy-baseline): index.md pipe/line-number/triple-bracket/double-pipe = 0; L2 `|- [[` in entities+concepts = 0; `# Wiki Log` header count = 1 (not buried, fixer not needed); git clean vs origin. No auto-fixes required.
+- NEEDS-HUMAN: (1) llm-wiki skill name collision (research vs _overrides) — 11 cron jobs log "skill not found, skipping" incl. this one; per 2026-11-26 ref, requires user decision (delete upstream copy or rename override + update cron lists). (2) Weekly graph-analysis generator fix (non-recursive os.listdir). (3) 9 missing hub pages (~110 refs). (4) Slack platform account_inactive reconnect loop (legacy, hot-posts deliver via Discord).
+
+---
+
 ## [2026-12-11] wiki-graph-analysis (weekly, adjudicated)
 - Ran `scripts/wiki_graph_analysis_weekly.py` → `queries/wiki-graph-analysis-weekly-2026-12-11.md`, then adjudicated with an independent recursive resolver.
 - Generator miscalibration found: non-recursive `os.listdir()` scan (misses `concepts/<topic>/` subdirs) + ignores `status: redirect` frontmatter. False positives: "626 stale index entries" (all resolve via subdir/index variants), "19 duplicate groups" (0 genuine forks — all redirect stubs or intentional entity/concept splits), inflated broken links (6,783 raw vs 3,534 real).
@@ -124,7 +137,6 @@ _Scan data: `~/.hermes/cron/data/x_accounts_latest_full.json` · archive `x_acco
 - New raw: weightspacelabs-theta, facebookresearch-universal-brain, torrentfreak-amodei-libgen-admission, hn-safe-ai-act.
 - Report: inbox/rss-scans/daily-scan-2026-12-10-trending.md
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-10] dreaming-group | run 20261210T180028Z (9 decisions: 0 takes, 0 references, 9 skips — full saturation)
 
