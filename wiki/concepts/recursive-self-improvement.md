@@ -4,7 +4,7 @@ aliases:
   - intelligence explosion
   - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-12-08
+updated: 2026-12-11
 type: concept
 tags:
   - concept
@@ -558,6 +558,10 @@ Aakash Gupta's weekly round-up independently surfaced the METR assessment with t
 Key distinction the paper draws: unlike test-time scaling, the gain is written into weights at no per-answer cost; unlike training, it runs only forward passes, as serving does. "The wall between training and inference is a limit of our tools, not a property of intelligence."
 
 HN reception (423 pts) was dominated by the paper's silence on alignment — the word "alignment" appears nowhere, and commenters (esafak et al.) asked what happens when robots modify themselves without oversight; proposed mitigations (well-aligned base + weight-update safeguards) only apply to closed models, leaving abliterated open models as the risk case. The community noted there is no alignment benchmark for weight-space optimization (only WeightBench). Related prior art in this wiki: WeightBench, weight-space programming, the frontier-edits-smaller-model result that this paper extends to self-editing.
+
+## Architecture-Level Self-Redesign: doubleAI "Mechanistic Intervention" (Dec 2026)
+
+doubleAI (the Maxwell team) put a coding agent *inside* a transformer's training loop so architecture itself becomes learnable — a concrete, architecture-level instance of RSI distinct from harness/prompt/weight-editing approaches. The agent discovers its own interpretability tool, the **"phantom gradient"** (`∂L/∂h_ℓ` at every token/layer), and grows **"code layers"** behind zero-initialised gates; self-reported gains include CLRS-Text in-between accuracy 33%→79% and DeepSeek-V4.1-Flash self-editing AIME 2026 64%→71%. A novel finding: inserting a layer *mid-training* beats including it from step 0 (a new training dynamic). All figures self-published, unverified. See [[concepts/mechanistic-intervention]].
 
 HN: https://news.ycombinator.com/item?id=50577265
 ## Sources

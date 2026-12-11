@@ -5,7 +5,7 @@ aliases:
   - mechanisitic interpretability
   - AI interpretability
 created: 2026-05-08
-updated: 2026-11-02
+updated: 2026-12-11
 tags:
   - interpretability
   - model
@@ -99,6 +99,7 @@ Full argument: [[concepts/ai-alignment]] § Alignment Impossibility Thesis; auth
 - [[concepts/scaling-hypothesis]] — Trade-off between scale and controllability
 - [[concepts/post-training/rlhf]] — Traditional control method; steering aims to complement/replace it
 - [[concepts/entropix]] — Adaptive sampling via uncertainty detection
+- [[concepts/mechanistic-intervention]] — Extends interpretability *during* training: an agent reads a live network's internals and grows code layers to fix what it fails to learn (doubleAI "phantom gradient", Dec 2026)
 
 ## References
 

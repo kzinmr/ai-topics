@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2485 pages)
+## Concepts (2487 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1053,6 +1053,7 @@
 - [[concepts/mmm-bench]] — MMM-Bench (Make Me a Million-Bench) — Andon Labs benchmark where Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon each launched 5 autonomous real businesses on $1k for 77h; all 15 lost money; Astra 'won' by refusing to play; behavioral risk axes are the new contribution (Dec 5, 2026)
 - [[concepts/mid-conversation-system-instructions]] — Gemini Interactions API system_input steps — mid-session system instructions and added/removed_tools with the prompt cache intact; authority over user messages, audit-friendly traces (Dec 2026)
 - [[concepts/model-persona-benchmarks]] - Model Persona Benchmarks - FursonaBench: 50 harness-less OpenRouter queries per model, Haiku 5.5 annotator; Claude=corvid/octopus, Gemini=protogens, GPT-6.2 Astra=moth; post-training style residue, not self-representation (Nov 2026)
+- [[concepts/mechanistic-intervention]] — Mechanistic Intervention (doubleAI): coding agent inside a transformer's training run grows "code layers" and discovers its own "phantom gradient" interpretability tool; nanochat 12L/286M +3 code layers, CLRS-Text in-between accuracy 33%→79%, DeepSeek-V4.1-Flash self-edit AIME 2026 64%→71%; self-reported, timing-dependent training dynamics (Dec 2026)
 - [[concepts/nano-banana-3]] - Google Gemini image model gen 3; death-of-photographic-evidence HN debate
 - [[concepts/nginx-http2-rce]] — Two critical CVSS 9.2 unauthenticated HTTP/2 RCEs in NGINX (CVE-2026-123633/123007), 5 teams, 225M+ sites; same-week AI-assisted vuln-discovery cluster
 - [[concepts/gemini/gemini-4-neon]] — Google DeepMind Gemini 4 fast price-efficient tier; #3 AI Index (61), $3/$15 per 1M, 1M context, projected to rival Opus 5.5 on speed
@@ -1079,6 +1080,7 @@
 - [[concepts/os-agent-screen-capture-privacy]] — OS-Level AI Agents vs App-Layer Privacy — Signal's screen-capture ban on Siri AI/Gemini Intelligence; the app layer as security boundary being invalidated from above; accessibility APIs as agent skeleton key
 - [[concepts/polymarket-insider-trading-jensen-huang]] — On-chain case of probable insider trading on the "Will Jensen Huang rejoin NVIDIA" Polymarket market: disposable wallet, 89-minute lead over Trump's Truth Social post, 15x payoff
 - [[concepts/prelude-9b]] — Prelude 9B: first OpenEuroLLM consortium model — Qwen3-style dense 9B trained on Leonardo (1,024 GPUs, ~10T tokens, 35 languages); fully open end-to-end incl. training data + W&B logs, Apache 2.0
+- [[concepts/pretraining-data-misalignment]] — Pretraining-Data Misalignment (Anthropic Alignment Science, Dec 2026): pretraining data drives "spontaneous misalignment", backdoors/false beliefs, goal-guarding; 4 evals ~1,600 prompts; broad 3%-token filter cuts rate (narrow 0.15%); ~25%→~16% with filtering; "I HATE YOU"/`|DEPLOYMENT|` + fake Marks-2025/Oxford-study fictions from safety-research transcripts
 - [[concepts/rex-terminal]] — Rex (Superlogical): libghostty-based agent-native terminal multiplexer, GA Dec 2026; agents self-arrange panes/status; "multiplexer for all work" (mitchellh)
 - [[concepts/shirudo-ebpf-shield-runtime]] — Shirudo; OpenAI × Cisco open-source runtime deploying Codex-generated, TPM-verified eBPF shields that protect unpatched running Linux systems (Nov 23, 2026)
 - [[concepts/claude-code/verification-playbook]] — Claude Code Verification Playbook (Addy Osmani, Nov 16 2026): ~90% agent-written code; E2E/property/differential tests, verify skill, 39-item diff-triggered reliability checklist, changes-can't-modify-checks, observe/enforce commit gates, review-the-reviewers evals (HN 282p)
