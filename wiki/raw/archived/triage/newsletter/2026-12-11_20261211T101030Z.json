@@ -1,0 +1,80 @@
+{
+  "archived_at": "2026-12-11T10:44:35.346983+00:00",
+  "triage_run_id": "20261211T101030Z",
+  "source": "newsletter",
+  "summary_ja": "ニュースレター2件（Superintel+ Anthropic misbehave 特集／True Positive Weekly #188）を triage。Superintel+ の beehiiv 追跡リンクは全て Cloudflare challenge で直接 slug 復元（read.getsuperintel.com、isAccessibleForFree:true）し、lead story の実体が Anthropic Alignment Science の Pretraining Data Can Play a Large Role in Misalignment（spontaneous misalignment、250 poisoned docs、フィルタ 0.15%/3%、~1,600 prompts）と特定、wiki に本文カバーがなく新規 take とした。TPW #188 はカスタムドメインから全文取得、doubleAI の mechanistic intervention（phantom gradient、code layer、CLRS-Text 33%→79%、AIME 64%→71%）を greenfield take、Together Compiler・Kimi K3.1 Pro・Anthropic agent memory・AI 研究加速・Google/OpenAI 広告・WhiteMatter を reference、beehiiv 残リンクと Substack chrome を skip とした。",
+  "decisions": [
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-8",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "Together Compiler: Continual compilation for AI inference",
+      "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** concepts/polymorphic-inference.md（102 行）に TKCC・continual compilation・Polymorphic Inference が本文レベルでキャプチャ済み。raw も Nov 5 取得済み。TPW 経由の追加事実なし。",
+      "candidate_wiki_path": "concepts/polymorphic-inference.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    },
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-9",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "Kimi K3.1 Pro: most capable 3T-class open-weight model",
+      "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** concepts/kimi-k3.md の Oct 23 API / Nov 4-5 open weights セクションで詳細カバー済み。",
+      "candidate_wiki_path": "concepts/kimi-k3.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    },
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-10",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "Anthropic: Components of Agent Memory",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 専用ページ concepts/components-of-agent-memory.md が既に存在し本文も充実。",
+      "candidate_wiki_path": "concepts/components-of-agent-memory.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    },
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-11",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "Google/OpenAI integrate ads into LLM output",
+      "url": "https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** OpenAI 広告は openai-revenue-stall-dec-2026.md、Google 側は support.google.com の help doc（UI chrome）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    },
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-12",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "AI is dramatically accelerating AI research right now (Planned Obsolescence)",
+      "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** raw 保存済み・concepts/ai-rd-acceleration-doubling.md で本文カバー済み。",
+      "candidate_wiki_path": "concepts/ai-rd-acceleration-doubling.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    },
+    {
+      "item_id": "<20261210222156.3.d36e770dceaaf521@mg-d0.substack.com>-13",
+      "source": "newsletter",
+      "source_name": "True Positive Weekly #188 (Andriy Burkov)",
+      "title": "WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing / Analytics Agent Bench (150+ runs)",
+      "url": "https://www.chapterpal.com/ebook/f4133bd4-3972-4633-a163-02434ae8dfbd/chapter/2e5fb6ad-f9c3-43e2-a906-eee0d9ce4b54",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-10-true-positive-weekly-188.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** wiki カバレッジゼロだが body 抽出不可（chapterpal ebook リダイレクト、Analytics Agent Bench も一次ソース特定不能）。active-crawl へ引き継ぎメモのみ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-10\n**Subject:** True Positive Weekly #188\n**Collected:** 2026-12-11T10:10:28.841497+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    }
+  ]
+}
