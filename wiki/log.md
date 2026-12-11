@@ -1,5 +1,13 @@
 # Wiki Log
 
+## [2026-12-11] wiki-graph-analysis (weekly, adjudicated)
+- Ran `scripts/wiki_graph_analysis_weekly.py` → `queries/wiki-graph-analysis-weekly-2026-12-11.md`, then adjudicated with an independent recursive resolver.
+- Generator miscalibration found: non-recursive `os.listdir()` scan (misses `concepts/<topic>/` subdirs) + ignores `status: redirect` frontmatter. False positives: "626 stale index entries" (all resolve via subdir/index variants), "19 duplicate groups" (0 genuine forks — all redirect stubs or intentional entity/concept splits), inflated broken links (6,783 raw vs 3,534 real).
+- Adjudicated ground truth: 3,656 L2 pages; 457 orphans (405 content-rich); 2,233 unique broken targets (3,534 refs); 9 high-demand missing hubs (~110 refs); 2,540 stale >90d; 0 tag violations.
+- WoW vs 12-04: orphans 549→457 (improved), real broken refs stable ~3.5k, dup forks 0.
+- Action queue logged in report: fix generator recursion, create 9 hub pages, hub-link top orphans, delete archived WIP snapshot query, cross-link 2 namespace twin pairs.
+- No content mutations this run beyond report/index/log bookkeeping.
+
 ## [2026-12-11] trending-topics
 - Created 3 concept pages: `concepts/security-and-governance/gitlab-hidden-ai-context-injection.md` (GitLab 19.2+ hidden `gl-hidden` AI-context prompt injection, HN 669 pts), `concepts/claude/gaberil-hidden-language-decoding.md` (Claude's invented "Gaberil" reasoning language decoded by a linguist, HN 261 pts), `concepts/open-weight-bill-push-dec-2026.md` (US House KYC + weight-release-ban bills, HN 665/438/204 pts).
 - Appended sections: `concepts/prompt-injection.md` (GitLab hidden block), `concepts/pretraining-data-misalignment.md` (Gaberil companion episode), `concepts/open-weight-ai-regulation.md` (Dec 2026 legislative escalation).
