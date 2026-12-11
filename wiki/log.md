@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-11] ingest | x-accounts-scan — Claude Explore + Profiles, Qwen4-35B-A3B MLX build, Willison sqlite-utils migrations
+
+Budget rotation: 11/84 accounts scanned this run (cursor 63→74), 7 substantive candidates, 1 error (`@realmcore_` could not resolve user_id — deferred dead-handle probe, budget spent). No new L2 pages; all folds into existing pages.
+
+- **Claude Explore + Profiles (Dec 10)** — new raw `2026-12-10_anthropic_claude-explore-profiles-announcement.md` (announcement tweet text; the full claude.com write-up was already archived same-day by the HN/trending pipeline as `2026-12-10_anthropic_explore-artifact-app-store.md`, so this run only preserved the @claudeai framing + fetched the quoted root via xurl). New section on [[entities/anthropic]] (Claude Explore + Profiles, beta): org-scoped + curated public Explore, "Make your own" remix, Ultra `claude.ai/u/<username>` profiles, admin controls (off-by-default Enterprise, no EU/UK public, no HIPAA), Klaviyo 7,000+ artifacts; cross-linked to the Nov artifacts-as-desktop-apps / Viticci sections. [[entities/addy-osmani]] gained a "Claude Explore amplification (December 2026)" sub-section (his creator/remix framing + the claude.com/changelog-as-canonical-feed pointer).
+- **Qwen4-35B-A3B MLX 4-bit (Dec 8)** — Daniel Han's in-thread delivery of `unsloth/Qwen4-35B-A3B-MLX-4bit` for the 24GB M5 MacBook Pro bracket, auto-loading in Unsloth Desktop. New dated section on [[entities/daniel-han]] (X/Twitter Activity) + a Recent bullet on [[concepts/unsloth]] (MLX shipping artifact, Unsloth Desktop resolves community HF repos). No standalone page (support reply; product facts folded).
+- **Simon Willison Dec X posts (4)** — new `## X Activity Log (December 2026)` on [[entities/simon-willison]]: sqlite-utils migrations video (Advent Day 10; cross-linked to the sqlite-utils 4.0 migrate framework in Major Works), datasette-llama-server/Qwen local-model re-share (amplification of the already-logged Dec 9 Day-9 entry; YouTube link hit a 429, transcript not ingested), PSF 2026 fundraiser snake-avatar builder (log-only), PyCon US 2027 CFP deadline (log-only). No new pages.
+- index.md: unsloth blurb extended to include the Dec MLX build; no section counts changed (no new pages created).
+
 ## [2026-12-11] skeleton-enrich-daily: 6 stub concept pages resolved
 
 - **Enriched (4)**: [[concepts/olmo-open-language-model]] (OLMo/Ai2 fully-open lineage, Dolma/OLMES/OLMoTrace, Dwarkesh data-vs-model study as reference-recipe use; 252B→4.8KB), [[concepts/machine-learning-in-production]] (applied-ML discipline, Yan/Huyen canon, LLM-era evals/serving; 252B→4.2KB), [[concepts/agents-planning-orchestration]] (workflow-vs-agentic families, orchestrator-workers/evaluator-optimizer, failure modes; 252B→4.5KB), [[concepts/llm-training-fundamentals]] (pipeline layers, 1.51x-vs-1.24x data-vs-model CEG, curricula; 252B→4.3KB)

@@ -943,6 +943,18 @@ An X post (@game00dev) that hit 472p argued **Claude Code now, by default, spend
 
 Durable value: a dated, attributable capability claim from an Anthropic product lead that predates and contextualizes any future "Claude solves writing" release. Raw: `raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md`. See also [[concepts/ai-mathematics-theorem-proving]] for the math-side of the same comparison.
 
+## Claude Explore + Profiles (Dec 10, 2026, beta)
+
+Anthropic launched **Explore** and **Profiles**, turning artifacts from private one-offs into a shared, remixable layer. Announcement root: @claudeai ([tweet](https://x.com/claudeai/status/2130738235211129256)); full write-up on claude.com. Raw: `raw/articles/2026-12-10_anthropic_claude-explore-profiles-announcement.md` (announcement tweet text) + `raw/articles/2026-12-10_anthropic_explore-artifact-app-store.md` (full product article, HN item 50829443).
+
+- **Explore** is a discovery page for artifacts people share — `claude.ai/explore` for the public page, a sidebar entry scoped to your org on Team/Enterprise. Companies on Team and Enterprise get their own page; anyone can browse the **hand-curated public** one.
+- **"Make your own"** produces a private copy you then customize with Claude (no coding required, Claude account needed) — the discovery-then-fork dynamic of component registries / app marketplaces applied to prompt-authored software.
+- **Profiles**: **Ultra** users can claim a **permanent username** (`claude.ai/u/<name>`, unchangeable) and make a public profile to feature builds. Team/Enterprise profiles cannot be made public.
+- **Admin / rollout controls**: on by default for Team; **off by default on Enterprise** until an owner enables it; not available to HIPAA-ready orgs; **public page and public profiles unavailable in the EU/UK**.
+- **Sharing caveat** (Anthropic's own warning): remixing an artifact can inherit the original's files and any saved data the remixer can already see — and third-party artifacts are unverified, so check what an artifact can access before connecting accounts.
+- **Enterprise proof point**: Klaviyo teams made **7,000+ artifacts** in 2026 (Black Friday/Cyber Monday dashboards, internal calculators, escalation playbooks).
+- **Strategic reading**: this is the product surface of the wiki's "artifact as the unit of shareable software" thesis, and the next step after November's "artifacts installable as Mac/Windows desktop apps" (see [[#Artifacts installable as desktop apps (November 2026)|Artifacts installable as desktop apps]] and the Viticci Claude-Apps anatomy below) toward an Anthropic-run pseudo-App-Store / creator-distribution model.
+
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate
@@ -1000,6 +1012,7 @@ Reported by [[entities/the-signal|The Signal]] (2026-11-08). Neither appears els
 
 ## Log
 
+- 2026-12-11: Added "Claude Explore + Profiles (Dec 10, 2026, beta)" section — Explore discovery page (org-scoped + hand-curated public), "Make your own" remix, Ultra public `claude.ai/u/<username>` profiles, admin rollout controls (off-by-default Enterprise, no EU/UK public, no HIPAA orgs), Klaviyo 7,000+ artifacts. Cross-linked to the Nov artifacts-as-desktop-apps / Viticci Claude-Apps sections. Source: @claudeai announcement + claude.com write-up (HN 50829443). Raw: 2026-12-10_anthropic_claude-explore-profiles-announcement.md.
 - 2026-12-09: Added "\"No AI lab has solved writing\" — Felix Rieseberg (Dec 8, 2026)" section — first-party capability assessment from the Claude Cowork / Claude Code Desktop engineering lead; Nobel-before-Pulitzer heuristic; slop-machine-as-editor workflow. Source: felixrieseberg.com via Ben's Bites 2026-12-08.
 - 2026-12-01: Added "Technical anatomy of Claude Apps + App-Store-disruption reading (Viticci/MacStories)" under the Artifacts-as-desktop-apps section — Electron-shim architecture, `window.claude.use('desktop')`, App Store/notarization bypass, Claude-account lock-in, sharing kill-switch, Siri Agent speculation.
 - 2026-11-30: Added "Claude Ship — Policy-Scoped Code-Review Approval (November 2026, beta)" + "Artifacts installable as desktop apps" — Claude reviews/auto-approves code changes per team policy (CodeRabbit-undercut framing via Alex Banks), and artifacts now installable as Mac/Windows desktop apps. Source: The Signal 2026-11-29.

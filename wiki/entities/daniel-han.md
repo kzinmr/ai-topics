@@ -2,7 +2,7 @@
 title: Daniel Han
 type: entity
 created: 2026-04-10
-updated: 2026-12-04
+updated: 2026-12-11
 source: "x-account"
 tags:
   - person
@@ -191,5 +191,15 @@ Daniel is active on X/Twitter (@danielhanchen, 1,800+ followers) where he shares
 - **NVIDIA partnership** — GTC features, Blackwell optimization, DGX ecosystem
 - **GGUF quantization releases** — Timely quants for major model releases (Kimi K3, DeepSeek-V4-Flash), often within days of launch
 - **Community engagement** — Bug fixes, student support, answering technical questions
+- **Day-zero quant requests answered in-thread** — Han personally fields requests for new hardware-targeted quants and links the resulting build (Dec 2026, see below)
+
+### Qwen4-35B-A3B MLX 4-bit for Apple silicon (Dec 8, 2026)
+
+Replying to a user (@allozdemir) asking the Unsloth team for *"a quantized version of Qwen 4 35B A3B optimized for a MacBook Pro with the M5 chip and 24 GB of unified memory"*, Han answered directly with the ready-made build — *"Hi yes! Would https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit help — it auto loads in **Unsloth Desktop** as well if you select it!"* ([tweet](https://x.com/danielhanchen/status/2130433852569276755)). Two durable facts:
+
+- Unsloth ships **MLX** (Apple-metal) quants of the Qwen4-35B-A3B MoE, not only GGUF — consistent with the UD3.1-to-MLX port he documented earlier (claiming **87% lower KLD than generic MLX quants**; see [[#Blog / Recent Posts|Qwen4-35B-A3B docs row]]).
+- **Unsloth Desktop auto-loads** selected HF quants, i.e. the desktop app resolves community HF repos directly rather than only shipping its own catalog.
+
+This is a support-style reply, but it is the canonical pointer for "where is the Qwen4-35B-A3B MLX 4-bit build and does Unsloth Desktop use it" — worth logging as a one-line product fact rather than a page. Context: Qwen4-35B-A3B is the open MoE tier of the [[entities/qwen|Qwen4]] line (35B total / 3B active); the 24 GB M5 constraint is exactly the consumer-hardware niche Unsloth targets.
 
 His posting style is **technical, data-driven, and education-focused** — he shares actual benchmarks, mathematical derivations, and implementation details rather than marketing speak.

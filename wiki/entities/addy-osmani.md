@@ -2,7 +2,7 @@
 title: Addy Osmani
 type: entity
 created: 2026-04-10
-updated: 2026-11-18
+updated: 2026-12-11
 source: "x-account"
 tags:
   - person
@@ -229,6 +229,11 @@ His posting style is **educational and systematic** — he builds frameworks, cr
 ### claude.dev amplification (November 2026)
 
 Osmani is a prominent amplifier of **claude.dev** — "Articles, videos, and build logs from Anthropic's developers on building with Claude and Claude Code, including tips, tricks, and points of view" — the official Anthropic developer blog whose posts he has repeatedly distilled for his audience (e.g. the Claude Code team verification playbook, [[concepts/claude-code/verification-playbook]]). On 2026-11-17 he reposted the claude.dev root URL to a follower (@AayanShips) as a pointer to that resource ([tweet](https://x.com/addyosmani/status/2122729535703769416)), continuing a month in which several of his own X Articles appeared on or alongside claude.dev coverage.
+
+### Claude Explore amplification (December 2026)
+
+- **10 Dec — Claude Explore + Profiles launch**: Osmani quoted the official @claudeai announcement to push the launch of **Claude Explore + Profiles** — *"[Explore lets you] browse community artifacts, remix them into your own versions and feature your favorite builds on your profile. Here's mine: https://claude.ai/u/addy"* ([tweet](https://x.com/addyosmani/status/2130925260404842690)). His framing foregrounds the **social/creator half** of the release (remix + public `claude.ai/u/<username>` profiles) rather than the enterprise org-page half; his own profile showed 6 artifacts at the time. Full product analysis on [[entities/anthropic]] (Claude Explore + Profiles). Raw: `raw/articles/2026-12-10_anthropic_claude-explore-profiles-announcement.md`.
+- **05 Dec — claude.com/changelog as the canonical update feed**: Osmani pointed followers to **https://claude.com/changelog** as *"our new home for updates across Claude, Claude Code & the Claude Platform"* ([tweet](https://x.com/addyosmani/status/2129109534765703570)). Useful as a durable pointer: the changelog is now the single subscription point for all three surfaces (chat app, coding agent, developer platform), consolidating what previously shipped via scattered @AnthropicAI / @claudeai posts.
 
 ## AI Engineer World's Fair 2026: Agency Ladder
 
