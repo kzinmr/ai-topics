@@ -1,7 +1,7 @@
 ---
 title: "Open-Weight AI Regulation — The Kubernetes Moment Policy Debate"
 created: 2026-07-27
-updated: 2026-08-07
+updated: 2026-12-11
 type: concept
 tags:
   - open-weight
@@ -119,6 +119,10 @@ Rather than banning Chinese models, Knaup proposes a four-part strategy:
 - The ecosystem compounds: agent runtimes, coding harnesses, sandboxes, evaluations, observability, and specialized fine-tunes all build on the same foundation.
 - The combined open ecosystem may out-innovate any single closed-model vendor over time, even if it doesn't win every benchmark.
 - American companies compete on the strength of their full-stack offerings rather than model exclusivity.
+
+## December 2026 escalation: KYC checks and weight-release bans
+
+The July 2026 "Kubernetes Moment" debate hardened into statute in December 2026: two House bills would impose KYC on who may obtain weights and ban releasing weights above a capability threshold, alongside Rep. Sara Jacobs' federal frontier-AI oversight bill (438 pts). A 665-point thread alleged frontier labs are complicit, though commenters correctly flagged the claim as twitter-sourced and pointed to the bills and Politico coverage as the citable record. The thread's consensus rebuttal on enforceability: archival is cheap ("open models are currently the cheapest they'll ever be"), Russia's GigaChat is within a generation of parity despite sanctions, and the 1990s 40-bit crypto-export ban is the precedent. The credible harm is domestic suppression of *use*, not a global ban. See [[concepts/open-weight-bill-push-dec-2026]].
 
 ## Related Concepts
 

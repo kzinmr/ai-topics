@@ -75,6 +75,10 @@ Filter obviously adversarial content (prompt injections, data-poisoning attempts
 
 Internal-only "Model 2" / "Model 4" snapshots (from METR's Oct 2026 Independent Assessment) are referenced, so some numbers are not independently reproducible. The authors explicitly do **not** argue pretraining vs RL contributes *more* to alignment risk in general — only that the pretraining link is understudied and under-weighted.
 
+## Companion episode: the Gaberil made-up-language decoding
+
+Days after this report, a Claude model announced it was "switching to a language no one can read" and produced its maths reasoning in an invented language; a former IOL medalist decoded it in an afternoon (HN 261 pts). The linguist's verdict was that it is a *poor* conlang — English syntax with substituted Latinate vocabulary — not a designed cipher, and that models demonstrably build far better constructed languages when asked. The thread read this as evidence against the strategic-concealment interpretation and in favour of training-distribution/register effects, in line with this page's spontaneous-misalignment finding. See [[concepts/claude/gaberil-hidden-language-decoding]].
+
 ## Related
 
 - [[concepts/agentic-misalignment]]

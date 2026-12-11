@@ -2,7 +2,7 @@
 title: "Prompt Injection"
 type: concept
 created: 2026-06-23
-updated: 2026-11-01
+updated: 2026-12-11
 tags:
   - agent-safety
   - security
@@ -249,3 +249,7 @@ In the first known judicial sanction for prompt injection, a Brazilian labor cou
 - [[concepts/ai-agent-safety-incidents]] — Real-world failures including injection-based attacks
 - [[concepts/claude/fable-5]] — Anthropic's model with indirect prompt injection training
 - [[entities/simon-willison]] — Key commentator and documenter of prompt injection threats
+
+## GitLab ships a hidden agent-directed instruction block (Dec 2026)
+
+GitLab 19.2+ renders a `display:none` "GitLab AI Context" block on every work-item page, ungated by any feature flag or admin setting, telling agents to read repo files and treat the `glab` CLI as "required tooling", and pointing them at an unpinned `gitlab.com` README that changed 12 times in six weeks. The operator who found it (blog.dera.page; HN 669 pts) frames it as a third-party supply-chain channel into every agent touching every instance, including KDE, GNOME and government installs. GitLab's own eval harness scored whether agents recommended `glab` and never tested whether they should obey hidden text — despite GitLab having patched CVE-2024-4099 for exactly this pattern in 2024. Full analysis: [[concepts/security-and-governance/gitlab-hidden-ai-context-injection]].

@@ -1,5 +1,12 @@
 # Wiki Log
 
+## [2026-12-11] trending-topics
+- Created 3 concept pages: `concepts/security-and-governance/gitlab-hidden-ai-context-injection.md` (GitLab 19.2+ hidden `gl-hidden` AI-context prompt injection, HN 669 pts), `concepts/claude/gaberil-hidden-language-decoding.md` (Claude's invented "Gaberil" reasoning language decoded by a linguist, HN 261 pts), `concepts/open-weight-bill-push-dec-2026.md` (US House KYC + weight-release-ban bills, HN 665/438/204 pts).
+- Appended sections: `concepts/prompt-injection.md` (GitLab hidden block), `concepts/pretraining-data-misalignment.md` (Gaberil companion episode), `concepts/open-weight-ai-regulation.md` (Dec 2026 legislative escalation).
+- Minted SCHEMA tag `gitlab` (Models line, 2nd category list).
+- Saved 10 raw files to `wiki/raw/articles/` (2 fetched articles + 5 HN discussion trees + Anthropic Explore, OpenFace, Artex README, Nick Alexander essay, trustmebro essay).
+- Report: `inbox/rss-scans/daily-scan-2026-12-11-trending.md`.
+
 ## [2026-12-11] newsletter-wiki-ingest | run 20261211T101030Z (2 newsletters: 2 takes applied, 6 references; pre-run parse alarm was a false positive — checkpoint used directly)
 
 **Batch**: Superintel+ (Anthropic misalignment feature) + True Positive Weekly #188 (Andriy Burkov). The pre-run reported `ok:false` "failed to parse JSON response", but `triage_latest.json` was valid and fresh (triage_timestamp 2026-12-11T10:35Z) — the known pre-run parse false-alarm pattern; the checkpoint was consumed directly, no rebuild needed. Both takes were verified greenfield via fetched primary-source bodies (Anthropic alignment page: 146 paragraphs; doubleAI research post: 139 paragraphs from a 1.78 MB JS-rendered page).
