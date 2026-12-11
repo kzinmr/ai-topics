@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-11] skeleton-enrich-daily: 6 stub concept pages resolved
+
+- **Enriched (4)**: [[concepts/olmo-open-language-model]] (OLMo/Ai2 fully-open lineage, Dolma/OLMES/OLMoTrace, Dwarkesh data-vs-model study as reference-recipe use; 252B→4.8KB), [[concepts/machine-learning-in-production]] (applied-ML discipline, Yan/Huyen canon, LLM-era evals/serving; 252B→4.2KB), [[concepts/agents-planning-orchestration]] (workflow-vs-agentic families, orchestrator-workers/evaluator-optimizer, failure modes; 252B→4.5KB), [[concepts/llm-training-fundamentals]] (pipeline layers, 1.51x-vs-1.24x data-vs-model CEG, curricula; 252B→4.3KB)
+- **Redirected (2 duplicates)**: [[concepts/peft-lora-and-qlora]] → [[concepts/post-training/peft-lora-qlora]]; [[concepts/chain-of-thought-reasoning]] → [[concepts/chain-of-thought]] (both were 2026-04-25 bulk-import duplicates; kept as redirects for inbound links, e.g. grpo-infrastructure, ai-agents)
+- index.md: 6 stub descriptions replaced with real summaries; no page-count change (no new pages)
+- Remaining stub queue: 320 status:stub+TODO pages, dominated by generic-tech 2026-04-25 bulk-import stubs pending the dedup/redirect pass
+
+
+
 ## [2026-12-11] dreaming-group | run 20261211T180057Z (10 decisions: 2 takes, 4 references, 4 skips)
 
 **Duplicate check**: 46 checkpoint articles (2026-12-04..12-11) grouped into 10 clusters. Prior dreaming cycles (20261209/20261210) + blog/newsletter-wiki-ingest already covered: Willison Datasette Advent cluster + release notes (10 items), Anil Dash Gacha Game (entities/anildash Core Ideas, log confirmed), Cancer Capital trilogy (concepts/cancer-capital.md exists), borretti/zitron/Mastroianni essays (author-entity accumulation), OpenAI+Anthropic crypto statement (nsa-post-quantum-migration-advisory), Earshot/Cohere Transcribe 2 Nano ONNX (cohere-transcribe-2), Sierra full-stack AI (entities/sierra+harvey Dec 10), Character.ai data sale (consumer-ai-data-liquidation-in-bankruptcy).

@@ -1265,7 +1265,7 @@
 - [[concepts/agents-mcp-rl-course]] — Production-Ready Agent Engineering: From MCP to RL
 - [[concepts/agents-last-exam]] — Agents' Last Exam (ALE) — 1K+ real economically-valuable agent tasks (O*NET, remote-VM scoring); mainstream agents <1% on hardest tier (arXiv, Jun 2026)
 - [[concepts/agents-md-evaluation]] — AGENTS.md Evaluation — Do Context Files Help Coding Agents?
-- [[concepts/agents-planning-orchestration]] — Agents Planning Orchestration
+- [[concepts/agents-planning-orchestration]] — Agent planning & orchestration — workflow-vs-agentic orchestration families, decompose/orchestrator-workers/evaluator-optimizer patterns, state & failure semantics, known over-planning failure modes
 - [[concepts/agents-scaffolding-composition-inference-scaling-hypothesis]] — Agents Scaffolding Composition Inference Scaling Hypothesis
 - [[concepts/generative-ui-harness]] — Generative UI Harness (GenOps) — data-aware runtime control plane deriving agent UIs from tool schema + value lineage; 100% value-propagation, 8.7x interaction efficiency
 - [[concepts/harness-learning]] — Train a proposer to revise a solver's harness via RL; harness revision ≈ weight update, adapting at test time without parameter updates (arXiv:2609.35738)
@@ -1744,7 +1744,7 @@
 - [[concepts/causal-backbone-conjecture]] — The Causal Backbone Conjecture
 - [[concepts/centaurs-and-cyborgs]] — centaurs-and-cyborgs
 - [[concepts/chain-of-thought]] — Chain-of-Thought Reasoning — Step-by-step reasoning technique that improves LLM performance on complex tasks
-- [[concepts/chain-of-thought-reasoning]] — chain-of-thought-reasoning
+- [[concepts/chain-of-thought-reasoning]] — Redirect to canonical concepts/chain-of-thought (duplicate-slug stub resolved 2026-12-11)
 - [[concepts/chaos-engineering]] — Chaos Engineering for Microservices
 - [[concepts/chaos-engineering-for-microservices]] — Chaos Engineering for Microservices
 - [[concepts/cerebras-cs4]] — Cerebras CS-4 (Nexus Platform) — first Nexus generation rack (3× WSE-3 Turbo, 2 µs switch-less wafer interconnect, vendor-claimed 30× vs GPUs; Aug 2026); Oct 2026: trillion-param deployment walkthrough — Kimi K3 (~3T) on 59 WSE-3T wafers, 4-bit/16GB per layer, RDMA pipeline, 1000-2000+ tok/s (HN 204p)
@@ -2080,7 +2080,7 @@
 - [[concepts/elastic-ep]] — Elastic EP (Expert Parallelism)
 - [[concepts/elastic-training]] — Elastic Training (Once-For-All)
 - [[concepts/elasticsearch]] — Elasticsearch — Lucene-based distributed search/analytics engine (Elastic, ESTC); BM25 default, shard/replica architecture, SSPL-era OpenSearch fork; recurring baseline in BM25/LTR/agent-ranking research
-- [[concepts/electronic-frontier-foundation]] — Electronic Frontier Foundation
+- [[concepts/electronic-frontier-foundation]] — EFF — digital-rights nonprofit (est. 1990); Coders' Rights, crypto/surveillance litigation, fair-use-for-training stance, AI-era policy positions
 - [[concepts/elixir-beam-agent-orchestration]] — Elixir/BEAM for AI Agent Orchestration
 - [[concepts/elixir-beam-agent-orchestration-2026]] — elixir-beam-agent-orchestration-2026
 - [[concepts/elizaos]] — elizaOS — open-source TypeScript "agentic operating system" (ai16z origin → Eliza Research personal-agent pivot, MIT, ~20k stars)
@@ -2586,7 +2586,7 @@
 - [[concepts/llm-honeypot-network-findings]] — Vectoral decoy LiteLLM/vLLM/Ollama fleet (426,832 req / 11,312 IPs, Nov–Dec 2026) — 75% recon, 7.5% secret hunting, only ~33 jailbreak IPs, MCP probing, model-swap attack as inference-plane supply-chain threat
 - [[concepts/llm-trace-judge]] — LLM Trace Judge
 - [[concepts/llm-training-coherence-evolution]] — LLM Training Coherence Evolution
-- [[concepts/llm-training-fundamentals]] — llm-training-fundamentals
+- [[concepts/llm-training-fundamentals]] — LLM training fundamentals — tokenizer→architecture→data→optimization→distributed training; data-vs-model YoY efficiency (1.51x vs 1.24x); canonical curricula (mlabonne, rasbt, modded-nanogpt)
 - [[concepts/llm-understanding]] — LLM Understanding Debate
 - [[concepts/llm.nvim]] — Hugging Face Neovim LLM plugin (chat, completions, prompt templates, local-first); distinguished from the other llm.nvim plugins
 - [[concepts/llms-eroding-software-careers]] — LLMs Eroding Software Engineering Careers
@@ -2624,7 +2624,7 @@
 - [[concepts/loop-engineering]] — Loop Engineering; enriched with 0xCodez 14-step roadmap (4-condition test, 5 building blocks, Ralph Wiggum loop, security tax, common mistakes) + HuaShu PDF synthesis (June 25)
 - [[concepts/loopcraft]] — Loopcraft — The Art of Stacking Loops / Salty Lesson for Agents
 - [[concepts/mac-studio-local-ai]] — Mac Studio for Local AI
-- [[concepts/machine-learning-in-production]] — machine-learning-in-production
+- [[concepts/machine-learning-in-production]] — ML in production / applied ML systems — feedback loops, monitoring-as-evaluation, Eugene Yan/Chip Huyen canon, LLM-era evals & serving economics
 - [[concepts/elo-per-token-analysis]] — Elo-per-token Analysis — Diagnosing how agents spend test-time compute; two-phase improve-then-degrade, three failure modes (arXiv:2609.15309)
 - [[concepts/machine-studying]] — Machine Studying — Agents Developing Expertise from Corpora
 - [[concepts/magnifica-humanitas]] — Magnifica Humanitas
@@ -2815,7 +2815,7 @@
 - [[concepts/okf-open-knowledge-format]] — OKF (Open Knowledge Format) — Google Cloud proposed standard for structured knowledge wikis with YAML frontmatter, index.md, and logs.md conventions; adopted by OpenWiki 0.2
 - [[concepts/ollama]] — Ollama (redirect → local-llm/ollama)
 - [[concepts/ollama-local-llm-runner]] — Ollama Local LLM Runner (redirect → local-llm/ollama)
-- [[concepts/olmo-open-language-model]] — olmo-open-language-model
+- [[concepts/olmo-open-language-model]] — OLMo (Ai2) — fully-open LLM family (data/code/checkpoints/logs); Dolma, OLMES, small-model ladders; OLMoTrace; open-science reference recipe
 - [[concepts/on-device-rag]] — On-Device RAG
 - [[concepts/one-person-unicorn]] — One-Person Unicorn
 - [[concepts/ontrack-streaming-trajectory-monitoring]] — OnTrack (arXiv:2610.12375) — near-real-time streaming agent-trajectory monitoring via structure-aware optimal transport over typed Tool/LLM segments with learned dimensional weights; ~1 ms/step vs seconds for VLM guardrails; ablation shows detector richness depends on access to clean successful runs
@@ -2902,7 +2902,7 @@
 - [[concepts/pallets]] — Pallets: open-source org behind Flask, Werkzeug, Jinja, Click (Python web stack)
 - [[concepts/parametric-factuality-recall-bottleneck]] — Parametric Factuality: Recall Is the Bottleneck — Google Research knowledge-profiling framework (Aug 2026)
 - [[concepts/passive-reconnaissance]] — Passive Reconnaissance
-- [[concepts/peft-lora-and-qlora]] — Peft Lora And Qlora
+- [[concepts/peft-lora-and-qlora]] — Redirect to canonical concepts/post-training/peft-lora-qlora (+ concepts/qlora, concepts/post-training/fsdp-qlora)
 - [[concepts/pandex-european-law-api]] — Pandex — EU + 7 European countries' legislation and top-court decisions as a REST API + MCP server for AI agents; 2.8M official documents, 37M linked citations, point-in-time law, cross-lingual hybrid search (pandex.io, HN 140, Nov 21 2026)
 - [[concepts/pentagon-ai-contracts-2026]] — Pentagon AI Contracts (May 2026)
 - [[concepts/people-first-ai-fund]] — People-First AI Fund
