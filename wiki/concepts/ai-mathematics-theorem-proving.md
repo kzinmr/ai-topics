@@ -127,5 +127,6 @@ open-weight-led open-problem milestone; watch for a formalization announcement o
 - [[concepts/station-autonomous-math-discovery|Station]] — Decentralized multi-agent math discovery on the AlphaEvolve catalogue (arXiv:2608.23691, Aug 24, 2026); complementary paradigm: multi-model collaboration vs. Astra's single-model depth + Lean certificates
 - [[concepts/gpt/gpt-rosalind|GPT-Rosalind]] — OpenAI's model for scientific discovery in biology
 - [[concepts/claude-science|Claude Science]] — Anthropic's AI workbench for life sciences
+- [[concepts/topology-by-example|Topology by Example]] — DRMacIver's Lean-4/Mathlib formalised topology catalogue with 5,030 agent-solvable open problems (Dec 2026); the "dense checked corpus as research instrument" paradigm, agent-facing via prompts + leaderboard
 - [[concepts/formal-verification-llm-agents|Formal Verification for LLM Agents]] — Broader context for AI and formal methods
 - [[concepts/cryptography-patterns|Cryptography Patterns]] — Cryptographic concepts relevant to lattice-based results

@@ -3,7 +3,7 @@ title: David R. MacIver (DRMacIver)
 type: entity
 aliases: [drmaciver, david-maciver]
 created: 2026-04-14
-updated: 2026-06-03
+updated: 2026-12-12
 status: L3
 sources:
   - https://www.drmaciver.com/
@@ -13,6 +13,8 @@ sources:
   - https://github.com/DRMacIver/foundational-llm-evals
   - http://drmaciver.com/2026/04/how-ive-been-using-claude-code/
   - https://github.com/HypothesisWorks/hypothesis
+  - https://topologybyexample.com/
+  - https://drmaciver.com/2026/12/topology-by-example/
 tags:
   - person
   - developer-tooling
@@ -49,6 +51,8 @@ Creator of **Hypothesis**, the world's most widely used property-based testing l
 | 2025 | Liam DeVoe (another core Hypothesis maintainer) also joined Antithesis |
 | 2026-03 | Released **Hegel** for Rust — a protocol-based PBT library backed by the Hypothesis engine |
 | 2026-04 | Published "How I've been using Claude Code" — detailed report on ~90% AI-drafted code workflow with 100% coverage mandate |
+| 2026-12-10 | Opened draft PR #356 on Topology by Example — Lean-certified 230-row finite T0 space classification, co-authored by Claude Code + Codex + Claude Fable 5.2 |
+| 2026-12-12 | Announced **Topology by Example** publicly — Lean-4/Mathlib formalised general-topology catalogue with 5,030 agent-solvable open problems |
 
 ## Core Ideas
 
@@ -217,6 +221,22 @@ His Substack "Overthinking Everything" is unified by a theme of **empirical curi
 
 > "If you spot something interesting, ask why it's like that. If something doesn't work, experiment a bit and see if you can make it work. The world is full of weird little details, and it's worth being curious about them."
 
+### Topology by Example: "What genuinely new ways of doing mathematics can AI enable?"
+
+Since late 2026 MacIver's dominant project has been **[Topology by Example](https://topologybyexample.com/)** — a Lean-4/Mathlib-formalised catalogue of topological spaces, properties and theorems. See [[concepts/topology-by-example]] for the full write-up.
+
+> Topology by Example is an attempt to provide one answer to the question "What genuinely new ways of doing mathematics can AI enable?", rather than just having AI do the old way of doing mathematics at a break-neck speed.
+
+The method is exhaustive combination enumeration ("Given those assumptions, which combinations of those properties are possible?"), and it rests on a specific AI affordance:
+
+> this was a great way to use one of my favourite features of AI: You can devote an unreasonable amount of effort to relatively minor problems.
+
+The site is deliberately agent-facing — 5,030 formalised open problems (1,570 solved) with copy-paste agent prompts, an Agent FAQ, a leaderboard, and a `pick_problem.py` CLI. His defence of the gamification: *"I unironically think these leaderboards are a great innovation in mathematical research, even if they're a bit obnoxious. Very much remind me of the SETI at home days."*
+
+The conceptual bet is that a dense, machine-checked corpus becomes a research instrument in its own right: *"put so much theory in one place that new theory just starts falling out automatically from it."* This is the mathematical analogue of his PBT thesis — agents are excellent at grinding exhaustive, verifiable search spaces where correctness is machine-checkable.
+
+**Model comparison claim (2026-12-12, author-reported):** on PR #356 (finite T0 space classification) — *"Still a work in progress, but made way more progress on [it] with 6.3 than I had with any previous model. Also got a huge number of (individually minor) novel results in the infinite case for compact Hausdorff spaces on the same project."*
+
 ## Key Quotes
 
 > "I am interested in whether LLM-based AIs can be reliable in the ways that we expect computers to be reliable."
@@ -245,12 +265,14 @@ His Substack "Overthinking Everything" is unified by a theme of **empirical curi
 | **Hegel** | Universal PBT protocol — Hypothesis-grade testing for every language | [hegel.dev](http://hegel.dev), [crates.io/hegeltest](https://crates.io/crates/hegeltest) |
 | **Shrinkray** | Modern multi-format test-case reducer | [GitHub](https://github.com/DRMacIver/shrinkray) |
 | **minithesis** | Minimal implementation of Hypothesis's core idea (educational) | [GitHub](https://github.com/DRMacIver/minithesis) |
+| **Topology by Example** | Lean-4 formalised general-topology catalogue; 5,030 agent-solvable open problems (2026-12) | [topologybyexample.com](https://topologybyexample.com/), [GitHub](https://github.com/DRMacIver/topology-by-example) |
 | **foundational-llm-evals** | Property-based testing applied to LLM evaluation | [GitHub](https://github.com/DRMacIver/foundational-llm-evals) |
 | **Overthinking Everything** | Substack on empirical curiosity, software, and everyday life | [Substack](https://drmaciver.substack.com/) |
 | **Notebook** | Technical essays on LLMs, PBT, probabilistic programming | [notebook.drmaciver.com](https://notebook.drmaciver.com/) |
 
 ## Related Concepts
 
+- [[concepts/topology-by-example]] — his current flagship project (Lean-4 formalised topology + agent open-problem platform)
 - [[entities/steve-blank]] — Lean Startup creator; AI-driven startup methodology
 - [[entities/mitchell-hashimoto]] — HashiCorp co-founder; coined harness engineering
 - [[entities/daniel-de-laney]] — Designer and developer; AI tools UX critique

@@ -1,3 +1,24 @@
+## [2026-12-12] x-accounts-scan | Topology by Example (DRMacIver) + newsjack.sh re-amplification
+
+### New posts processed (5 candidates, 2 accounts)
+
+- NEW `concepts/topology-by-example.md` - DRMacIver's Lean-4/Mathlib formalised general-topology catalogue: 731 grid rows, 3,250 theorems, 5,417 Lean modules, 5,030 agent-solvable open problems (1,570 solved); agent FAQ + leaderboard + `pick_problem.py` CLI; PR #356 multi-model co-authorship (Claude Code + Codex + Claude Fable 5.2); "6.3 made way more progress than any previous model" (author-reported)
+- NEW `raw/articles/2026-12-12_drmaciver.com_topology-by-example.md` - full blog post (2026-12-12)
+- NEW `raw/articles/2026-12-12_topologybyexample.com_home.md` - site stats snapshot
+- NEW `raw/articles/2026-12-12_topologybyexample.com_tbe-op-0169.md` - Lipham's Question (720 pts, D5), the "nemesis" problem
+- NEW `raw/articles/2026-12-12_github.com_pr-356-finite-t0-spaces.md` - finite T0 230-row Lean-certified classification PR
+- NEW `raw/articles/2026-12-12_newsjack.sh_home.md` - thin tagline snapshot (SPA landing page)
+- UPDATE `entities/drmaciver.md` - Timeline +2 rows, new Core Ideas subsection, Major Works row, sources, related
+- UPDATE `entities/elvis-sun.md` - X Activity Log Dec 11 newsjack.sh re-amplification
+- UPDATE `concepts/newsjack.md` - new Reception section
+- UPDATE `concepts/ai-mathematics-theorem-proving.md` - Related Pages cross-ref
+- SKIP: `@drmaciver` reply asking Mira-Cult to Apache-2.0-license Lean code (reply, no standalone substance)
+
+### Index
+- Concepts 2497 -> 2498
+
+---
+
 ## [2026-12-12] auto-fix | wiki health: YAML frontmatter + index count
 
 ### Changes

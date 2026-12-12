@@ -1,7 +1,7 @@
 ---
 title: Elvis Sun
 created: 2026-04-18
-updated: 2026-11-09
+updated: 2026-12-12
 type: entity
 tags:
   - person
@@ -162,6 +162,7 @@ With Claude Code, Codex, and Gemini agents, solo founders can now build products
 ## X Activity Log (Nov 2026)
 
 - **Nov 7, 2026** — [Tweet](https://x.com/elvissun/status/2119112613460394313): "anyone here runs an AI consultancy? I might have some leads to send over -- please dm me a little about you. experience with PR industry or [newsjack.sh] is a plus." Signals Elvis is now funneling PR-industry consulting leads to third parties, leveraging Newsjack ([concepts/newsjack]) as a domain-signal filter for who to route work to. (logged only; no new page)
+- **Dec 11, 2026** — [Tweet](https://x.com/elvissun/status/2131481781375565848): "btw your agents can now help you get featured in the press👇" linking [newsjack.sh](https://newsjack.sh/). A re-amplification of Newsjack, framed around the agent-native angle rather than the PR-tool angle — "your agents" as the intended user, matching the site's positioning as *open-source PR skills for Claude Code, Codex, and other AI agents* (spot newsjacking openings, find the angle, vet reporters, roast pitches before sending). No new product substance; site already covered at [[concepts/newsjack]]. (logged only; no new page)
 
 ## Related
 

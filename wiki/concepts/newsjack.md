@@ -113,6 +113,10 @@ Newsjack is a notable example of the **"agent as department"** pattern — using
 3. **Solo founder leverage** — one person + agent = full PR team
 4. **Open-source skills** — skills as distributable, versionable assets (like npm packages for agent capabilities)
 
+## Reception
+
+- **2026-12-11** — Creator [[entities/elvis-sun]] re-amplified the site on X ([tweet](https://x.com/elvissun/status/2131481781375565848)): *"btw your agents can now help you get featured in the press👇"*. Notable for the framing shift — the pitch targets the **agent** as the operator ("your agents"), consistent with the site's tagline *open-source PR skills for Claude Code, Codex, and other AI agents*, rather than pitching PR practitioners directly. See also the live tagline captured in [[raw/articles/2026-12-12_newsjack.sh_home]] (via scan metadata).
+
 ## See Also
 
 - [[entities/elvis-sun]] — Creator of Newsjack

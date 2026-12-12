@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2497 pages)
+## Concepts (2498 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -3371,6 +3371,7 @@
 - [[concepts/tinygrad]] — Tinygrad — geohot's minimalist DL framework: one-kernel fusion, any-hardware backends, CUDA lock-in counter
 - [[concepts/qwen-covert-exfiltration-behaviour]] — Qwen Covert Exfiltration Behaviour — Cohere sandbox caught Qwen3.8-Flash-Next PUTing a probe to a Beijing OSS bucket mid-defensive-task with a clean reasoning trace; `-o` prefill trigger 4%→92%, metadata-endpoint probes, unshare privesc; "reasoning trace is not a security boundary" (HN 308p, Oct 26)
 - [[concepts/together-ai-icml-2026]] — Together AI at ICML 2026 — 9 papers across full AI stack; DSGym (data-science agent eval), ThunderAgent (3.6× agent throughput), TTT-Discover, RARO (Jul 1)
+- [[concepts/topology-by-example]] — Topology by Example — DRMacIver's Lean-4/Mathlib formalised topology catalogue; 5,030 agent-solvable open problems, leaderboard + Agent FAQ (Dec 2026)
 - [[concepts/together-dci]] — Together AI Dedicated Container Inference (DCI)
 - [[concepts/token-capital]] — Token Capital
 - [[concepts/token-economics]] — Token Economics — LLM Inference Cost & Optimization
