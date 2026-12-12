@@ -1,0 +1,32 @@
+{
+  "archived_at": "2026-12-12T10:37:44.497807+00:00",
+  "triage_run_id": "20261212T101025Z",
+  "source": "newsletter",
+  "summary_ja": "4ニュースレター（SemiAnalysis / Interconnects(Nathan Lambert) / Ben's Bites / beehiiv AI policy）を 判定：take 2件、reference 1件、skip 1件。最有力は SemiAnalysis『Is the US Running Out of People to Build Datacenters?』で、無料プレビューから Labor Model の具体数値（2028年12月ピーク約51.0万人、1MW=約22.4k人時、電気工が現場時間の約40%、all-in-oneモジュールでMEP現場時間-63%、capex $12-13M/MW）まで取得でき、これらは wiki 全体で0件ヒットのため concepts/us-datacenter-labor-constraint.md 新規（中国側 china-datacenter-buildout と米側 local-backlash の欠けた第三枚）を推奨。2件目は Nathan Lambert の NeurIPS 2026 New in ML 講演ベースのキャリア論で、Pangram によるAIメール全棄て派発言と採用基準4項目（never sends slop 等）が entities/nathan-lambert.md に未収録。Ben's Bites の『AI debates debunked』は既存の Anthropic 収益・データセンター水使用量カバーの再整理なので reference。beehiiv の『ID checks for Chinese open-weight AI downloads』は全リンク403（Cloudflareチャレンジ）で本文取得不能・送信元も特定不能のため skip とし、追跡は active-crawl に委ねる。",
+  "decisions": [
+    {
+      "item_id": "<20261211140223.3.ff6692c0f9675719@mg2.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "Ben's Bites (Ben Tossell, publication_id=4379299)",
+      "title": "AI debates debunked",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-11-ai-debates-debunked.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** www.bensbites.com 正規ドメインから本文60段落を取得（L1 raw化済み）。クリスマスディナーでAIについて聞かれる質問に答える 形式的な一般向け反論集で、データセンター水使用量（プロンプト1回＝ゴマ粒1個分、トイレ1回流＝約5,500プロンプト）、Anthropic の120万件タスク分類（約1/3が管理業務、コードは約1/6）、検索許可で誤りが約3/4減、AI練習環境の1,000人規模 数学実験（答えを渡す群は低下、ヒント専用群は低下せず）、若手採用削減、Anthropic 収益が前クリスマス $9B → 現在 $81B、$901B のコミットメントは半分が2030年まで、等一次ソース由来の数値を含む。ただしこれらは wiki の既存ページ (entities/anthropic, concepts/anthropic-ipo, events/anthropic-nasdaq-debut-2026, concepts/data-center-local-backlash) が既に扱う数字の再整理で、新規ファクトは薄い。Ben Tossell / Ben's Bites の entity ページは未作成なので、新規作成までは不要・数値の引用元として1行程度の言及にとどめるのが適切（digest 自体のL2ページ化は行わない）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-11\n**Subject:** AI debates debunked\n**Collected:** 2026-12-12T10:10:19.392784+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYmVuc2JpdGVzLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vi"
+    },
+    {
+      "item_id": "<20261211.192211.ece6df91@mta28>-1",
+      "source": "newsletter",
+      "source_name": "beehiiv AI policy newsletter (uid=994, 送信元特定不能)",
+      "title": "ID checks for Chinese open-weight AI downloads",
+      "url": "https://link.mail.beehiiv.com/v2/c/18241590ba1bcf532fb94ac91abcb2141a6af2dd4c07df23d3df074e1cd0eed436e00b58e29dd21cfbaa76bf2acddc43353b86317da8aeb4762ef899aa1081992bdf46c1917d03fd110c08b8a1530664137adc8aca1a0767759e7e0a37dc4cf4a569a3f1aa011662b936573300f296a98b2dbad67d91bcadb51bdb6e22afd592ef838d69236f23a225495505a87ac3f8ee03afbd6a58e6bddda2d7a09ffebdcb/64e8d6bfd86e7f30",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-11-id-checks-for-chinese-open-weight-ai-downloads.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 20本の link.mail.beehiiv.com/v2/c/ トラッキングURLのうち Link 1,2,4,6,8,10 を解決試行 → 全件 HTTP 403 かつ <title> が 'Just a moment...' のCloudflareチャレンジ（本文0段落）。既存の intermittent http_error とは異なり 再試行でも解消せず、送信元ドメインも推定不能。inbox pre-triage summary は importance: critical として concepts/open-weight-models 等を作れと示唆するが、issuing主体（政府かHFか）・根拠条文・対象モデル・本人確認の技術仕様 が一切不明で、Wikiページに必要な具体的主張を1つも検証できない。concepts/open-weights-licensing-tightening、concepts/distillation-accusations-as-platform-control、concepts/china-mofcom-announcement-48-export-controls、concepts/us-china-ai-competition が周辺はカバー済みなので、 degraded path の方針どおり take を強制せず skip とし、active-crawl / 次回受信時の再解決で追跡する。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-11\n**Subject:** ID checks for Chinese open-weight AI downloads\n**Collected:** 2026-12-12T10:10:22.434495+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/18241590ba1bcf532fb94ac91abcb2141a6af2dd4c07df23d3df074e1cd0eed436e00b58e29dd2"
+    }
+  ]
+}
