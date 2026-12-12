@@ -2,7 +2,7 @@
 title: "Open-Weight AI Regulation Push (Dec 2026 US Bills)"
 type: concept
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-12
 tags: [open-weight, ai-regulation, regulation, policy, geopolitics, ai-governance, open-source, industry, controversy]
 sources:
   - https://news.ycombinator.com/item?id=50847856
@@ -45,6 +45,10 @@ Restricting open weights is a categorically different intervention from cloud-pr
 | Frontier labs jointly lobbied for weight bans | low/unverified — twitter-sourced, flagged in-thread |
 | Bans would be enforceable outside the US | very low (archival economics, GigaChat precedent) |
 | Bans would suppress domestic *use* of open weights | medium — the strongest form of the argument |
+
+## TRACE Act (H.R.11301) — the KYC arm (Dec 11)
+
+A fourth, distinct instrument surfaced Dec 11 and became HN's #1 (item 50852005, ~2002 pts): the **TRACE Act (H.R.11301)**, Reps. Gottheimer (D-NJ) + Moolenaar (R-MI). It is a **registration/KYC regime, not a ban** — hosts of "foreign entity of concern" (China/Russia/NK/Iran) model weights above a Commerce-set parameter threshold must record who uploaded/downloaded them (retained up to 2 years), with derivatives (fine-tunes, distillations, merges, **quantizations**) and agent harnesses in scope; platforms named include Hugging Face and GitHub. The bill explicitly disclaims access denial for compliant users. The viral framing alleges a capture play benefiting **Anthropic**, citing donor ties ($45,750 to both sponsors' PACs), a $40M-funded advocacy group promoting the sponsors, and Jack Clark's June 2025 testimony urging "export restrictions on certain model weights" — a motive claim that is **contested**, not established. Full analysis: [[concepts/trace-act]].
 
 ## Related
 

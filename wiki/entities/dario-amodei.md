@@ -2,7 +2,7 @@
 title: "Dario Amodei"
 type: entity
 created: 2026-06-17
-updated: 2026-12-03
+updated: 2026-12-12
 tags:
   - person
   - policy
@@ -92,6 +92,10 @@ Read alongside his published essays (see Key Essays above), the anecdote's value
 ## "We Must Pace the Frontier, Part 2" (Nov 2026, published early Dec)
 
 Amodei's second pacing essay (darioamodei.com; HN item 50699609, ~552p) formalizes the policy ask: proposed principles for AI legislation plus voluntary Anthropic actions. Core frame: risk size is not a fixed lottery but "something we could change with our actions"; the "Race to the Top" works via market-like diffusion of safety practices, strongest when the leading company demonstrates them. HN reception was notably adversarial — top comments question the incentives of frontier-lab CEOs ("opaque curtains made of private and venture capital", `par`; "race to the finish line ... buying themselves time", `jacquesm`), while `xiphias2` argued centralization of power is the missing risk in Amodei's internal model. See [[concepts/ai-pacing-framework]].
+## TRACE Act lobbying allegation (Dec 2026)
+
+Amodei/Anthropic sit at the center of the [[concepts/trace-act]] controversy. The viral HN submission (item 50852005, ~2002 pts) argued Anthropic has an incentive to see foreign-origin open weights (Qwen, DeepSeek, Kimi) choked off and documented sponsor ties: itemized Anthropic-employer donations (≥$45,750) to Gottheimer and Moolenaar PACs, an Anthropic-funded ($40M) advocacy group promoting both, and head-of-policy Jack Clark's June 2025 CCP-committee testimony urging export restrictions on model weights. HN split between "that's just legal lobbying" and "$45k as proof of a trillion-dollar conspiracy is comical"; the motive claim remains **alleged/contested**. Note the sibling counter-signal that the **CIA is reportedly sharing China-AI intelligence with top US labs** (WaPo, Dec 8), complicating a pure "labs vs open weights" narrative.
+
 ## Related Concepts
 - [[concepts/ai-economics]]
 - [[concepts/security-and-governance/ai-safety]]

@@ -1,4 +1,11 @@
 # Wiki Log
+## [2026-12-12] trending-topics — TRACE Act open-weight fight (HN 2002p) + STOP CSAM + Claude Gaberil
+- **New**: `concepts/trace-act.md` (H.R.11301 KYC-on-foreign-weights; HN 2002p lead story), `concepts/stop-csam-act.md` (Matthew Green liability-workaround AI scanning; HN 784p), `concepts/claude/gaberil-language-decode.md` (Claude conlang decoded; HN 526p).
+- **Appended**: `concepts/open-weight-bill-push-dec-2026.md` (TRACE = KYC arm), `entities/dario-amodei.md` + `entities/anthropic.md` (TRACE capture-play allegation, contested).
+- **Raw**: 3 articles (impidev TRACE, neilmacintyre notes, cryptographyengineering STOP CSAM).
+- **SCHEMA**: minted trace-act, csam, ndaa, lobbying, model-behavior.
+- Index Concepts 2494 -> 2497.
+
 
 _Log of all wiki changes. Newest entries at top._
 

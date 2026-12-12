@@ -960,6 +960,10 @@ Anthropic launched **Explore** and **Profiles**, turning artifacts from private 
 
 Ben Tossell's Christmas-dinner Q&A format digest doubles as a December 2026 record of how Anthropic's numbers circulate in the general-public debate (raw: `raw/newsletters/2026-12-11-ai-debates-debunked.md`). No new primary facts beyond [[concepts/anthropic/2026-revenue-growth]] and [[events/anthropic-ipo-roadshow-2026]] — but the framing is worth citing: **$9B run-rate at last Christmas → $81B now**; the **$901B** compute commitments with "around half due by 2030"; Anthropic's **1.2M-task taxonomy** (~1/3 admin work nobody wants, ~1/6 code) as the standard rebuttal to "AI only writes code"; and the data-center water counter (a typical prompt ≈ a sesame seed of water; one toilet flush ≈ 5,500 prompts) used against [[concepts/data-center-local-backlash]] grievances.
 
+## TRACE Act capture-play allegation (Dec 2026)
+
+Anthropic is the alleged beneficiary (not sponsor) of the [[concepts/trace-act]] (H.R.11301), the Dec 11 registration bill targeting foreign-origin open-weight models — the day's #1 HN story (~2002 pts). The viral framing assembles a conflict-of-interest record (sponsor PAC donations, a $40M-funded advocacy group, Jack Clark's June 2025 weight-export-restriction testimony) and notes the commercial upside of friction on Qwen/DeepSeek/Kimi derivatives pushing users to hosted proprietary services. The intent claim is **contested**: Anthropic has publicly denied seeking an open-weights ban, domestic open-weight backers (Nvidia/Meta) oppose TRACE, and commenters flagged the same-week CIA-shares-China-AI-intel-with-labs report as complicating the story. See [[concepts/trace-act]].
+
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate
