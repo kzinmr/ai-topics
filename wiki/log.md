@@ -1,4 +1,24 @@
 # Wiki Log
+## [2026-12-12] watchdog | auto-fix | alias 10 missing hub targets, hub-link top orphan
+
+### Changes
+- **Broken-ref aliasing (~160 refs, 119 files)**: repointed wikilinks to 10 non-existent hub slugs to canonical pages (per missing-target-hub-aliasing policy — alias, not stub):
+  - `ai-governance` → [[concepts/security-and-governance]] (15)
+  - `enterprise-ai` → [[concepts/enterprise-ai-operating-model]] (14)
+  - `ai-adoption` → [[concepts/ai-adoption-org-design]] (12)
+  - `agent-architecture` → [[concepts/ai-agent-architecture]] (11)
+  - `inference-optimization` → [[concepts/llm-inference-optimization-performance]] (11)
+  - `bitter-lesson` → [[concepts/rich-suttons-bitter-lesson]] (11)
+  - `agent-framework` → [[concepts/agent-harnesses]] (10)
+  - `ai-coding` → [[concepts/coding-agents]] (10)
+  - `world-models` → [[concepts/world-model-taxonomy]] (9)
+  - `agent-evaluation` (25 bare + 24 wrong-slug) → [[concepts/evaluation/agent-evaluation-methodology]]; `[[concepts/evaluation]]` dir-slug refs (29) → `[[concepts/evaluation/_index]]`
+- **Hub-link**: added See Also to `comparisons/codex-app-server-vs-claude-agent-sdk` (was 1 outbound link) → comparisons/agent-harnesses, concepts/agent-harnesses.
+- **Verified**: validate_index.py clean; index 0 corruption; log.md and raw/ excluded from rewrites (audit trail preserved).
+- **Reported only**: blog chain break (blog-triage + blog-wiki-ingest HTTP 503 local-LLM-busy, 2 days running — needs provider fallback config fix); 457 orphans (human review); stale-skeleton bulk (2,540 pages); generator non-recursive scan fix.
+
+---
+
 ## [2026-12-12] trending-topics — TRACE Act open-weight fight (HN 2002p) + STOP CSAM + Claude Gaberil
 - **New**: `concepts/trace-act.md` (H.R.11301 KYC-on-foreign-weights; HN 2002p lead story), `concepts/stop-csam-act.md` (Matthew Green liability-workaround AI scanning; HN 784p), `concepts/claude/gaberil-language-decode.md` (Claude conlang decoded; HN 526p).
 - **Appended**: `concepts/open-weight-bill-push-dec-2026.md` (TRACE = KYC arm), `entities/dario-amodei.md` + `entities/anthropic.md` (TRACE capture-play allegation, contested).

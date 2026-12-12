@@ -182,3 +182,12 @@ Both are **single-vendor** — they don't compete with multi-agent standards:
 - **Claude Agent SDK = "I'm writing code, give me an agent I can import."** Library-first, Python/TS-native, hooks-rich. The right choice when the agent is a **dependency** of your application.
 
 If you're building a **platform** that embeds coding agents → App Server. If you're building a **specific agent application** → Claude Agent SDK.
+
+---
+
+## See Also
+
+- [[comparisons/agent-harnesses]] — Broader 9-way harness comparison this page slots into
+- [[concepts/agent-harnesses]] — Harness philosophy (bitter lesson, shrinking harnesses)
+- [[entities/openai]] — Publisher of the App Server protocol
+- [[entities/anthropic]] — Publisher of the Claude Agent SDK
