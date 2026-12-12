@@ -15,8 +15,9 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-10
+updated: 2026-12-12
 sources:
+  - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
   - "raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md"
   - "raw/newsletters/2026-05-17-anthropic-pulls-away-openai-strikes-back-and-google-s-gemini-rising.md"
@@ -954,6 +955,10 @@ Anthropic launched **Explore** and **Profiles**, turning artifacts from private 
 - **Sharing caveat** (Anthropic's own warning): remixing an artifact can inherit the original's files and any saved data the remixer can already see — and third-party artifacts are unverified, so check what an artifact can access before connecting accounts.
 - **Enterprise proof point**: Klaviyo teams made **7,000+ artifacts** in 2026 (Black Friday/Cyber Monday dashboards, internal calculators, escalation playbooks).
 - **Strategic reading**: this is the product surface of the wiki's "artifact as the unit of shareable software" thesis, and the next step after November's "artifacts installable as Mac/Windows desktop apps" (see [[#Artifacts installable as desktop apps (November 2026)|Artifacts installable as desktop apps]] and the Viticci Claude-Apps anatomy below) toward an Anthropic-run pseudo-App-Store / creator-distribution model.
+
+## Ben's Bites "AI debates debunked" (Dec 11, 2026) — popularization snapshot
+
+Ben Tossell's Christmas-dinner Q&A format digest doubles as a December 2026 record of how Anthropic's numbers circulate in the general-public debate (raw: `raw/newsletters/2026-12-11-ai-debates-debunked.md`). No new primary facts beyond [[concepts/anthropic/2026-revenue-growth]] and [[events/anthropic-ipo-roadshow-2026]] — but the framing is worth citing: **$9B run-rate at last Christmas → $81B now**; the **$901B** compute commitments with "around half due by 2030"; Anthropic's **1.2M-task taxonomy** (~1/3 admin work nobody wants, ~1/6 code) as the standard rebuttal to "AI only writes code"; and the data-center water counter (a typical prompt ≈ a sesame seed of water; one toilet flush ≈ 5,500 prompts) used against [[concepts/data-center-local-backlash]] grievances.
 
 ## Related Pages
 - [[Claude models]] — Model family details

@@ -72,6 +72,7 @@ Galaxy uses a design common in Inner Mongolia: liquid- and air-cooled servers sh
 - [[entities/envision-group]] — Galaxy owner, SGLS pioneer
 - [[concepts/source-grid-load-storage]] — source-grid-load-storage power model
 - [[concepts/data-center-local-backlash]] — the US contrast: local consent as a new hard limit
+- [[concepts/us-datacenter-labor-constraint]] — the US-side labor/logistics constraint on the same buildout
 - [[concepts/subprime-data-center-crisis]] — US financing-side risk analysis
 - [[concepts/us-china-ai-competition]] — compute infrastructure dimension
 

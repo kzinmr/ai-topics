@@ -2,12 +2,13 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-08
+updated: 2026-12-12
 type: entity
 aliases:
   - natolambert
   - nathan-lambert
 sources:
+  - raw/articles/2026-12-11_interconnects_advice-for-new-people-in-ml.md
   - raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md
   - raw/newsletters/2026-11-14-open-source-ai-without-jensen-body.md
   - raw/newsletters/2026-10-30-was-i-wrong-about-open-models-cyber-risks.md
@@ -415,6 +416,24 @@ Interconnects essay arguing the AI industry has a blindspot for the **human fact
 - **Motivation's safety downside**: the desire to win degrades calibration and safety — his earlier "Anthropic is less safe than OpenAI/Gemini" argument (narrow belief distribution, "calling Anthropic a cult is not crazy") is the same thesis continued; the competitive curse makes pacing/coordination messier.
 
 Raw: `raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md` (post: interconnects.ai/p/rsis-human-factors). See [[concepts/recursive-self-improvement]] for the capability-side RSI record this essay counterpoints.
+
+## "Advice for new people in ML" (Dec 11, 2026) — NeurIPS 2026 New in ML workshop talk
+
+Written-up playbook from an invited talk at the **New in ML workshop at NeurIPS 2026** (a workshop for first-time ML conference attendees), paired with a crowdsourced advice page featuring Interconnects alumni **Sebastian Raschka, Andrew Trask, Florian Brand** and others. Raw: `raw/articles/2026-12-11_interconnects_advice-for-new-people-in-ml.md` (post: interconnects.ai/p/advice-for-new-people-in-ml).
+
+**Meta-reflection on giving advice:**
+- The **amplification problem**: rapid success "massively amplifies the reach of your microphone, even if you haven't had time to refine your thoughts and advice" — advice feels *arbitrary* rather than fake, because "people are very bad at actually knowing what caused their success."
+- **Best advice for me ≠ best advice in general**: when he tells people to "build distribution," they misread it as copying *his* playbook (tweet regularly, technical blog, work in public) — which works only because he is an unusually high-volume writer good at the Twitter algorithm, occupying the rare niche of working in the open with near-frontier LLM knowledge. Everyone must find their own playbook.
+
+**AI agents changing gatekeeping:** gatekeepers of ML research communities are inundated with AI-generated email. Two camps: those who leave parsing to AI, and those who **throw out everything tagged as AI via Pangram — "I'm in this camp."** Cold email is declining in viability but far from dead: he gets hundreds of emails a week and roughly **one high-effort human-written one per week, which he always replies to**. Conversely, genuine work can go viral faster than ever (an early-career PhD's weight-space programming blog post tweet hitting 10M views). "Good work doesn't give you the right to being noticed, but it gives you drastically better odds."
+
+**The playbook** (core skill = finding a foothold of truth in a complex unknown system; obsessive narrow learning, not generalism; open source as exposure not cheat code; find your people locally over online communities; cold emails must give the recipient an idea; expect 6-12 months after first traction before being noticed; build in public; distribution matters — PhDs should start an online brand around end of year 2). LLM-era observations: work output is getting free while *understanding* still takes long; **"the unit of scientific work is going to shift away from a paper"**; AI *increases* reliance on personal networks (hiring via community over applications); doing nothing is worse than building in public.
+
+**His four hiring criteria for telling somebody is *not* new to ML:**
+1. **Never sends slop** to anyone (work, email, paper text — if AI-sent, with a clear disclaimer of how AI was used and how to read it)
+2. **Excellent communicator within their area** (oral communication matters more than discussed)
+3. **Complete knowledge of their experimental stack** (a post-training person must explain exactly how their data becomes tokens, through every abstraction layer — learned by fixing bugs in all of them)
+4. **Rarely settles for good enough** (ruthlessly sees around corners to the questions people will ask)
 
 ## Related
 

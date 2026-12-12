@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2490 pages)
+## Concepts (2491 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -3416,6 +3416,7 @@
 - [[concepts/unsloth]] — unsloth — Dec 2026: Qwen4-35B-A3B MLX 4-bit build (auto-loads in Unsloth Desktop) for 24GB M5 MacBooks; Nov 2026: Unsloth Dynamic V3.1 GGUFs for Qwen3.8-Flash-Next (15% higher accuracy, 256K ctx, 32GB+ RAM); new mix-n-match engram precisions (BF16/Q8_0/Q5_1/IQ4_NL) swappable independently of the main GGUF quant
 - [[concepts/unsloth-fast-fine-tuning]] — Unsloth — Fast Fine-Tuning
 - [[concepts/us-china-ai-competition]] — US-China AI Competition; CNBC op-ed "wrong question" (Aug 2026); MOFCOM Announcement No. 48 counter-controls (Oct 2026)
+- [[concepts/us-datacenter-labor-constraint]] — US Datacenter Labor Constraint — SemiAnalysis Labor Model (Dec 2026): 39→269 GW needs ~510k craft workers at the Dec 2028 peak; the constraint is logistics, not headcount
 - [[concepts/china-mofcom-announcement-48-export-controls]] — China MOFCOM Announcement No. 48 — China's first frontier-AI export controls (Oct 16, 2026): weights/checkpoints/architecture ≥10²⁶ FLOPs or ≥2T params or top-10 rank; behavior-defined agent controls; custody-not-service line; interim registration in effect, comment deadline Nov 15
 - [[concepts/using-git-with-coding-agents]] — Using Git with Coding Agents
 - [[concepts/uv-scripts-for-ai]] — uv-scripts-for-ai — Self-Contained UV Scripts for AI/ML

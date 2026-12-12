@@ -2,6 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-12] newsletter-wiki-ingest | run 20261212T101025Z
+
+Processed newsletter triage (pre-run reported a JSON parse failure but triage_latest.json was valid; no rebuild needed). Batch: 4 newsletters / 80 candidates -> 2 takes, 1 reference, 1 skip.
+
+- **NEW** `concepts/us-datacenter-labor-constraint.md` — SemiAnalysis "Is the US Running Out of People to Build Datacenters?" (Dec 12, 2026; Patel/Bontigui/Ontiveros). Labor Model: 39 GW (2025) -> 269 GW (2030), ~510k craft workers at the Dec 2028 peak, 22.4k craft hours/MW, electricians ~40% of on-site hours, +142% wage premium today vs +160% on pay alone, all-in-one modularization -63% MEP hours, first million-dollar journeyman scenario (Wisconsin, Sept 2029), Sterling/Comfort/EMCOR beneficiary thesis. Free preview captured; state-by-state capex table paywalled.
+- **UPDATED** `entities/nathan-lambert.md` — added "Advice for new people in ML" (Dec 11, 2026, NeurIPS 2026 New in ML workshop talk): Pangram AI-email rejection camp, cold-email stats, "unit of scientific work shifts away from the paper," four hiring criteria (never sends slop / communicator / experimental-stack knowledge / rarely settles for good enough).
+- **UPDATED** `entities/semianalysis.md` — new Key Publications entry for the DC labor article + Labor Model description; sources/frontmatter bumped.
+- **UPDATED** `concepts/china-datacenter-buildout.md`, `concepts/data-center-local-backlash.md` — Related backlinks to the new concept (US-side third pillar of the datacenter hard-limits triad).
+- **Reference applied** `entities/anthropic.md` — Ben's Bites "AI debates debunked" (Dec 11, 2026) noted as a popularization source for Anthropic revenue arc ($9B -> $81B y/y), 1.2M-task taxonomy and $901B compute commitments; no new facts, no new page (per triage).
+- **Skipped** beehiiv AI-policy newsletter "ID checks for Chinese open-weight AI downloads" — all 6 sampled tracking links returned Cloudflare "Just a moment..." challenges; content unreachable; deferred to active-crawl.
+- Index: Concepts count 2490 -> 2491. Skips/references already archived by the triage run.
+
 ## [2026-12-11] ingest | x-accounts-scan — Claude Explore + Profiles, Qwen4-35B-A3B MLX build, Willison sqlite-utils migrations
 
 Budget rotation: 11/84 accounts scanned this run (cursor 63→74), 7 substantive candidates, 1 error (`@realmcore_` could not resolve user_id — deferred dead-handle probe, budget spent). No new L2 pages; all folds into existing pages.

@@ -70,6 +70,11 @@ Hugo Bowne-Anderson (hugotunius.se) argues the opposition is obvious once you lo
 - **No visible upside**: only 62% of US households own any stock (most market gains owned by the top 10%), so AI-driven market gains look like someone else's payoff — with bubble-pop reverberations as a shared downside. Tegmark's *Life 3.0* "Egalitarian Utopia" vs the 2013 film *Elysium* frames which future people price in.
 - **Democratic process**: local politicians **bound by NDAs** with shadowy developers face community ire — a transparency failure Bowne-Anderson explicitly likens to the **Flock cameras** controversy, another high-salience 2026 issue. On-site gas turbines bypassing grid-connection questions compound the climate/air-pollution grievance.
 
+## Related
+
+- [[concepts/us-datacenter-labor-constraint]] — the labor/logistics hard limit on the same US buildout (SemiAnalysis Labor Model, Dec 2026)
+- [[concepts/china-datacenter-buildout]] — the China contrast: accelerating buildout with no local backlash
+
 ## Sources
 
 - [Data Center Limits Won 40 of 41 Local Votes — Superintelligence.](https://read.getsuperintel.com/p/data-center-limits-won-40-of-41-local-votes) (Kim Isenberg, Nov 7, 2026, 15-min read; Superintel+ paywall — free portion captured; sources cited therein: Ballotpedia accessed 11/06/2026, Bloomberg 11/04/2026, Gallup 05/13/2026, NBC News 11/04/2026)

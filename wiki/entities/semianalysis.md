@@ -2,7 +2,7 @@
 title: "SemiAnalysis"
 type: entity
 created: 2026-05-20
-updated: 2026-12-10
+updated: 2026-12-12
 tags:
   - company
   - lab
@@ -32,6 +32,7 @@ sources:
   - raw/articles/2026-11-07_semianalysis-we-visited-chinas-stargate-inner-mongolia.md
   - raw/newsletters/2026-12-04-semianalysis-the-everything-store-now-sells-annapurna-silicon-FULL.md
   - raw/articles/2026-12-10_semianalysis_vlsi2026-tsmc-a16-intel-18a-p-samsung-sf2p.md
+  - raw/articles/2026-12-12_semianalysis_us-datacenter-labor-shortage.md
   - https://semianalysis.com/
 ---
 
@@ -205,6 +206,10 @@ SF2P frontside-only), CFET papers (Intel Si(110) 45nm gate pitch, TSMC monolithi
 High-NA EUV stitching at 24 nm pitch, post-copper Ru airgap interconnects, 1000L multi-bonded NAND,
 SK Hynix 4F² vertical-channel DRAM, HBM4 warpage, Intel 16×50G microring DWDM, Marvell/Ciena 224G PAM-4
 SerDes. Full treatment: [[concepts/vlsi-2026-foundry-roadmap]]. · [article](https://newsletter.semianalysis.com/p/vlsi2026) · raw: `raw/articles/2026-12-10_semianalysis_vlsi2026-tsmc-a16-intel-18a-p-samsung-sf2p.md`
+
+### Is the US Running Out of People to Build Datacenters? (December 12, 2026)
+
+Dylan Patel, Nicolas Bontigui, Jeremie Eliahou Ontiveros. Introduces the **Labor Model** (new component of the Industrials Model): translates the Datacenter Model's quarterly capacity forecast into man-hour demand by trade, labor shed, state and quarter. Headline: US critical IT capacity 39 GW (2025) → 269 GW (2030) needs **~510k craft workers on site at the Dec 2028 peak** at ~22.4k craft hours/MW — yet "the US has enough labor; the challenge is getting those workers to where the datacenters are." Electricians ≈40% of on-site hours; +142% market wage premium today vs +160% needed on pay alone; modularization (all-in-one modules −63% on-site MEP hours), developer-run camps, wider apprentice ratios and retention bring the required premium below today's pay. Full treatment: [[concepts/us-datacenter-labor-constraint]]. · [article](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) · raw: `raw/articles/2026-12-12_semianalysis_us-datacenter-labor-shortage.md`
 
 ## Industry Influence
 
