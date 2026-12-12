@@ -407,7 +407,7 @@
 - [[entities/hex-technologies]] — Hex Technologies; agentic notebooks, conversational analytics, DataBench benchmark (Aug 2026); Notebook Agent prompting guide (Sep 2025); Hex 4.0 rewrite (Oct 2026); Hero self-improving agent observability (Nov 2026)
 - [[entities/hidream-o1-image]] — HiDream-O1-Image
 - [[entities/hilary-mason]] — Hilary Mason
-- [[entities/hillel-wayne]] — Hillel Wayne
+- [[entities/hillel-wayne]] — Hillel Wayne — TLA+/Alloy formal-methods practitioner (Practical TLA+, Learn TLA+, The Crossover Project); Dec 2026 "Formal Methods Theater" diagnostic for AI-era performative verification
 - [[entities/hoeem]] — X/Twitter creator (169K+ followers) and publisher of the Seven c Newsletter, a long-running cryptocurrency education ...
 - [[entities/howdymary]] — mary
 - [[entities/hp-inc]] — HP Inc. — Hardware company; launched Frontier strategic partnership with OpenAI (June 2026) to deploy AI across customer experiences, software development, and enterprise operations (June 30)

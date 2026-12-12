@@ -3,7 +3,7 @@ title: Hillel Wayne
 type: entity
 aliases: [buttondown-com-hillelwayne, computer-things-newsletter]
 created: 2026-04-10
-updated: 2026-04-19
+updated: 2026-12-12
 tags:
   - person
   - blogger
@@ -116,6 +116,24 @@ Hillel maintains an **open invite** for anyone to email him with questions about
 - Essay and conference proposal review
 
 He explicitly states: *"Don't feel like you have to trade me something if you only have questions. I'm just happy to help!"*
+
+### Formal Methods Theater (December 2026)
+
+As AI labs prove C code and formalization becomes cheap, Wayne warns of **formal methods theater** — performative verification that makes software no safer, analogous to security theater. His diagnostic checklist for teams that adopted TLA+/Lean purely because agents can now do the "hard-boring" parts:
+
+- Defaulting to TLA+/Lean without evaluating fit (specs that P or nuXmv would handle better = following hype, not tooling judgment)
+- "Proving" a bug by reimplementing the system in Lean and asserting `my_add(2,3) != 5` — laundering a unit test through formal methods
+- Cannot read your own spec (the AI wrote the whole thing without human guidance)
+- Cannot answer "what if the spec doesn't match the code?" — never encountered the question at all
+- Cannot describe what "correct" means after claiming to prove it
+- Tons of weak *unit properties* (trivially refutable in one step) — a surefire sign everything was outsourced to AI, which is still bad at writing good properties
+- Cannot state the environmental assumptions the proof relies on, violating the fundamental equation `(Spec && Assumptions) => Properties`
+- Skipping tests on proven-correct code (assumptions fail in practice, wrong spec, broken interaction, unusable performance)
+- Believing code is proven because the AI *said* it proved it — trading software formalization for the twin problems of AI correctness and AI alignment
+
+His caveat: these are indicators, not proofs of malpractice — an expert can use each responsibly, but on sighting them he assumes the author is performing for the Twitter audience. See [[concepts/formal-methods]], [[concepts/formal-verification-llm-agents]].
+
+Source: `raw/articles/buttondown.com--hillelwayne-archive-formal-methods-theater--b497bfba.md`
 
 ## Key Quotes
 
