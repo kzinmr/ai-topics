@@ -1,0 +1,78 @@
+{
+  "run_id": "20261212T101025Z",
+  "triaged_at": "2026-12-12T10:15:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 4,
+  "summary": {
+    "critical": 2,
+    "high": 0,
+    "low": 2,
+    "actionable_for_ingest": 2
+  },
+  "note": "All four digests contain only Substack/beehiiv redirect wrappers (substack.com/redirect/..., link.mail.beehiiv.com/v2/c/...) — no resolved destination URLs and no article bodies. Downstream ingest must resolve redirects (follow substack redirect tokens / beehiiv click links) before wiki page creation. Classification below is based on subject line + publication identity.",
+  "classifications": [
+    {
+      "message_id": "<20261211192211.ece6df91@mta28>",
+      "subject": "ID checks for Chinese open-weight AI downloads",
+      "date": "2026-12-11",
+      "source_label": "uid=994",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-11-id-checks-for-chinese-open-weight-ai-downloads.md",
+      "importance": "critical",
+      "topic": "AI policy / open-weight model governance / China AI",
+      "relevance": "Directly on-mission: open-weight model distribution policy is a core wiki topic. The premise (ID checks gating downloads of Chinese open-weight models) touches Hugging Face distribution, export control, and China-vs-US open-source AI dynamics. Likely from a Beehiiv-based AI policy newsletter.",
+      "suggested_targets": [
+        "concepts/open-weight-models (update if exists, else create)",
+        "concepts/china-datacenter-buildout (adjacent — see related China AI coverage)",
+        "events/2026-12-open-weight-id-checks (if a dated policy event)",
+        "entities/hugging-face (distribution gatekeeper, if page exists)"
+      ],
+      "caveat": "beehiiv click-tracking URLs (link.mail.beehiiv.com/v2/c/...) must be followed to identify the actual newsletter source and article destinations."
+    },
+    {
+      "message_id": "<20261212082229.3.1d39a52e79d41fb5@mg-d0.substack.com>",
+      "subject": "Is the US Running Out of People to Build Datacenters?",
+      "date": "2026-12-12",
+      "source_label": "uid=995",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-12-is-the-us-running-out-of-people-to-build-datacenters.md",
+      "importance": "critical",
+      "topic": "AI infrastructure / datacenter buildout / labor supply",
+      "relevance": "SemiAnalysis publication (publication_id=6349492; @semianalysis, @nicolasbontigui, @jeremieeliahouontiveros are the authors). SemiAnalysis is already an entity page. AI datacenter buildout constraint analysis (electrical/mechanical labor shortage) is core inference-infrastructure coverage and complements existing concepts/china-datacenter-buildout.",
+      "suggested_targets": [
+        "entities/semianalysis (update with this piece)",
+        "concepts/datacenter-buildout (create or update; US-side counterpart to china-datacenter-buildout)",
+        "concepts/ai-infrastructure (update if exists)"
+      ],
+      "canonical_url": "https://open.substack.com/pub/semianalysis/p/is-the-us-running-out-of-people-to",
+      "caveat": "Likely paywalled (SemiAnalysis is largely subscriber-only). Capture what the free preview exposes; do not fabricate paywalled content."
+    },
+    {
+      "message_id": "<20261211140223.3.ff6692c0f9675719@mg2.substack.com>",
+      "subject": "AI debates debunked",
+      "date": "2026-12-11",
+      "source_label": "uid=992",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-11-ai-debates-debunked.md",
+      "importance": "low",
+      "topic": "AI news roundup / commentary",
+      "relevance": "Ben's Bites (publication_id=4379299, @bensbites) — a general AI news roundup. Subject 'AI debates debunked' is commentary-adjacent rather than durable technical knowledge. No entity page exists for Ben's Bites. Worth scanning for embedded links to primary sources, but the digest itself is low wiki value.",
+      "suggested_targets": [],
+      "action": "scan-only — extract any high-value primary-source links during redirect resolution; skip digest-level page creation."
+    },
+    {
+      "message_id": "<20261211142950.3.c3392457f8775ece@mg-d1.substack.com>",
+      "subject": "Advice for new people in ML",
+      "date": "2026-12-11",
+      "source_label": "uid=993",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-11-advice-for-new-people-in-ml.md",
+      "importance": "low",
+      "topic": "ML career advice / community",
+      "relevance": "Nathan Lambert's Robotic newsletter (publication_id=48206, @natolambert). Career-advice content is outside wiki scope (no durable model/agent/infra knowledge). Mentions of Sebastian Raschka, Andrew Trask, Florian Brand are Substack user-mention links, not substantive citations. entities/sebastian-raschka already exists and needs no update from this.",
+      "suggested_targets": [],
+      "action": "skip — no durable technical content."
+    }
+  ],
+  "followups_for_wiki_ingest": [
+    "Resolve Substack redirect URLs (substack.com/redirect/<uuid>?j=<base64>) and beehiiv click links (link.mail.beehiiv.com/v2/c/<token>) to get real destination URLs before creating/updating any wiki page.",
+    "Identify the Beehiiv source of the 'ID checks for Chinese open-weight AI downloads' digest (subject + beehiiv domain suggests an AI policy newsletter) and record the source name in the eventual page frontmatter.",
+    "Check queries/unresolved-newsletter-leads.md for stale leads from these same digests."
+  ]
+}
