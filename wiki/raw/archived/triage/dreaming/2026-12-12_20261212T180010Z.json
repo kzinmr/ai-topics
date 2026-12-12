@@ -1,0 +1,44 @@
+{
+  "archived_at": "2026-12-12T18:31:56.518158+00:00",
+  "triage_run_id": "20261212T180010Z",
+  "source": "dreaming",
+  "summary_ja": "46記事8クラスター。Deep Sleep検証により take 4件をすべて既存ページ更新として適用（anyscale GLM移行, modal Server deploy, astra CryoAnalysisBench, open-weight法案+idiallo）。reference 7件のうち4件をgenuine gapとして追記（dark-factory低出力論, sierraアンチmulti-agent, datasette-llama-server, anyscale独立宣言）、2件は既存カバー確認（anildash gacha/cancer-capital）、1件はsources補完のみ。skip 3バッチは非AI・既収録。",
+  "decisions": [
+    {
+      "item_id": "dreaming-seangoedecke-low-output-factories",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "Software factories should have a low output volume (Sean Goedecke)",
+      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+      "raw_path": "wiki/raw/articles (seangoedecke.com--software-factories-should-have-a-low-output-volume)",
+      "recommended_action": "reference",
+      "reason_ja": "*** 「ソフトウェアファクトリの出力量は低いべき」という逆説的命題。同日 sitemap で Warp が Open Factory Spec を発表（2026-12-11_warp_introducing-the-open-factory-spec）しており、ファクトリ概念の高まりに対する反論として文脈的に重要。concepts/dark-factory-software-factory.md / entities/seangoedecke-com.md に本論旨の収録は未確認。NJ: pattern interrupt（常識反転）。",
+      "candidate_wiki_path": "concepts/dark-factory-software-factory.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-cancer-capital-series",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "Cancer Capital series (Anil Dash, 3 articles)",
+      "url": "https://www.anildash.com/2026-09-02/cancer-capital/",
+      "raw_path": "wiki/raw/articles/anildash.com--2026-09-02-cancer-capital--0d0b1882.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** checkpoint に3本（09-02, 09-04, 09-09 founders）が個別掲載だが concepts/cancer-capital.md + entities/anildash.md が既に存在（prior 処理済み）。sources 3本揃っているか frontmatter 検証のみ。追加作業は不要な可能性が高い。",
+      "candidate_wiki_path": "concepts/cancer-capital.md",
+      "body_excerpt": "# VC isn’t VC anymore - understanding the rise of Cancer Capital\nSource: https://anildash.com/2026/09/02/cancer-capital/\nWe really, really need to talk about venture capital. Because it’s\nnot\n“venture capital” anymore.\nThere’s a huge disconnect between what most people think of VC, where an investor"
+    },
+    {
+      "item_id": "dreaming-hillel-formal-methods-theater",
+      "source": "dreaming",
+      "source_name": "rss_scan",
+      "title": "Formal Methods Theater (Hillel Wayne)",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "raw_path": "wiki/raw/articles/buttondown.com--hillelwayne-archive-formal-methods-theater--b497bfba.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 形式手法の『 theater 』＝儀式化批判。AIエージェント検証の文脈（concepts/formal-verification-llm-agents.md, concepts/alphaproof-code.md の Lean/検証ブーム）への戒めとして接点あり。entities/hillel-wayne.md に論旨があれば skip、なければ簡短追記。",
+      "candidate_wiki_path": "entities/hillel-wayne.md",
+      "body_excerpt": "# Formal Methods Theater\nSource: https://buttondown.com/hillelwayne/archive/formal-methods-theater/\nFormal methods is suddenly really hot, what with the AI labs proving\nlots of C code\nand\nchanging mathematics as we know it\n. Now that agents can handle the most hard-boring\nparts of formalization, eve"
+    }
+  ]
+}

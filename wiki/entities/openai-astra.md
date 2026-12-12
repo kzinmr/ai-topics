@@ -2,7 +2,7 @@
 title: "OpenAI Astra"
 type: entity
 created: 2026-08-03
-updated: 2026-11-26
+updated: 2026-12-12
 tags:
   - model
   - openai
@@ -25,6 +25,7 @@ sources:
   - raw/articles/openai.com--index-step-toward-defining-the-standard-model--df3e44b9.md
   - raw/articles/simonwillison.net--2026-nov-17-gpt62-astra-and-sol--a1dbdf76.md
   - raw/articles/openai.com--index-introducing-gpt-6-2-astra-sol--b02ac3a3.md
+  - raw/articles/openai-com-index-reconstructing-molecular-structures-with-ai--4009cd96.md
 related:
   - entities/openai
   - concepts/gpt/gpt-5-6
@@ -243,6 +244,23 @@ trilogic, pointing to a free open-weights biology model claiming parity
 Note this is a **preprint with lab validation on five targets**, not a validated therapeutic
 result. Source:
 raw/articles/2026-11-25_openai_gpt6-protein-design.md (HN 50634658).
+
+
+## CryoAnalysisBench: cryo-EM structure reconstruction (Dec 10, 2026)
+
+OpenAI introduced **CryoAnalysisBench** (built with Ligo Biosciences): 100 tasks spanning map reconstruction (50), atomic model building from density maps (30), end-to-end raw-movies→atomic-model (10), and local resolution improvement (10), graded against expert-produced structures. Complexes span every point-group symmetry class, 40 kDa to 3.4 MDa plus an entire adenovirus particle — membrane proteins, viruses, ribosomes, amyloid fibrils.
+
+**Headline result**: GPT-6.2 Astra, launched in an isolated no-internet container inside the **standard Codex harness with no specialized cryo-EM software** (no RELION, no Coot), reconstructs density maps from raw microscope movies and builds atomic models, **approaching or matching expert performance** — evidence OpenAI frames as *intrinsic reasoning over raw cryo-EM data*.
+
+Quantitative results:
+- Standard specimens within **0.1 Å** of deposited resolutions: apoferritin **1.50 Å**, β-galactosidase **1.76 Å**, 20S proteasome **2.03 Å**; harder targets 3.17 Å (150 kDa influenza hemagglutinin trimer), 3.09 Å (110 kDa nitrite reductase). A 20S proteasome trajectory from raw movies reached a 2.2 Å map in hours.
+- Model building: backbone matched deposition at **Ca lDDT >= 0.85 in >80% of complexes**; some Astra models (huntingtin-HAP40, SPT-ORM1) had **fewer steric clashes and better MolProbity scores than the deposited expert structures**.
+- Astra **wrote its own GPU-native software** (motion correction, classification, refinement); on map reconstruction it was on average **~2x faster without RELION** than with it.
+- Failure mode noted: early decisions that degrade the rest of the analysis — OpenAI flags intermediate-result evaluation and decision-revisiting as the reliability gap.
+
+This extends Astra's science track ([[#GPT-6 protein design: intrinsic capability without biology models (Nov 24)]], lattice Standard Model) from protein *design* to experimental-data *interpretation*: the same code-writing capability now substitutes for a mature scientific-software ecosystem. Related: [[concepts/open-science]], [[concepts/harness-engineering]]. Confidence: single-source vendor report (preprint), expert-graded, not independently replicated.
+
+Source: raw/articles/openai-com-index-reconstructing-molecular-structures-with-ai--4009cd96.md
 
 ## See Also
 

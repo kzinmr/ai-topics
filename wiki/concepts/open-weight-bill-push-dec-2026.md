@@ -8,6 +8,7 @@ sources:
   - https://news.ycombinator.com/item?id=50847856
   - https://news.ycombinator.com/item?id=50842509
   - https://news.ycombinator.com/item?id=50833479
+  - raw/articles/idiallo.com--byte-size-where-is-open-source-ai--63fac3d3.md
 related_concepts:
   - open-weight-ai-regulation
   - open-weights-licensing-tightening
@@ -49,6 +50,11 @@ Restricting open weights is a categorically different intervention from cloud-pr
 ## TRACE Act (H.R.11301) — the KYC arm (Dec 11)
 
 A fourth, distinct instrument surfaced Dec 11 and became HN's #1 (item 50852005, ~2002 pts): the **TRACE Act (H.R.11301)**, Reps. Gottheimer (D-NJ) + Moolenaar (R-MI). It is a **registration/KYC regime, not a ban** — hosts of "foreign entity of concern" (China/Russia/NK/Iran) model weights above a Commerce-set parameter threshold must record who uploaded/downloaded them (retained up to 2 years), with derivatives (fine-tunes, distillations, merges, **quantizations**) and agent harnesses in scope; platforms named include Hugging Face and GitHub. The bill explicitly disclaims access denial for compliant users. The viral framing alleges a capture play benefiting **Anthropic**, citing donor ties ($45,750 to both sponsors' PACs), a $40M-funded advocacy group promoting the sponsors, and Jack Clark's June 2025 testimony urging "export restrictions on certain model weights" — a motive claim that is **contested**, not established. Full analysis: [[concepts/trace-act]].
+## The openness-frame angle (Ibrahim Diallo, Dec 2026)
+
+Ibrahim Diallo's "Are we ever gonna have open source AI?" (idiallo.com, Dec 2026) supplies the structural frame for why weight-release bans land harder than their sponsors acknowledge: **the "source" of AI can never be open** — training content is "illegal or illegally obtained" (his comparison: a single downloaded movie risks a $250,000 copyright claim while "Facebook torrents every Hollywood movie ever made"), and training compute is astronomical (Llama 3 alone: 7.7M GPU hours). The industry "extended the definition of open source and renamed it to open weight to be more technically correct" — meaning open weights are the *entire* content of the openness claim in AI. Regulating the weight artifact therefore does not trim an excess of openness; it extinguishes the only openness the ecosystem ever had, which is why practitioners in the HN threads treat the bills as a de facto ban on non-lab frontier competition rather than a safety measure.
+
+Source: raw/articles/idiallo.com--byte-size-where-is-open-source-ai--63fac3d3.md
 
 ## Related
 

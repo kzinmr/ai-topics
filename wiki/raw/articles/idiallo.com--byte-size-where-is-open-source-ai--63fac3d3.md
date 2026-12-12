@@ -16,3 +16,9 @@ You'd possibly have to spend hundreds of millions of dollars to rent hundreds of
 But then again, the law is not applied consistently. If I download a single movie to train my AI on, there is a $250,000 copyright violation threatening me. There is the email from ISPs that says they have detected copyrighted material downloaded on the network. There are laws upholding DRMs waiting to challenge us. But it's ok when Facebook torrents every Hollywood movie ever made.
 If I download the Harry Potter collection and train it at home, I can expect a swat team to break my door. But the law doesn't know what to do when you download evert book ever written.
 So yeah. The source part of AI can't be open because it is illegal.
+
+## HN follow-up (Dec 11-12, 2026): the open-weight legislative threat
+
+The essay's Dec 2026 sequel in the wiki's coverage: three US federal instruments targeted open-weight models specifically — two House bills imposing KYC on weight downloads and banning above-threshold weight release, Rep. Sara Jacobs' frontier-oversight bill, and the "labs are in on it" allegation (HN 665p; the TRACE Act H.R.11301 thread hit HN 2002p on Dec 12). Diallo's structural point — the "source" can never be open because training data is legally radioactive and compute is astronomical — reframes the legislative fight: if open weights are the only legally discussable form of "open source AI", restricting their distribution removes the last credible openness claim from the frontier ecosystem.
+
+Wiki pages: [[concepts/trace-act]], [[concepts/open-weight-bill-push-dec-2026]], [[concepts/open-source-ai-must-win]].

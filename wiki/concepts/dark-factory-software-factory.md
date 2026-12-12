@@ -2,7 +2,7 @@
 title: "Dark Factory Software Factory"
 type: concept
 created: 2026-04-13
-updated: 2026-10-30
+updated: 2026-12-12
 tags:
   - concept
   - multi-agent
@@ -21,6 +21,7 @@ sources:
   - raw/articles/2026-10-21_warp_rolling-out-software-factories.md
   - raw/articles/2026-10-21_warp_self-improving-software-proactive-agents.md
   - raw/articles/2026-10-30_warp_7-ways-to-build-a-software-factory.md
+  - raw/articles/seangoedecke.com--software-factories-should-have-a-low-output-volume--f7107bb1.md
 ---
 
 # Dark Factory Software Factory
@@ -404,6 +405,20 @@ Warp's definition, stated plainly: a software factory is **centralizing your sys
 Positioning: this is Warp's fourth software-factory post (June memo → self-improving review → computer-use verification → this), and the most **standardization-flavored** — where Composio's anti-slop factory below makes the *repo* the factory, Warp makes the *centralized agent runtime* the factory. The "Me Bench" replay idea and the verification-bottleneck claim are the two transferable concepts beyond product marketing.
 
 **Source:** [[raw/articles/2026-10-30_warp_7-ways-to-build-a-software-factory]]
+
+
+## Counter-thesis: factories should have LOW output volume (Sean Goedecke, Dec 2026)
+
+Sean Goedecke's Dec 2026 essay "Software factories should have a low output volume" attacks the field's shared premise — that a software factory must ship a torrent of code (100x/1000x PR volume, tooling for unreviewable firehoses). His position: the **Using AI to write better code more slowly** camp — a factory should write a ton of code *internally*, iterate, and ship "one small PR a day, but that one PR would be actually good."
+
+Supporting arguments:
+- Many highest-impact features cost ~2,000 lines total; most bugfixes are a line here or there, or code *removal*. There is not "thirty million lines of code worth of useful work to do every day" once the megaproject migrations are done.
+- Good products are small, carefully-curated, highly-polished feature sets; the bottlenecks — taste, design, user-sense, judgement — are not addressable by higher code volume. "I could already have written a bunch more features if I wanted to."
+- Spending millions of dollars of tokens targeting **volume** would be "a catastrophic mistake"; for big-tech stewardship work it is "fantastically valuable to have the *right* software." Exception: megaproject rewrites and some greenfield work justify high initial volume.
+
+The essay lands as a direct rebuttal to the same-week **Warp Open Factory Spec** announcement ([[entities/warp-terminal]], raw 2026-12-11), whose premise is factory standardization and throughput. It also tempers the acceptance-bar framing in Composio's Anti-Slop Factory above: Goedecke moves the factory's KPI from throughput to diff quality.
+
+Source: raw/articles/seangoedecke.com--software-factories-should-have-a-low-output-volume--f7107bb1.md
 
 ## Related
 

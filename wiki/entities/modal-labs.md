@@ -1,7 +1,7 @@
 ---
 title: "Modal Labs"
 created: 2026-05-08
-updated: 2026-12-03
+updated: 2026-12-12
 type: entity
 tags:
   - company
@@ -29,6 +29,7 @@ sources:
   - raw/articles/modal.com--blog-sakana-case-study--eccf1dd8.md
   - raw/articles/2026-11-12_modal_gvisor-cncf-maintainer.md
   - raw/articles/modal.com--blog-introducing-cyber-defense-program--5c0efc1c.md
+  - raw/articles/modal-com-blog-any-image-any-gpu--bea2ab49.md
 ---
 
 # Modal Labs
@@ -54,6 +55,19 @@ Modal is a serverless GPU cloud platform for AI and data teams. It lets develope
 ## Products & Technology
 
 Modal provides a serverless compute platform with GPU access (H100, A100, etc.) for generative AI inference, LLM fine-tuning, large-scale batch jobs, and media processing. Pricing is entirely usage-based — users pay only for the time their code runs. The platform supports Python-first workflows and seamless scaling.
+
+
+## Any Image, Any GPU, One Command — SDK-free Server deploy (Dec 2026)
+
+Modal's Dec 10, 2026 launch (Thomas Fan, Claudia Zhu) decouples container images from GPU classes: **deploy any OCI container as a Modal Server with a single CLI command** (`modal server deploy --image ghcr.io/... --port 8000 --gpu RTX-PRO-6000 ...`), eliminating per-GPU image builds and keeping existing Docker build/packaging pipelines intact. This is the image/GPU **decoupling** step in serverless GPU scheduling — the container no longer needs Python or the Modal SDK; the Server infrastructure (in-house stream-to-replica proxy + HTTP relay) handles I/O and autoscaling entirely.
+
+Notable mechanics:
+- **`--sessioned` sticky sessions** for strong container affinity (e.g. Docling's async API remembers tasks only on the accepting container; sessions route follow-ups back).
+- **`modal server stats`** observability CLI surfaces requests/latency percentiles/GPU utilization to terminal or agent (example: 114,646 requests at 31.85 req/s, GPU utilization p50 97.25%).
+- Advanced path stays in the Python SDK: GPU snapshotting (`enable_gpu_snapshot`) + warmup to boot e.g. a llama.cpp-backed Server on B300.
+- Positioning: bring-your-own-container path into Modal's serverless autoscaling / pay-per-second / on-demand GPU stack, complementing the sandbox-startup and Endpoint work above.
+
+Source: raw/articles/modal-com-blog-any-image-any-gpu--bea2ab49.md
 
 ## Related
 

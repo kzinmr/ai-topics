@@ -1,7 +1,7 @@
 ---
 title: "Anyscale"
 created: 2026-07-19
-updated: 2026-08-03
+updated: 2026-12-12
 type: entity
 tags:
   - company
@@ -15,6 +15,8 @@ sources:
   - raw/articles/anyscale.com--blog-online-resource-allocation-with-ray-at-ant-group--487de159.md
   - raw/articles/anyscale.com--blog-anyscale-signs-definitive-agreement-to-join-nscale--b919a211.md
   - raw/articles/anyscale.com--blog-introducing-the-anyscale-physical-ai-skill--46582823.md
+  - raw/articles/anyscale-com-blog-migrating-claude-code-traffic--c5507b61.md
+  - raw/articles/anyscale-com-blog-building-a-multi-cloud-full-stack-ai-platf--85c5ccd7.md
 related:
   - concepts/ray
   - entities/ant-group
@@ -87,6 +89,37 @@ Anyscale introduced the **Physical AI Skill** for robotics and autonomous drivin
 The skill scopes workloads, makes systems decisions explicit, and generates code + compute configs. Extends Anyscale Agent Skills into physical AI following the LLM post-training skill.
 
 Source: [[raw/articles/anyscale.com--blog-introducing-the-anyscale-physical-ai-skill--46582823]]
+
+## Claude Code Traffic Migration: Opus 5.5 → Self-Hosted GLM-5.3 (Dec 2026)
+
+On Dec 10, 2026 Anyscale published a first-party account of moving **production Claude Code traffic from Claude Opus 5.5 to self-hosted GLM-5.3** across its engineering org (where 90% of Ray repo commits are already AI-co-authored). It is the wiki's most detailed primary-source case study of an enterprise frontier-API exit.
+
+**Stack**: Claude Code runs *unmodified* against a **LiteLLM gateway** that routes to either (a) GLM-5.3-NVFP4 on Anyscale Services (Ray Serve LLM + vLLM 0.31.0) or (b) **Claude Opus 5.5**, which handles images/documents and errors/over-window fallback. Sticky sessions at two levels: gateway pins backend in Redis for 24h; inside the deployment, Ray Serve LLM's **KVAwareRouter** prefers the replica holding the session's KV prefix.
+
+**Quality (their own eval, 50 real internal tasks, 3 blind Claude judges — which may favor Opus)**: GLM-5.3 **6.3/10 vs Opus 5.5 8.5/10**; on independent rankings Opus leads clearly (Artificial Analysis index 32 vs 59; Arena Agent Index #35 vs #2) but GLM wins AutomationBench 48.2 vs 40.0. GLM-5.3 needs **no fine-tuning** for routine work; frontier work (hard LLM system design, cross-system bugs) still goes to Opus. Common pattern: **Opus as main agent, GLM as subagent workers** to preserve Opus limits.
+
+**Key engineering results**:
+- **Decode Context Parallelism** (`decode_context_parallel_size=8`) sharded the MLA KV cache across GPUs along the token dimension: **1.84M → 15.5M tokens/node (7.6x)**; TTFT p50 53–135s → 1.0–3.8s; cache-hit 31–73% → 91–96%; 2.2x completed requests; no preemptions.
+- **DCP-router block-size mismatch**: vLLM emits KV events in 512-token blocks under DCP but the router expected 64 — silently discarding every event (tens of thousands of `ParentBlockNotFound`) while still reporting `router_mode=kv`. Fixing the effective block size: +26% requests, +35% output tok/s, dropped events 25,101 → 0.
+- Router tuning: `DYN_ROUTER_PREFILL_LOAD_SCALE=16` cut TTFT p90 13.1s → 7.2s; `max_num_seqs` 48 → 96 cut it 29.9s → 7.8s. MTP at 3 draft tokens (vs 5): +10.9% throughput, −14% median ITL.
+- Capacity: 2× 8xB200 nodes support **96 concurrent sessions at 64.3 output tok/s/GPU** within TTFT p90 ≤ 10s / ITL p50 ≤ 50ms; TTFT rises sharply near 190 sessions.
+- Gateway adaptations for Claude Code: low reasoning effort on auto-mode's two-stage permission checks (vanilla GLM burned its stage-1 budget on reasoning and timed out); 5-level Claude `/effort` mapped onto GLM's 3 levels; image/document blocks detected anywhere (incl. tool results) route to Opus, then old images become `[image omitted: text-only backend]` so one screenshot doesn't pin a session to Opus.
+
+**Economics**: blended effective price at 95% cache-hit, input:output ratio 142:1 — Opus 5.5 **$0.58**/M tokens, GLM-5.3 API **$0.35**/M, self-hosted B200 at $5.50/GPU-hr **$0.17**/M → **up to 3.4x cost reduction** ("up to 71% less than Opus 5.5 list"). Break-even vs Opus list at **29%** fleet utilization (vs 48% vs the GLM API list price); human-only usage (5–10h/weekday ≈ 15–30% of the week) straddles the break-even, so they fill off-peak hours with autonomous agents and eval suites.
+
+Companion: [[concepts/coding-agents/model-routing]] (LiteLLM rule-based routing + fallback), [[concepts/local-llm/self-hosting-ai-development]] (break-even utilization math), [[concepts/ai-gateway]]. See also the same-day strategy post below.
+
+Source: raw/articles/anyscale-com-blog-migrating-claude-code-traffic--c5507b61.md
+
+## Walking away from Nscale: full-stack AI cloud (Dec 2026)
+
+On Dec 9, 2026 (Robert Nishihara, Philipp Moritz, Ion Stoica + CEO Keerti Melkote) Anyscale announced it had **walked away from the Nscale acquisition** signed in Aug 2026 (see [[#Nscale Acquisition (Aug 2026)]]), will keep working with cloud partners, and is instead building a **full-stack offering that includes the compute** — first GPU deals signed, capacity from providers worldwide. Ray remains open source under the PyTorch Foundation.
+
+The post doubles as a proof-point ledger: **Ray is the RL substrate for Microsoft MAI, NVIDIA Nemotron, Z.ai GLM, Reflection and Mistral models**, plus nearly every major open-source RL framework (veRL, NeMo-RL, SkyRL, slime). Enterprise: Coinbase post-trained an open model beating frontier models on quality *and* cost; Notion expects >90% embeddings-cost cuts; Grab 10x training speedups. Physical AI is the fastest-growing segment (Bedrock Robotics 85x compute in <1yr; Torc Robotics GPU utilization 30–40% → ~90%); AI-for-science (Lila Sciences, Periodic Labs) is next. Roadmap: Ray Sandboxes (gVisor + GPU, built with Google's GKE team), KubeRay in CNCF, and rebuilding Ray's core for **100,000+ node** data-center-scale clusters.
+
+The reversal — neocloud acquisition → independent GPU-owning full-stack platform — is a live instance of the platform-thickness question in [[concepts/inference-provider-wrapper-problem]].
+
+Source: raw/articles/anyscale-com-blog-building-a-multi-cloud-full-stack-ai-platf--85c5ccd7.md
 
 ## Why Ray Matters for AI
 

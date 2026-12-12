@@ -1,7 +1,7 @@
 ---
 title: "Sierra"
 created: 2026-05-05
-updated: 2026-12-10
+updated: 2026-12-12
 type: entity
 tags:
   - company
@@ -40,6 +40,7 @@ sources:
   - raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-runs-on--58bbe525.md
   - raw/articles/sierra.ai--blog-natural-multilingual-conversations--aa47539c.md
   - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
+  - raw/articles/sierra-ai-blog-ship-the-experience-not-the-org-chart--74849c24.md
 ---
 
 # Sierra
@@ -384,6 +385,19 @@ Source: [[raw/articles/sierra.ai--blog-evolving-pinecone-the-ai-agent-sierra-run
 
 OpenAI published a customer story on Sierra's internal use of **Codex** (companion to Sierra's own "Evolving Pinecone" post the day before). Engineer **Allen Chen** (AI Acceleration) needed to build **role-based access control** for Pinecone — Sierra's internal company-OS agent — after adoption made permissions a company-wide blocker. Estimated at **at least a quarter** of work manually; **delivered in two days with Codex**: Codex drew architecture diagrams, laid out hundreds of steps, then an orchestrator delegated implementation to sub-agents producing pull requests in parallel, and verified each PR with browser tools in Sierra's dev environment, returning a testing matrix. Final output: **100+ pull requests, ~50,000 lines of code, 80 permissions**, access-request and admin tooling, testing and rollout — all "agentically verified with browser use" in two days. Corroborates Sierra's Dec 4 claim that merged-PR volume (4x) made human code review the bottleneck: the story is Codex marketing, but the RBAC-overhaul scale is a concrete third-party-verifiable datapoint for [[concepts/coding-agents]] orchestration + browser-based verification loops.
 Source: [[raw/articles/openai.com--business-customer-stories-sierra-internal-ai-codex--cb0c8bb2.md]]
+
+
+## "Ship the experience, not the org chart": against multi-agent decomposition (Dec 2026)
+
+Sierra engineers (Pol Peiffer, Ranna Zendon, Dec 10, 2026) argue that the default multi-agent architecture — central orchestrator splitting work into expert sub-agents mirroring company departments ("an agent for billing, an agent for refunds, an agent for orders") — reproduces the "ship the org chart" failure in agent form.
+
+**The agent swivel chair**: on each turn an expert agent is asked for the answer, but no single expert has the full context (order-status agent confirms "delivered"; refunds agent demands a return for an undelivered package; the conversation ping-pongs). The microservices analogy revisited — sub-agents are to the orchestrator what microservices are to a workflow engine, and any orchestrator inevitably mis-routes some requests, producing confident-but-subtly-wrong answers. Passing full history to every sub-agent doesn't fix it: sub-agents can't see what other agents checked or why (they cite an Anthropic experiment where agent groups with partial evidence reached wrong conclusions).
+
+**Sierra's alternative — one agent + context engineering**: a single agent owns the whole conversation; each business area contributes a "journey" (rules, policies, tools) that the agent sees only when relevant, and retains once seen — like navigating pages of one app without ever logging out. Team ownership is preserved *inside* the agent (returns team owns returns journeys; core team owns voice/safety/identity) via Sessions (parallel building + approvals) and Simulations (cross-team journey regression tests). For brownfield estates, Sierra supports **A2A** (Google-initiated, now Linux Foundation) so existing agents answer behind the conversation-owning agent; with Meta it is developing **Poppy, the Personal Agent Protocol** (100+ design partners) for personal agents sent on users' behalf.
+
+Design-principle framing that complements the retail "one agent before and after purchase" line above and [[concepts/multi-agents/multi-agent-orchestration-patterns]]: agent boundaries should follow real product boundaries, never org structure. Sequel post teases **Unity** (multi-team co-building of one agent).
+
+Source: raw/articles/sierra-ai-blog-ship-the-experience-not-the-org-chart--74849c24.md
 
 ## Related
 
