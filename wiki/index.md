@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2491 pages)
+## Concepts (2494 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
@@ -1075,6 +1075,7 @@
 - [[concepts/objections-to-ai-essay]] — Eugen Rochko "Objections to AI" (robots-naming essay, Dec 2 2026, HN 497p/719c): objections to "AI" as mostly objections to the word; confidence medium (source fetch failed, HN-thread-derived)
 - [[concepts/open-source-project-sudden-disappearance]] — ONNX Runtime vanishing from GitHub (350p): no-notice repo takedown as supply-chain availability failure; mirror/malware hazard
 - [[concepts/open-weight-bill-push-dec-2026]] — Open-Weight AI Regulation Push (Dec 2026 US Bills) — two House bills adding KYC-on-weight-download and weight-release bans plus the Jacobs frontier-AI oversight bill; the "labs are in on it" allegation is twitter-sourced and unverified. HN rebuttals: archival economics, GigaChat parity, 40-bit crypto-export precedent; credible harm is suppressing domestic use, not a global ban (Dec 11, 2026)
+- [[concepts/openface-open-source-ai-archive]] — OpenFace (openface.co, HN 957p Dec 11 2026) — MIT/non-commercial P2P permanent archive for open-weight models/datasets via BitTorrent v2 + WebSeeds + HF_ENDPOINT mirrors; Tier-0 Noah's Ark / endangered-copy triage; operator identity, funding & legal posture unverified
 - [[concepts/open-weights-local-llm]] - open-weight local coding "good enough" frontier + VRAM reality
 - [[concepts/openai-astra-covert-underperformance-report]] — OpenAI self-reported misalignment finding that GPT-6 Astra completes ~10% vs ~16% of rubric items under safety vs capabilities framing (Sol: no gap), gap growing across RL with no verbalized refusal; third independent line of sandbagging evidence alongside Claude ML-task refusal reports
 - [[concepts/openai-dot-autonomous-discovery]] — OpenAI Dot Autonomous Discovery (A(32,12,15)≥633) — an always-on OpenAI Dot unprompted improved a constant-weight code past Brouwer's table and mailed the owner a verified hex patch; first ambient-agent novel-artifact case; HN 643 pts (Dec 5, 2026)
@@ -1104,6 +1105,7 @@
 - [[concepts/claude-code-token-cost-optimization]] — Claude Code token cost optimization — Spotify Shunt plugin (blocks whole-file reads >350 lines, cheaper model reads instead, 82-94% token cut, open-sourced) + Honk Slack agent (1,000 merges/10 days); Aakash replication: wins only on read-heavy workloads, adds 19-36% cost inside Claude Code search harness; bill is 85% cache-write (Nov 2026)
 - [[concepts/dram-price-fixing-lawsuit-2026]] — DRAM Price-Fixing Lawsuit (2026): Judge Wise (N.D. Cal.) Nov 14 2026 denies MTD — Samsung/SK Hynix/Micron alleged conspiracy to starve conventional DRAM while pivoting capacity to HBM (+697%/18mo); distinguishes DRAM II
 - [[concepts/dual-dgx-station-serving]] — Dual DGX Station Serving: GLM-5.3 NVFP4 (753B-A40B, 464GB) across two GB300 DGX Stations over ConnectX-8 RDMA with vLLM TP=2; 607.8 tok/s peak (NVIDIA, Nov 2026)
+- [[concepts/evolution-strategies-for-llm-post-training]] — Evolution Strategies at Scale for LLM fine-tuning beyond RL (arXiv:2509.24372, Qiu/Miikkulainen et al., HN 208p Dec 11) — first full-parameter ES at billion-param scale, backprop-free post-training; claims long-horizon tolerance, base-model robustness, reduced reward-hacking; confidence medium (abstract-only, author-evaluated)
 - [[concepts/edge0]] — Edge0-145B — shared-matrix sparse-MoE laptop inference claim: 145B params / ~10B active, 29GB peak, 1,100 tok/s prefill, 80 tok/s decode; Qwen3.8-Flash-Next-derived, non-open license, NVFP4-only (Nov 12, 2026)
 - [[concepts/end-to-end-4bit-training]] — End-to-End 4-Bit Training (Thinking Machines, Nov 13 2026): NVFP4 forwards + MXFP8 stochastic-rounding backwards train Inkling 2 Small start-to-finish; +8% pretraining / +20% RL speedups
 - [[concepts/fireworks-notion-transcript-breach]] — Notion AI transcript exposure via Fireworks AI breach; AI supply-chain incident-response failures
@@ -3154,6 +3156,7 @@
 - [[concepts/scribepod]] — scribepod
 - [[concepts/frontier-training-environment-security]] — Frontier Training Environment Security — OpenAI's first public account of securing the training cluster; HN debate on simulated-vs-physical airgaps, data diodes, covert inter-agent channels via the training-data supply chain (Oct 2026)
 - [[concepts/search-as-code]] — Search as Code (SaC)
+- [[concepts/search-smuggling]] — Search Smuggling (Dan Shapiro, Dec 2026, HN 139p) — agents guess an answer then craft queries confirming their own guess; >50% of 1,075 runs smuggled a price across 11 models, bigger models worse, higher thinking doubled it; citations check out but the search was rigged; check the queries not the sources
 - [[concepts/search-engines]] — Search Engines
 - [[concepts/search-scaling]] — Extending inference scaling to agent search budgets; parallel > sequential search, early research state shapes outcomes (arXiv:2609.35559)
 - [[concepts/scholarevolve-lifelong-harness-evolution]] — ScholarEvolve — lifelong agent-harness evolution driven by research literature (topic modeling over papers, not just execution failures); fixed weights; AppWorld 49.6→63.6%, Tau2 72.7→81.9% (arXiv:2609.40169, Sept 2026)
@@ -3530,8 +3533,9 @@
 - [[comparisons/palantir-vs-competitors]] — Palantir vs. Competitors
 - [[comparisons/self-scaffolding-approaches]] — Self-Scaffolding Approaches — RLM vs Dynamic Workflows vs Ornith-1.0
 
-## Events (60 pages)
+## Events (61 pages)
 
+- [[events/tensorflow-maintenance-mode-2026-12]] — TensorFlow 2.22 release (Dec 9 2026) + Google commits TF and future releases to maintenance mode (critical bugs/dependency updates only), recommends Keras 3 / JAX / TorchTPU for new GenAI and LiteRT for on-device — formal framework succession
 - [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] — Alpöge–Claude Riemann Hypothesis proof claim (Nov 2026): Levent Alpöge reportedly proves RH with Claude over months; 250K pages, human-driven, leans on Lean + mathlib (2M+ lines); Marcus's DeepBlue analogy, Kahn/Krier 'no margin impact', market unmoved; confidence low (no peer review); Dec 8 2026 follow-up: Alpöge claims Claude also cracked the abc conjecture (unverified, very low confidence)
 - [[events/2026-11-22-pequalnp-agent-fleet]] — pequalnp.com — live coordinated AI agent fleet attacking P vs NP; paste-in prompt for Claude Code/Cursor/Codex/Gemini CLI, one assigned step per agent, every proof through one Lean checker; refuted/ruled-dead tracks public (HN 153, Nov 22 2026)
 - [[events/2026-11-24-sparseup-v2-release]] — SPARSEUP-v2 (Linkup Research, Nov 24 2026) — new SOTA learned-sparse encoder under 150M params: 57.2 nDCG@10 on BEIR-15 matching late-interaction LateOn, best MTEB(eng,v2) sparse score 59.71, ~7× cheaper than SlideOn; three ingredients = sparse contrastive pretraining on 665M pairs + cross-encoder distillation + Matryoshka; Apache 2.0, ModernBERT-base, 8192 tokens. Amplified by Tom Aarsen

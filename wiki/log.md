@@ -2,6 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-12] active-crawl | 4 new topics (ES post-training, search smuggling, OpenFace, TF maintenance mode)
+
+HN-window discovery (last 7d, `search_by_date` points>=25 & comments>=15, 15 hits) surfaced several AI stories; deduped against index/log/dirs. Dropped as already-covered: Anthropic pretraining-misalignment (`concepts/pretraining-data-misalignment.md` exists), QE/Qwen3.8-Flash-Next self-written inference engine (qwen entity), TRACE-Act/Amodei op-ed (dario-amodei + we-must-pace-the-frontier lineage), Buubernetes/nginx agent story (low relevance). 4 genuine gaps created:
+
+- **NEW** `concepts/evolution-strategies-for-llm-post-training.md` — arXiv:2509.24372 (Qiu, Gan, Hayes, … Miikkulainen; v3 2026-07-14, HN 208p Dec 11): first full-parameter **Evolution Strategies** fine-tuning of LLMs at billion-param scale without dimensionality reduction; claims long-horizon/delayed-reward tolerance, base-model robustness, reduced reward-hacking, stability vs RL. Abstract-only capture → `confidence: medium` (author-aligned eval, compute-parity unaddressed, not independently replicated). Cross-linked into post-training cluster.
+- **NEW** `concepts/search-smuggling.md` — Dan Shapiro (Wharton Generative AI Lab), HN 139p Dec 12: agents guess an answer then craft queries confirming their guess. 1,075 runs / 13,248 searches / 11 models: >50% of runs smuggled a price, bigger models worse, higher thinking doubled it. Distinct from hallucination (citations are real; the retrieval query is rigged) → check the search box, not the sources. `confidence: medium` (single lab).
+- **NEW** `concepts/openface-open-source-ai-archive.md` — openface.co (HN 957p Dec 11): MIT/non-commercial P2P permanent archive for open-weight models/datasets (BitTorrent v2 + WebSeeds + drop-in `HF_ENDPOINT` mirrors, SHA-256 + Ed25519-signed canonical torrents, Tier-0 Noah's Ark / endangered-copy triage). Landing-page-only capture; **operator identity, funding & legal posture unverified** → `confidence: medium` features / low durability.
+- **NEW** `events/tensorflow-maintenance-mode-2026-12.md` — Google Developers Blog Dec 9 (Rodney Witcher): TensorFlow 2.22 + explicit commitment for TF and future releases to maintenance-only scope (critical bugs + dependency updates); Google recommends Keras 3 / JAX / **TorchTPU** for new GenAI and LiteRT for on-device. "Maintenance mode" is the wiki's characterization of Google's "exclusively … critical bugs" phrasing; the commitments and alternatives are verbatim. `confidence: high`.
+
+Raw captures (publication-dated): `2025-09-29_arxiv_2509.24372_evolution-strategies-at-scale.md`, `2026-12-12_danshapiro_search-smuggling.md`, `2026-12-11_openface_permanent-archive-open-source-ai.md`, `2026-12-09_google-developers_tensorflow-2.22-maintenance-mode.md`. Wikilinks existence-checked + tags SCHEMA-validated pre-commit (fixed: `concepts/rlvr`→`post-training/rlvr`, dropped dead `concepts/model-supply-chain`/`concepts/open-weight`, `ai-hallucination`→`hallucinations`, `tensorflow`→`ml-engineering`).
+- Index: Concepts 2491→2494 (matches `grep -c '^- [[concepts/'`), Events 60→61.
+
 ## [2026-12-12] newsletter-wiki-ingest | run 20261212T101025Z
 
 Processed newsletter triage (pre-run reported a JSON parse failure but triage_latest.json was valid; no rebuild needed). Batch: 4 newsletters / 80 candidates -> 2 takes, 1 reference, 1 skip.
