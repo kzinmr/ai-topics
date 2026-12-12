@@ -64,5 +64,5 @@ See also: [[concepts/acp-agent-communication-protocol]] for the underlying proto
 - [[entities/mastra]] — Mastra framework
 - [[concepts/acp-agent-communication-protocol]] — ACP protocol
 - [[entities/claude-code]] — ACP-compatible coding agent
-- [[concepts/agent-framework]] — Agent framework landscape
+- [[concepts/agent-harnesses]] — Agent framework landscape
 - [[concepts/coding-agents/coding-agents]] — Coding agent ecosystem

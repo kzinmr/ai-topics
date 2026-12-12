@@ -62,7 +62,7 @@ VLA models have crossed a genuine technical threshold:
 
 ## Related Pages
 - [[concepts/physical-ai]] — Physical AI and robotics
-- [[concepts/world-models]] — World models for simulation
+- [[concepts/world-model-taxonomy]] — World models for simulation
 - [[entities/nvidia]] — NVIDIA Isaac GR00T
 - [[entities/physical-intelligence]] — Physical Intelligence, π0 developer
 - [[entities/figure-ai]] — Figure AI, Helix developer

@@ -151,7 +151,7 @@ Cohere published a comprehensive **[What Is Model Context Protocol (MCP)](https:
 
 The guide reinforces Cohere's North platform positioning: "North helps organizations bring agents, tools, permissions, and monitoring into one governed workspace, including RBAC and tool usage visibility."
 
-[[concepts/mcp]] | [[concepts/agent-tooling]] | [[concepts/enterprise-ai]]
+[[concepts/mcp]] | [[concepts/agent-tooling]] | [[concepts/enterprise-ai-operating-model]]
 
 ### Security Agent with North and Wiz (June 2026)
 
@@ -238,7 +238,7 @@ In July 2026, Cohere published research on **Hardware-Aware Dynamic Speculative 
 
 **RL relevance**: DSD targets RL rollout bottlenecks (85% resource consumption, long-tail reasoning model stalls). By remaining effective across batch sizes, DSD extends SD's utility in production RL deployments where load varies dynamically.
 
-[[concepts/speculative-decoding]] | [[concepts/inference-optimization]] | [[concepts/rl-training]]
+[[concepts/speculative-decoding]] | [[concepts/llm-inference-optimization-performance]] | [[concepts/rl-training]]
 
 **Source:** [[raw/articles/2026-07-11_cohere_hardware-aware-dynamic-speculative-decoding]]
 
@@ -266,7 +266,7 @@ North Automations embeds within Cohere's existing **North** platform, inheriting
 
 North Automations is available to all North customers.
 
-[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai]] | [[concepts/workflow-automation]]
+[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai-operating-model]] | [[concepts/workflow-automation]]
 
 **Source:** [[raw/articles/2026-07-28_cohere_introducing-north-automations-ai-workflows]]
 
@@ -308,7 +308,7 @@ Two features are new to Rerank 5:
 - **Context Focus** — a single rerank call returns the most relevant passages *within* each document, going past document- and chunk-level retrieval. Cohere positions this as a token-cost lever: pinpointing the spans that matter lets teams cut LLM input tokens with minimal answer-quality loss. The framing is explicitly economic — "every token your LLM reads is a token you pay for, and retrieval decides which tokens those are" — with retrieval named as a cost/latency/quality lever as agents run more searches over longer documents.
 - **Calibrated relevance scores** — consistent scores across queries and domains, so one threshold can decide what reaches the LLM instead of per-domain retuning. (Compare [[concepts/two-stage-confidence-caliber]], Cohere's October 2026 work on calibrated confidence for reasoning models.)
 
-[[concepts/enterprise-ai]] | [[concepts/information-retrieval]] | [[concepts/neural-reranking]]
+[[concepts/enterprise-ai-operating-model]] | [[concepts/information-retrieval]] | [[concepts/neural-reranking]]
 
 **Source:** [[raw/articles/2026-10-24_cohere_rerank-5]]
 

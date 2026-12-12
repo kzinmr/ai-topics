@@ -42,7 +42,7 @@ sources:
 
 ## Why It Matters
 
-- **Canonical Web3-agent case study**: elizaOS is the reference example of the 2024 crypto-agent wave — framework, token, and DAO fused — and of its post-hype pivot toward practical personal agents. Useful when tracing [[concepts/agent-framework]] lineage and agent-economics hype cycles ([[concepts/ai-hype]]).
+- **Canonical Web3-agent case study**: elizaOS is the reference example of the 2024 crypto-agent wave — framework, token, and DAO fused — and of its post-hype pivot toward practical personal agents. Useful when tracing [[concepts/agent-harnesses]] lineage and agent-economics hype cycles ([[concepts/ai-hype]]).
 - **Agent-OS framing**: its "operating system for agents" positioning parallels [[concepts/agent-runtime]] work like OpenClaw and harness-engineering's "Agent = Model + Harness" ([[concepts/harness-engineering]]).
 - **TypeScript counterweight**: most agent frameworks (LangGraph, [[concepts/phidata]], Agno) are Python; elizaOS is the flagship TS-native stack, favored for social/bot deployments.
 

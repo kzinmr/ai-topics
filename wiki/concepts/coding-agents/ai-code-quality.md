@@ -69,7 +69,7 @@ Source: [[raw/articles/johndcook.com--blog-2026-08-26-what-is-the-quality-of-sof
 ## Related
 
 - [[entities/nolan-lawson]] — Key proponent of quality-first AI coding
-- [[concepts/ai-coding|AI Coding]] — Broader AI-assisted programming landscape
+- [[concepts/coding-agents|AI Coding]] — Broader AI-assisted programming landscape
 - [[concepts/vibe-coding]] — The low-quality / high-velocity approach
 - [[concepts/agentic-engineering]] — How developers structure AI-assisted workflows
 - [[entities/addy-osmani]] — "Agentic Code Quality" (Aug 2026): quality gates, constraints, and back-pressure as the foundation of agentic code quality

@@ -79,7 +79,7 @@ SANA-WM achieves visual quality comparable to models 5× larger (LingBot-World, 
 ## Related Pages
 
 - [[entities/nvidia]] — NVIDIA's AI ecosystem
-- [[concepts/world-models]] — World models in AI
+- [[concepts/world-model-taxonomy]] — World models in AI
 - [[concepts/diffusion]] — Diffusion model techniques
 - [[concepts/video-generation]] — AI video generation
 - [[entities/nvidia-nemotron-labs-diffusion]] — NVIDIA's tri-mode language model

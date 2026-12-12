@@ -69,5 +69,5 @@ Pointer contrasts with [[concepts/rpa|RPA]] by having the agent figure out how f
 - [[concepts/computer-use]] — Computer use as an AI agent capability
 - [[concepts/osworld]] — OSWorld benchmark for computer use agents
 - [[concepts/browser-automation]] — Browser automation agents
-- [[concepts/agent-architecture]] — Agent architecture patterns
+- [[concepts/ai-agent-architecture]] — Agent architecture patterns
 - [[concepts/ai-agents]] — AI agents overview

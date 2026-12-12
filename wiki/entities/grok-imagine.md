@@ -109,5 +109,5 @@ Ethan He takes the **Flipbook** project seriously as the future of interfaces:
 - [[entities/openai]] — OpenAI's competing Sora
 - [[concepts/ai-bubble-economics]] — The economics of AI infrastructure
 - [[concepts/video-generation]] — Video AI landscape
-- [[concepts/world-models]] — World model foundations
+- [[concepts/world-model-taxonomy]] — World model foundations
 - [[concepts/generative-ui]] — AI-generated interfaces

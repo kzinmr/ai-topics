@@ -27,7 +27,7 @@ sources: [raw/articles/2026-05-20_zodchiii_shopify-claude-code-setup.md, raw/art
 
 # Shopify's AI-First Engineering
 
-[[entities/shopify|Shopify]] has emerged as a reference implementation for organizational [[ai-adoption]] at scale — 23,000 engineers, no token spending limits, and a target of 96% autonomous coding by Q3 2026. This page documents the architectural, cultural, and management practices that define Shopify's AI-first engineering approach, as described by [[entities/farhan-thawar|Farhan Thawar]] (VP Engineering) on The Pragmatic Engineer podcast and by external analysts.
+[[entities/shopify|Shopify]] has emerged as a reference implementation for organizational [[concepts/ai-adoption-org-design]] at scale — 23,000 engineers, no token spending limits, and a target of 96% autonomous coding by Q3 2026. This page documents the architectural, cultural, and management practices that define Shopify's AI-first engineering approach, as described by [[entities/farhan-thawar|Farhan Thawar]] (VP Engineering) on The Pragmatic Engineer podcast and by external analysts.
 
 ## LLM Proxy Architecture
 

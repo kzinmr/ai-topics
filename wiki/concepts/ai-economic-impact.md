@@ -106,7 +106,7 @@ Evans frames backlash as a **natural and recurring pattern** in technology adopt
 
 - [[entities/benedict-evans]] — Originator of key framings documented here
 - [[concepts/ai-economics]] — Broader AI economics stub (see also [[concepts/ai-economics-bubble-venture-capital-subprime]])
-- [[concepts/ai-adoption]] — How organizations adopt AI technologies
+- [[concepts/ai-adoption-org-design]] — How organizations adopt AI technologies
 - [[concepts/automation]] — Automation of knowledge work
 - [[entities/dario-amodei]] — Dario Amodei's "10% growth and 10% unemployment" thesis on AI macroeconomic impact
 

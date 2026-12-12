@@ -41,7 +41,7 @@ Co-founder of Microsoft and chair of the Gates Foundation. In August 2026 he pub
 
 - [[ai-employment-displacement]] — the labor thesis Gates institutionalizes
 - [[entities/gary-marcus]] — skeptic whose themes Gates echoes
-- [[ai-governance]] — the framework proposal space
+- [[concepts/security-and-governance]] — the framework proposal space
 - [[concepts/forward-deployed-engineering]] — one "new AI job" archetype against Gates' displacement picture
 
 ## Sources

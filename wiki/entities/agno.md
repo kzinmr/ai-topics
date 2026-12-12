@@ -57,7 +57,7 @@ A unified **control plane** provides full visibility and management. Everything 
 
 ## Related
 - [[concepts/agent-platform]] — AI agent platforms
-- [[concepts/agent-framework]] — Agent development frameworks
+- [[concepts/agent-harnesses]] — Agent development frameworks
 - [[concepts/harness-engineering/agent-runtime]] — Agent runtime environments
 - [[concepts/agent-observability]] — Agent monitoring and tracing
 

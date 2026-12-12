@@ -70,5 +70,5 @@ This is one of OpenAI's most explicit public statements on AI alignment and AI g
 
 - [[entities/openai]] — OpenAI company entity
 - [[concepts/ai-alignment]] — AI alignment research
-- [[concepts/ai-governance]] — AI governance frameworks
+- [[concepts/security-and-governance]] — AI governance frameworks
 - [[concepts/agi]] — Artificial General Intelligence

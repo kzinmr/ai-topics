@@ -135,7 +135,7 @@ Fowler's work consistently bridges **developer tooling** and **production realit
 
 ## See Also
 
-- [[concepts/ai-coding]] — AI-assisted coding
+- [[concepts/coding-agents]] — AI-assisted coding
 - [[concepts/vibe-coding]] — Vibe coding paradigm
 - [[concepts/agentic-engineering]] — Engineering with AI agents
 - [[concepts/aspire]] — Aspire distributed application platform

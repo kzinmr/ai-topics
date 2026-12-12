@@ -81,4 +81,4 @@ In "[Reliably aligning LLMs is impossible in principle](https://seangoedecke.com
 - [[concepts/post-training/rlhf]] — Primary alignment technique
 - [[concepts/constitutional-ai]] — Encoding principles rather than learning from feedback
 - [[concepts/moloch-multipolar-trap]] — Coordination problems underlying AI risk
-- [[concepts/ai-governance]] — Institutional and regulatory approaches
+- [[concepts/security-and-governance]] — Institutional and regulatory approaches

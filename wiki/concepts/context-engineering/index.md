@@ -365,7 +365,7 @@ The core realization: Anthropic was **over-constraining** Claude Code. Transcrip
 
 ## Related Pages
 
-- [[agent-architecture]] — How these patterns compose into agent systems
+- [[concepts/ai-agent-architecture]] — How these patterns compose into agent systems
 - [[concepts/prompt-engineering]] — The precursor to context engineering
 - [[memory-systems]] — Memory-specific strategies
 - [[concepts/multi-agents/multi-agent]] — Sub-agent delegation patterns

@@ -146,7 +146,7 @@ Sanger's most frequently repeated principle. As AI enables faster code generatio
 - [[entities/cursor-ai]] — The AI-native code editor Sanger co-founded
 - [[entities/anysphere]] — The applied research lab behind Cursor
 - [[concepts/self-driving-codebases]] — Autonomous code maintenance via AI agents
-- [[concepts/ai-coding]] — AI-assisted software development
+- [[concepts/coding-agents]] — AI-assisted software development
 
 ## Sources
 

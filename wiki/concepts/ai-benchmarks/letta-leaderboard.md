@@ -45,7 +45,7 @@ The Letta Leaderboard uses memory-centric evaluation tasks:
 - Strong reasoning models do not necessarily excel at memory management tasks
 - The leaderboard reveals that memory management is a distinct capability axis that deserves dedicated evaluation
 - Results have informed the Letta team's approach to memory-augmented agent design
-- The benchmark demonstrates that [[agent-evaluation]] must include memory as a core dimension
+- The benchmark demonstrates that [[concepts/evaluation/agent-evaluation-methodology]] must include memory as a core dimension
 
 ## Related Benchmarks
 
@@ -56,4 +56,4 @@ The Letta Leaderboard uses memory-centric evaluation tasks:
 
 ## Connections to Other Wiki Concepts
 
-The Letta Leaderboard highlights that memory is a critical but often overlooked dimension of [[concepts/ai-agents]] capability. It connects directly to the [[concepts/ai-benchmarks/agent-memory-bench]] and the Letta team's broader thesis that effective memory management is essential for capable agents. This focus on memory as a distinct evaluation axis complements [[agent-evaluation]] frameworks like [[concepts/ai-benchmarks/hal-leaderboard]] that aggregate across multiple capability dimensions.
+The Letta Leaderboard highlights that memory is a critical but often overlooked dimension of [[concepts/ai-agents]] capability. It connects directly to the [[concepts/ai-benchmarks/agent-memory-bench]] and the Letta team's broader thesis that effective memory management is essential for capable agents. This focus on memory as a distinct evaluation axis complements [[concepts/evaluation/agent-evaluation-methodology]] frameworks like [[concepts/ai-benchmarks/hal-leaderboard]] that aggregate across multiple capability dimensions.

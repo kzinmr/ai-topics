@@ -175,7 +175,7 @@ treatment: [[concepts/checkpoint-forensics]].
 
 - [[concepts/model-distillation]] — Technical mechanism behind distillation attacks
 - [[concepts/industrial-scale-distillation-attacks-accusation]] — April 2026 event: Anthropic's accusations against DeepSeek, Moonshot, MiniMax
-- [[ai-governance]] — Broader AI governance frameworks
+- [[concepts/security-and-governance]] — Broader AI governance frameworks
 - [[concepts/ai-digital-nato]] — Industry coalition against distillation
 
 ## Related Entities

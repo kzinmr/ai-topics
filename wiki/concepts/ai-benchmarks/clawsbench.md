@@ -42,7 +42,7 @@ ClawsBench uses structured evaluation scenarios within the BenchFlow ecosystem:
 
 - ClawsBench reveals that error recovery is a significant weakness in current [[concepts/ai-agents]] systems
 - Agents that perform well on forward task completion often struggle with clawback and recovery scenarios
-- The benchmark highlights the importance of resilience as a distinct evaluation dimension in [[agent-evaluation]]
+- The benchmark highlights the importance of resilience as a distinct evaluation dimension in [[concepts/evaluation/agent-evaluation-methodology]]
 - Results suggest that agents need better self-monitoring and self-correction capabilities
 - Recovery performance varies significantly across different error types and agent architectures
 
@@ -55,4 +55,4 @@ ClawsBench uses structured evaluation scenarios within the BenchFlow ecosystem:
 
 ## Connections to Other Wiki Concepts
 
-ClawsBench addresses a critical gap in [[agent-evaluation]]: the ability to recover from failures. While most benchmarks focus on task completion in ideal conditions, ClawsBench tests what happens when things go wrong — a common occurrence in real-world agent deployment. This connects to [[concepts/ai-benchmarks/trail]]'s focus on agent error analysis and complements the forward-looking evaluation of [[concepts/ai-benchmarks/skillsbench]] within the BenchFlow ecosystem. Together, these benchmarks contribute to a more complete picture of agent reliability for [[concepts/ai-benchmarks/hal-leaderboard]] aggregation.
+ClawsBench addresses a critical gap in [[concepts/evaluation/agent-evaluation-methodology]]: the ability to recover from failures. While most benchmarks focus on task completion in ideal conditions, ClawsBench tests what happens when things go wrong — a common occurrence in real-world agent deployment. This connects to [[concepts/ai-benchmarks/trail]]'s focus on agent error analysis and complements the forward-looking evaluation of [[concepts/ai-benchmarks/skillsbench]] within the BenchFlow ecosystem. Together, these benchmarks contribute to a more complete picture of agent reliability for [[concepts/ai-benchmarks/hal-leaderboard]] aggregation.

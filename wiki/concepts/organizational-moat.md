@@ -77,6 +77,6 @@ The organizational moat theory is particularly relevant to AI agent startups:
 ## See Also
 - [[entities/jaya-gupta]]
 - [[concepts/context-graphs]]
-- [[concepts/ai-adoption]]
+- [[concepts/ai-adoption-org-design]]
 - [[concepts/token-capital]] — Satya Nadella's complementary framework: human capital + token capital compound via organizational learning loops. Extends the moat thesis into the AI capability domain.
 - Foundation Capital

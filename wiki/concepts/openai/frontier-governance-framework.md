@@ -50,7 +50,7 @@ OpenAI expects the framework to continue evolving as:
 
 ## Related Pages
 - [[concepts/security-and-governance/ai-safety]] — Broader AI safety landscape
-- [[ai-governance]] — AI governance frameworks and regulation
+- [[concepts/security-and-governance]] — AI governance frameworks and regulation
 - [[OpenAI]] — Company behind the framework
 - [[Anthropic]] — Competitor with comparable safety frameworks
 - [[EU-AI-Act]] — Key regulatory driver

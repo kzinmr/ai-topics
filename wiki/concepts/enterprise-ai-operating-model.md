@@ -49,7 +49,7 @@ This contrasts with the "agent-first" approaches of OpenAI and Anthropic, which 
 ## Related Pages
 - [[entities/ibm]] — IBM's AI strategy
 - [[concepts/multi-agents/multi-agent-systems]] — Multi-agent orchestration
-- [[concepts/ai-governance]] — AI governance frameworks
-- [[concepts/enterprise-ai]] — Enterprise AI adoption
+- [[concepts/security-and-governance]] — AI governance frameworks
+- [[concepts/enterprise-ai-operating-model]] — Enterprise AI adoption
 - [[entities/anthropic]] — Anthropic's enterprise agent strategy
 - [[entities/openai]] — OpenAI's enterprise offerings

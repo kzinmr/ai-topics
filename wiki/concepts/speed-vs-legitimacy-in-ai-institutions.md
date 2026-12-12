@@ -74,6 +74,6 @@ The late medieval Catholic Church was the central legitimacy-conferring institut
 
 ## Related Concepts
 
-- [[ai-governance]] — regulatory approaches to AI
+- [[concepts/security-and-governance]] — regulatory approaches to AI
 - [[institutional-dynamics]] — how organizations adapt to technological change
 - [[ai-policy-timeline]] — the gap between technology deployment and regulation

@@ -384,7 +384,7 @@ This gives Claude Code 7 tools:
 - Create products, manage metafields, modify themes
 - Run bulk operations with natural language
 
-Without MCP, Claude hallucinates API fields and invents component patterns. With it, Claude works with **real platform data** — grounding LLM outputs in live schemas eliminates a major class of [[ai-coding]] errors.
+Without MCP, Claude hallucinates API fields and invents component patterns. With it, Claude works with **real platform data** — grounding LLM outputs in live schemas eliminates a major class of [[concepts/coding-agents]] errors.
 
 The broader trend: MCP servers are being built by non-engineering teams (finance, sales, support) within Shopify, connecting Claude Code to Salesforce, Google Calendar, Gmail, and Slack — all without engineer help. This represents a significant [[concepts/vibe-coding]] democratization of tool-building.
 

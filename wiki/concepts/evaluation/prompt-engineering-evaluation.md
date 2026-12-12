@@ -90,6 +90,6 @@ This case study reinforces that:
 
 - [[concepts/chain-of-thought]] — Chain of thought prompting
 - [[concepts/metaprompting]] — Meta-prompting techniques
-- [[concepts/evaluation]] — AI model evaluation
+- [[concepts/evaluation/_index]] — AI model evaluation
 - [[concepts/benchmark]] — Benchmark methodology
 - [[concepts/sycophancy]] — AI sycophancy (agreeing with user)

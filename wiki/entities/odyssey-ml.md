@@ -92,7 +92,7 @@ Odyssey explicitly motivates multi-agent world models with **agent-safety evalua
 
 ## Related
 
-- [[concepts/world-models]] — Odyssey's core research program
+- [[concepts/world-model-taxonomy]] — Odyssey's core research program
 - [[concepts/video-generation]] — streaming pixel generation as an interface paradigm
 - [[concepts/post-training/reinforcement-learning]] — PROWL's adversarial exploration loop
 - [[concepts/multi-agent-systems]] — Agora's shared-state motivation

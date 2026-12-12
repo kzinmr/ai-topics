@@ -75,7 +75,7 @@ Varick's work embodies the [[concepts/enterprise-agents]] thesis: AI agents in t
 - [[concepts/enterprise-agents]] — The category of AI agents deployed inside enterprise operations
 - [[concepts/ai-adoption-barbell]] — The adoption pattern Varick's Background AI thesis addresses
 - [[entities/palantir]] — Comparable forward-deployed engineering model in enterprise software
-- [[concepts/ai-adoption]] — The framing Varick's CEO critiques
+- [[concepts/ai-adoption-org-design]] — The framing Varick's CEO critiques
 
 ## Community & Links
 

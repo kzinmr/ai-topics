@@ -38,7 +38,7 @@ For the robotics-data problem generally, Tactus sits in the same space as glove/
 - [[entities/meta]] — Reality Labs Research
 - [[entities/jack-clark]] — Import AI 480 reporting
 - [[concepts/physical-ai]] — the training-data problem the glove addresses
-- [[concepts/world-models]] — adjacent embodied-learning substrate
+- [[concepts/world-model-taxonomy]] — adjacent embodied-learning substrate
 
 ## Sources
 

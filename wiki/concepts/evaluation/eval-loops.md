@@ -90,7 +90,7 @@ Both are the same disease: un-measured AI output going straight to an audience w
 - [[concepts/ai-slop]] — The problem that eval loops solve
 - [[concepts/evaluation/llm-as-judge]] — Using LLMs to score other LLM output
 - [[concepts/context-engineering|Context Engineering]] — Input-side optimization that complements output-side quality
-- [[concepts/evaluation]] — Broader AI agent evaluation frameworks
+- [[concepts/evaluation/_index]] — Broader AI agent evaluation frameworks
 
 ## Sources
 

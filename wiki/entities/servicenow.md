@@ -53,5 +53,5 @@ This is a concrete example of the [[concepts/security-and-governance/agent-contr
 
 - [[entities/anthropic|Anthropic]] — powers Build Agent's underlying models
 - [[entities/snyk|Snyk]] — another enterprise platform integrating AI agents
-- [[concepts/enterprise-ai|Enterprise AI]] — the broader category
+- [[concepts/enterprise-ai-operating-model|Enterprise AI]] — the broader category
 - [[concepts/vibe-coding|Vibe Coding]] — the contrast: speed without governance

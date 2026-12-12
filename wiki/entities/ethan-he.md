@@ -79,7 +79,7 @@ He takes the **Flipbook** project seriously as a vision for the future:
 - [[entities/xai]] — Employer
 - [[entities/swyx]] — Latent Space co-host, interviewer
 - [[concepts/video-generation]] — Video AI landscape
-- [[concepts/world-models]] — NVIDIA Cosmos world model work
+- [[concepts/world-model-taxonomy]] — NVIDIA Cosmos world model work
 - [[concepts/ai-agent-engineering]] — Agent architecture patterns
 - [[concepts/generative-ui]] — Future of AI-generated interfaces
 

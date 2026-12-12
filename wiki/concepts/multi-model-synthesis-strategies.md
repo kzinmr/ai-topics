@@ -152,6 +152,6 @@ This aligns with the "Harness > Model" consensus: the orchestration layer captur
 - [[entities/devin]] — Devin agent details
 - [[concepts/harness-engineering]] — Harness engineering discipline (synthesis is a harness problem)
 - [[concepts/multi-agents/multi-agent-orchestration]] — Multi-agent orchestration patterns
-- [[concepts/inference-optimization]] — Inference cost optimization
+- [[concepts/llm-inference-optimization-performance]] — Inference cost optimization
 - [[concepts/harness-commoditization]] — The harness layer as competitive moat
 - [[concepts/model-switching-in-graph-workflows]] — KV cache and context carryover when switching models in graph-based workflows

@@ -230,7 +230,7 @@ Full example: [github.com/superlinked/sie/tree/main/examples/insurance-claims-ag
 - [[concepts/small-language-models]] — The shift to specialized small models that SIE is built for
 - [[concepts/inference/vllm]] — vLLM, the LLM serving engine that SIE complements for multi-model pipelines
 - [[concepts/inference/tgi]] — Hugging Face TGI, the text-generation inference server SIE can replace in multi-model setups
-- [[concepts/inference-optimization]] — Broader inference optimization landscape
+- [[concepts/llm-inference-optimization-performance]] — Broader inference optimization landscape
 
 ## Sources
 

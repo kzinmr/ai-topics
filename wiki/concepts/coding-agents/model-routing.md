@@ -111,7 +111,7 @@ Source: [[raw/articles/2026-08-25_factory_model-routing-belongs-in-the-harness]]
 
 ## Related Concepts
 
-- [[concepts/inference-optimization]]
+- [[concepts/llm-inference-optimization-performance]]
 - [[entities/augment]]
 - [[concepts/llm-cost-optimization]]
 - [[concepts/coding-agents/ai-coding-cost-optimization]] — Ronin's complete system with manual config-based router

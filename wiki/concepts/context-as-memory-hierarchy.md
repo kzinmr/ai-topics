@@ -76,7 +76,7 @@ As models improve, yesterday's L3 becomes tomorrow's L2, yesterday's L2 collapse
 - [[concepts/context-compression|Context Compression]] — techniques for reducing token usage
 - [[concepts/progressive-disclosure|Progressive Disclosure]] — UX pattern of revealing complexity on demand
 - [[concepts/prompt-caching|Prompt Caching]] — infrastructure-level caching of prompt prefixes
-- [[concepts/agent-architecture|Agent Architecture]] — structural patterns for AI agents
+- [[concepts/ai-agent-architecture|Agent Architecture]] — structural patterns for AI agents
 
 ## Contrast With Other Approaches
 

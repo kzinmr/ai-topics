@@ -158,7 +158,7 @@ The annual AI Index report published by Stanford University's HAI (Human-Centere
 - [[concepts/headless-ai-services]]
 - [[concepts/coding-agents/ai-coding-reliability]]
 - [[concepts/ai-agent-memory-middleware]]
-- [[concepts/ai-governance]]
+- [[concepts/security-and-governance]]
 - [[concepts/agentic-ai]]
 - [[concepts/evaluation/ai-evals]]
 - [[entities/fei-fei-li]] — HAI co-director

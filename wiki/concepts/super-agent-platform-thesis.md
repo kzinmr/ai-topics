@@ -16,7 +16,7 @@ tags:
   - permission
 aliases: ["super-agent thesis", "US super-agent", "permissioned agent layer"]
 sources: [raw/articles/2026-06-04_super-agent-us-platform-thesis.md, https://x.com/i/article/2062555164540903424]
-related: "[[concepts/apple]], [[entities/palantir]], [[concepts/enterprise-ai]], [[concepts/personal-ai]]"
+related: "[[concepts/apple]], [[entities/palantir]], [[concepts/enterprise-ai-operating-model]], [[concepts/personal-ai]]"
 ---
 
 # Super-Agent Platform Thesis — US AI's Answer to the Chinese Super-App
@@ -95,9 +95,9 @@ The US version of WeChat does not need to look like WeChat. It may be a **permis
 ```
 [super-agent-platform-thesis] ──relates-to──→ [[concepts/apple]]
 [super-agent-platform-thesis] ──relates-to──→ [[entities/palantir]]
-[super-agent-platform-thesis] ──relates-to──→ [[concepts/enterprise-ai]]
+[super-agent-platform-thesis] ──relates-to──→ [[concepts/enterprise-ai-operating-model]]
 [super-agent-platform-thesis] ──relates-to──→ [[concepts/personal-ai]]
-[super-agent-platform-thesis] ──contrasts──→ [[concepts/ai-adoption]]
+[super-agent-platform-thesis] ──contrasts──→ [[concepts/ai-adoption-org-design]]
 [super-agent-platform-thesis] ──embodies──→ [[concepts/platform-economics]]
 ```
 
@@ -105,10 +105,10 @@ The US version of WeChat does not need to look like WeChat. It may be a **permis
 
 - [[concepts/apple]] — Apple's AI philosophy and privacy-first strategy
 - [[entities/palantir]] — Efficacy as permission currency
-- [[concepts/enterprise-ai]] — Enterprise AI adoption and governance
+- [[concepts/enterprise-ai-operating-model]] — Enterprise AI adoption and governance
 - [[concepts/personal-ai]] — Personal AI agents and trust
 - [[concepts/platform-economics]] — Platform economics and lock-in dynamics
-- [[concepts/ai-adoption]] — AI adoption patterns across consumer/enterprise
+- [[concepts/ai-adoption-org-design]] — AI adoption patterns across consumer/enterprise
 
 ## Sources
 

@@ -81,5 +81,5 @@ The [[concepts/security-and-governance/agent-control-plane|Agent Control Plane]]
 - [[concepts/saas-agent-era|SaaS Agent Era]] — Overall structural changes in SaaS in the Agent era
 - [[concepts/security-and-governance/agent-control-plane|Agent Control Plane]] — The governance layer that cross-manages Tenant Agent Packs
 - [[concepts/forward-deployed-engineering|Forward Deployed Engineering]] — Source of field insights that create Packs
-- [[enterprise-ai|Enterprise AI]] — Context of enterprise AI adoption
+- [[concepts/enterprise-ai-operating-model|Enterprise AI]] — Context of enterprise AI adoption
 

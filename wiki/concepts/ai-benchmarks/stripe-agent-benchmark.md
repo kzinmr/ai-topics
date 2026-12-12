@@ -56,4 +56,4 @@ The benchmark uses real-world Stripe integration scenarios:
 
 ## Connections to Other Wiki Concepts
 
-The Stripe Agent Benchmark exemplifies the trend toward evaluating [[concepts/coding-agents/coding-agents]] on real-world, domain-specific tasks rather than synthetic coding challenges. Like [[concepts/ai-benchmarks/cursorbench]], it demonstrates that general benchmarks may not capture the practical capabilities needed for specific integration tasks. This connects to broader [[agent-evaluation]] discussions about the gap between benchmark performance and real-world utility in [[concepts/ai-agents]] systems.
+The Stripe Agent Benchmark exemplifies the trend toward evaluating [[concepts/coding-agents/coding-agents]] on real-world, domain-specific tasks rather than synthetic coding challenges. Like [[concepts/ai-benchmarks/cursorbench]], it demonstrates that general benchmarks may not capture the practical capabilities needed for specific integration tasks. This connects to broader [[concepts/evaluation/agent-evaluation-methodology]] discussions about the gap between benchmark performance and real-world utility in [[concepts/ai-agents]] systems.

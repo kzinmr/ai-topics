@@ -65,7 +65,7 @@ The "Lines of Code Got a Better Publicist" analysis by David Curlewis (June 2026
 - See [[concepts/ai-engineering-metrics-vanity]] for the full argument on why volume metrics systematically misrepresent AI engineering impact.
 
 ## Related Concepts
-- [[concepts/ai-coding]] — broader AI-assisted development practices
+- [[concepts/coding-agents]] — broader AI-assisted development practices
 - [[concepts/coding-agents/coding-agents]] — autonomous coding agent systems
 - [[concepts/technical-debt]] — accumulated complexity costs
 - [[concepts/vibe-coding]] — the broader trend of accepting AI-generated code without deep review

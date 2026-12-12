@@ -141,8 +141,8 @@ Intelligence is not the bottleneck. **Permission** and **accountability** are:
 
 - [[ai-moat]] — Defensible advantages in AI
 - [[private-data]] — Organization-specific knowledge
-- [[concepts/evaluation]] — How to measure AI performance
-- [[enterprise-ai]] — AI in large organizations
+- [[concepts/evaluation/_index]] — How to measure AI performance
+- [[concepts/enterprise-ai-operating-model]] — AI in large organizations
 - [[absorption-frontier]] — Where labs pull scaffolding into weights
 - [[legible-work]] — Measurable, commoditizable tasks
 

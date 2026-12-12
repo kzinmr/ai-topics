@@ -54,4 +54,4 @@ No additional charge — pay only for AWS resources used by agents.
 - [[entities/amazon-bedrock-agentcore]] — Bedrock AgentCore
 - [[concepts/openai/aws-bedrock-partnership]] — AWS-OpenAI partnership
 - [[concepts/agent-skills]] — Agent skills concept
-- [[concepts/ai-coding]] — AI coding agents
+- [[concepts/coding-agents]] — AI coding agents

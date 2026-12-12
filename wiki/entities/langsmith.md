@@ -110,5 +110,5 @@ Because the Gateway is part of LangSmith, cost data connects to existing observa
 
 - [[entities/langchain]] — Parent company; LLM application framework
 - [[concepts/evaluation/agent-observability]] — Agent observability concept
-- [[concepts/evaluation]] — LLM evaluation practices
+- [[concepts/evaluation/_index]] — LLM evaluation practices
 - [[entities/arize]] — Competitor; AI observability platform

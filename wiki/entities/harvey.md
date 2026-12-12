@@ -1042,7 +1042,7 @@ Panelists and their arguments:
 
 Closes by pointing clients to RSGI's report "The Accelerating Impact of Legal AI" — the same commissioned study already cited for the 91%-less-contract-review and 61%-more-drafting datapoints above.
 
-The durable claim for the [[concepts/ai-adoption]] debate: the binding constraint on AI value in professional services is not model capability but **the billable hour plus associate incentive design** — an instance of the broader pricing-model problem for agentic work (compare [[concepts/ai-adoption-failures-and-enterprise-psychosis]] on enterprise adoption friction).
+The durable claim for the [[concepts/ai-adoption-org-design]] debate: the binding constraint on AI value in professional services is not model capability but **the billable hour plus associate incentive design** — an instance of the broader pricing-model problem for agentic work (compare [[concepts/ai-adoption-failures-and-enterprise-psychosis]] on enterprise adoption friction).
 
 Source: [[raw/articles/2026-10-24_harvey_how-law-firms-turn-ai-efficiency-into-client-value]]
 

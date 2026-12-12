@@ -105,7 +105,7 @@ The Foundation is inviting people to share perspectives on:
 
 - [[entities/openai-foundation]] - OpenAI Foundation overview
 - [[economics]] - AI economics and economic impact
-- [[ai-governance]] - AI governance and policy
+- [[concepts/security-and-governance]] - AI governance and policy
 - [[philanthropy]] - AI philanthropy initiatives
 - [[policy]] - AI policy and regulation
 - [[concepts/security-and-governance/ai-safety]] - AI safety and alignment

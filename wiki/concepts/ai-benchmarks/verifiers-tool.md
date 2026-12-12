@@ -52,9 +52,9 @@ verifiers implements the "eval is an RL environment" design philosophy:
 
 - [[concepts/evaluation/reward-engineering]] — A core concern that verifiers addresses through its unified design
 - Reinforcement learning from human feedback (RLHF) and related training approaches
-- [[agent-evaluation]] frameworks that assess model capabilities
+- [[concepts/evaluation/agent-evaluation-methodology]] frameworks that assess model capabilities
 - [[concepts/ai-benchmarks/benchflow-tool]] — Another evaluation framework with different design philosophy
 
 ## Connections to Other Wiki Concepts
 
-verifiers embodies a powerful insight about the relationship between [[concepts/evaluation]] and training: they should use the same environment specification. This connects to [[concepts/evaluation/reward-engineering]] research, as the framework makes reward design explicit and central to both evaluation and training. For [[concepts/ai-agents]] development, the approach suggests that agents should be trained in the same environments they're evaluated in, eliminating the train-eval gap that plagues many agent systems. This design philosophy contrasts with traditional approaches where evaluation benchmarks and training environments are separate constructs.
+verifiers embodies a powerful insight about the relationship between [[concepts/evaluation/_index]] and training: they should use the same environment specification. This connects to [[concepts/evaluation/reward-engineering]] research, as the framework makes reward design explicit and central to both evaluation and training. For [[concepts/ai-agents]] development, the approach suggests that agents should be trained in the same environments they're evaluated in, eliminating the train-eval gap that plagues many agent systems. This design philosophy contrasts with traditional approaches where evaluation benchmarks and training environments are separate constructs.

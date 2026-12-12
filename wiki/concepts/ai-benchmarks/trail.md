@@ -43,7 +43,7 @@ TRAIL's dataset and evaluation methodology include:
 - Models perform better at detecting that an error occurred than at precisely localizing where it happened
 - Error categorization accuracy varies significantly by error type
 - TRAIL reveals gaps in model understanding of agent execution flows that are not captured by task-completion-only benchmarks
-- The benchmark highlights the importance of debugging and diagnostic capabilities in [[agent-evaluation]]
+- The benchmark highlights the importance of debugging and diagnostic capabilities in [[concepts/evaluation/agent-evaluation-methodology]]
 
 ## Related Benchmarks
 
@@ -54,4 +54,4 @@ TRAIL's dataset and evaluation methodology include:
 
 ## Connections to Other Wiki Concepts
 
-TRAIL addresses a unique and underexplored dimension of [[agent-evaluation]]: the ability to understand *why* agents fail, not just whether they succeed. This connects to broader [[concepts/ai-agents]] research on agent reliability and trustworthiness. Unlike benchmarks that measure task completion rates, TRAIL focuses on the diagnostic capabilities needed to improve agent systems, making it complementary to performance-focused evaluations aggregated by [[concepts/ai-benchmarks/hal-leaderboard]].
+TRAIL addresses a unique and underexplored dimension of [[concepts/evaluation/agent-evaluation-methodology]]: the ability to understand *why* agents fail, not just whether they succeed. This connects to broader [[concepts/ai-agents]] research on agent reliability and trustworthiness. Unlike benchmarks that measure task completion rates, TRAIL focuses on the diagnostic capabilities needed to improve agent systems, making it complementary to performance-focused evaluations aggregated by [[concepts/ai-benchmarks/hal-leaderboard]].

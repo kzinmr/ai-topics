@@ -74,20 +74,20 @@ sources: []
 ### Top Broken Targets (pages that need creating)
 
 - [[]] — 53 references
-- [[agent-evaluation]] — 24 references
+- [[concepts/evaluation/agent-evaluation-methodology]] — 24 references
 - [[entities/cursor]] — 14 references
-- [[concepts/enterprise-ai]] — 13 references
-- [[concepts/ai-governance]] — 13 references
-- [[concepts/ai-adoption]] — 11 references
-- [[concepts/agent-architecture]] — 10 references
-- [[concepts/inference-optimization]] — 10 references
-- [[concepts/bitter-lesson]] — 10 references
+- [[concepts/enterprise-ai-operating-model]] — 13 references
+- [[concepts/security-and-governance]] — 13 references
+- [[concepts/ai-adoption-org-design]] — 11 references
+- [[concepts/ai-agent-architecture]] — 10 references
+- [[concepts/llm-inference-optimization-performance]] — 10 references
+- [[concepts/rich-suttons-bitter-lesson]] — 10 references
 - [[entities/huggingface]] — 10 references
 - [[concepts/claude-opus-4-7]] — 10 references
-- [[concepts/agent-framework]] — 9 references
-- [[concepts/ai-coding]] — 9 references
+- [[concepts/agent-harnesses]] — 9 references
+- [[concepts/coding-agents]] — 9 references
 - [[entities/ben-clavie]] — 9 references
-- [[ai-governance]] — 9 references
+- [[concepts/security-and-governance]] — 9 references
 
 ### Fixable Links (sample)
 

@@ -51,4 +51,4 @@ Operational record of moving the Hermes LLM backend off the unhealthy local
   config.yaml; flip the comments to roll back.
 - The original exe.dev runtime environment was shut down; llm-gateway now runs
   on a successor machine as its replacement.
-- Related: [[concepts/inference-optimization]], [[concepts/ai-infrastructure-boom]]
+- Related: [[concepts/llm-inference-optimization-performance]], [[concepts/ai-infrastructure-boom]]

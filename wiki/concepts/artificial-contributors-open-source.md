@@ -123,6 +123,6 @@ Related incidents that motivated the document:
 ## Related
 
 - [[entities/openclaw]] — Self-hosted AI coding agent
-- [[concepts/ai-coding]] — AI-assisted coding
+- [[concepts/coding-agents]] — AI-assisted coding
 - [[concepts/agent-safety]] — AI agent safety
 - [[concepts/open-source-ai]] — AI in open source

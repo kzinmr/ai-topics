@@ -17,7 +17,7 @@ related_concepts:
 
 # Holistic Agent Leaderboard (HAL)
 
-The Holistic Agent Leaderboard (HAL) is Princeton's unified evaluation leaderboard that aggregates results from multiple [[agent-evaluation]] benchmarks to provide a comprehensive ranking of AI agents across diverse tasks and environments.
+The Holistic Agent Leaderboard (HAL) is Princeton's unified evaluation leaderboard that aggregates results from multiple [[concepts/evaluation/agent-evaluation-methodology]] benchmarks to provide a comprehensive ranking of AI agents across diverse tasks and environments.
 
 ## What It Measures
 
@@ -49,10 +49,10 @@ HAL operates as a meta-leaderboard that aggregates standardized evaluation resul
 ## Related Benchmarks
 
 - Individual agent benchmarks that feed into HAL's aggregated rankings
-- [[agent-evaluation]] frameworks like BenchFlow, TRAIL, and SkillsBench
+- [[concepts/evaluation/agent-evaluation-methodology]] frameworks like BenchFlow, TRAIL, and SkillsBench
 - Coding-focused benchmarks like [[concepts/ai-benchmarks/cursorbench]] and the [[concepts/ai-benchmarks/stripe-agent-benchmark]]
 - Memory-focused evaluations like the [[concepts/ai-benchmarks/letta-leaderboard]] and [[concepts/ai-benchmarks/agent-memory-bench]]
 
 ## Connections to Other Wiki Concepts
 
-HAL serves as a central aggregation point for [[agent-evaluation]] research, connecting to numerous individual benchmarks and evaluation frameworks. Its holistic approach addresses the fragmentation problem in [[concepts/ai-agents]] evaluation, where agents might be optimized for a single benchmark without demonstrating general capability. By providing a unified view, HAL helps researchers and practitioners understand which agent designs truly advance the state of the art.
+HAL serves as a central aggregation point for [[concepts/evaluation/agent-evaluation-methodology]] research, connecting to numerous individual benchmarks and evaluation frameworks. Its holistic approach addresses the fragmentation problem in [[concepts/ai-agents]] evaluation, where agents might be optimized for a single benchmark without demonstrating general capability. By providing a unified view, HAL helps researchers and practitioners understand which agent designs truly advance the state of the art.

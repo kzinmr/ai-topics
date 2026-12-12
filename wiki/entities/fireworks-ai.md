@@ -463,7 +463,7 @@ Fireworks' Performance team built a custom kernel for MiniMax M3 sparse attentio
 
 The kernel was written independently before MSA was public (separate implementation of the same MiniMax KV-outer idea), developed with Claude Code and Cursor, and built on the FlashAttention4 CuTe-DSL SM100 kernel.
 
-[[concepts/inference-optimization]] | [[concepts/sparse-attention]] | [[entities/nvidia]] | [[concepts/cuda-kernels]]
+[[concepts/llm-inference-optimization-performance]] | [[concepts/sparse-attention]] | [[entities/nvidia]] | [[concepts/cuda-kernels]]
 
 **Source:** [[raw/articles/2026-07-11_fireworks-ai_kernel-optimization-for-minimax-m3-on-nvidia-blackwell]]
 
@@ -688,7 +688,7 @@ Published July 26, 2026.
 
 **Source:** [[raw/articles/2026-07-28_fireworks-ai_K3-LoRA-Training.md]]
 
-[[concepts/post-training]] [[concepts/lora]] [[concepts/kimi-k3]] [[concepts/inference-optimization]]
+[[concepts/post-training]] [[concepts/lora]] [[concepts/kimi-k3]] [[concepts/llm-inference-optimization-performance]]
 
 ## Embedding Model Fine-Tuning (July 2026)
 

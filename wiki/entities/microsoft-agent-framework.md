@@ -84,4 +84,4 @@ Microsoft Agent Framework v1.0 represents the convergence of two major Microsoft
 - [[concepts/mcp]] — Model Context Protocol
 - [[entities/autogen]] — Microsoft AutoGen framework
 - [[concepts/semantic-kernel]] — Microsoft Semantic Kernel
-- [[concepts/agent-framework]] — AI agent frameworks landscape
+- [[concepts/agent-harnesses]] — AI agent frameworks landscape

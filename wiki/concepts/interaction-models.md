@@ -120,4 +120,4 @@ If successful, this could address one of the most significant gaps in current AI
 - [[concepts/human-in-the-loop]] — Human-in-the-loop interaction patterns
 - [[concepts/streaming]] — Streaming LLM output
 - [[concepts/voice-ai]] — Voice-based AI interaction
-- [[concepts/agent-architecture]] — Agent system architecture
+- [[concepts/ai-agent-architecture]] — Agent system architecture

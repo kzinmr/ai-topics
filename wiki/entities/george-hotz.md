@@ -169,7 +169,7 @@ Hotz's security career defined several watershed moments:
 
 ### Philosophy: The Bitter Lesson Applied to Software
 
-Hotz extends [[concepts/bitter-lesson|Rich Sutton's Bitter Lesson]] beyond AI to software engineering itself. His core thesis: **simple solutions that leverage raw computation will beat complex, hand-optimized ones**. This manifests in:
+Hotz extends [[concepts/rich-suttons-bitter-lesson|Rich Sutton's Bitter Lesson]] beyond AI to software engineering itself. His core thesis: **simple solutions that leverage raw computation will beat complex, hand-optimized ones**. This manifests in:
 
 - **tinygrad** replacing PyTorch + CUDA
 - **comma.ai** using end-to-end neural nets vs. traditional perception-planning-control pipelines
@@ -192,7 +192,7 @@ In his May 2026 blog post ["AI will create jobs"](https://geohot.github.io//blog
 - **Protectionism is for losers**: Just as anti-immigration arguments focus on wage competition rather than pie growth, AI doomerism focuses on displacement rather than creation. The key design challenge is ensuring inequality stays in check "not by redistribution but by design."
 - **"There will be more to do than ever before"**: Hotz's conclusion is that AI agents, like immigrants, create new categories of work that are currently unimaginable, and that total employment will increase, not decrease.
 
-This post connects to his broader [[concepts/bitter-lesson|Bitter Lesson]] philosophy — that leveraging raw computation (and by extension, AI agents) beats hand-optimization — and extends it into labor economics.
+This post connects to his broader [[concepts/rich-suttons-bitter-lesson|Bitter Lesson]] philosophy — that leveraging raw computation (and by extension, AI agents) beats hand-optimization — and extends it into labor economics.
 
 ### Our Great War is a Spiritual War — Sovereignty vs Dependence (Jun 2026)
 
@@ -461,7 +461,7 @@ Hotz is active on X/Twitter as @realgeorgehotz, posting frequently about tinygra
 - [[entities/comma-ai]] — Hotz's ADAS company
 - [[entities/andrej-karpathy]] — micrograd creator; shared minimalist ML philosophy
 - [[entities/john-carmack]] — Peer hacker-entrepreneur with similar anti-bloat views
-- [[concepts/bitter-lesson]] — Foundational essay influencing Hotz's philosophy
+- [[concepts/rich-suttons-bitter-lesson]] — Foundational essay influencing Hotz's philosophy
 - [[concepts/technological-singularity]] — His recurring "the singularity is nearer" thesis
 
 ## Sources

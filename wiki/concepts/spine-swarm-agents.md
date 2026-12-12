@@ -173,7 +173,7 @@ The key insight is that **parallel coordination with structured handoffs** avoid
 
 Spine Swarm demonstrates that **parallel multi-agent coordination with structured handoffs** produces measurably higher accuracy than any single-agent solution, even from major AI providers with frontier models. For professional services — consulting, finance, legal, medical research — the ability to produce client-ready deliverables in real formats (not just chat text) dramatically reduces the time-to-value from AI research tools.
 
-The platform's automation capabilities (scheduled workflows, MCP/API integration) position it as a **continuous intelligence platform** rather than an ad-hoc research tool, aligning with the broader trend toward [[automation]] in [[enterprise-ai]] workflows.
+The platform's automation capabilities (scheduled workflows, MCP/API integration) position it as a **continuous intelligence platform** rather than an ad-hoc research tool, aligning with the broader trend toward [[automation]] in [[concepts/enterprise-ai-operating-model]] workflows.
 
 ## Related Concepts
 

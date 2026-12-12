@@ -36,4 +36,4 @@ Petri is part of Anthropic's broader safety infrastructure alongside:
 - [[entities/meridian-labs]] — Petri's new home
 - [[concepts/security-and-governance/ai-safety]] — Safety evaluation landscape
 - [[concepts/model-evaluation]] — Evaluation methodologies
-- [[concepts/ai-governance]] — AI governance frameworks
+- [[concepts/security-and-governance]] — AI governance frameworks

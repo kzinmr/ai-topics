@@ -84,4 +84,4 @@ On each step: screenshot + DOM extraction in parallel → LLM decides next actio
 - [[entities/browser-use]] — The company and open-source library
 - [[concepts/browser-automation]] — Browser automation landscape
 - [[concepts/ai-agents]] — AI agent architecture fundamentals
-- [[concepts/agent-architecture]] — Agent architecture patterns
+- [[concepts/ai-agent-architecture]] — Agent architecture patterns

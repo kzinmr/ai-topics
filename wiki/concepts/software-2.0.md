@@ -14,7 +14,7 @@ tags:
 related:
   - "[[entities/andrej-karpathy]]"
   - "[[concepts/probabilistic-era-software]]"
-  - "[[concepts/bitter-lesson]]"
+  - "[[concepts/rich-suttons-bitter-lesson]]"
 sources:
   - https://www.swyx.io/software-3-0
 ---
@@ -40,7 +40,7 @@ sources:
 ## Lineage & Successors
 
 - **Software 3.0** (Karpathy, 2025 "Software is changing" / YC AI Startup School): prompts in natural language as programs written to the LLM "computer"; the LLM as a new OS. Many treat 3.0 as a special case of 2.0 (LLMs being the ultimate Software 2.0 artifact). See [[entities/karpathy-ideas]].
-- Related wiki framing: [[concepts/probabilistic-era-software]], [[concepts/bitter-lesson]] (the data/compute side of the same bet), [[concepts/agent-generated-software]].
+- Related wiki framing: [[concepts/probabilistic-era-software]], [[concepts/rich-suttons-bitter-lesson]] (the data/compute side of the same bet), [[concepts/agent-generated-software]].
 
 ## Graph Structure Query
 

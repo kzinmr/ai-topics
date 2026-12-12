@@ -62,7 +62,7 @@ Evans notes a significant **boom in consulting and services around AI adoption**
 - [[entities/lenny]] — Host of Lenny's Podcast, interviewed Evans (May 2026)
 - [[concepts/ai-economic-impact]] — Evans' key framings on AI economics: Jevons paradox, task vs job, value accrual
 - [[entities/marc-andreessen]] — Co-founder of a16z, former colleague at the firm
-- [[concepts/ai-adoption]] — AI adoption dynamics and barriers
+- [[concepts/ai-adoption-org-design]] — AI adoption dynamics and barriers
 
 ## Sources
 

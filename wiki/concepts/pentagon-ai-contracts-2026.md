@@ -37,4 +37,4 @@ The Pentagon's exclusion of Anthropic despite its leading technical capabilities
 - [[entities/anthropic]] — Anthropic's safety-first stance
 - [[entities/openai]] — OpenAI government contracts
 - [[concepts/security-and-governance/ai-safety]] — AI safety debates
-- [[concepts/ai-governance]] — AI governance frameworks
+- [[concepts/security-and-governance]] — AI governance frameworks

@@ -57,6 +57,6 @@ As organizations scale from a handful of agents to thousands built by different 
 
 - [[concepts/multi-agents/agent-orchestration]]
 - [[concepts/ai-operating-model]]
-- [[concepts/enterprise-ai]]
+- [[concepts/enterprise-ai-operating-model]]
 - [[concepts/governance]]
 - [[entities/openai-deployment-company]]

@@ -75,5 +75,5 @@ ADK 2.0 competes in the rapidly growing agent framework space alongside [[entiti
 - [[concepts/gemini/gemini-enterprise-agent-platform]] — Google Cloud's enterprise agent platform
 - [[entities/microsoft-agent-framework]] — Microsoft's competing agent framework
 - [[concepts/multi-agents/multi-agent]] — Multi-agent AI systems
-- [[concepts/agent-framework]] — AI agent frameworks landscape
-- [[concepts/agent-architecture]] — Agent architecture patterns
+- [[concepts/agent-harnesses]] — AI agent frameworks landscape
+- [[concepts/ai-agent-architecture]] — Agent architecture patterns

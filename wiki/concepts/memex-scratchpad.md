@@ -30,7 +30,7 @@ related:
 
 > **MemEx** gives LLM agents a **typed Python kernel** (scratchpad) that persists across turns. Tool outputs land as Python objects in scope — only `print()` stdout enters the context window. This replaces JSON/XML tool calling with **code-as-action**, lifting accuracy and cutting token cost on enterprise tasks.
 
-Developed by **Databricks AI Research Team** (Baheti, Toshniwal, Singhvi, et al., May 2026), MemEx extends the [[concepts/coding-agents/codeact|CodeAct]] paradigm with persistent scope, typed returns, and sub-agent primitives — dropping directly into existing [[concepts/agent-architecture|ReAct-style]] agent frameworks.
+Developed by **Databricks AI Research Team** (Baheti, Toshniwal, Singhvi, et al., May 2026), MemEx extends the [[concepts/coding-agents/codeact|CodeAct]] paradigm with persistent scope, typed returns, and sub-agent primitives — dropping directly into existing [[concepts/ai-agent-architecture|ReAct-style]] agent frameworks.
 
 ## Core Problem
 

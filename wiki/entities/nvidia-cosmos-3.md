@@ -30,7 +30,7 @@ Cosmos 3 represents a convergence point where generative AI meets robotics and e
 Cosmos 3 generates photorealistic synthetic video data for training perception systems. Unlike general-purpose video generators, Cosmos videos are physics-aware and can serve as training data for downstream robotics models.
 
 ### 2. World Models
-The platform learns internal representations of physical dynamics — how objects move, interact, and respond to forces. These [[concepts/world-models|world models]] enable:
+The platform learns internal representations of physical dynamics — how objects move, interact, and respond to forces. These [[concepts/world-model-taxonomy|world models]] enable:
 - Physics-grounded simulation for robotics training
 - Counterfactual reasoning ("what would happen if...")
 - Long-horizon planning in physical environments
@@ -71,7 +71,7 @@ NVIDIA's competitive advantage is its GPU hardware ecosystem — Cosmos models a
 
 ## Related Pages
 - [[entities/nvidia]] — NVIDIA corporate entity
-- [[concepts/world-models]] — World model concept in AI
+- [[concepts/world-model-taxonomy]] — World model concept in AI
 - [[concepts/physical-ai]] — Physical AI and embodied intelligence
 - [[concepts/robotics]] — Robotics in AI
 - [[concepts/video-generation]] — AI video generation landscape

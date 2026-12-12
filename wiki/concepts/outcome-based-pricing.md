@@ -55,7 +55,7 @@ Outcome-Based Pricing is a pricing model that charges based on **actual results 
 ## Implications
 
 - **Revenue directly tied to actual business value**: Customer success directly drives vendor revenue.
-- **Robust evaluation infrastructure is essential**: Infrastructure for accurately measuring and verifying outcomes is required. [[agent-evaluation]] and [[observability]] become core components.
+- **Robust evaluation infrastructure is essential**: Infrastructure for accurately measuring and verifying outcomes is required. [[concepts/evaluation/agent-evaluation-methodology]] and [[observability]] become core components.
 - **SaaS vendor incentives align with customer success**: Shift from motivation to increase seat count to motivation to maximize outcomes.
 - **Mechanisms for auditing and verifying outcomes are needed**: Requires defining what constitutes "resolved" or "completed" and third-party verification.
 
@@ -69,5 +69,5 @@ Outcome-Based Pricing is a pricing model that charges based on **actual results 
 
 - [[concepts/saas-agent-era]] — Structural changes in SaaS during the AI Agent era
 - [[concepts/service-as-software]] — Evolution from software to service delivery
-- [[enterprise-ai]] — Overview of enterprise AI adoption
-- [[agent-evaluation]] — Agent evaluation infrastructure design
+- [[concepts/enterprise-ai-operating-model]] — Overview of enterprise AI adoption
+- [[concepts/evaluation/agent-evaluation-methodology]] — Agent evaluation infrastructure design

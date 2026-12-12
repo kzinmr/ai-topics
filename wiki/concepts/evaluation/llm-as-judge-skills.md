@@ -9,7 +9,7 @@ sources:
   - "[[raw/articles/2026-05-xx_github_llm-as-judge-skills]]"
 related:
   - "[[concepts/context-engineering|Context Engineering]]"
-  - "[[concepts/evaluation]]"
+  - "[[concepts/evaluation/_index]]"
   - "[[concepts/agent-skills]]"
 ---
 # LLM-as-Judge Skills

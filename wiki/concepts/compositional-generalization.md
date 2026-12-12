@@ -97,7 +97,7 @@ The [[concepts/mismanaged-geniuses-hypothesis|MGH]] argues that tasks humans car
 > "Scaling data will remain the biggest driver of progress, but the machinery that we feed that data into and its inductive biases are what will determine the coefficients of that scaling."
 > — Zhang & Khattab (2026)
 
-The argument is NOT to impose problem-specific programmatic strategies (which would violate the [[concepts/bitter-lesson|Bitter Lesson]]). Instead: the harness architecture itself should be designed so that end-to-end RL training can discover generalizable decomposition strategies. The harness provides the **scalable inductive bias**; RL provides the learning signal.
+The argument is NOT to impose problem-specific programmatic strategies (which would violate the [[concepts/rich-suttons-bitter-lesson|Bitter Lesson]]). Instead: the harness architecture itself should be designed so that end-to-end RL training can discover generalizable decomposition strategies. The harness provides the **scalable inductive bias**; RL provides the learning signal.
 
 ## Related
 
@@ -106,5 +106,5 @@ The argument is NOT to impose problem-specific programmatic strategies (which wo
 - [[entities/alex-zhang]] — First author
 - [[concepts/mismanaged-geniuses-hypothesis]] — MGH thesis
 - [[concepts/context-engineering/context-rot]] — Why naive harnesses fail
-- [[concepts/bitter-lesson]] — Scaling vs. design tension
+- [[concepts/rich-suttons-bitter-lesson]] — Scaling vs. design tension
 - [[entities/omar-khattab]] — Co-author

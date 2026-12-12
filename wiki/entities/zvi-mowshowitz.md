@@ -95,6 +95,6 @@ Key views:
 
 - [[concepts/security-and-governance/ai-safety]] — Zvi covers AI safety extensively
 - [[entities/anthropic]] — Primary subject of model welfare coverage
-- [[ai-governance]] — Covers AI policy and regulation
+- [[concepts/security-and-governance]] — Covers AI policy and regulation
 - [[model-welfare]] — Concept Zvi tracks closely
 - [[existential-risk]] — Background interest from rationality community

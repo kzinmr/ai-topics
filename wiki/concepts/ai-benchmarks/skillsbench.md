@@ -54,4 +54,4 @@ SkillsBench uses a structured evaluation framework within the BenchFlow ecosyste
 
 ## Connections to Other Wiki Concepts
 
-SkillsBench addresses a fundamental question in [[agent-evaluation]]: can agents genuinely learn new capabilities, or do they merely apply existing knowledge? This connects to broader [[concepts/ai-agents]] research on adaptability and generalization. As part of the BenchFlow ecosystem alongside [[concepts/ai-benchmarks/clawsbench]], SkillsBench contributes to a comprehensive view of agent capabilities that feeds into aggregated evaluations like [[concepts/ai-benchmarks/hal-leaderboard]].
+SkillsBench addresses a fundamental question in [[concepts/evaluation/agent-evaluation-methodology]]: can agents genuinely learn new capabilities, or do they merely apply existing knowledge? This connects to broader [[concepts/ai-agents]] research on adaptability and generalization. As part of the BenchFlow ecosystem alongside [[concepts/ai-benchmarks/clawsbench]], SkillsBench contributes to a comprehensive view of agent capabilities that feeds into aggregated evaluations like [[concepts/ai-benchmarks/hal-leaderboard]].

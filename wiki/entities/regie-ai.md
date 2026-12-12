@@ -102,4 +102,4 @@ The context graph becomes a competitive moat: the more deals processed, the smar
 - [[entities/maximor]] — AI agent startup automating finance/accounting workflows.
 - [[entities/arize]] — AI observability platform for monitoring agent decision quality.
 - [[concepts/ai-agents]] — AI agent infrastructure and frameworks.
-- [[enterprise-ai]] — Enterprise AI adoption and integration patterns.
+- [[concepts/enterprise-ai-operating-model]] — Enterprise AI adoption and integration patterns.

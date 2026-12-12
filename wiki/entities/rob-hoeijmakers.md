@@ -43,5 +43,5 @@ Rob Hoeijmakers is a Dutch web strategist and AI governance writer who runs the 
 ## See Also
 
 - [[concepts/security-and-governance/model-cards-system-cards]] — His analysis of model/system cards as transparency documents
-- [[concepts/ai-governance]] — Broader governance landscape
+- [[concepts/security-and-governance]] — Broader governance landscape
 - [[concepts/ai-transparency]] — Transparency practices in AI

@@ -101,11 +101,11 @@ Analysis of enterprise adoption patterns comparing OpenAI and Anthropic based on
 
 ## Related Concepts
 
-- [[enterprise-ai]] - Enterprise AI adoption strategies
+- [[concepts/enterprise-ai-operating-model]] - Enterprise AI adoption strategies
 - [[competitive-dynamics]] - AI industry competitive dynamics
 - [[entities/openai]] - OpenAI company and products
 - [[entities/anthropic]] - Anthropic company and products
-- [[ai-adoption]] - AI adoption patterns and strategies
+- [[concepts/ai-adoption-org-design]] - AI adoption patterns and strategies
 - [[business-model]] - AI business models and pricing
 
 ## References

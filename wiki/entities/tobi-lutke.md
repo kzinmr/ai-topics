@@ -146,7 +146,7 @@ In his 2018 essay "The Future Role of Human Excellence," Lütke used the Kasparo
 
 - [[concepts/river-ai-agent]] — Shopify's internal AI agent
 - [[entities/jaya-gupta]] — Organizational moat theory (Shopify as institutional invention)
-- [[concepts/ai-coding]] — AI-assisted coding
+- [[concepts/coding-agents]] — AI-assisted coding
 - [[concepts/vibe-coding]] — Vibe coding paradigm
 - [[entities/shopify]] — Shopify (referenced entity — create if not exists)
 

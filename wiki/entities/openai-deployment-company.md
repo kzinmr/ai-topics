@@ -84,5 +84,5 @@ This "feeding deployment insights back into the product" cycle is the strategic 
 - [[entities/openai]]
 - [[entities/anthropic]]
 - [[concepts/ai-operating-model]]
-- [[concepts/enterprise-ai]]
-- [[concepts/ai-adoption]]
+- [[concepts/enterprise-ai-operating-model]]
+- [[concepts/ai-adoption-org-design]]

@@ -61,7 +61,7 @@ The term was popularized by [LangChain's introduction of Ambient Agents](https:/
 
 - **[[autonomous-agents]]** — Ambient agents are a specific deployment pattern of autonomous agents, emphasizing asynchronous background operation
 - **[[concepts/human-in-the-loop]]** — Ambient agents use a "thin" HITL pattern: human approves, doesn't co-pilot
-- **[[agent-architecture]]** — Ambient agents require durable execution, state persistence, and multi-surface communication
+- **[[concepts/ai-agent-architecture]]** — Ambient agents require durable execution, state persistence, and multi-surface communication
 - **[[concepts/ai-agents]]** — The broader category; ambient agents represent the operational/deployment paradigm
 
 ## Open Questions

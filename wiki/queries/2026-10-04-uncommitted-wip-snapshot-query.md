@@ -393,7 +393,7 @@ index a67d741b..23e3f7c6 100644
 @@ -15,7 +15,7 @@ sources:
  related_concepts:
    - "[[concepts/ai-benchmarks/_index]]"
-   - "[[concepts/agent-evaluation]]"
+   - "[[concepts/evaluation/_index]]"
 -  - "[[concepts/ai-benchmarks/swe-bench]]"
 +  - "[[concepts/ai-benchmarks/swe-bench]]"
    - "[[entities/epoch-ai]]"
@@ -829,7 +829,7 @@ index b30cad9e..dd42c08b 100644
  
  The framework is named after Aaron Burr — a deliberate reference to the musical *Hamilton*, as Burr builds on **Hamilton**, DagWorks' micro-framework for defining typed dataflows. The naming convention (Hamilton → Burr) reflects Burr's architectural lineage: where Hamilton provides the data transformation layer, Burr adds the state-machine execution layer for agentic decision-making.
  
-@@ -108,6 +108,6 @@ This mirrors a broader debate in the [[agent-framework]] ecosystem: whether fram
+@@ -108,6 +108,6 @@ This mirrors a broader debate in the [[concepts/agent-harnesses]] ecosystem: whether fram
  ## See Also
  
  - [[concepts/langgraph]] — LangChain's event-driven agent orchestration framework
@@ -1192,7 +1192,7 @@ index 741d76dc..6a9e5a4f 100644
  - [[concepts/mismanaged-geniuses-hypothesis]] — MGH thesis
 -- [[concepts/context-engineering/context-rot]] — Why naive harnesses fail
 +- [[concepts/context-engineering/context-rot]] — Why naive harnesses fail
- - [[concepts/bitter-lesson]] — Scaling vs. design tension
+ - [[concepts/rich-suttons-bitter-lesson]] — Scaling vs. design tension
  - [[entities/omar-khattab]] — Co-author
 diff --git a/wiki/concepts/comprehensive-ai-services.md b/wiki/concepts/comprehensive-ai-services.md
 index 15a433d2..fa97f2c2 100644
@@ -1219,7 +1219,7 @@ index aed282c6..e07cc224 100644
 +- [[concepts/context-engineering/context-compression|Context Compression]] — techniques for reducing token usage
  - [[concepts/progressive-disclosure|Progressive Disclosure]] — UX pattern of revealing complexity on demand
  - [[concepts/prompt-caching|Prompt Caching]] — infrastructure-level caching of prompt prefixes
- - [[concepts/agent-architecture|Agent Architecture]] — structural patterns for AI agents
+ - [[concepts/ai-agent-architecture|Agent Architecture]] — structural patterns for AI agents
 diff --git a/wiki/concepts/custom-ai-silicon.md b/wiki/concepts/custom-ai-silicon.md
 index 36b410fc..bf929114 100644
 --- a/wiki/concepts/custom-ai-silicon.md
@@ -1821,7 +1821,7 @@ index 354c35b0..49e5c8ba 100644
 +- [[concepts/security-and-governance/ai-safety]] — the safety implications of LLM-generated code in critical infrastructure
  - [[concepts/open-source-licensing]] — the unsettled legal status of AI-generated code copyright
  - [[concepts/ai-assisted-development]] — the practical reality of developers already using LLMs daily
- - [[concepts/ai-governance]] — broader governance frameworks for AI in organizations
+ - [[concepts/security-and-governance]] — broader governance frameworks for AI in organizations
 diff --git a/wiki/concepts/openai/frontier-governance-framework.md b/wiki/concepts/openai/frontier-governance-framework.md
 index f0b7ecf5..4b2577d6 100644
 --- a/wiki/concepts/openai/frontier-governance-framework.md
@@ -1829,7 +1829,7 @@ index f0b7ecf5..4b2577d6 100644
 @@ -51,6 +51,6 @@ OpenAI expects the framework to continue evolving as:
  ## Related Pages
  - [[concepts/security-and-governance/ai-safety]] — Broader AI safety landscape
- - [[ai-governance]] — AI governance frameworks and regulation
+ - [[concepts/security-and-governance]] — AI governance frameworks and regulation
 -- [[OpenAI]] — Company behind the framework
 -- [[Anthropic]] — Competitor with comparable safety frameworks
 -- [[EU-AI-Act]] — Key regulatory driver
@@ -1951,7 +1951,7 @@ index c9e84e43..7dd10d1e 100644
 +- [[concepts/ai-benchmarks/bfcl-v3]] — Berkeley Function Calling Leaderboard (BFCL) benchmark
  - [[concepts/deepseek-r1]] — DeepSeek-R1 reasoning model (uses GRPO for reasoning)
  - [[entities/bespoke-labs]] — Bespoke Labs, the research lab behind this work
- - [[concepts/agent-evaluation]] — Agent evaluation methodologies
+ - [[concepts/evaluation/_index]] — Agent evaluation methodologies
 diff --git a/wiki/concepts/post-training/on-policy-distillation.md b/wiki/concepts/post-training/on-policy-distillation.md
 index e29a1df5..31320f37 100644
 --- a/wiki/concepts/post-training/on-policy-distillation.md
@@ -2301,7 +2301,7 @@ index 5bc4d783..ccf38b89 100644
  
 -- **Vector DB economics**: recall/latency/memory trade-offs at billion-vector scale are decided by quantizer choice, not index topology alone — see [[concepts/vector-databases]].
 +- **Vector DB economics**: recall/latency/memory trade-offs at billion-vector scale are decided by quantizer choice, not index topology alone — see [[concepts/vector-databases]].
- - **LLM inference crossover**: the same residual-quantization primitives underpin KV-cache and weight quantization, so quantizer results migrate directly between retrieval and serving stacks (cf. [[concepts/inference-optimization]]-adjacent topics like llama.cpp GGUF quant ladders).
+ - **LLM inference crossover**: the same residual-quantization primitives underpin KV-cache and weight quantization, so quantizer results migrate directly between retrieval and serving stacks (cf. [[concepts/llm-inference-optimization-performance]]-adjacent topics like llama.cpp GGUF quant ladders).
  - **Standardization precedent**: VQ-bench follows the pattern of unifying evaluation when a literature fragments (FAISS's TREC tests for ANN, lm-eval-harness for models). Expect its pipeline grammar to become the default vocabulary.
  
 diff --git a/wiki/concepts/wheelhouse.md b/wiki/concepts/wheelhouse.md
@@ -2337,7 +2337,7 @@ index a9a129ac..7564828a 100644
 @@ -58,8 +58,8 @@ A unified **control plane** provides full visibility and management. Everything
  ## Related
  - [[concepts/agent-platform]] — AI agent platforms
- - [[concepts/agent-framework]] — Agent development frameworks
+ - [[concepts/agent-harnesses]] — Agent development frameworks
 -- [[concepts/harness-engineering/agent-runtime]] — Agent runtime environments
 -- [[concepts/agent-observability]] — Agent monitoring and tracing
 +- [[concepts/harness-engineering/agent-runtime]] — Agent runtime environments
@@ -2493,8 +2493,8 @@ index 123ea9ea..7e8e39fa 100644
  
  North Automations is available to all North customers.
  
--[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai]] | [[concepts/workflow-automation]]
-+[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai]] | [[concepts/workflow-automation]]
+-[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai-operating-model]] | [[concepts/workflow-automation]]
++[[concepts/multi-agents/agent-team-swarm]] | [[concepts/mcp]] | [[concepts/enterprise-ai-operating-model]] | [[concepts/workflow-automation]]
  
  **Source:** [[raw/articles/2026-07-28_cohere_introducing-north-automations-ai-workflows]]
  
@@ -2953,8 +2953,8 @@ index c1fe97d6..52e4cb3d 100644
  
  LangChain Labs collaborated with **Fireworks AI** on a study fine-tuning **Qwen-3.5-35B** to detect *Perceived Error* — situations where a user *believes* the assistant made a mistake, judged from production traces on LangSmith. The work demonstrates that small, fine-tuned models can match or exceed frontier LLMs as evaluators at **10-100x lower cost**.
  
--See also: [[concepts/evaluation/llm-as-judge]], [[concepts/evaluation]].
-+See also: [[concepts/evaluation/llm-as-judge]], [[concepts/evaluation]].
+-See also: [[concepts/evaluation/llm-as-judge]], [[concepts/evaluation/_index]].
++See also: [[concepts/evaluation/llm-as-judge]], [[concepts/evaluation/_index]].
  
  ### Key Findings
  
@@ -3222,7 +3222,7 @@ index 2f7ada66..d5f058bd 100644
  - [[entities/autogen]] — Microsoft AutoGen framework
 -- [[concepts/semantic-kernel]] — Microsoft Semantic Kernel
 +- [[concepts/semantic-kernel]] — Microsoft Semantic Kernel
- - [[concepts/agent-framework]] — AI agent frameworks landscape
+ - [[concepts/agent-harnesses]] — AI agent frameworks landscape
 diff --git a/wiki/entities/microsoft-ai-team.md b/wiki/entities/microsoft-ai-team.md
 index 894e4877..d263b358 100644
 --- a/wiki/entities/microsoft-ai-team.md
@@ -3356,7 +3356,7 @@ index f66b229c..1c9ca451 100644
 -- [[concepts/osworld]] — OSWorld benchmark for computer use agents
 +- [[concepts/ai-benchmarks/osworld]] — OSWorld benchmark for computer use agents
  - [[concepts/browser-automation]] — Browser automation agents
- - [[concepts/agent-architecture]] — Agent architecture patterns
+ - [[concepts/ai-agent-architecture]] — Agent architecture patterns
  - [[concepts/ai-agents]] — AI agents overview
 diff --git a/wiki/entities/polar-prorl-agent-server.md b/wiki/entities/polar-prorl-agent-server.md
 index b573450a..db339924 100644
@@ -3664,7 +3664,7 @@ index f7281cf0..d9de033e 100644
 -- [[concepts/inference/sglang]] — 17 references
 +- [[concepts/security-and-governance/ai-safety]] — 17 references
 +- [[concepts/inference/sglang]] — 17 references
- - [[concepts/agent-evaluation]] — 16 references
+ - [[concepts/evaluation/_index]] — 16 references
  - [[concepts/agent-memory]] — 15 references
  - [[concepts/ai-benchmarks/hal-leaderboard]] — 15 references
 @@ -93,7 +93,7 @@ sources: []

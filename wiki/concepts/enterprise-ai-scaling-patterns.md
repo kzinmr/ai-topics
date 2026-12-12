@@ -98,7 +98,7 @@ The direction of travel is consistent: organizations are moving beyond individua
 ## Related Concepts
 
 - [[concepts/ai-adoption-patterns]] — General patterns for AI adoption
-- [[concepts/ai-governance]] — Governance frameworks for AI
+- [[concepts/security-and-governance]] — Governance frameworks for AI
 - [[concepts/human-in-the-loop]] — Human oversight in AI workflows
 - [[entities/openai]] — OpenAI's enterprise AI initiatives
 - [[entities/anthropic]] — Anthropic's enterprise AI approach

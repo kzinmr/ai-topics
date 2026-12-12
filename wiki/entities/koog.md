@@ -52,7 +52,7 @@ Opus 4.7, GPT-5.5/5.5 Pro, DeepSeek V4 Flash/Pro, Kimi K2.5, MiniMax 2.5, Gemma 
 ## Related Concepts
 
 - [[concepts/ai-agents]] — AI agent architectures
-- [[concepts/agent-framework]] — agent framework ecosystem
+- [[concepts/agent-harnesses]] — agent framework ecosystem
 - [[entities/jetbrains]] — JetBrains company
 - [[entities/microsoft-agent-framework]] — Microsoft's agent framework
 - [[entities/google-adk]] — Google Agent Development Kit

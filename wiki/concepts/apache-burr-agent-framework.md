@@ -103,7 +103,7 @@ When featured on Hacker News (June 10, 2026, 227 points), the discussion reveale
 
 **Comparison discourse**: Commenters compared Burr to StrandsAgents, AWS Bedrock + Serverless Agent Core, and debated whether the Apache governance model is an advantage or liability for a fast-moving AI framework.
 
-This mirrors a broader debate in the [[agent-framework]] ecosystem: whether frameworks add necessary structure for production reliability or just add abstraction overhead to fundamentally simple agent loops.
+This mirrors a broader debate in the [[concepts/agent-harnesses]] ecosystem: whether frameworks add necessary structure for production reliability or just add abstraction overhead to fundamentally simple agent loops.
 
 ## See Also
 

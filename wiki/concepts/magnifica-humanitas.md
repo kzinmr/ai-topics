@@ -97,7 +97,7 @@ The encyclical explicitly positions itself within the tradition of Catholic Soci
 - [[entities/chris-olah]] — Anthropic co-founder who spoke at the encyclical's presentation
 - [[entities/anthropic]] — AI safety lab co-founded by Olah
 - [[concepts/security-and-governance/ai-safety]] — the broader safety research ecosystem
-- [[ai-governance]] — regulatory and governance frameworks for AI
+- [[concepts/security-and-governance]] — regulatory and governance frameworks for AI
 - [[concepts/mechanistic-interpretability]] — Olah's primary research field
 - [[entities/jack-clark]] — Anthropic co-founder focused on AI policy
 - [[entities/dean-ball]] — AI policy analyst, "Mythos" governance framework

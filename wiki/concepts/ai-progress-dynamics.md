@@ -85,7 +85,7 @@ This model explains why:
 ## Related Concepts
 
 - [[concepts/scaling-laws]] — The relationship between compute/resources and model capability
-- [[concepts/bitter-lesson]] — Rich Sutton's thesis that general methods leveraging compute win
+- [[concepts/rich-suttons-bitter-lesson]] — Rich Sutton's thesis that general methods leveraging compute win
 - [[concepts/tool-use-tax]] — Performance degradation from tool-calling protocol overhead
 - [[concepts/coding-agents/ai-coding-reliability]] — Measurement of AI coding agent performance
 - [[concepts/evaluation/ai-evals]] — Frameworks for evaluating AI model capabilities
