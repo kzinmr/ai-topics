@@ -1,3 +1,19 @@
+## [2026-12-12] auto-fix | wiki health: YAML frontmatter + index count
+
+### Changes
+- Fixed simon-willison.md frontmatter: quoted sources_addendum value (contained unescaped `: ` → YAML mapping error)
+- index.md: Queries header count 74→75 (stale, 75 actual entries, no dups)
+
+### Verified clean (no action needed)
+- index.md: 0 pipe/line-number/triple-bracket/space-prefix corruption; validate_index.py pass
+- L2 pipe-prefix (entities+concepts): 0; triple brackets: 0
+- Full-wiki frontmatter YAML scan: 0 genuine parse errors
+- Frontmatter presence + sources field: 0 missing
+- Ghost entries (index→fs, recursive): 0
+- Orphan pages (fs→index): 0; all section header counts correct
+
+---
+
 # Wiki Log
 ## [2026-12-12] watchdog | auto-fix | alias 10 missing hub targets, hub-link top orphan
 
