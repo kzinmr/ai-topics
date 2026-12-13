@@ -1,5 +1,16 @@
 # Wiki Log
 
+## [2026-12-13] x-accounts-scan | ingest — Sero Bible reader PWA
+
+### Changes
+- `raw/articles/bible.sybilsolutions.ai--bible--3843b172.md`: new raw article (client-rendered SPA; reconstructed from head meta + HTML source + X card).
+- `entities/sero.md`: added "Bible Reader (Sybil Solutions, December 2026)" section under Core Ideas; bumped `updated:` to 2026-12-13.
+
+### Context
+- Scan: 84 tracked → 11 selected → 1 new post (@0xsero reply linking bible.sybilsolutions.ai). Non-AI but on-theme (Freedom Tech / local-first personal software from a tracked account).
+
+---
+
 ## [2026-12-13] watchdog | auto-fix — hub-link MOPD orphan; blog chain = 503 transient (report-only)
 
 ### Changes

@@ -5,7 +5,7 @@ sources:
   - https://github.com/0xsero/local-ai-registry
   - https://plugins.omarchy.org/plugin.html?id=sero.local-ai
 created: 2026-04-24
-updated: 2026-10-13
+updated: 2026-12-13
 type: entity
 ---
 
@@ -211,6 +211,17 @@ On March 20, 2026, Sero published [**"Open Source must win."**](https://x.com/0x
 **Funding ask**: Open call for donations at [donate.sybilsolutions.ai](https://donate.sybilsolutions.ai) — all funds go to compute for local AI research. Everything stays open source, no exceptions. Also seeking research collaborators and signal boosters.
 
 This manifesto crystallizes his "Freedom Tech" philosophy into a concrete decade-long roadmap.
+
+### Bible Reader (Sybil Solutions, December 2026)
+
+Sero shipped [**bible.sybilsolutions.ai**](https://bible.sybilsolutions.ai) — a "quiet," ad-free, local-first Bible reader PWA. This is his "Freedom Tech" / personal-software ethos applied outside AI: a non-engagement-optimized reading app where what you read, mark, and write stays on your device.
+
+- **22 translations in 13 languages**, including the wider canon (deuterocanonical books), plus a daily-verse mode.
+- **Local by default** — no account needed; highlights and notes stay on-device. Optional **private sync** for cross-device use, plus **friends & reading clubs** ("fellowship") for group reading.
+- Built as an installable vanilla-JS PWA (`boot/main/core/sync/fellowship/data/pages/sheets/pwa` modules), phone-first, self-hosted Literata + Inter (SIL OFL) typography, following the sybilsolutions.ai house style.
+- Consistent with his stated "Rules for Sanity" (avoid short-form content, read physical books) — a deliberate counter to engagement-optimized apps.
+
+Announced via X reply on Dec 13, 2026. Source: [[raw/articles/bible.sybilsolutions.ai--bible--3843b172]]
 
 ### Digital Wellness
 > "YouTube shorts and short in general are a cancer... @YouTube add a feature to disable this, it's genuine garbage that destroys the mind and soul."
