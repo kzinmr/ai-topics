@@ -40,10 +40,15 @@ The 4 superseded local skills were archived to `~/.hermes/skills/.archive/` with
 `code-quality` (⊂ requesting-code-review + systematic-debugging, 80% line coverage),
 `planning-and-execution` (⊂ writing-plans + subagent-driven-development, 54%),
 `kanban` (⊂ kanban-orchestrator + kanban-worker, 96%), `hermes-repo-sync`
-(⊂ skill-management, which lists it as related). Pre-flight passed: no cron jobs,
+`kanban` (⊂ kanban-orchestrator + kanban-worker, 96%), `hermes-repo-sync` (⊂ skill-management, which lists it as related). Pre-flight passed: no cron jobs,
 config.yaml, or AGENTS.md references. New steady state: **Managed 77 / Unmanaged 1 /
 Builtin 71**. The 1 remaining unmanaged (`yuanbao`) is disabled Yuanbao-gateway
 plumbing with tools absent from this profile — leave it, never promote.
+**Verified 2026-12-13**: `yuanbao` ships as a builtin at `/opt/hermes/skills/yuanbao/`
+(tools at `/opt/hermes/tools/yuanbao_tools.py`); the local copy at
+`~/.hermes/skills/yuanbao/SKILL.md` is that builtin minus one `platforms:` frontmatter
+line — a stale duplicate, NOT an authoring candidate. It appears "unmanaged" only
+because the classifier counts local copies against the git-managed set. Leave it alone.
 If this job reports the old 5-item unmanaged list again, the archive was reverted;
 restore it rather than re-triaging.
 
