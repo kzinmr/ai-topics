@@ -4759,3 +4759,6 @@ research-grade pages from genuinely uncovered material:
 - Scan: 17 new articles across 12 blogs (run 20261213T100032Z). 15 saved by automated ingest; 3 false-negatives recovered (2x OpenAI News `<article>`-region, 1x Willison link-blog); 2 AI Engineer YouTube talks left to youtube-content skill.
 - Highlights: OpenAI "Introducing GPT-6.3 Astra" (new flagship; Terminal-Bench 4.1 67.3%, Vals Code Migration 89.6%, +audio/motion perception, 3x usage/25% faster serving), "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs" (Daybreak/Codex agentic workflow, ~8x vs 2025), Sierra "Unity: Bring your own harness", leehanchung "Claude Destroyed the Culture of My Bakery", seangoedecke "Software bugs are socially constructed", arns "Debugging Routers", Willison datasette-auth-atproto 0.1 + Bluesky sign-in (Advent Day 12).
 - Raw articles: 18 in `raw/articles/`. Report: `inbox/rss-scans/daily-scan-2026-12-13.md`. Checkpoints patched (supplemental.extra_saved x3).
+
+## 2026-12-13 10:15 UTC — blog-ingest (hot-post cross-check)
+- Cross-checked morning hot-post 2026-12-13 09:30: Topology by Example (DRMacIver) anchor unaffected; morning batch predated OpenAI GPT-6.3 Astra announcement, so no competing NJ≥4 story at delivery time.
