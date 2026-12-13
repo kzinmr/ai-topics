@@ -4750,3 +4750,7 @@ research-grade pages from genuinely uncovered material:
 - Scanned 11/84 tracked X accounts (request budget 12); 1 new substantive post: Philipp Schmid (@_philschmid) pointing at https://huggingface.co/j-raghavan/s1-gemma4-26b-decision.
 - Saved raw model card to `raw/articles/huggingface.co--j-raghavan-s1-gemma4-26b-decision--b3f1c0a2.md`.
 - Updated `concepts/system-one-models.md`: new section "s1: an open calibrated System One on Gemma 4 (2026-12-07, community)" — Gemma 4 26B-A4B-it LoRA on 101,470 typed decision rows; JevBench 0.808/0.817 vs closed Jev 1.13 0.835/0.856; 45/53 prompt injections caught with 0 false alarms; McNemar p=0.0005 vs untuned base; vLLM FP8 median 27 ms/decision.
+
+## 2026-12-13 00:30 UTC — hot-post 09:30 JST (morning)
+- Delivered: `inbox/trending-reports/hot-post-2026-12-13-0930.md` — Topology by Example (concepts/topology-by-example, entities/drmaciver) as the anchor, contrasted with three 2026-H2 AI-mathematics tracks (Astra conjecture solving / Fable 5.2 1000-agent FLT / dense formalised corpora).
+- Sources: topologybyexample.com, DRMacIver/topology-by-example, blog post 2026-12-12. Checks: NO_SLOP_FOUND / 0 wikilink MISS (9 unique links) / NO_TYPO.
