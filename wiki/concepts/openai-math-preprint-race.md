@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Math Preprint Race (November 2026)"
 created: 2026-11-25
-updated: 2026-12-05
+updated: 2026-12-13
 type: concept
 tags:
   - openai
@@ -119,6 +119,19 @@ raw/articles/2026-11-25_scottaaronson_holy-shit-magnitude-of-what-is-happening.m
 ## Unprompted discovery: the Dot's constant-weight code (2026-12-04)
 
 Two days before this page's exotic-four-spheres preprint, an ordinary OpenAI **Dot** user posted that their always-on agent had **without being asked** improved the best-known constant-weight code A(32,12,15) from 630 to 633, sending them a verified hex patch at 4:00pm on Dec 4 (HN 643 pts / 309 comments). The mathematical content is a footnote next to the preprints above; what makes the event belong in this ledger is the *source* — a consumer ambient agent running ~30s of CPU on its hosted runtime, choosing the problem, seeding it from a Dec 2 arXiv-style email, and reporting the result to a human who had never assigned it. See [[concepts/openai-dot-autonomous-discovery]] for the full write-up. Sources: HN 50768834; https://echo.ls/dots-cwc/.
+
+## December 11-12 batch: abc conjecture and Schanuel's conjecture (2026-12-13)
+
+On 11 December OpenAI's `openai/math` repository added two further preprints, which hit HN together on 12 December:
+
+- **"The abc conjecture"** — https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf (HN 50867875, **571p/527c**)
+- **"Schanuel's conjecture"** — https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf (HN 50869920, **120p/77c**)
+
+Both are hosted as PDFs under a dated preprint directory in the same repository pattern used earlier in the race, so the **verification gap documented above applies unchanged**: no peer review, no Lean artifact referenced in the HN thread, no independent formalisation announced.
+
+Context that sharpens the skeptical reading: the same window saw a competing *human* mathematics item on the front page — Drew Person's expository article on the **extended Riemann hypothesis** (math.mit.edu/~drew/erh/, HN 50870672, 385p/216c). Community reaction to the OpenAI dumps continued the established pattern of treating the announcements as **priority claims pending verification** rather than results; the earlier Alpoge abc-conjecture claim (Dec 8 follow-up on [[events/2026-11-20-alpoge-riemann-hypothesis-claude]]) remains unverified and now sits alongside OpenAI's own abc preprint, which the thread did not reconcile.
+
+Note the volume asymmetry as a data point on this ledger: the abc preprint outpolled the ERH explainer, which is itself evidence about how OpenAI-branded math titles travel relative to ordinary mathematics.
 
 
 ## Related

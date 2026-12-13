@@ -2,7 +2,7 @@
 title: AI Slop
 type: concept
 created: 2026-05-25
-updated: 2026-12-03
+updated: 2026-12-13
 tags:
   - ai-slop
   - coding-agents
@@ -130,6 +130,14 @@ Its most quoted line is the **asymmetry thesis**: *"Slop is when we put less eff
 **HN pushback**: (a) the manifesto itself reads like slop / engagement bait and never defines slop up front; (b) by its definition Terry Tao's job of understanding AI-generated proofs would be "slop"; (c) reviewers reported working solutions — require the prompt/spec docs with the PR (openspec.dev, Zed's delta.dev conversation-layer version control), and ban large PRs outright.
 
 Raw: `raw/articles/2026-11-15_aie-no-ai-slop-manifesto.md`
+## December 2026: the "AI has cracked X" headline (UVB-76)
+
+A December 2026 post claiming **"AI has cracked Russia's doomsday radio"** (UVB-76 / The Buzzer) is a clean instance of the slop failure mode: real underlying work, inflated verb. The author rebuilt the *format* of UVB-76's coded transmissions from a 1986 Soviet radio manual, code tables published in appendices to Russian municipal decrees, and 3,759 hobbyist-logged messages — then headlined it as cracking, when the article itself states that message **meanings** are unread because they live in sealed paper packets. The HN thread (53p) rejected the framing near-unanimously; `ChuckMcM`: "'Cracked' is too strong an adjective, 'Collected known data into one post' doesn't sound as sexy though." `Smoosh` supplied the agency objection now standard for this genre: "AI didn't do the thing... Someone directed AI to spend a large amount of compute resources on some data analysis and text generation. That is what actually happened."
+
+What is notable is the **audience response**: unlike the 2023-era pattern, no one had to be talked out of the hype. Top-level comments dismantled it unprompted and cited a decade of prior HN threads on the same station. See [[concepts/uvb-76-ai-analysis-dec-2026]].
+
+Source: HN https://news.ycombinator.com/item?id=50869673; raw `raw/articles/2026-12-12_100toolkit_ai-cracked-uvb-76-buzzer--d90b32d27f53fbe3.md`.
+
 
 ## Related
 

@@ -1,3 +1,36 @@
+# Wiki Log
+
+## [2026-12-13] trending-topics | UVB-76 AI-crack case study, Porter inequality debate, ES compute-parity resolution, OpenAI math Dec-11 batch, RSI hill-climbing critique
+
+### New pages (2) + raw (2)
+- NEW `concepts/uvb-76-ai-analysis-dec-2026.md` — the December 2026 "AI has cracked Russia's doomsday radio" post (100toolkit, Erik Markus Kannike) as an AI-hype/slop case study. Public-material method: 1986 Soviet radio manual + Russian municipal civil-defence code tables (Vyshny Volochek 2018 start signal transliterated "Start 4212 3415", laid out identically to UVB-76's "SLAVYANKA 2823 0912"; same start signal in Yamal 2013, Chuvashia 2015, Aleksandrovsk 2015) + 3,759 hobbyist-logged messages. Drill cadence: 10-34 messages ~4x/year on Wednesdays, second week of Dec/Feb, late Jun/Aug; five drill messages end in a date counting down (month/2wk/3day/day-before/drill-day) at fixed Moscow times. Pre-registered forecast of the 9 Dec drill: 7 of 8 messages within 13 minutes. Article itself states meanings are unrecoverable (1979 Warsaw Pact directive: sealed packets). HN 50869673 (53p) near-unanimous rejection (p1anecrazy "AI wrote the post, but what did it crack?", adastra22, ChuckMcM "'Cracked' is too strong", yodon, Smoosh agency objection). Raw: `raw/articles/2026-12-12_100toolkit_ai-cracked-uvb-76-buzzer--d90b32d27f53fbe3.md`.
+- NEW `concepts/ai-income-inequality-debate-dec-2026.md` — Eduardo Porter (The Guardian, 11 Dec 2026): AI-era inequality is workers-vs-machines factor share, NOT skill-biased technical change (Katz-Murphy). Gini 0.347->0.417 1980-2007; CBO top-1% pre-tax share 9%->19% while bottom 80% shrank; SBTC as "moral salve" / legitimacy device -> its failure is a policy-supply problem. Exposed jobs already high-skill (CS, radiology). HN 50860283 (69p): nullc access-control framing, freddealmeida doomer litany, crypto sub-thread rebutted on adoption. confidence: medium (single op-ed, no new measurement). Raw: `raw/articles/2026-12-11_theguardian_ai-income-inequality-bestow--36d1a45ad6f2f830.md`.
+
+### Updated (5)
+- `concepts/evolution-strategies-for-llm-post-training.md` — resolved the page's open "compute parity not addressed" caveat from the HN thread: Appendix A.1 (sample evaluations matched across ES and RL baselines; one forward pass per sample) and Appendix A.8 (ES 2 FLOPs/sample vs GRPO 8). Inverts jerf's lead comment; oofbey reconciles (implementation slower despite fewer FLOPs, early POC vs tuned RL). Adds djha-skin (high dimensionality removes the ES local-minima advantage), janalsncm (VRAM is the real axis - no optimizer state, f16 inference = fine-tuneable; parallel-perturbation minimum unexplored), and the untested ES+RL hybrid proposals (esafak/inshard/delaurentis). Confidence revised: medium-high on compute parity, low on "beats RL".
+- `concepts/ai-slop.md` — new section on the "AI has cracked X" headline genre using UVB-76; notes improved community calibration vs the 2023-era pattern.
+- `concepts/ai-labor-displacement.md` — Porter/Guardian workers-vs-machines section.
+- `concepts/openai-math-preprint-race.md` — 11-12 Dec batch: abc conjecture (HN 50867875, 571p/527c) + Schanuel's conjecture (HN 50869920, 120p/77c), same dated-preprint-directory pattern, verification gap unchanged; contrast with Drew Person's ERH explainer (HN 50870672, 385p) and the unreconciled Alpoge abc claim.
+- `concepts/recursive-self-improvement.md` — Kjavedr "mass delusion of RSI: hill climbing to local optima" (HN 50870210) with balanced thread: kooi (two-step bet unsupported), SubiculumCode (hardware ceiling + non-Singularity RSI still dangerous), mrandish (RSI too broad; arXiv:2607.07663 taxonomy), steelmans from thisisnotauser/benlivengood, thoughtpeddler (experts divided). Targets the extrapolation, not the observed harness-improvement results.
+
+### SCHEMA
+- Minted 1 tag: `signal-processing` (Domain Concepts line) for the UVB-76 page. All other planned tags verified with `grep -ow` against the SCHEMA category lines before writing. Four ghost wikilinks caught and retargeted pre-commit (ai-hype -> ai-slop, ai-skepticism -> ai-skepticism-movement, cryptography -> cryptography-patterns, monitorability -> monitorability-metrics, open-weight-models -> open-weight-vs-closed-llm-gap).
+
+### Coverage / dedup notes
+- Morning siblings already covered, linked not duplicated: GPT-6.3 Astra (active-crawl `concepts/openai/gpt-6-3-astra`), OpenAI revenue slowdown / Bloomberg 42% miss (active-crawl `concepts/openai-revenue-stall-dec-2026`), Anthropic Model 7 December risk updates (active-crawl), PostHog 329-key theft (active-crawl), TRACE Act 2086p and Claude Kindle DRM shutdown (12-12), search smuggling (12-12), TensorFlow 2.22, Amazon Ergo laptop, Swiss Re/Waymo.
+- Deliberately skipped (low wiki-actionability or no primary): Seagate HDD sellout (AI-adjacent commodity story, no AI-specific mechanism), S-Transistors graphene 99.86% yield (single trade-press source), Home Assistant 2026.12.2, MediaTek WPA2/WPA3 driver flaws (non-AI security), Safe-C memory-safe C/C++ at compile time (adjacent, thin), No Slop UI, TableTop-Beamer, Cat Petting Simulator, nanocodec (only author comment captured, 20p), Guardian Alzheimer's image-reuse (not AI), buubernetes/nginx (blog marketing).
+- Newsletter uid=996 (beehiiv, 20 links) all Cloudflare-403 at triage 10:10 UTC -> no newsletter-derived topics.
+
+### Index
+- Concepts 2502 -> 2504 (2 new pages; verified against `grep -c '^- [[concepts/'`).
+
+### Notes
+- `execute_code` unavailable in cron (standing rule) -> all ad-hoc Python via /tmp scripts + `terminal`.
+- Foreground terminal hard-capped at 60s -> `hn_algolia_supplement.py` run backgrounded with notify_on_complete.
+- `cp` of the supplement script and the python run were separate terminal calls (documented silent-cp-failure pitfall).
+
+---
+
 ## [2026-12-13] active-crawl | GPT-6.3 Astra, Anthropic Model 7 risk updates, PostHog AI-key theft, AI Era timeline
 
 ### Sources
@@ -60,7 +93,6 @@
 
 ---
 
-# Wiki Log
 ## [2026-12-12] watchdog | auto-fix | alias 10 missing hub targets, hub-link top orphan
 
 ### Changes

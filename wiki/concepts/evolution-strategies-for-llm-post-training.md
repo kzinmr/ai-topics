@@ -1,7 +1,7 @@
 ---
 title: "Evolution Strategies at Scale for LLM Post-Training"
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 type: concept
 tags: [evolutionary-algorithms, post-training, reinforcement-learning, reward-hacking, optimization, model-training, fine-tuning, arxiv]
 sources:
@@ -45,6 +45,23 @@ If the result holds up under independent replication, it matters because ES offe
 - Independent replication / a compute-matched comparison vs. tuned GRPO.
 - An applied follow-up (which base models, which tasks — code, math, instruction-following).
 - If corroborated, fold into [[concepts/post-training/_index]] as an "ES / gradient-free post-training" sub-page entry.
+## HN follow-up: the compute-parity question is answered in the appendix (2026-12-13)
+
+The caveat above ("the paper does not address compute parity, which is the main axis skeptics attack") is **resolved by the paper's own appendix**, surfaced by the HN thread (item 50855968) that pushed the post to 223 points on 2026-12-11. `yorwba` and `programd` both pointed at it directly:
+
+- **Appendix A.1**: "For all the ES and RL baselines, the total number of sample evaluations was the same." Each ES sample needs only a **single forward pass**.
+- **Appendix A.8 (Analysis of Computational Cost)**: ES takes **2 FLOPs per sample vs. 8 FLOPs for GRPO** — i.e. on the authors' own accounting ES is the *cheaper* method per sample, not the more expensive one.
+
+This inverts the top-of-thread intuition. `jerf`'s lead comment ("Evolutionary AI chews through computational power... it just spends so much time on ultimately useless work") is the reflexive objection, and it is wrong on the reported numbers. `oofbey` supplies the correct reconciliation: the *implementation* is likely slower despite fewer FLOPs, which is fair given this is an early proof-of-concept measured against heavily tuned RL stacks.
+
+Two further objections from the thread that the abstract-level capture above missed:
+
+- **`djha-skin`** — the standard "avoid local minima" argument for ES *does not apply here*: high dimensionality means RL rarely gets stuck in the first place, so the classic ES advantage is bought at cost for no benefit at these parameter counts.
+- **`janalsncm`** — the most promising unexplored axis is **VRAM**, not FLOPs: ES stores no optimizer state, so if you can run f16 inference you can fine-tune. The authors did not explore the minimum number of parallel perturbations, which is what would determine whether that holds. `anon291` and `verdverm` add the historical caution — premature convergence and loss of population diversity are where evolutionary-algorithm effort actually goes, and `D-Machine` represents the standing skepticism ("almost always better to use something else").
+- **Untried direction**: several commenters (`esafak`, `inshard`, `delaurentis`) propose an **ES+RL hybrid** — ES supplying exploration noise around an RL solution — which no baseline in the paper tests. `esafak` links the prior art (Evolutionary Stochastic Gradient Descent for Optimization of Deep Neural Networks, ACM 2006).
+
+**Revised confidence: medium-high on the compute-parity claim** (the paper reports sample-matched baselines and a FLOP accounting, and the numbers are checkable in the appendix) **but still low on "outperforms RL"** — no third-party replication as of 2026-12-13.
+
 
 ## Related
 

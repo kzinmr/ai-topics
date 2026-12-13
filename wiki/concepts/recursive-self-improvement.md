@@ -4,7 +4,7 @@ aliases:
   - intelligence explosion
   - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-12-11
+updated: 2026-12-13
 type: concept
 tags:
   - concept
@@ -563,7 +563,21 @@ HN reception (423 pts) was dominated by the paper's silence on alignment — the
 
 doubleAI (the Maxwell team) put a coding agent *inside* a transformer's training loop so architecture itself becomes learnable — a concrete, architecture-level instance of RSI distinct from harness/prompt/weight-editing approaches. The agent discovers its own interpretability tool, the **"phantom gradient"** (`∂L/∂h_ℓ` at every token/layer), and grows **"code layers"** behind zero-initialised gates; self-reported gains include CLRS-Text in-between accuracy 33%→79% and DeepSeek-V4.1-Flash self-editing AIME 2026 64%→71%. A novel finding: inserting a layer *mid-training* beats including it from step 0 (a new training dynamic). All figures self-published, unverified. See [[concepts/mechanistic-intervention]].
 
-HN: https://news.ycombinator.com/item?id=50577265
+HN: https://news.ycombinator.com/item?id=50577265## External critique: RSI as hill-climbing to a local optimum (December 2026)
+
+A December 2026 post by **Kjavedr** — "The mass delusion of RSI: Betting AI progress on hill climbing to local optima" (https://twitter.com/kjaved_/status/2131425163702874339, HN 50870210) — attacks the RSI thesis on its optimisation framing rather than its safety framing: recursive improvement is a **hill-climb**, and the whole literature quietly assumes the hill has no top.
+
+The HN thread is unusually balanced and is worth citing as a snapshot of where expert disagreement actually sits in December 2026:
+
+- **`kooi`** — the two-step bet is unsupported: "AI pilled singularity-ists take for granted that fully automated ML research will be 1. Achieved and 2. Prompt an exponential runaway effect. I dont think #2 is grounded in anything but wishful thinking." Directs the criticism at Daniel Kokotajlo's Lex/Dwarkesh appearances.
+- **`SubiculumCode`** — the physical constraint: "hardware, the ability to produce and install hardware, will always limit an exponential effect. There is only so much compression that is possible." Also the governance point: "Not all forms of RSI achieves a Singularity, nor does it need to in order for it to be dangerous to humans. Focusing on Singularity-level RSI should not be the primary argument, for or against, policy."
+- **`mrandish`** — the definitional complaint that recurs across every RSI thread: "RSI is too broad a term used to mean very different things," pointing to arXiv:2607.07663 as a taxonomy.
+- **Steelmans of the pro-RSI side** — `thisisnotauser`: "Maybe RSI is heading toward local maxima, but the salient point is whether that maxima is smarter than us"; `benlivengood` supplies the anti-analogy: arguing smarter hominids will never exist because nothing was trying to make them is not evidence of a ceiling.
+- **`thoughtpeddler`** — the meta-observation: "even the experts seem heavily divided, which is notable."
+
+Read against this page's production evidence (DeepMind agents controlling part of Gemini compute, Horizon Labs' open-model org agent, GPT-5.6 Sol self-optimization), the critique does not contradict any observed result — it targets the **extrapolation** from those results to a runaway. The correct posture it implies for this page: keep the observed-harness-improvement evidence and the exponential-extrapolation claim in separate ledgers, which is the discipline already applied to the SemiAnalysis and Anthropic Institute sections above.
+
+
 ## Sources
 
 - [1] Good, I.J. "Speculations Concerning the First Ultraintelligent Machine." *Advances in Computers*, 1965.

@@ -1,7 +1,7 @@
 ---
 title: "AI Labor Displacement & Economic Impact"
 created: 2026-06-11
-updated: 2026-11-20
+updated: 2026-12-13
 type: concept
 tags: [concept, economics, labor, policy, safety, anthropic, prediction]
 sources:
@@ -75,6 +75,16 @@ Employment crises are contagious across borders. Amodei proposes macroeconomic c
 ## Gig-ification of credentialed work (Nov 2026)
 
 Rest of World (Julián Posada, Nov 19, HN 50562500, 139 pts): "AI isn't replacing your job. It's turning it into low-paid gig work." The gig economy has arrived for cardiologists — **Outlier (Scale AI)** advertises up to **$180/hr** for US physicians to design cardiac scenarios, review AI-generated reports and rank model outputs, but **$7.50/hr for the same Tagalog work in the Philippines, $12.50/hr Swahili in Tanzania**. Pattern: platforms pay well to recruit credentialed workers (physicians, lawyers, PhDs), then cut rates and move on; the platform controls payment and working conditions throughout. HN frame: "evolving" skilled labor into **fungible operators of AI** is a management win that avoids the political optics of unemployment (add-sub-mul-div); counter-argument that this is just industrialization was rejected by practitioners who say AI lets them carry *bigger* tasks (borzi). Raw: `raw/articles/2026-11-19_restofworld_ai-gig-work.md`. See [[entities/scale-ai]].
+## Workers vs machines, not high-skill vs low-skill (Dec 2026)
+
+Eduardo Porter (The Guardian, 11 Dec 2026, HN 50860283) argues the AI-era inequality surge will **not** follow the skill-biased-technical-change pattern that explained 1980–2007. That framework (Katz & Murphy, early 1990s) sorted automation losses by education level — which is why the policy response was education and training rather than institutional reform. Porter's edge claim is that SBTC partly worked as a **legitimacy device** ("a moral salve for the US's cutthroat variety of capitalism": income differences readable as differences in merit), so its failure is also a policy-supply problem.
+
+Supporting figures he cites: Gini rose **0.347 -> 0.417 (1980-2007)**; CBO reports the richest 1% pre-tax income share went **9% -> 19%** while the bottom 80% shrank. His AI-specific observation: the most exposed occupations are already **high-skill, high-pay** (computer science, radiology), and robotics extends coverage to the factory floor — so the conflict is between **all workers and the owners of the machines**, i.e. a labour-share question. He notes the wage share was already falling pre-ChatGPT and the decline has steepened.
+
+HN reception (69p/41c) engaged the politics but not the economics: `nullc` located the outcome in access control ("if you let Anthropic lock down AI to only be used by their chosen few"), `freddealmeida` posted the standard technological-doom litany ("The windmill will bestow income inequality... doomers never see"), and a crypto-decentralisation sub-thread was rebutted on adoption grounds (`colonelspace`, `Bolwin`, `tomT24`). No commenter addressed the SBTC-vs-factor-shares distinction, which is the part worth tracking. **Confidence: medium** — single op-ed, real cited figures, no new AI-specific measurement. See [[concepts/ai-income-inequality-debate-dec-2026]].
+
+Source: HN https://news.ycombinator.com/item?id=50860283; raw `raw/articles/2026-12-11_theguardian_ai-income-inequality-bestow--36d1a45ad6f2f830.md`.
+
 
 ## Related Pages
 
