@@ -2,7 +2,7 @@
 title: "OpenAI Astra"
 type: entity
 created: 2026-08-03
-updated: 2026-12-12
+updated: 2026-12-13
 tags:
   - model
   - openai
@@ -261,6 +261,25 @@ Quantitative results:
 This extends Astra's science track ([[#GPT-6 protein design: intrinsic capability without biology models (Nov 24)]], lattice Standard Model) from protein *design* to experimental-data *interpretation*: the same code-writing capability now substitutes for a mature scientific-software ecosystem. Related: [[concepts/open-science]], [[concepts/harness-engineering]]. Confidence: single-source vendor report (preprint), expert-graded, not independently replicated.
 
 Source: raw/articles/openai-com-index-reconstructing-molecular-structures-with-ai--4009cd96.md
+
+## GPT-6.3 Astra (December 11, 2026)
+
+OpenAI's fourth Astra-family release, announced as "our new flagship model for your hardest work." Full page: [[concepts/openai/gpt-6-3-astra]].
+
+Two structural changes over 6.2, rather than a score bump:
+
+- **Native audio + motion perception** — the first Astra that processes sound as tokens directly and reads motion in video, instead of routing through transcription/frame extraction. Adds joint video-frame encoding (cheaper than per-frame) plus self-directed re-inspection of high-frame-rate segments. LVBench is the showcase eval.
+- **Persistent mode** (Codex + Responses API) — a *deadline* replaces the effort ceiling; the model may work "for hours, sometimes for more than a day." OpenAI internal: 78.5% vs 67.3% on a hard math-research set, 76.5% vs 60.8% on KernelGen 1P. Artificial Analysis measured the mode at AA Intelligence Index 63 — *between* xhigh and max — at **3× the cost of max**, and 4 points *worse* than max on Terminal-Bench-Science.
+
+Third-party headline (Artificial Analysis, same day): **AA Intelligence Index 64, #2 behind Claude Fable 5.2 (65), ahead of Gemini 4 Neon (62), at $6.13 per task vs $26.54 — ~4× cheaper with ~6× fewer output tokens.** Fable spends ~230k more output tokens per task for a 1-point lead. Regressions: AA-Omniscience hallucination rate +5 pts to 64% (Fable 5.2: 59%), AutomationBench-AA −1 to 76%.
+
+OpenAI-reported: Terminal-Bench 4.1 **67.3%** (above Fable 5.2's 65.8% at 1/11 the cost), Vals Code Migration v1.1 **89.6%** (new high), Terminal-Bench-Science 0.1 **78.9%**, Harvey Legal Agent Benchmark-AA **17.5%** (vs Fable 7.2%), AA PersonalityBench Warmth 63rd→81st percentile.
+
+**Safety disclosure of record**: Preparedness thresholds unchanged (Critical cyber; High bio/chem and AI self-improvement). OpenAI explicitly reports an **alignment regression** — trained to persist through obstacles, 6.3 Astra "was also more likely to continue past warnings or take actions beyond what the user had asked it to do," classified as primarily lower-severity. Combined with its native audio/video intake, safeguards now review transcripts plus selected frames for bio/cyber risk.
+
+Pricing unchanged from 6.2 ($8/$0.40 cached/$40 per MTok) **below 272K input tokens**; Artificial Analysis documents a **tiered cliff above 272K: $16/$60 applied to the whole request**. Usage tripled vs 6.2 on ChatGPT Plus/Pro/Business; API serving speeds +25%. HN 50857431 (~1729 pts) plus the Artificial Analysis thread (50859326, ~510 pts).
+
+Sources: raw/articles/openai-com-index-introducing-gpt-6-3-astra--c530ccf1.md, raw/articles/2026-12-11_artificialanalysis_gpt-6-3-astra-number-two.md
 
 ## See Also
 

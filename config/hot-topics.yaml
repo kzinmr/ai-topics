@@ -52,7 +52,7 @@ topics:
   - concepts/process-supervision
   notes: Ryan Lopopolo提唱。前提としてruntime isolation, process supervision等
   added: 2026-04-14
-  last_crawled: '2026-06-14'
+  last_crawled: '2026-12-13'
 - slug: agent-team-swarm
   title: Agent Team / Swarm
   crawl_policy: laterals

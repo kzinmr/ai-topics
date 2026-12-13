@@ -30,6 +30,9 @@ Platform, API, SDK, and business pages for [[entities/openai|OpenAI]]. Model-cen
 - [[concepts/codex/codex-superapp]] — Unified coding agent platform
 - [[concepts/codex/codex-safety]] — Codex safety measures
 
+## Models
+- [[concepts/openai/gpt-6-3-astra]] — GPT-6.3 Astra (Dec 11 2026) — flagship release; native audio/motion perception, persistent mode; AA Intelligence Index 64 (#2, ~4× cheaper per task than Claude Fable 5.2)
+
 ## Governance & Security
 - [[concepts/openai/model-spec]] — OpenAI Model Spec — behavioral specification for all models (chain of command, content restrictions, agentic scope)
 - [[concepts/openai/frontier-governance-framework]] — Transparency in Frontier AI Act alignment

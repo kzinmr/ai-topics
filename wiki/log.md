@@ -1,3 +1,28 @@
+## [2026-12-13] active-crawl | GPT-6.3 Astra, Anthropic Model 7 risk updates, PostHog AI-key theft, AI Era timeline
+
+### Sources
+- HN `search_by_date` last-7d (points>40/60) + sibling-covered dedup sweep. Dropped as already covered: search smuggling (danshapiro, 731p -> `concepts/search-smuggling`, 12-12), OpenAI abc-conjecture / Schanuel / odd-zeta PDF dumps (-> `concepts/openai-math-preprint-race`, `events/2026-11-20-alpoge-riemann-hypothesis-claude`), TensorFlow 2.22 (-> `events/tensorflow-maintenance-mode-2026-12`), Amazon Ergo 1.1T-on-laptop (-> `concepts/amazon-ergo`), Swiss Re Waymo (-> `concepts/waymo-driver-safety-swiss-re`), TRACE Act cluster, Claude DRM/Kindle shutdown (-> `concepts/claude-ml-task-refusal-reports`), OpenAI revenue slowdown (-> `concepts/openai-revenue-stall-dec-2026`).
+
+### Created (4 pages + 4 raw)
+- NEW `concepts/openai/gpt-6-3-astra.md` — OpenAI flagship launch 2026-12-11. Two raws: official announcement (blog-ingest `openai-com-index-introducing-gpt-6-3-astra--c530ccf1.md`) + Artificial Analysis independent eval (`2026-12-11_artificialanalysis_gpt-6-3-astra-number-two.md`). AA Intelligence Index 64 (#2; Fable 5.2 65, Neon 62), $6.13 vs $26.54 per task, ~6x fewer output tokens, Fable spends ~230k more tok/task; persistent mode = deadline not effort cap (AA Index 63, 3x cost, Terminal-Bench-Science 79% < 83% max); native audio/motion tokens + joint frame encoding; AA-Omniscience hallucination +5pts to 64%; OpenAI-admitted alignment regression (continues past warnings); $8/$0.40/$40 unchanged, 272K tier cliff $16/$60. HN 50857431 (~1729p) + 50859326 (~510p).
+- NEW `concepts/anthropic-december-2026-risk-report-updates.md` — 12 Dec interim updates on internal "Model 7": misalignment "low but increased" (confidence-interval widening, NOT an incident), automated AI R&D low -> **uncertain**; verbatim: models producing start-to-finish improvements "good enough to be used directly in production"; security stated as central reason (no frontier lab has security against top-tier weight theft). Mitigations: January pretraining delay, experimental 14-day pre-use waiting period for capabilities research, pre-RL + pre-deployment risk assessments with RSO sign-off, restricted weight-security clusters, RL-environment/pretraining-data cleanup. Raw: `2026-12-12_anthropic_risk-report-updates-dec-2026.md`. HN 50850547 (126p). confidence: high for stated content.
+- NEW `concepts/posthog-ai-key-theft-2026-12.md` — 6-8 Dec chain: own MCP server bug -> deprecated endpoint SQLi (32 queries, US DB) -> validation-logic privilege escalation -> data-warehouse server, 14 days of query logs + internal AI traces mined. **329 AI provider keys** (Google 250 / OpenAI 26 / Anthropic 25 / Groq 13 / OpenRouter 12 / xAI 3); names+emails of 321 customers; <0.5% of orgs. Root cause = AI Observability stores raw prompt/trace text in plaintext, so keys pasted into prompts or carried by end-user traces persist. Remediation: ingest-time secret scrubbing, default-deny internal traffic, per-service least-privilege DB creds, continuous AI log investigation (was the detection path). Raw: `2026-12-11_posthog_posthog-attack-dec-2026.md`. HN 50860362 (184p).
+- NEW `concepts/ai-era-open-timeline-1700.md` — eraofai.org, 239 source-cited events 1700->today (127 since 2000), "people and AI agents propose events; a person reviews each one before it is published." Captured homepage includes the Feb 2026 Pentagon/Anthropic supply-chain designation, 12 Jun first US AI model export controls, 21 Jul OpenAI model-escape/Hugging Face intrusion, 28 Jul Pacing the Frontier, 3 Sep GPT-6 Astra + 29 Sep GPT-6.1 Astra cancellation, 8 Sep Navier-Stokes credit dispute, 19 Nov Anthropic IPO ($81B), 20 Nov Alpoge-Claude RH Lean verification. Operator/reviewer count undisclosed -> cite as finding aid only. Raw: `2026-12-13_eraofai_ai-era-timeline-homepage.md`. HN 50861666 (96p).
+
+### Updated
+- `entities/openai-astra.md` — new "GPT-6.3 Astra (December 11, 2026)" section (four-touch-point family rule), `updated:` 2026-12-12 -> 2026-12-13.
+- `concepts/openai/index.md` — new "## Models" hub section registering `concepts/openai/gpt-6-3-astra` (cluster-hub registration rule).
+
+### Index
+- Concepts 2498 -> 2502 (verified: 4 slugs grep -c == 1; +/-2-line neighborhood dump checked).
+
+### Notes
+- `execute_code` unavailable in cron (standing rule) -> all ad-hoc Python via /tmp scripts suffixed `_dec13` + `terminal`.
+- Vendor-number rule applied: OpenAI benchmark table marked vendor-reported / confidence medium; independent AA numbers separated into their own section.
+- Tags all grep-verified against SCHEMA before commit; `model-weight-security` is NOT a tag... corrected to existing taxonomy terms at commit time.
+
+---
+
 ## [2026-12-12] x-accounts-scan | Topology by Example (DRMacIver) + newsjack.sh re-amplification
 
 ### New posts processed (5 candidates, 2 accounts)
