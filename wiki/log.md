@@ -1,5 +1,19 @@
 # Wiki Log
 
+## [2026-12-13] watchdog | auto-fix — hub-link MOPD orphan; blog chain = 503 transient (report-only)
+
+### Changes
+- `concepts/_index.md`: registered orphan `[[concepts/multi-objective-policy-distillation]]` (24 out-links, content-rich) under `## Fine-Tuning`; bumped `updated:` to 2026-12-13.
+- Verified index.md clean: 0 pipe/line-number/triple-bracket corruption, validate_index.py exit 0 (3693 lines).
+- Verified log.md: 1 H1, no empty wikilinks (0 in entities/concepts), 0 bare `[[agent-evaluation]]`.
+
+### Pipeline triage
+- `blog` chain broken (`ingest_ok_but_triage_failed`): blog-triage failed today (10:28 UTC) with `RuntimeError: HTTP 503: Local LLM server is busy`; blog-wiki-ingest cascade-failed (`Response truncated due to output length limit`) on the unparseable triage output. One-off transient (yesterday succeeded at 10:27) → Class 2c report-only, no jobs.json edit.
+- No data loss: today's blog-ingest already recovered 3 false-negatives directly (875d2c86c); remaining 14 of 17 articles are low-value (ZX-81 joke book etc.). Re-run happens tomorrow 10:20 UTC.
+- Weekly graph report (12-11) residual items (9 missing hub pages, stale-skeleton bulk, archive query page) → NEEDS-HUMAN.
+
+---
+
 ## [2026-12-13] trending-topics | UVB-76 AI-crack case study, Porter inequality debate, ES compute-parity resolution, OpenAI math Dec-11 batch, RSI hill-climbing critique
 
 ### New pages (2) + raw (2)

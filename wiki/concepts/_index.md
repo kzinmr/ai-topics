@@ -12,7 +12,7 @@ tags:
   - inference
 sources: []
 created: 2026-04-24
-updated: 2026-05-26
+updated: 2026-12-13
 ---
 
 # Concepts
@@ -81,6 +81,7 @@ AI and LLM concept pages organized by topic.
 ## Fine-Tuning
 
 - [[concepts/post-training/axolotl]] — Axolotl is a YAML-configured fine-tuning framework supporting 100+ models with LoRA/QLoRA, DPO/KTO/ORPO/GRPO, and multimodal capabilities.
+- [[concepts/multi-objective-policy-distillation]] — MOPD: dominant 2026 post-training recipe consolidating N domain-specialist teachers into one generalist student via reverse-KL on-policy distillation (solves the see-saw problem).
 - [[concepts/post-training/grpo-rl-training]] — Group Relative Policy Optimization — a reinforcement learning approach for fine-tuning language models that compares multiple completions within a group to learn preferred behaviors without requiring 
 - [[concepts/post-training/peft-lora-qlora]] — Full fine-tuning of a 70B model requires hundreds of GBs of GPU memory. PEFT methods reduce this dramatically by:
 - [[concepts/post-training/pytorch-fsdp]] — FSDP enables distributed training of large models by sharding model parameters, gradients, and optimizer states across multiple GPUs.
