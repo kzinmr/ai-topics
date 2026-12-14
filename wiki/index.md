@@ -948,7 +948,7 @@
 - [[entities/vtrivedy10]] — Vivek 'Varun' Trivedy (@vtrivedy10)
 - [[entities/wafer-ai]] — Wafer; cross-platform model serving across NVIDIA, AMD, TPUs; Kimi K3 on MI355X benchmark (Aug 2026)
 - [[entities/walden-yan]] — Walden Yan
-- [[entities/wasteland-annotated]] — Wasteland Annotated (emollick) — Ethan Mollick's annotated-translation project rendering the Waste Land as an agent-annotated web artifact
+- [[entities/wasteland-annotated]] — The Waste Land, Annotated — Ethan Mollick's Claude Fable 5.1-built open-source annotated guide to T.S. Eliot's 1922 poem (structured records, SVG art by code, dependency-free Node build)
 - [[entities/wandb-weave]] — W&B Weave
 - [[entities/warp-terminal]] — Warp Terminal; enriched with Self-Improvement Loop for Skills (Execute→Evaluate→Revise cycle, YAML skill definitions, human-in-the-loop approval) (June 23); Terminal Internals Explainer — PTY/line discipline/escape sequences deep dive (Jan 2023) Added agent-native shell (stdin to agent, agent edits shell config, agent-authored plugins, $8.65/M cache-read) + AX principles + software-factory thesis.
 - [[entities/world-labs]] — World Labs; Fei-Fei Li's spatial-intelligence startup; Marble 3D world model (persistent Gaussian-splat worlds, editor, API, paid tiers) — only shipped structured-3D world model (Sep 2026)
@@ -3684,6 +3684,7 @@
 - [[queries/2026-11-26-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-26: 5 stubs enriched (tim-kraska, zjit, yourbench, max-irwin, minijinja) + clefourrier/frontier-swe link fixes; gaia redirect restored after accidental overwrite
 - [[queries/2026-12-06-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-06: 6 tag-pile stubs resolved (safety cluster hub w/ alignment-control-oversight-interpretability 2×2, eval×harness×MCP composite hub, military-governance cluster index w/ usage-policy-as-pricing argument, memory bitter-lesson disambiguation, 2 lean aliases); tag-pile = routing-problem rule
 - [[queries/2026-12-05-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-05: 2 stubs enriched (gaia-benchmark canonical backfill fixing a redirect loop, multi-agent disambiguation hub); broken-reference-loop + inbound-link prioritisation heuristic
+- [[queries/2026-12-14-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-14: 0 skeleton backlog (streak since 10-17); wasteland-annotated factually corrected (CRPG -> T.S. Eliot poem, Claude Fable 5.1) + agent-generated-software case backfilled; lesson: confidence:low is a correctness signal, not just depth
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs

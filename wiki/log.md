@@ -1,5 +1,30 @@
 # Wiki Log
 
+## [2026-12-14] skeleton-enrich | 0 skeleton backlog; 1 mislabeled entity corrected + enriched
+
+**Trigger**: daily skeleton enrichment. Whole-tree frontmatter scans (`grep -rn "^status:[[:space:]]*skeleton"` across `wiki/entities/`, `wiki/concepts/`, and all of `wiki/` excluding queries/log) → **0** `status: skeleton` pages. Streak since 2026-10-17 continues. Entity `status: stub` count: 1 (`greg-ceccarelli`, 37 lines — retained as stub per established L2→L3 triage; a niche person with thin public footprint, not this run's pick).
+
+**Git-history check**: no richer historical versions existed for the target page (single initial commit + cosmetic updates).
+
+### Enriched (1)
+
+- **`wiki/entities/wasteland-annotated.md`** (27 → 60 lines) — **material factual correction**: the page claimed the repo was an annotated build of the post-apocalyptic CRPG *Wasteland*. It is actually **T.S. Eliot's poem _The Waste Land_** — an annotated scholarly guide built by **Claude Fable 5.1** for [[entities/ethan-mollick]]. The raw article (`raw/articles/github.com--emollick-wasteland-annotated--b2d94e5a.md`, fetched 2026-09-23) contained the correct content all along; the Layer-2 page had drifted, and the stale "confidence: low / expand on next Mollick post" note had let the error persist for ~3 months.
+  - Added: naming-disambiguation callout (vs. Mollick's separate CRPG experiment, Rescue Raiders), what-it-is (lenses/pathways/listening room/library), full repo-structure table (`site/ build/ data/ research/ art/ commentary/`), build mechanics (dependency-free Node; commentary export/import round-trip that **refuses a record whose fixed fields changed**), significance (structured-record content model + human-in-the-loop editorial workflow), X thread tweet IDs.
+  - `confidence: low` → `high`; fixed tags to SCHEMA taxonomy (`creative-coding` — not in taxonomy — replaced with `culture`; added `code-generation`, `vibe-coding`, `ai-product`).
+  - Removed an incorrect second source (`rescue-raiders...md`) that did not belong to this repo.
+- **`wiki/concepts/agent-generated-software.md`** — backfilled a missing case study: the Waste Land build was referenced by [[entities/ethan-mollick]] but absent from the concept page's "Evidence at the consumer scale" list, despite sharing its Sep 23 ingestion date. Added the case + `raw/articles/github.com--emollick-wasteland-annotated--b2d94e5a.md` to `sources:` and `entities/wasteland-annotated` to `related:`.
+- **`wiki/index.md`** — rewrote the `entities/wasteland-annotated` one-line description (was "annotated-translation project rendering the Waste Land"); "annotated-translation" was inaccurate — it is annotation/commentary, not translation.
+
+### Verified clean (no action)
+
+- Shortest-entity sweep confirmed the remaining sub-25-line pages are all legitimate `status: redirect` stubs (`eugeneyan`, `giles-thomas`, `lilianweng`, `ysymyth`, `alex-imus`, `ken-klippenstein`, `microsoft-ai`, `samuelcolvin`, `transluce`, `emollick`, `jo-bergum`, `moonshot-ai`, `tim-sherratt`, `martin-fowler`, `eric-drexler`, `kyle-corbett`) — each verified to have a live canonical target.
+- `python3 scripts/validate_index.py` → clean (3,699 lines).
+- Other thin-but-complete pages reviewed and judged adequate for their scope: `hazy-research`, `probablydance-com`, `vasek-mlejnsky`, `dji`, `evan-conrad`, `louis-abraham`, `vast-data`, `ultraworkers`, `xiaomi`, `gemini-decision-1`, `clefourrier--key-quotes` (quote sub-page), `doug-turnbull-*` (entity-sub pages).
+
+### Lesson for future runs
+
+When an entity page carries `confidence: low` plus an "expand later" note, cross-check the Layer-2 text against the raw article **before** treating it as thin-but-true. A low-confidence page is not just shallow — it may be wrong in a way the raw source already resolves.
+
 ## [2026-12-14] wiki-health-fix | orphan registration — 1 concept indexed
 
 ### Changes
