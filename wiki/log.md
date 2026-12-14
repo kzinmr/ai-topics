@@ -4844,3 +4844,6 @@ research-grade pages from genuinely uncovered material:
 
 ## 2026-12-13 10:15 UTC — blog-ingest (hot-post cross-check)
 - Cross-checked morning hot-post 2026-12-13 09:30: Topology by Example (DRMacIver) anchor unaffected; morning batch predated OpenAI GPT-6.3 Astra announcement, so no competing NJ≥4 story at delivery time.
+
+## Log entry
+- 2026-12-14 09:30 JST hot-post (morning): PostHog 329-key theft × GPT-6.3 Astra cost gap × Anthropic Model 7 risk downgrade. Archived inbox/trending-reports/hot-post-2026-12-14-0930.md
