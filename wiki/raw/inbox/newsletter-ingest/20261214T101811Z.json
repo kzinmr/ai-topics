@@ -1,0 +1,32 @@
+{
+  "run_id": "20261214T101811Z",
+  "triaged_at": "2026-12-14T10:18:11Z",
+  "total_newsletters": 1,
+  "relevant_count": 0,
+  "borderline_count": 1,
+  "classifications": [
+    {
+      "message_id": "<20261213133159.3.72ae7bd9664a175f@mg-d1.substack.com>",
+      "subject": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "source": "Lenny's Newsletter / Lenny's Podcast (publication_id=10845, post_id=227884920, uid=997)",
+      "date": "2026-12-13",
+      "importance": "low",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton.md",
+      "canonical_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "resolved_articles": [
+        "All 20 checkpoint links were Substack tracking/app-link wrappers (play_card, like, share, comment, redirect). Canonical article resolved directly from lennysnewsletter.com: a Lenny's Podcast episode (~1:17:27), author Lenny Rachitsky, guest Jeff Patton (author of 'User Story Mapping'). Full transcript intro extracted successfully (HTTP 200, 323KB page)."
+      ],
+      "ai_relevance": "borderline",
+      "reason": "テーマはプロダクトマネジメント（user story template 廃止、output vs outcome vs impact、Agile Manifesto の歴史、great product team の2条件）で、スコープ中心の LLM / AI Agent 技術ではない。ただし本編の主張が『AI は根本を変えない — AI は多くのチームが愚かなことを速くするだけで、プロダクト構築の fundamentals は不変』『多くの AI プロダクトは dancing bearware（訓練されたクマの踊り＝見せかけの自動化）』という AI ハイプへの懐疑的・接地的な論考であり、AI 実務の期待値校正という観点では周辺的に有意。Jeff Patton はプロダクト系人物であり、この wiki の人物追跡対象（LLM/エージェント研究者・開発者・ツール作者）には該当しない。既存 wiki に該当 entity/concept ページなし。閾値（200行的な一次価値）に達しないため収録見送り。",
+      "suggested_actions": [
+        "収録不要 — wiki ページ新規作成・更新なし。",
+        "将来 AI-hype-skepticism / AI-product-failure-patterns 系の概念ページを作る際、dancing bearware と『AI 愚かなことを速くする』論を一次出典候補として参照可（canonical_url 記録済み）。",
+        "Lenny's Podcast はプロダクト/キャリア系ポッドキャストであり、AI 技術スコープ外。今後は同ソースの PM 主体エピソードは low バッファで自動見送りしてよい。"
+      ]
+    }
+  ],
+  "notes": "1件。全リンクが Substack トラッキングラッパーだったが canonical URL を直接 fetch して内容検証に成功（前日 run と異なり 403 なし）。内容は Jeff Patton（User Story Mapping 著者）の Lenny's Podcast エピソードで、AI が『変えないもの』に焦点を当てたプロダクトマネジメント対話。AI スコープは周辺的（懐疑的接地論）にとどまり、人物も PM 系のため low 判定・収録見送り。",
+  "downstream": {
+    "handoff_to_newsletter_wiki_ingest": "skip - no wiki-relevant content above threshold"
+  }
+}
