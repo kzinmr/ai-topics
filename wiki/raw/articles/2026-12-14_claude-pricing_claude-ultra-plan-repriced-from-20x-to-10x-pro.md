@@ -1,0 +1,1655 @@
+---
+title: "Claude Ultra plan repriced from 20x to 10x Pro"
+source: "Anthropic (claude.com)"
+url: "https://claude.com/pricing"
+article_date: "2026-12-14"
+fetched: "2026-12-14"
+type: clipping
+hn_item: 50869666
+sha256: 169032d1627da4908e2b479ad87afb3e4a9a2ac11913209aaa6f260374eac01b
+---
+
+# Claude Ultra plan repriced from 20x to 10x Pro
+
+Source: Anthropic (claude.com)
+URL: https://claude.com/pricing
+HN discussion: https://news.ycombinator.com/item?id=50869666 (69 points)
+Fetched: 2026-12-14
+
+---
+
+## Article text (stripped HTML)
+
+Plans & pricing | Claude by Anthropic 
+ Skip to main content Product 
+ Products
+ Claude 
+ Claude Code 
+ Claude Cowork 
+ Claude Duet 
+ Claude Platform 
+ Claude Tag 
+ Specialized
+ Claude Security 
+ Claude Science 
+
+ Capabilities
+ Artifacts 
+ Design 
+ Connectors 
+ Plugins 
+ Skills 
+
+ Extensions
+ Claude in Chrome 
+ Claude for Google Workspace 
+ Claude for Microsoft 365 
+
+ Models
+ Mythos (including Fable) 
+ 
+ Opus 
+ 
+ Sonnet 
+ 
+ Haiku 
+
+ Import to Claude 
+ Download apps 
+ Login (opens in new tab) 
+
+ Developers 
+ Build with
+ Claude Code 
+ Claude Platform 
+ Claude Ship 
+ Code Review 
+ Managed Agents 
+
+ For developers
+ Changelog 
+ Claude Academy 
+ 
+ Community 
+ Cookbooks 
+ 
+ Developer blog 
+ 
+ Platform Docs 
+
+ Developer docs 
+ Console 
+
+ Enterprise 
+ Enterprise
+ Overview 
+ Claude Code for Enterprise 
+ Claude Platform 
+ Claude Ship 
+
+ Use Cases
+ AI Agents 
+ Coding 
+ Commerce 
+ Departments
+ Customer support 
+ Cybersecurity 
+ Legal 
+ Sales 
+
+ Industries
+ Financial advisors 
+ Financial services 
+ Government 
+ Healthcare 
+ Higher education 
+ K-12 teachers 
+ Life sciences 
+ Manufacturing 
+ Nonprofits 
+
+ Browse marketplace 
+ Customers 
+ Contact sales 
+
+ Resources 
+ Insights
+ Resources 
+ Articles 
+ Webinars 
+ Changelog 
+ Customer stories 
+ Marketplace 
+ Anthropic news 
+
+ Learn
+ Claude Academy 
+ 
+ Courses 
+ 
+ Tutorials 
+ 
+ Use cases 
+
+ Connect
+ Events 
+ 
+ Community 
+
+ Pricing 
+ Overview 
+ API 
+
+ Login Contact sales Try Claude 
+
+ Pricing 
+ Explore here 
+ 
+ Ask questions about this page 
+ 
+ Copy as markdown 
+
+ Pricing 
+
+ Individual Team & Enterprise API 
+
+ Free
+ Try Claude
+
+ $0
+ Free for everyone
+
+ Try Claude 
+ Limited usage every 5 hours and every week *
+ Chat on web, desktop, and mobile
+ Search the web, create files, and run code
+ Memory across conversations
+ Connect your apps and tools
+ Create Artifacts
+ Claude Design, Slides, Docs
+
+ Pro
+ For everyday work
+
+ $17
+ Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.
+
+ Try Claude 
+ Everything in Free, plus:
+ More usage than Free , every 5 hours and every week *
+ Fable, paid with usage credits New 
+ Hand off and schedule tasks
+ Claude Data, plus Sheets and Whiteboards (beta)
+ Claude Code
+ Claude Duet § 
+ Claude Science
+ Projects
+ More Claude models
+ Claude in Chrome and Microsoft 365
+
+ Max
+ For all-day work
+
+ $100
+ Per month
+
+ Try Claude 
+ Everything in Pro, plus:
+ 5x Pro usage every 5 hours and every week*
+ Fable included, up to half your weekly limit New 
+ $100 a month in API credits to build on the Claude Platform † New 
+ Early access to advanced Claude features
+ Priority access at high traffic times
+
+ Ultra
+ For your longest tasks
+
+ $200
+ Per month
+
+ Try Claude 
+ Everything in Max, plus:
+ No 5-hour limit ‡ 
+ 10x Pro usage every week*
+ $200 a month in API credits, up from $100 on Max † New 
+
+ * Usage limits apply. How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.
+ ‡ No 5-hour limit for verified accounts .
+ § Claude Duet availability depends on your billing country.
+ Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic's discretion.
+ Price and plans are subject to change at Anthropic's discretion.
+
+ Compare features across plans 
+
+ Search 
+ 
+ Free
+ Try Claude 
+
+ Pro
+ Try Claude 
+
+ Max
+ Try Claude 
+
+ Ultra
+ Try Claude 
+
+ Features and capabilities
+ Features Free Pro Max Ultra 
+ Chat on web, iOS, Android and Desktop 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Hand off and schedule tasks 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Create Artifacts More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Claude Data 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude Design 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Claude Docs 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Claude Motion (beta) More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ New Claude Sheets (beta) 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude Slides 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ New Claude Whiteboards (beta) 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude Code 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ New Claude Duet More information 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude for Google Workspace (beta) 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude for Microsoft 365 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude for Microsoft Outlook 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude in Chrome 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude Science 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Claude Tag More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Connectors More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Create and edit files with code execution More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Desktop extensions 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Enterprise search More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Incognito chats More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Memory 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Project sharing and collaboration More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Projects 
+ Up to 5 
+ Yes 
+ Yes 
+ Yes 
+ Research 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Skills More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ User preferences 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Voice mode 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Web search 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ 
+ Models and usage
+ Features Free Pro Max Ultra 
+ Limit every 5 hours 
+ Limited 1x 5x No 5-hour limit ‡ 
+ Limit every week 
+ Limited 1x 5x 10x 
+ Fable More information 
+ 
+ No Usage credits 50% of weekly limits* 50% of weekly limits* 
+ Opus 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ Sonnet 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Haiku 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Yes 
+ Context window More information 
+ Up to 1M varies by model Up to 1M varies by model Up to 1M varies by model Up to 1M varies by model 
+ Usage credits More information 
+ 
+ No 
+ Yes 
+ Yes 
+ Yes 
+ New Monthly API credits † 
+ 
+ No 
+ No $100/month $200/month 
+ Priority access at high traffic times 
+ 
+ No 
+ No 
+ Yes 
+ Yes 
+ Organizational level spend controls More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Model training More information 
+ Opt-out Opt-out Opt-out Opt-out 
+ 
+ Security and administration
+ Features Free Pro Max Ultra 
+ Single sign-on (SSO) and domain capture More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Central billing and administration More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Admin controls for remote and local connectors More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Enterprise deployment for the Claude desktop app More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Role-based access More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ System for Cross-domain Identity Management (SCIM) More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Audit logs More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Usage analytics More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Compliance API More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ HIPAA-ready offering More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Custom data retention controls More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Organization wide skills deployment More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ 
+ Payment options
+ Features Free Pro Max Ultra 
+ Credit card 
+ n/a 
+ Yes 
+ Yes 
+ Yes 
+ ACH More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Invoicing / net terms More information 
+ 
+ No 
+ No 
+ No 
+ No 
+ Billing cycle 
+ n/a Monthly and annual Monthly Monthly 
+ Adding seats midterm 
+ n/a n/a n/a n/a 
+
+ Team
+ For teams of 2 to 150
+
+ Get Team plan 
+ Standard seat
+ All Claude features, plus more usage than Pro*
+
+ $20
+
+ Per seat / month if billed annually. $25 if billed monthly.
+
+ Premium seat
+ 5x more usage than standard seats*
+
+ $100
+
+ Per seat / month if billed annually. $125 if billed monthly.
+
+ Claude Code and Claude Duet § 
+ Claude Design, Slides, and Docs
+ Claude Data, plus Motion, Sheets, and Whiteboards (beta)
+ Claude Science
+ Microsoft 365, Claude Tag, and more
+ Enterprise search across your organization
+ Central billing and administration
+ Single sign-on (SSO)
+ Admin controls for remote and local connectors
+ Enterprise deployment for the Claude desktop app
+ No model training on your content by default
+ Mix and match seat types
+ Up to $500 per month in pooled API credits † 
+
+ Enterprise
+ For teams of 20+ with security or compliance needs
+
+ Get Enterprise plan Chat about your plan 
+ Seat price + usage at API rates
+
+ US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
+
+ All Team plan features, plus:
+ Admins set user and org spend limits
+ Role-based access with fine grained permissioning
+ System for Cross-domain Identity Management (SCIM)
+ Audit logs
+ Compliance API for observability and monitoring
+ Custom data retention controls
+ Network-level access control
+ IP allowlisting
+ HIPAA-ready offering available
+ Claude Security (beta)
+ Claude Duet (private beta, on request) § 
+
+ § Claude Duet availability depends on your billing country.
+ Usage limits apply. Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic's discretion.
+ Usage limits apply. Price and plans are subject to change at Anthropic's discretion.
+
+ Education plan
+ Get a comprehensive university‐wide plan for an institution, including its students, faculty, and staff.
+ Learn more 
+
+ Student and faculty access
+ Comprehensive access for all university members at discounted rates
+
+ Academic research and learning mode
+ Dedicated API credits and educational features for student learning
+
+ Training and enablement
+ Resources for successful adoption across your institution
+
+ Compare features across plans 
+
+ Search 
+ 
+ Team
+ Create plan 
+
+ Enterprise (self-serve)
+ Create plan 
+
+ Enterprise (sales-assisted)
+ Contact sales 
+
+ Features and capabilities
+ Features Team Enterprise (self-serve) Enterprise (sales-assisted) 
+ Chat on web, iOS, Android and Desktop 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Create Artifacts More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Data More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Design More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Docs More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Motion (beta) More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ New Claude Sheets (beta) More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Slides More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ New Claude Whiteboards (beta) More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Code 
+ 
+ Yes 
+ Yes 
+ Yes 
+ New Claude Duet More information 
+ 
+ Yes Private beta Private beta 
+ Claude for Google Workspace (beta) 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude for Microsoft 365 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude for Microsoft Outlook 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude in Chrome 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Science 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Claude Security More information 
+ 
+ No 
+ Yes 
+ Yes 
+ Claude Tag 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Connectors More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Create and edit files with code execution More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Desktop extensions 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Enterprise search More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Incognito chats More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Memory 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Project sharing and collaboration 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Projects 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Research 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Skills More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ User preferences 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Voice mode 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Web search 
+ 
+ Yes 
+ Yes 
+ Yes 
+ 
+ Models and usage
+ Features Team Enterprise (self-serve) Enterprise (sales-assisted) 
+ Fable More information 
+ 50% of weekly limits* on premium seats 
+ Yes 
+ Yes 
+ Opus 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Sonnet 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Haiku 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Context window More information 
+ Up to 1M varies by model Up to 1M varies by model Up to 1M varies by model 
+ Usage credits More information 
+ 
+ Yes n/a n/a 
+ New Monthly API credits † 
+ Up to $500/month 
+ No 
+ No 
+ Priority access at high traffic times 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Spend controls 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Model training More information 
+ None by default None by default None by default 
+ 
+ Security and administration
+ Features Team Enterprise (self-serve) Enterprise (sales-assisted) 
+ Single sign-on (SSO) 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Domain verification 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Restrict org creation More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Migrate accounts using your domains More information 
+ 
+ No 
+ Yes 
+ Yes 
+ Central billing and administration 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Admin controls for remote and local connectors 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Enterprise deployment for the Claude desktop app 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Usage analytics 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Organization wide skills deployment 
+ 
+ Yes 
+ Yes 
+ Yes 
+ Domain capture 
+ 
+ No 
+ Yes 
+ Yes 
+ Role-based access 
+ 
+ No 
+ Yes 
+ Yes 
+ System for Cross-domain Identity Management (SCIM) 
+ 
+ No 
+ Yes 
+ Yes 
+ Audit logs 
+ 
+ No 
+ Yes 
+ Yes 
+ Compliance API 
+ 
+ No 
+ Yes 
+ Yes 
+ Custom data retention controls 
+ 
+ No 
+ Yes 
+ Yes 
+ Set org instructions More information 
+ 
+ Yes 
+ Yes 
+ Yes 
+ HIPAA-ready offering 
+ 
+ No 
+ Yes 
+ Yes 
+ Inference hooks 
+ 
+ No 
+ Yes 
+ Yes 
+ 
+ Partnership
+ Features Team Enterprise (self-serve) Enterprise (sales-assisted) 
+ AWS Marketplace availability 
+ 
+ No 
+ No 
+ Yes 
+ Consultation 
+ 
+ No 
+ No 
+ Yes 
+ Tiered incentives on committed spend 
+ 
+ No 
+ No 
+ Yes 
+ Trials 
+ 
+ No 
+ No 
+ Yes 
+ Customer success support at certain spend thresholds 
+ 
+ No 
+ No 
+ Yes 
+ 
+ Payment options
+ Features Team Enterprise (self-serve) Enterprise (sales-assisted) 
+ Credit card 
+ 
+ Yes 
+ Yes 
+ Yes 
+ ACH 
+ 
+ No 
+ Yes 
+ Yes 
+ Invoicing / net terms 
+ 
+ No 
+ No 
+ Yes 
+ Billing cycle 
+ Monthly and annual Annual Annual 
+ Adding seats midterm 
+ 
+ Yes 
+ Yes 
+ Yes 
+
+ Latest models
+ Contact sales Start building (opens in new tab) 
+
+ Save 50% with batch processing. Learn more 
+ Batch processing 
+
+ Fable 5.2
+ Next generation intelligence for long-running agents
+
+ Prompt caching
+
+ Read
+ $0.20 / MTok
+
+ Write
+ $10 / MTok
+
+ Input
+ $8 / MTok
+
+ Output
+ $40 / MTok
+
+ Opus 5.5
+ Daily driver for agentic coding and enterprise work
+
+ Prompt caching
+
+ Read
+ $0.20 / MTok
+
+ Write
+ $5 / MTok
+
+ Input
+ $4 / MTok
+
+ Output
+ $20 / MTok
+
+ Sonnet 5.5
+ High-performance model for coding and agents
+
+ Prompt caching
+
+ Read
+ $0.10 / MTok
+
+ Write
+ $2.50 / MTok
+
+ Input
+ $2 / MTok
+
+ Output
+ $10 / MTok
+
+ Haiku 5.5
+ Fastest, most cost-efficient model
+
+ Prompt caching
+
+ Prompts ≤ 100K tokens
+
+ Read
+ $0.01 / MTok
+
+ Write
+ $0.125 / MTok
+
+ Prompts > 100K tokens
+
+ Read
+ $0.05 / MTok
+
+ Write
+ $0.625 / MTok
+
+ Input
+
+ Prompts ≤ 100K tokens
+ $0.10 / MTok
+
+ Prompts > 100K tokens
+ $0.50 / MTok
+
+ Output
+
+ Prompts ≤ 100K tokens
+ $0.50 / MTok
+
+ Prompts > 100K tokens
+ $2.50 / MTok
+
+ For workloads that need to run in the US, US-only inference is available at 1.1x pricing for input and output tokens. Learn more .
+ Get up to 2.5x faster speeds with fast mode for Opus 5.5 and Fable 5.2 at 2x standard pricing. Learn more .
+ Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching .
+ Explore detailed pricing (opens in new tab) 
+
+ Pricing for Claude Platform features
+ Get more out of Claude with advanced features and capabilities.
+
+ Learn more (opens in new tab) 
+
+ Managed Agents
+ Build and deploy agents at scale with a suite of composable APIs. Standard token rates apply.
+ Cost
+ $0.08 per session-hour for active runtime
+
+ Web search
+ Give Claude access to the latest information from the web. Doesn’t include input and output tokens required to process requests.
+ Cost
+ $10 / 1K searches
+
+ Code execution
+ Run Python code in a sandboxed environment for advanced data analysis. 50 free hours of usage daily per organization.
+ Additional hours
+ $0.05 per hour per container
+
+ Service tiers
+ Balance availability, performance, and predictable costs based on your needs.
+ Learn more (opens in new tab) Contact sales 
+
+ Standard
+ Default tier for both piloting and scaling everyday use cases
+
+ Batch
+ For asynchronous workloads that can be processed together for better efficiency
+
+ Legacy models
+ Learn more (opens in new tab) Explore detailed pricing (opens in new tab) 
+
+ Fable 5.1
+
+ Prompt caching
+
+ Read
+ $0.25 / MTok
+
+ Write
+ $12.50 / MTok
+
+ Input
+ $10 / MTok
+
+ Output
+ $50 / MTok
+
+ Haiku 4.5
+
+ Prompt caching
+
+ Read
+ $0.10 / MTok
+
+ Write
+ $1.25 / MTok
+
+ Input
+ $1 / MTok
+
+ Output
+ $5 / MTok
+
+ Save 50% with batch processing. Learn more 
+ Batch processing 
+
+ Sonnet 5
+
+ Prompt caching
+
+ Read
+ $0.20 / MTok
+
+ Write
+ $2.50 / MTok
+
+ Input
+ $2 / MTok
+
+ Output
+ $10 / MTok
+
+ Opus 5
+
+ Prompt caching
+
+ Read
+ $0.50 / MTok
+
+ Write
+ $6.25 / MTok
+
+ Input
+ $5 / MTok
+
+ Output
+ $25 / MTok
+
+ Fable 5
+
+ Prompt caching
+
+ Read
+ $1 / MTok
+
+ Write
+ $12.50 / MTok
+
+ Input
+ $10 / MTok
+
+ Output
+ $50 / MTok
+
+ Opus 4.8
+
+ Prompt caching
+
+ Read
+ $0.50 / MTok
+
+ Write
+ $6.25 / MTok
+
+ Input
+ $5 / MTok
+
+ Output
+ $25 / MTok
+
+ Sonnet 4.6
+
+ Prompt caching
+
+ Read
+ $0.30 / MTok
+
+ Write
+ $3.75 / MTok
+
+ Input
+ $3 / MTok
+
+ Output
+ $15 / MTok
+
+ Opus 4.7
+
+ Prompt caching
+
+ Read
+ $0.50 / MTok
+
+ Write
+ $6.25 / MTok
+
+ Input
+ $5 / MTok
+
+ Output
+ $25 / MTok
+
+ Opus 4.6
+
+ Prompt caching
+
+ Read
+ $0.50 / MTok
+
+ Write
+ $6.25 / MTok
+
+ Input
+ $5 / MTok
+
+ Output
+ $25 / MTok
+
+ Sonnet 4.5
+
+ Prompt caching
+
+ Read
+ $0.30 / MTok
+
+ Write
+ $3.75 / MTok
+
+ Input
+ $3 / MTok
+
+ Output
+ $15 / MTok
+
+ Opus 4.5
+
+ Prompt caching
+
+ Read
+ $0.50 / MTok
+
+ Write
+ $6.25 / MTok
+
+ Input
+ $5 / MTok
+
+ Output
+ $25 / MTok
+
+ Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching .
+
+ FAQ 
+
+ Plans and usage Billing and payments Managing your plan 
+
+ Plans and usage
+ What do I get with Claude Pro? 
+ The Pro plan gives you everything in a Free plan with more usage and more of Claude's capabilities. That includes Claude Code, along with projects to organize your chats and documents, access to more Claude models, and Claude for Microsoft 365. You can choose a monthly or annual subscription.
+
+ How are Max and Ultra different from Pro? 
+ Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.
+
+ What are the usage limits on each plan, and what happens when I hit them? 
+ Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .
+
+ Is Claude Code included in my plan? 
+ Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .
+
+ Is Claude Duet included in my plan? 
+ Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.
+
+ How much does the Claude Enterprise plan cost? 
+ The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
+
+ Billing and payments
+ Can I pay annually? Does it cost less than if I pay monthly? 
+ Yes, annual plans are designed to cost less than monthly subscriptions. Annual subscriptions are available for Pro and Team plans. Enterprise plans are only available as annual subscriptions.
+ When you choose to pay annually, you're billed once up front for the year. If you're already on a monthly plan, you can switch to annual in Settings > Billing , and any unused time is credited toward your first annual invoice. See the steps for Pro and Team .
+
+ Does Claude offer refunds? 
+ Payments are generally non-refundable, except where our Consumer Terms of Service say otherwise or where local law requires it.
+ Customers outside of Europe can follow this process to request a refund :
+ Log in, open Get help from the menu, start a message, and choose Claude Refund Request to check your eligibility.
+ If you subscribed through the App Store, Apple handles the refund, so you'll request it from Apple.
+ If you subscribed through Google Play, contact our Support team to check eligibility for an active subscription.
+ If you're in the European Economic Area and the United Kingdom, and within your 14-day withdrawal period, you can request a refund directly in the app.
+
+ Managing your plan
+ How do I upgrade, downgrade, or switch between plans? 
+ You can change your plan any time in Settings.
+ For individual plans, go to Settings > Billing and choose Manage subscription.
+ On Team plans, an Owner or Primary Owner manages this under Organization settings > Billing. See more details here .
+ Upgrades take effect right away, and any unused time on your current plan is credited toward the new one, so you won't pay twice for the same days.
+ Moving from monthly to annual works the same way, with your remaining time credited to the first annual invoice.
+ In some upgrades (for example Pro Annual to Max Monthly), your remaining value on your old plan is larger than the cost of one billing period of the new plan. In this case, the excess will be stored as credit, which will automatically get used for future purchases.
+ Downgrades take effect at the end of your current billing period, and your chats, projects, and files stay with your account whichever plan you're on.
+
+ How do I cancel my Claude subscription? 
+ You can cancel anytime, and your plan stays active until the end of your current billing period. To avoid the next charge, cancel at least 24 hours before your renewal date.
+ If you signed up on the web or the desktop app, go to Settings > Billing and click Cancel.
+ If you subscribed through the App Store or Google Play, cancel from that app under Billing > Manage subscription, or directly in your Apple or Google Play account.
+ Team and self-serve Enterprise: an Owner or Primary Owner cancels under Organization settings > Billing .
+ Sales-assisted Enterprise: Reach out to your Anthropic Contact or our Sales team to discuss cancellation.
+ Canceling doesn't delete your data. Your chats, projects, and files stay with your account, though some features aren't available on the Free plan. For Pro, Max, and Ultra, your account moves to the Free plan once the period ends. For step-by-step help, see how to cancel a Pro, Max, or Ultra plan or cancel a Team plan .
+
+ Does Claude offer volume discounts? 
+ Yes, Claude Enterprise and Claude API pricing can be customized for your organization with volume and committed-spend discounts through our sales team. We don't publish discount rates, so figures you see elsewhere may not reflect our pricing. Contact sales to learn more.
+
+ © 2026 Anthropic PBC
+
+ Products
+ Claude 
+ Claude Code 
+ Claude Cowork 
+ Claude Duet 
+ Claude Tag 
+ Claude Science 
+ Claude Security 
+ Claude Ship 
+ Code Review 
+ Download app 
+ Pricing 
+ Log in 
+ 
+ Capabilities
+ Artifacts 
+ Design 
+ Connectors 
+ Plugins 
+ Skills 
+ 
+ Extensions
+ Claude in Chrome 
+ Claude for Google Workspace 
+ Claude for Microsoft 365 
+ 
+ Models
+ Mythos (including Fable) 
+ Opus 
+ Sonnet 
+ Haiku 
+ 
+ Enterprise
+ Overview 
+ Claude Code for Enterprise 
+ 
+ Departments
+ Customer support 
+ Cybersecurity 
+ Legal 
+ Sales 
+ 
+ Industries
+ Financial advisors 
+ Financial services 
+ Government 
+ Healthcare 
+ Higher education 
+ K-12 teachers 
+ Life sciences 
+ Manufacturing 
+ Nonprofits 
+ Small business 
+ 
+ Programs
+ Campus 
+ Frontier Academy 
+ Scientists 
+ Startups 
+ 
+ Developers
+ Developer docs 
+ Developer blog 
+ Community 
+ Console 
+ Engineering at Anthropic 
+ 
+ Platform
+ Overview 
+ Marketplace 
+ Claude on AWS 
+ Google Cloud 
+ Microsoft Foundry 
+ Managed Agents 
+ 
+ Resources
+ Overview 
+ Articles 
+ Webinars 
+ Changelog 
+ Claude partner network 
+ Claude Academy 
+ Customer stories 
+ Events 
+ Powered by Claude 
+ Service partners 
+ 
+ Help and security
+ Availability 
+ Check files 
+ Regional compliance 
+ Report abuse 
+ Security and compliance 
+ Status 
+ Support center 
+ 
+ Company
+ Anthropic 
+ Careers 
+ Policy 
+ Research 
+ Anthropic news 
+ Policy on the AI Exponential 
+ Responsible Scaling Policy 
+ Transparency 
+ 
+ Terms and policies
+ Privacy choices 
+ Privacy policy 
+ Responsible disclosure policy 
+ Terms of service: Commercial 
+ Terms of service: Consumer 
+ Terms of Service: US K-12 
+ Data Processing Agreement: US K-12 
+ Usage Policy 
+
+ Products
+ Claude 
+ Claude Code 
+ Claude Cowork 
+ Claude Duet 
+ Claude Tag 
+ Claude Science 
+ Claude Security 
+ Claude Ship 
+ Code Review 
+ Download app 
+ Pricing 
+ Log in 
+ 
+ Capabilities
+ Artifacts 
+ Design 
+ Connectors 
+ Plugins 
+ Skills 
+ 
+ Extensions
+ Claude in Chrome 
+ Claude for Google Workspace 
+ Claude for Microsoft 365 
+ 
+ Models
+ Mythos (including Fable) 
+ Opus 
+ Sonnet 
+ Haiku 
+
+ Enterprise
+ Overview 
+ Claude Code for Enterprise 
+ 
+ Departments
+ Customer support 
+ Cybersecurity 
+ Legal 
+ Sales 
+ 
+ Industries
+ Financial advisors 
+ Financial services 
+ Government 
+ Healthcare 
+ Higher education 
+ K-12 teachers 
+ Life sciences 
+ Manufacturing 
+ Nonprofits 
+ Small business 
+ 
+ Programs
+ Campus 
+ Frontier Academy 
+ Scientists 
+ Startups 
+
+ Developers
+ Developer docs 
+ Developer blog 
+ Community 
+ Console 
+ Engineering at Anthropic 
+ 
+ Platform
+ Overview 
+ Marketplace 
+ Claude on AWS 
+ Google Cloud 
+ Microsoft Foundry 
+ Managed Agents 
+ 
+ Resources
+ Overview 
+ Articles 
+ Webinars 
+ Changelog 
+ Claude partner network 
+ Claude Academy 
+ Customer stories 
+ Events 
+ Powered by Claude 
+ Service partners 
+ 
+ Help and security
+ Availability 
+ Check files 
+ Regional compliance 
+ Report abuse 
+ Security and compliance 
+ Status 
+ Support center 
+
+ Company
+ Anthropic 
+ Careers 
+ Policy 
+ Research 
+ Anthropic news 
+ Policy on the AI Exponential 
+ Responsible Scaling Policy 
+ Transparency 
+ 
+ Terms and policies
+ Privacy choices 
+ Privacy policy 
+ Responsible disclosure policy 
+ Terms of service: Commercial 
+ Terms of service: Consumer 
+ Terms of Service: US K-12 
+ Data Processing Agreement: US K-12 
+ Usage Policy 
+
+ © 2026 Anthropic PBC
+
+ Add to Preferred Sources 
+ 
+ English 
+ 
+ English 
+ 日本語 
+ Deutsch 
+ Français 
+ 한국어 
+ Italiano 
+ Español
+
+## HN discussion highlights
+
+# claude-ultra-plan (item 50869666, 69p, 14c)
+
+[vcryan] At this point, I'm downgrading my ultra to pro because Gemini gives me so much usage and Fable-level models so it doesn't really matter. I'm sure a lot of people feel the same way. LLM subscriptions are commodities and Anthropic offering are currently a premier price without any notable advantage.
+
+[mercutio2] What sorts of coding projects are you doing with Gemini? How many LoC, what languages, etc.? Historically, I found that Gemini was good (best, even!) at one-shotting surprisingly large things. But for improving/maintaining and all around "coloring within the lines the documentation and planning laid out" it was really, really bad. Enough so that I have pretty much ignored them ever since. Not sure whether you're saying "now it's so much better", or if you never hit those things.
+
+[benjiro29] Nothing changed, its still the same ~2300$/week in API usage, on the 10x(ex-20x) plan. The 20x was always about the 5h limit, but they hidden the actual usage limit for the week limit. There is a court case going on about that misleading marketing, and this is why they changed it to accurately reflect the true numbers that people care about.
+
+[franze] Think with Astra 6.3 clearly taking the lead this feels marketing wise ... well ... unwise.
+
+[hibikir] It's been a long while since this was true, but right now, for my personal tests, Opus really is coming in third. A new version to catch up has to be incoming pretty soon.
+
+[rico735] Why? The money is in the enterprise clients. The subscription users who hit the limits every month are going to be really unprofitable. Throwing the people who are wasting the most money at OpenAI wouldn't be a bad business move, especially since it seems pretty much over for OpenAI financially.
+
+[disgruntledphd2] > The subscription users who hit the limits every month are going to be really unprofitable. Definitely, but it appears that most of their subscription revenue is not like that (see the S-1). I think that their R&D costs are hiding a bunch of weirdness though. I would adore if they showed us the cost to train a model and the revenue associated with that model (i.e. they depreciate it as an asset, rather than leaving it in R&D). But I suspect that would show stuff that ANT would rather investors don't see.
+
+[jacobgold] I use Claude and Codex (and looking for a third, Google maybe) side-by-side. If any of my subscriptions starts sucking, I'm going to drop it like a hot potato. And $200/mo is about as much as I'm willing to pay each company, precisely because I want to use multiple providers. In fact $200/mo kinda sucks and $100/mo would be great.
+
+[Revanche1367] You can turn off training in the higher subscriptions for both Codex and Antigravity, unless they've changed things very recently.
+
+[igetspam] Go to OpenRouter and try a bunch. I have great results with Qwen and MinMax for certain workflows and try a lot of the discounted models, when they show up. Frontier models charge frontier rates but aren’t miles ahead any more.
+
+[klrefg] Wouldn’t Anthropic/Google/Openai subscriptions still be competitive if not outright cheaper than paying API prices for open models?
+
+[jacobgold] I do have access to OpenRouter but I don't trust any of those inference providers for my actual code.
+
+[rorylawless] What is the LLM meta these days? It’s hard to keep up with who is offering what and how good it is.
+
+[bigyabai] Honestly, for me? Pi + Qwen 4 running locally has gotten a surprising amount of work done. I'm only averaging 55 tok/s, but it's fast enough that I can get a bug squashed while I go grab a coffee. I'm not sure if I'll be paying for a sub to any of these providers in 2-4 months' time.

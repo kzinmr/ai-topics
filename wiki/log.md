@@ -1,5 +1,25 @@
 # Wiki Log
 
+
+## [2026-12-14] trending-topics | AI-cracked HDCP keys + deterministic gates vs instructions
+
+### New pages (2) + raws (5) + appends (1) + 1 SCHEMA mint batch
+
+**New concept pages**
+- `concepts/ai-cracked-hdcp-keys-dec-2026.md` - Vector 35 / Xusheng Li AI-agent HDCP 2.x break: 12 private keys from 814 firmware images / 303 monitor models, LC128 secret in 627 firmwares, ~5.5h OnePlus 7 Pro root, >24h from-scratch FPGA receiver on ZCU104, 4K Netflix decrypted; DCP revocation list still empty because revoking breaks 303 retail models. HN 50869724 (~631p).
+- `concepts/deterministic-gates-vs-instructions.md` - "text is only a suggestion" principle: Olson's Superpowers A/B (Sol 65.5% to 54.8%, cost $0.75 to $2.19/issue, all three models slower and dearer) + Chavda's 3,787 blocked tool calls in 7 weeks vs an exit-code gate approving 869 unattended runs. HN 50872677 (~233p).
+
+**Appends**
+- `entities/superpowers.md` - "Skills Under Benchmark (December 2026)" with the A/B table and both field data points.
+
+**SCHEMA.md** - minted `deterministic-gates` (AI Agents), `drm`, `media-consumption` (Domain Concepts), `security-research`, `firmware` (Meta).
+
+**Raw (5)** - bn-hdcp, kidscreen, chavda, burritt-ergo, claude-pricing (sha256 over body-after-frontmatter).
+
+**Reported, not ingested** - Kidscreen/Luminate Gen Alpha+Z AI-content aversion (HN 50883914, 522p, May 2026 report resurfacing); Claude Ultra repriced 20x to 10x Pro (HN 50869666, 69p); Burritt Center 1.1T-param Ergo on a 16GB $499 laptop at ~90 min/answer (HN 50868221, 86p); Ask HN "complex software with Claude" (50876719); OpenAI Schanuel-conjecture preprint (50869920, 124p; existing `concepts/openai-math-preprint-race.md`).
+
+**Already covered by sibling jobs today** - sid.ai LLM output crossover (`concepts/llm-output-volume-crossover.md`), AI Hulud agent worm (`concepts/ai-hulud-agent-worm-2026-12.md`), deterministic BT infohash, Seagate HDD sold-out, OpenAI revenue stall (`concepts/openai-revenue-stall-dec-2026.md`).
+
 ## [2026-12-14] active-crawl | 4 topics: LLM output crossover, deterministic BT infohash, AI Hulud worm, Seagate HDD sold-out
 
 ### New pages (4) + raws (4)

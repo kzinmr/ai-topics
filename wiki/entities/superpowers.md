@@ -3,7 +3,7 @@ title: Superpowers
 type: entity
 aliases: [superpowers-framework, obra-superpowers]
 created: 2026-06-05
-updated: 2026-08-06
+updated: 2026-12-14
 status: L3
 tags:
   - ai-agents
@@ -126,6 +126,31 @@ The structure makes parallel projects possible: a slow plan is something you can
 - Available via official Claude plugin marketplace (`/plugin install superpowers@claude-plugins-official`) and the Codex plugin marketplace.
 - The **superpowers-evals** repo (github.com/prime-radiant-inc/superpowers-evals) provides the `drill` eval harness for skill-behavior tests.
 - Telemetry is minimal and optional: the visual companion loads a logo from the Prime Radiant website including the Superpowers version, with no project details. Disable via `SUPERPOWERS_DISABLE_TELEMETRY`.
+
+## Skills Under Benchmark (December 2026)
+
+Randal Olson ran 42 real issues (30 from the Longtail-SWE hard split, 12 from SWE-bench-Live) through
+Codex with three models, each with and without Superpowers. Installing the plugin **lowered** solve rate
+for the two strong models and raised median runtime and cost for all three:
+
+| Model | Without | With Superpowers | Median cost/issue |
+|---|---|---|---|
+| Sol | 65.5% | 54.8% | $0.75 to $2.19 |
+| Terra | 56.0% | 53.6% | up |
+| Luna (weakest) | 27.4% | 34.5% | up |
+
+Olson's hypothesis is that the plugin spends effort telling a strong model how to do something it can
+already work out; only the weakest model benefited. Ajay Chavda's separate field log is the harsher
+data point: his Hatamoto `/pipeline` extension recorded **3,787 blocked tool calls between 26 October
+and 13 December 2026**, each one a frontier model violating a rule written verbatim in the skill text,
+while an exit-code ship gate approved 869 runs with no human sign-off. His recommendation for frontier
+models: uninstall Superpowers-style process skills, keep only the checks that test the result.
+
+Caveats: Olson's task is single-issue fixing (narrower than shipping a feature), and Chavda had not run
+the benchmark against his own skills. See [[concepts/deterministic-gates-vs-instructions]].
+
+Sources: [HN item 50872677](https://news.ycombinator.com/item?id=50872677),
+[Ajay Chavda](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models).
 
 ## Related
 
