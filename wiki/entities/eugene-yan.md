@@ -3,7 +3,7 @@ title: "Eugene Yan (Ziyou Yan)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-06-07
+updated: 2026-12-14
 type: entity
 ---
 
@@ -327,6 +327,50 @@ This reflects his own career arc: at Amazon, he transitioned from hands-on IC wo
 - **Community impact**: applied-ml is the go-to reference for production ML papers; open-llms is the standard for tracking commercially usable models
 - **Speaking**: 31+ talks at conferences including AI Engineer 2025, DataScience SG Meetup, and others
 - **Prototypes**: AI Coach (phone-based), AlignEval, Obsidian-Copilot, News Agents, Semantic IDs, LLM UX experiments
+- **Keynotes**: **NeurIPS 2026 JUDGe workshop keynote** — "Evals: The Rest of the Iceberg and Horizons to Explore" (Dec 2026) — see [[#Recent Notes|Recent Notes]]
+
+## Recent Notes
+
+### Dec 14, 2026 — NeurIPS 2026 JUDGe Keynote: "Evals: The Rest of the Iceberg and Horizons to Explore"
+
+Invited keynote at the NeurIPS 2026 workshop on evals (**JUDGe**); slides + transcript posted to
+eugeneyan.com. The thesis: the single aggregated eval score everyone reads is "just the tip of the
+iceberg." Models now do work that is **broader** (MMLU multiple-choice → code/math/finance →
+knowledge work, computer use, agentic workflows) and **longer** (METR TH1.1 >16h, TH2 verifiable
+~30h, MirrorCode ~130h/>5 days, doubling ~every 3.5 months), yet we still collapse it to one number.
+
+**Five challenges in today's evals** (validity row + steady/sensible row):
+1. *Construct validity* — graders fail good work and pass bad work. Terminal-Bench 4: same model 63%
+   → 89% once a rebuild spelled out requirements. AutomationBench checks that only look for an
+   expected point pass bad work (swapped 3/4, or any date containing those digits, still pass). As
+   models hit 70–80%, **"maybe even the majority"** of remaining failures are grader/eval errors.
+   Judge drift example (300 web tasks): human graders 61.3%, GPT-4o judge 71.8%, o4-mini judge 58.3%
+   — judge deprecation forces costly re-alignment.
+2. *Internal validity* — strict CPU/memory limits cost 6 pts on Terminal-Bench 2 with the same
+   model (OOM installing pandas before any code); open whether non-model failures should count.
+3. *External validity* — **scope penalty** (Opus 5 on FrontierCode 1.1 penalized for high-quality
+   refactors; Cognition loosened checks in v2.0) and the **verification tax** (80%@1× vs 90%@2× — Yan:
+   "I'd pay 2x or even 3x for a model that passes 95% of the time"). Also, most evals are one-shot
+   with 20–30-line prompts; Laban et al. found splitting a request across turns drops scores **39%**.
+4. *Reliability* — LiveMCPBench run 23×: same agent+judge, 77% best vs 58% worst; report CIs, re-run.
+5. *Sensible effort curves* — overlapping curves / performance dropping with more effort = eval isn't
+   discriminative.
+
+**Five open questions / horizons** — the shift from "which model scores highest" to
+"**which model can we trust with our work?**": (1) measure **model** reliability not just eval
+reliability — ThinkingBox pass@1 favors GPT-5.4 (65% vs 58%) but pass-all-20 (pass^k, τ-bench) flips
+to GPT-6 Astra (231 vs 128 tasks); (2) measure **human attention/rework cost**, not just token cost
+(GDPval: GPT-4o total $402 > expert-alone $360 once review+rework counted; GPT-5-style $307 < expert);
+(3) measure **human-AI collaboration** (multi-turn adaptation, asking good questions, writing quality);
+(4) **scalably audit/harden graders** — the field spends big on harder tasks (HLE: ~1,000 experts,
+$500k) but little on graders, which is especially dangerous when the grader is in the training loop;
+(5) **grade work too hard/long for experts to check** (real-world graders: Vending-Bench, Project Vend,
+forecasting — but slow feedback rules them out for training).
+
+Raw: `raw/articles/2026-12-14_eugeneyan_neurips2026-evals-iceberg-keynote.md`;
+[talk page](https://eugeneyan.com/speaking/neurips-2026). Directly extends his standing eval themes
+([[concepts/evaluation/pass-k-metric|pass^k]], [[concepts/evaluation/llm-as-judge|LLM-as-judge]],
+[[concepts/evaluation/evals-vs-monitoring-debate|evals vs monitoring]]).
 
 ## Sources
 

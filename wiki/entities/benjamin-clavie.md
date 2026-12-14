@@ -3,7 +3,7 @@ title: Benjamin Clavié
 type: entity
 aliases: [bclavie, Ben Clavie, entities/ben-clavie]
 created: 2026-04-10
-updated: 2026-06-03
+updated: 2026-12-14
 status: L3
 sources:
   - https://ben.clavie.eu/
@@ -195,6 +195,17 @@ Clavié is unusually candid in the ML community about the relationship between h
 | 2026 | Co-launched **"RAG Is Not Dead"** 7-part series with [[entities/hamel-husain|Hamel Husain]] — argued RAG is not dead, naive single-vector search is |
 | 2026 | Presented **Part 1: "I don't use RAG, I just retrieve documents"** for Hamel Husain's Mastering LLMs course — the modern retrieval toolkit |
 | 2026-05-20 | **Tsukuba IR Talk**: "ColBERT and Late Interaction Retrieval: Why, How, and What Next?" — comprehensive overview of IR paradigms, MaxSim mechanics, Single-Vector dilution ceiling, ViDoRe effect, oracle gap analysis (~12% tasks still wrong), and future directions (agentic redefinition of search, MaxSim instruction-following collapse, late interaction scaling). [[raw/articles/2026-05-20_clavie-tsukuba-ir-talk-colbert-late-interaction|slides]] |
+
+## Recent X Activity
+
+### Dec 14, 2026 — "profs influenceurs" / commercial sponsorships (off-topic, logged only)
+
+In French, reacted "avec effroi" (with dismay) to a YouTube video
+("Est-ce qu'il faut interdire les profs influenceurs?" — should influencer-teachers be banned?)
+documenting French "influencer-teachers" who take commercial sponsorships aggressively. A French
+public-education / creator-economy commentary, outside the LLM/AI Agent scope of this wiki —
+logged for activity completeness, no new page.
+(Logged only; no new page.)
 
 ## Recent Themes (2025–Present)
 

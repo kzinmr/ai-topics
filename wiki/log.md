@@ -1,5 +1,20 @@
 # Wiki Log
 
+## [2026-12-14] ingest | x-accounts-scan — 11 accounts scanned (cursor 12->23), 3 new posts
+
+**Source**: `x-accounts-scan` cron (request_budget 12 exhausted; 73 accounts skipped this rotation, `with_errors: 0`, dedup cache 302). 3 substantive candidates -> all 3 handled.
+
+### Ingested
+
+- **@eugeneyan (Eugene Yan) — NeurIPS 2026 JUDGe keynote "Evals: The Rest of the Iceberg and Horizons to Explore"** (eugeneyan.com/speaking/neurips-2026). NEW raw `raw/articles/2026-12-14_eugeneyan_neurips2026-evals-iceberg-keynote.md` (full transcript scrape: 5 eval challenges + 5 horizons, all numbers/benchmarks captured). Enriched `entities/eugene-yan.md` with a `## Recent Notes` section + Keynotes metric line; `updated:` bumped. No new concept page — the talk synthesizes existing eval concepts (pass^k, llm-as-judge, evals-vs-monitoring) rather than introducing a new named artifact; cross-linked from the entity.
+- **@vanstriendaniel (Daniel van Strien) — Historic newspaper photograph detectors (RF-DETR + D-FINE pair)** under `small-models-for-glam`. NEW raw `raw/articles/huggingface.co--historic-newspaper-photo-detector--2026-12-14.md` (HF model API + raw README scrape: both cards, AP@50 tables, throughput, limits). Added `### Dec 14, 2026` section to `entities/daniel-van-strien.md` Recent X Activity + 2 source lines; `updated:` bumped. Folded into existing entity (registry artifact = primary source, but it extends his documented "small models for GLAM" line so it is a dated activity entry + raw, not a standalone concept page).
+- **@bclavie (Benjamin Clavie) — French "profs influenceurs" YouTube reaction**. Off-topic (French public-education / creator-economy commentary, outside LLM/AI scope). Logged as one dated bullet under a new `## Recent X Activity` section in `entities/benjamin-clavie.md` (logged only; no new page/raw). `updated:` bumped.
+
+### Notes
+
+- No new wiki pages created -> no index.md section-count changes; `validate_index.py` clean (3700 lines).
+- All wikilink targets verified against the live tree (pass-k-metric, llm-as-judge, evals-vs-monitoring-debate all exist under `concepts/evaluation/`).
+
 ## [2026-12-14] skeleton-enrich | 0 skeleton backlog; 1 mislabeled entity corrected + enriched
 
 **Trigger**: daily skeleton enrichment. Whole-tree frontmatter scans (`grep -rn "^status:[[:space:]]*skeleton"` across `wiki/entities/`, `wiki/concepts/`, and all of `wiki/` excluding queries/log) → **0** `status: skeleton` pages. Streak since 2026-10-17 continues. Entity `status: stub` count: 1 (`greg-ceccarelli`, 37 lines — retained as stub per established L2→L3 triage; a niche person with thin public footprint, not this run's pick).

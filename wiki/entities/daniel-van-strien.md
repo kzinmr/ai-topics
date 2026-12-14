@@ -3,7 +3,7 @@ title: Daniel van Strien
 type: entity
 handle: "@vanstriendaniel"
 created: 2026-04-10
-updated: 2026-11-29
+updated: 2026-12-14
 tags:
   - person
   - model
@@ -28,6 +28,8 @@ sources:
   - https://github.com/davanstrien/saturate
   - https://github.com/davanstrien/ocr-bench
   - https://huggingface.co/datasets/biglam/britannica-illustrated-pages/viewer/captions
+  - https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-rfdetr
+  - https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-dfine
 ---
 
 ## Related Entities
@@ -210,6 +212,25 @@ searches 1,864 public-domain Prelinger films by VLM caption, then answers a yes/
 (e.g. "anyone wearing a mask?"). Related: [[entities/liquid-ai-lfm3]].
 
 ## Recent X Activity
+
+### Dec 14, 2026 — Historic newspaper photograph detectors (RF-DETR + D-FINE pair)
+
+Released two Apache-2.0 object-detection checkpoints that **find photographs on scanned 19th/20th-century
+newspaper pages** (box + confidence per photo), under the `small-models-for-glam` org:
+[RF-DETR-Medium](https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-rfdetr)
+and [D-FINE-Medium](https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-dfine).
+Both fine-tuned on the *same* US+European training mix (LoC `biglam/loc_beyond_words` human annotations +
+auto-labelled Europeana/NewsEye/Finlam/German pages, >4,900 hard-negative pages, fading/binarization/
+double-page augmentations), so the pair is a clean architecture trade-off study:
+- **RF-DETR** (DINOv2 ViT, 896², 128 MB ONNX) = default — highest precision, **0 false positives** across
+  261 Austrian+Japanese zero-photo pages; used to extract the 99,086 photos in `biglam/europeana-newspaper-photographs`.
+- **D-FINE** (19.4M params, 1024², 75 MB ONNX) = loads natively in `transformers` and runs faster on CPU
+  (~2.75 vs ~1.9 pg/s), but 4 FPs on those 261 pages.
+Detects halftone/rotogravure/photogravure photos (incl. microfilm scans) but excludes woodcuts, engravings,
+cartoons, maps, charts. Evaluated across 8 archives / 1,703 pages; ships `predict.py` with
+`apply_photo_guardrails` (dedupe/nest removal + blank-area filter) for archival runs. Extends the "small
+models for GLAM" line alongside `bl-crop-tighten-rfdetrseg-clip10` and `ultrabert-380m-curation`.
+Raw: `raw/articles/huggingface.co--historic-newspaper-photo-detector--2026-12-14.md`.
 
 ### Nov 26, 2026 — asm-llm-qwen3: Qwen3-0.6B in pure x86-64 assembly, built & served via HF Jobs
 
