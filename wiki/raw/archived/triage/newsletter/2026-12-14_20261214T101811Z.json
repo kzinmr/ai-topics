@@ -1,0 +1,44 @@
+{
+  "archived_at": "2026-12-14T10:37:05.682546+00:00",
+  "triage_run_id": "20261214T101811Z",
+  "source": "newsletter",
+  "summary_ja": "1 メールのみのバッチ（run 20261214T101811Z）。Lenny's Podcast の uid=997 エピソードで、ゲストは User Story Mapping 著者 Jeff Patton。全 20 リンクが Substack のトラッキング／プレイヤー chrome だったため、canonical URL（lennysnewsletter.com）を直接 fetch（HTTP 200, 323KB, 34 段落）して本文を検証した。主題はプロダクトマネジメントであり AI 技術スコープは周辺的、かつ本編は Substack Paid ゲート配下のため take は 0 件。AI 懐疑論（AI は愚かなことを速くするだけ／dancing bearware／Slow Software Movement）は 既存 concepts/ai-adoption-failures-and-enterprise-psychosis.md に対する参照更新（1 件）として記録し、show notes 内の Claude プラグインリンク 1 件を低優先度参照、残り 18 件をバッチ skip とした。",
+  "decisions": [
+    {
+      "item_id": "<20261213133159.3.72ae7bd9664a175f@mg-d1.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast (publication_id=10845, post_id=227884920, uid=997)",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton (main post)",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** AI ハイプへの懐疑的・接地的な論考として価値あり。wiki 側にほぼ同主題の概念ページ concepts/ai-adoption-failures-and-enterprise-psychosis.md（131 行、Key Dynamics / Structural Analysis / Comparison with Historical Parallels を持つ）が存在するが、Patton の論点は未収録: (a) AI は開発の根本を変えず 愚かなことを速くするだけ、(b) dancing bearware = 見せかけの自動化、(c) The Slow Software Movement。同ページの sources に canonical_url を追加し、Key Dynamics もしくは Related に 1 段落の反論側視点を追記する参照更新が最適。新規ページは不要（既存ページ優先）。チェックポイントの全リンク（Link 1, 11-20）は Substack トラッキング／アプリリンクラッパー（play_audio, play_card_*, submitLike, action=post-comment, action=share, restack-comment, redirect/app-store, redirect/2/eyJ... OAuth, redirect/<uuid>, @lenny プロフィール）。本文に外部記事リンクは含まれず、canonical URL は lennysnewsletter.com 直 fetch で特定済み。",
+      "candidate_wiki_path": "concepts/ai-adoption-failures-and-enterprise-psychosis.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-13\n**Subject:** A grounding conversation on what AI is not changing | Jeff Patton\n**Collected:** 2026-12-14T10:18:09.759733+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaW"
+    },
+    {
+      "item_id": "<20261213133159.3.72ae7bd9664a175f@mg-d1.substack.com>-18",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast (publication_id=10845, post_id=227884920, uid=997)",
+      "title": "I taught Claude to map my way, time will tell if I regret it (jpattonassociates.com/story-mapping-claude-plugin)",
+      "url": "https://jpattonassociates.com/story-mapping-claude-plugin",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 本編 show notes の唯一の AI ツール系一次リンクで、Patton 自身が User Story Mapping を Claude に合わせた Claude プラグインを自作した事例。coding-agent / agent-skills の個人作者による自作例として薄いが参照価値があり、関連ページとして concepts/claude-code/ 系や entities/lenny.md の AI 関連セクションに一行添えられる。ページを新設する厚みはない（プラグイン自体は個人サイトの小規模配布物）。チェックポイントの全リンク（Link 1, 11-20）は Substack トラッキング／アプリリンクラッパー（play_audio, play_card_*, submitLike, action=post-comment, action=share, restack-comment, redirect/app-store, redirect/2/eyJ... OAuth, redirect/<uuid>, @lenny プロフィール）。本文に外部記事リンクは含まれず、canonical URL は lennysnewsletter.com 直 fetch で特定済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-13\n**Subject:** A grounding conversation on what AI is not changing | Jeff Patton\n**Collected:** 2026-12-14T10:18:09.759733+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaW"
+    },
+    {
+      "item_id": "<20261213133159.3.72ae7bd9664a175f@mg-d1.substack.com>-2",
+      "source": "newsletter",
+      "source_name": "Lenny's Podcast (publication_id=10845, post_id=227884920, uid=997)",
+      "title": "Remaining 18 Substack tracking/UI links (Links 2-17, 19-20)",
+      "url": "https://substack.com/app-link/post?publication_id=10845&post_id=227884920",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 残り全リンクは Substack のオーディオプレイヤー chrome（play_card_show_logo / show_title / post_title / preview_link / duration / progress_bar / play_button）、listen_now_button、投稿タイトルリンク、@lenny 作者プロフィール、submitLike リアクション、action=post-comment、action=share、restack-comment、redirect/app-store-no-desktop、redirect/2/eyJ... OAuth トークン、redirect/<uuid> トラッキングリンク。いずれもメールセッション認証が必要か中身ゼロで、wiki 収録対象の外部コンテンツを含まない。チェックポイントの全リンク（Link 1, 11-20）は Substack トラッキング／アプリリンクラッパー（play_audio, play_card_*, submitLike, action=post-comment, action=share, restack-comment, redirect/app-store, redirect/2/eyJ... OAuth, redirect/<uuid>, @lenny プロフィール）。本文に外部記事リンクは含まれず、canonical URL は lennysnewsletter.com 直 fetch で特定済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-13\n**Subject:** A grounding conversation on what AI is not changing | Jeff Patton\n**Collected:** 2026-12-14T10:18:09.759733+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2NyaW"
+    }
+  ]
+}
