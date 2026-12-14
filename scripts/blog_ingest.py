@@ -27,9 +27,20 @@ LATEST_PATH = CHECKPOINT_DIR / "latest.json"
 RAW_ARTICLES_DIR = WIKI_ROOT / "raw" / "articles"
 
 HTTP_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; HermesBot/1.0)",
-    "Accept": "text/html,application/xhtml+xml",
+    "User-Agent": ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.5",
 }
+
+# Interstitial / bot-check pages that readability can mistake for article content.
+BOT_CHECK_MARKERS = (
+    "making sure you're not a bot",
+    "verifying that you are not a robot",
+    "attention required",
+    "just a moment...",
+    "checking your browser before accessing",
+)
 
 
 def url_to_filename(url: str) -> str:
@@ -61,6 +72,12 @@ def scrape_url(url: str) -> dict | None:
         return None
 
     if len(content) < 100:
+        return None
+
+    lowered = content[:2000].lower()
+    if any(m in lowered for m in BOT_CHECK_MARKERS):
+        return None
+    if title and "not a bot" in title.lower():
         return None
 
     return {
