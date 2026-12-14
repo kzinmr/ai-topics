@@ -1,7 +1,7 @@
 ---
 title: "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
 url: "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-fetched_at: 2026-12-14T10:13:15.390790+00:00
+fetched_at: 2026-12-14T10:15:30.900512+00:00
 source: "simonwillison.net"
 tags: [blog, raw]
 ---
