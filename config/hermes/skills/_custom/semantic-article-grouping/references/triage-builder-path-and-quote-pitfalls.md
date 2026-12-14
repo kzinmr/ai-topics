@@ -1,4 +1,4 @@
-# Triage builder script pitfalls (validated 2026-11-12, blog-triage run 20261112T100026Z)
+# Triage builder script pitfalls (validated 2026-11-12; §4 added 2026-11-25, blog-triage run 20261125T100016Z)
 
 Two build-time (not parse-time / not runtime-logic) failures in the `/tmp/` builder script pattern.
 
@@ -31,6 +31,28 @@ Note the *different* error message (`invalid syntax. Perhaps you forgot a comma?
 
 **Always gate** the builder with `python3 -c "import ast; ast.parse(open(f,encoding='utf-8').read())"` before executing, and expect to iterate 1-2 times on CJK string hygiene even for a clean-looking script.
 
-## 3. `write_file` / `patch` lint output is stale after a fix
+## 4. `raw(None)` when a candidate's raw file was never saved (blog-triage, run 20261125T100016Z)
+
+A checkpoint candidate may carry a `raw_path` whose file does NOT exist on disk (e.g. blog-ingest saved 19 of 20 candidates; one was recovered under a different filename, or a non-AI item was never persisted). Passing `None`/missing name into the `raw()` helper raises:
+
+```
+TypeError: can only concatenate str (not "NoneType") to str
+```
+
+This fires at `decisions.append(make(...))` time — it is a RUNTIME error, so the `ast.parse` gate passes it.
+
+**Fix** — gate the helper itself so every decision still gets a non-empty `body_excerpt`:
+
+```python
+def raw(name):
+    if not name:
+        return "（rawファイル未取得 — blog-ingest側で保存されず）"
+    p = RAW + name
+    if not os.path.exists(p):
+        return ""   # missing-on-disk fallback
+```
+
+The post-build field-completeness check (`missing_excerpt == []`) is what surfaces this — always run it after building, before archiving, since downstream requires `body_excerpt` on every decision.
+
 
 After `patch` fixes a syntax error, the lint section of the `patch` response may still report the ORIGINAL line/column error ("Pre-existing lint errors - this edit didn't introduce new ones"). Do not chase it - re-lint with `ast.parse` via terminal, which is authoritative.

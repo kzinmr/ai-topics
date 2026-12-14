@@ -137,6 +137,26 @@ What they tweet about most frequently.
 - **Frontmatter**: No `status: skeleton` tag
 - **Cross-references**: Link to other wiki entities using `[[entity-name]]` format
 
+## Authoring wikilinks on EXISTING pages during a scan
+
+The pre-commit hook validates **index.md structure + frontmatter tags** — it does NOT check
+`[[wikilink]]` targets, and neither does it flag a link to a page that never existed. So a
+hallucinated target survives until wiki-graph-health catches it.
+
+The trap during scan ingest: the scan JSON hands you `account_name` + `account_handle`, which
+invites linking that person's *other* projects mentioned in passing. 2026-12-02: while adding a
+`## Recent X Activity` block for `@quixiai`, `[[entities/with]]` was invented for the With
+language project — no such page exists; the only artifact is
+`raw/articles/withlang.org--home--2026-11-17`.
+
+Before emitting any wikilink, confirm the target:
+```bash
+grep -ril '<project-or-person>' wiki/entities/ wiki/concepts/ | head
+grep -n '<page-slug>' wiki/index.md
+```
+If nothing matches, **cite the raw article** (`[[raw/articles/<file>]]`) or leave the name
+unlinked in prose. Citing a raw file is always safe — you just created or verified it.
+
 ## Wiki commit conventions in ai-topics (pitfalls — learned 2026-09-19)
 
 1. **Tag taxonomy pre-commit hook**: Every frontmatter tag in new/edited wiki pages must exist in `wiki/SCHEMA.md` Domain Concepts line (~line 40, 950+ tags). Unknown tags BLOCK the commit. Either map to an existing canonical tag (grep SCHEMA.md first — it already has `ai-company`, `startup`, `llm`, etc.) or append the new tag to the Domain Concepts line. Note SCHEMA.md lives at `wiki/SCHEMA.md` (run python from inside `wiki/`).
@@ -145,11 +165,17 @@ What they tweet about most frequently.
 
 ## Related References
 
+- `references/x-scan-same-day-blog-announcement.md` — when a tracked account announces their own flagship project the same day (or hours before) the scan fires, rule 7a's grep MUST cover the project's own domain (not just the person's blog slug) or you'll re-scrape and duplicate; also carries the multi-URL batch scrape → reusable `/tmp/scan_scrape.py` dump pattern, the GitHub-draft-PR unfurl-is-primary-source note, the index.md count-manual-bump fact, and the author-reported model-claim labeling rule.
+
+
 - `references/scan-naming-conventions.md` — Filename conventions for scan-sourced pages
 - `references/tweet-content-extraction.md` — Extracting full content from tweets
 - `references/x-accounts-scan-json-structure.md` — JSON structure of `x_accounts_latest_full.json`
-- `references/x-scan-discord-report-template.md` — Japanese Discord report format template for x-accounts-scan cron job
+- `references/x-scan-discord-report-template.md` — Japanese Discord report format template for x-accounts-scan cron job. Also carries the "Reference links are not articles" vs "Registry artifacts ARE articles" split (HF container/bucket/model pages, GitHub releases, PyPI = scrape; Wikipedia/MDN/RFC = reaction layer only) and the sibling-cron concurrency pitfall (re-verify frontmatter `updated:` after patching).
 - `references/x-scan-git-staging-pitfalls.md` — Partial-staging commit sequence when the repo is dirty from other jobs, and the `~/wiki` → `~/ai-topics/wiki` symlink fact (never copy)
+- `references/x-scan-new-page-wikilink-verification.md` — Pre-commit verification for NEW scan pages: grep every `[[wikilink]]` target (the hook does NOT validate them) and the `patch` identical-old/new insert-section shape; run before staging. **Also applies to wikilinks added to EXISTING pages** — 2026-12-02 authored `[[entities/with]]` from the scan's `account_name` context on an existing page and no such page exists.
+- `references/x-scan-patch-escape-drift.md` — the `patch` "Escape-drift detected" block when a `new_string` quote-heavy line is backslash-escaped, and the fix (re-type without `\"`; drop the body's leading bold link from `old_string` so `## heading` anchors are unique).
+- `references/gov-403-and-fetch-recipe.md` — `.gov`/national-lab 403 bot defense (ALCF): two fetch variants max, then fall back to scan-JSON `links[].title`/`description` + tweet text as sole source and LABEL the gap on the page; plus the cron-safe `write_file` `/tmp/scan_scrape.py` → `python3 <path>` fetch pattern that sidesteps both tirith `.dev`-TLD and `'www.'`-trailing-dot argv blocks (better than the concatenation trick).
 
 ## Known Subagent Pitfalls
 
@@ -200,4 +226,5 @@ For the scan→ingest workflow, see `wiki-ingestion-pipelines` → `references/x
 | arXiv paper (no existing page) | Create concept page |
 | Official docs link | Add to relevant entity sources |
 | Wikipedia / MDN / encyclopedia link | Reaction layer only — entity log entry, NO scrape (see `references/x-scan-discord-report-template.md` → "Reference links are not articles") |
+| **HF container/bucket/dataset/model page, GitHub release, PyPI/npm** (artifact the account built) | ✅ SCRAPE — artifact registries ARE primary source, NOT covered by the "reference link" no-scrape rule (see `references/x-scan-discord-report-template.md` → "Registry artifacts ARE articles") |
 | Conference appearance | Add to entity's Speaking Engagements |

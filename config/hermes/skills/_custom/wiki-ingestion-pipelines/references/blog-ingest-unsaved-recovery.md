@@ -42,6 +42,24 @@ fallback (not `<article>`):
 - Drop the `Sponsored by: …` line.
 - Body is short (a single comment paragraph) — that's expected, not a failed scrape.
 
+## Site-specific recovery selectors (validated 2026-12-07)
+
+- **LWN.net** (`lwn.net/Articles/<id>/`) — plain HTML, recovers via curl-to-file. The article body
+  is between `<div class="articleheader">` and the literal marker `article end`. Strip tags, then
+  drop the nav header by splitting on `Log in / Subscribe / Register`. Kernel release notes
+  (`Kernel prepatch`, `stable kernel updates`) are low AI relevance → save raw-only, do not
+  promote to a Layer-2 page at ingest.
+- **Client-rendered SPA blogs** (e.g. `builders.ramp.com`) — the server HTML has NO article body,
+  only OpenGraph `<meta>` tags (`og:title`, `og:description`, `article:author`, `datePublished`).
+  Do NOT save the 300-byte empty stub the script produces. Instead write a **link-card stub**:
+  frontmatter with `author`/`date_published`/`scrape_status: "link-card-stub — SPA; OG metadata
+  only"`, then quote the `og:description` as the captured content. Downstream triage treats it as
+  partial. The OG description is genuinely informative (a real summary), so it is worth persisting.
+- **YouTube links** (`youtube.com/watch?v=...`) appearing in `unsaved_articles` (e.g. AI Engineer
+  conference talks) are **out of scope for blog-ingest** — transcript extraction is the
+  `youtube-content` skill's job. Leave them unsaved by design; note "handled by youtube-content"
+  in the scan report rather than forcing a scrape.
+
 ## Per-URL decision tree
 
 For each URL in `unsaved_articles`:

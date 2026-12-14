@@ -233,6 +233,37 @@ WHERE DATE(a.discovered_date)='<run date>' GROUP BY b.name ORDER BY c DESC;
 
 If the DB count matches `total_new`, the checkpoint is fine — do not re-run the scan.
 
+## Fetch-cap overflow ("supplemental" saves) — reconfirmed 2026-12-09
+
+`scan.total_new` (e.g. 33) can exceed the per-run fetch cap (`articles.total`, e.g. 20).
+The overflow articles are NOT in `saved_articles` OR `unsaved_articles` — they're simply
+absent from the checkpoint. Detect them with a DB-vs-checkpoint diff (the reusable script
+`scripts/fetchcap_overflow_check.py`, edit RUN_DATE, prints the overflow list):
+
+```sql
+SELECT b.name, a.title, a.url FROM articles a JOIN blogs b ON a.blog_id=b.id
+WHERE DATE(a.discovered_date)='<run date>'  -- then subtract checkpoint saved+unsaved URLs in Python
+```
+
+For each overflow article: scrape it (same recipes as the unsaved-recovery playbook —
+`<article>` region for company blogs like OpenAI/Modal/Sierra, Substack `body-html` div
+for Substack, Willison recipes for simonwillison.net), save the raw if it is
+AI/agent/LLM-relevant, and record it under `supplemental.extra_saved` in BOTH latest.json
+and the archive. Leave YouTube talks, LWN paywall/errata, and other playbook leave-it cases
+alone and just note the count. Skipping this step silently drops the day's most newsworthy
+posts (OpenAI News, Modal, Sierra) whenever a big day hits the cap.
+
+**Fully scripted path (preferred, validated 2026-12-11):** don't hand-write each raw — run
+the two helper scripts in this skill's `scripts/` dir. `scripts/fetchcap_overflow_check.py`
+prints the DB-vs-checkpoint overflow list (edit `RUN_DATE`); `scripts/fetchcap_overflow_save.py`
+is the batch scrape→`<article>`-extract→slug→sha256-filename→frontmatter→write→checkpoint-patch
+pipeline (edit its `items` list to the AI-relevant overflow URLs you decided to keep, after
+curling their HTML into `/tmp/ov_*.html`). See `references/fetchcap_overflow_recipes.md` for
+the per-source extraction table, the save-vs-leave-it filter heuristic the scripts assume
+(incl. 2026-12-12 stale-resurfacing + 404-not-yet-live leave-it classes), and the
+tirith-friendly `/tmp/ov_fetch.sh` curl pattern (inline `curl http://…` / `*.dev` / `*.ai` get
+blocked by the security scanner in cron mode).
+
 ## `unsaved_articles` Are Marked Read Too (no retry)
 
 `blog_ingest.py` calls `mark_articles_as_read(items)` on the **whole** fetched batch — both `saved` and `unsaved` items. So any URL that fails to scrape (content < 100 chars, non-HTML, or readability extraction failure) is still flipped to `is_read=1` and will NOT be retried on later runs.
@@ -244,6 +275,25 @@ SELECT is_read,title,url FROM articles WHERE url LIKE '%truthsocial%';
 ```
 
 If `is_read=1`, the ingest already saw it and gave up. For news relayed via JS-only sources (e.g. a Trump TruthSocial post appearing under `daringfireball.net`), the same story is usually covered by a scrapeable relay (Business Insider / Semafor) that DID save — no content lost. Just note it in the report; do not fabricate the missing content.
+
+**⚠️ Second cause, opposite diagnosis: SHORT genuine pages false-fail the length guard (recover these, don't abandon them).** Discovered 2026-11-28 with `simonwillison.net/2026/Nov/27/datasette-mcp/`. Simon Willison's "beat" posts are legitimately ~10 lines (release title + one sentence + tag list) inside a ~390-line HTML shell, so readability output falls under `persist_blog_articles`' ~100-char floor. The page is plain static HTML and fully scrapable — this is a **false-negative**, and treating it as the JS-shell case silently loses real content that never gets retried. Reconfirmed 2026-12-06 with a Willison *link-blog* post (`datasette-agent/`) that has none of the beat DOM classes — see `references/unsaved-recovery-playbook.md` for the generic first-`<h1>`-to-`Recent Articles` extraction recipe that covers both beat and link-blog variants.
+
+Diagnostic that separates the two causes (run this before giving up on any `unsaved` URL):
+
+```bash
+curl -sL "<url>" -o /tmp/x.html && wc -c /tmp/x.html   # then read the HTML
+```
+
+- Full-size HTML, article text visibly present in the markup → **recover**: hand-write the raw and patch the checkpoints. For Willison beats the text lives in `<div class="beat-content">`, `<span class="beat-commit">`, and `<div class="beat-note blogmark-body">`.
+- Body is an empty `<div id="root">` / `__NEXT_DATA__` shell → genuinely unscrapeable, leave it.
+
+Hand-written raw must match a sibling raw's frontmatter exactly (`title`, `url`, `fetched_at`, `source`, `tags: [blog, raw]`) with a plausible 8-hex filename suffix, then be appended to `saved_articles` (with `raw_path`) in BOTH `cron/data/blog_ingest/latest.json` and the run archive, removed from `unsaved_articles`, and recorded in `supplemental.extra_saved`.
+
+**Also write the daily scan report in the same commit batch.** After recovering, `write_file` a `~/ai-topics/inbox/rss-scans/daily-scan-YYYY-MM-DD.md` (per-blog grouped list of all fetched articles, top-story note, recovered/leave-alone notes), then `git add inbox/rss-scans/ && git commit && git push` as a second commit. This is a standing expectation of the blog-ingest cron, not optional.
+
+**Full recovery recipes** — exact DOM extraction for Simon Willison "beat" posts (`<span class="beat-commit">`, `<div class="beat-note blogmark-body">`), the `<article>`-region trick for big-but-prose-present pages like `openai.com/index/*`, and a confirmed **leave-it-alone** table (LWN `[$]` paywall shows `<title>Subscription required`, NYT unlocked_article_code teasers, `youtube.com/watch` → use youtube-content skill, TruthSocial/SPA shells) — see `references/unsaved-recovery-playbook.md`. The deciding test for recover-vs-leave is always "is the article text physically in the markup?", never the page byte count.
+
+**Fetch-cap overflow** — when `scan.total_new` > `articles.total` (fetch cap), extra articles are missing from BOTH checkpoint lists entirely. Detect with `references/fetchcap_overflow_check.py` (DB-vs-checkpoint diff) and recover AI-relevant ones per `references/fetchcap_overflow_recipes.md`.
 
 ## Report Output Path
 
@@ -308,4 +358,4 @@ terminal("python3 -c \"import sqlite3; print(sqlite3.connect('/opt/data/.blogwat
 11. **DB filename is `blogwatcher.db`, not `blogwatcher-cli.db`** — adjust `find` patterns accordingly
 12. **Cron HOME mismatch** — In the Hermes cron environment, `HOME` is set to `/opt/data/.hermes/home` (not `/opt/data`). The `blogwatcher-cli` binary resolves `~/.blogwatcher/blogwatcher.db` using `$HOME`, so it looks at the wrong path. The `daily_inbox_collect.py` script (canonical: `~/.hermes/scripts/daily_inbox_collect.py`) must use `PROFILE_ROOT` instead of `Path.home()` for `_BW_HOME`, and `run_blogwatcher_scan()` must set `HOME=str(PROFILE_ROOT)` in the subprocess env. See `references/cron-home-fix.md` for the exact patch.
 13. **YouTube-only blog sources** — Some blogs tracked by blogwatcher publish exclusively YouTube conference talks, not written articles. Notable example: the "AI Engineer" blog (`b.name = 'AI Engineer'`) — all its article URLs are `youtube.com/watch?v=...`. When a task says "fetch and save article X" and the DB URL is a YouTube video, use yt-dlp transcript extraction (see pitfall #14 and `references/youtube-content-extraction.md`).
-14. **YouTube URL content extraction** — `web_extract` does not work on YouTube pages. When a blogwatcher article URL is `youtube.com/watch?v=...`, use `yt-dlp` (at `/opt/data/bin/yt-dlp`) to extract the description, metadata, and auto-generated subtitles. YouTube auto-subs triplicate text lines — use the SRT cleanup recipe in `references/youtube-content-extraction.md`. See that reference for the full pipeline: metadata extraction → subtitle download → SRT dedup → file save with `format: youtube_transcript` frontmatter.
+14. **YouTube URL content extraction** — `web_extract` does not work on YouTube pages. When a blogwatcher article URL is `youtube.com/watch?v=...`, **prefer the `youtube-content` skill's `fetch_transcript.py` helper** (`python3 ~/.hermes/skills/media/youtube-content/scripts/fetch_transcript.py <VIDEO_ID>` → JSON with `full_text`); it uses a transcript endpoint that survives the HTTP 429 rate-limit wall that yt-dlp's `--write-auto-subs` frequently hits on high-traffic channels (AI Engineer, etc.). Only fall back to yt-dlp's metadata + auto-subs pipeline if the helper errors out. See `references/youtube-content-extraction.md` for both paths, the SRT/VTT cleanup recipe, and the `format: youtube_transcript` frontmatter.

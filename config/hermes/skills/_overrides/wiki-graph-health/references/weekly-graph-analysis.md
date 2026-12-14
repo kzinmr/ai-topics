@@ -140,6 +140,26 @@ Counts are dominated by bulk-import `updated` dates (e.g. 2026-04-09/10), so >10
 
 Cron jobs referencing skill `llm-wiki` get "not found and skipped" — it's NOT missing, it's ambiguous: `~/.hermes/skills/research/llm-wiki/SKILL.md` and `~/ai-topics/config/hermes/skills/_overrides/llm-wiki/SKILL.md` both match, so `skill_view('llm-wiki')` refuses to guess. Workaround: `read_file('/opt/data/.hermes/skills/research/llm-wiki/SKILL.md')` directly. When reporting the skip to the user, note it's a collision not an absence. (Fix would be renaming or removing one copy — outside a weekly-analysis cron's mandate.) **Update 2026-11-06: confirmed this skill is NOT needed for the weekly run at all** — the canonical procedure is fully covered by weekly-graph-analysis.md + weekly-graph-analysis-pitfalls.md + `_weekly_graph_report.py` + `deep_link_audit.py`. Safe to ignore the skip notice.
 
+## Addendum — 2026-12-11 run
+
+Full details in `references/weekly-graph-analysis-run-notes-2026-12-11.md` (WoW row, verified false positives, action queue, resolver recipe). Key lessons:
+
+1. **⚠️ DEVIATION TO AVOID:** ran the SHALLOW `scripts/wiki_graph_analysis_weekly.py` instead of the canonical `scripts/_weekly_graph_report.py` (see §Script selection — it is not optional), then had to write a full recursive resolver at `/tmp/graph_audit.py` anyway. Start with the canonical script; the shallow one's outputs are ~50% false positives.
+2. **Shallow-generator perma-false-positives reconfirmed:** "626 stale index entries" → 0 real (all resolve via `<path>`, `<path>/index`, `<path>/_index`, or flat `dir/base` variants); top-15 "missing" broken-link targets (`ai-safety`×158, `coding-agents/coding-agents`×113, `agent-harness`×78, `fable-5`×53…) ALL exist under subdirs; "19 dup groups" → 0 genuine forks. Never turn those lines into recommended actions without resolver confirmation.
+3. **Adjudicated WoW snapshot 2026-12-11:** 3,656 L2 pages; orphans 457 real / 405 content-rich; real broken 3,534 refs / 2,233 unique; stale >90d 2,540 (dominated by the 2026-04-09/10 blog-skeleton bulk — recommend a dedicated review job, not per-page edits); 0 tag violations; 0 dup forks.
+4. **In-place adjudication note is an acceptable artifact variant:** this run appended a `> Adjudication note` block + `## Adjudicated Findings` table + `## Action Queue` directly to the generated report instead of a separate `-annotations.md`. The companion-file form remains preferred for consistency with 11-20/11-27.
+5. **Redirect stubs come in two frontmatter forms again:** `entities/samuelcolvin` uses a bare `redirect:` field with NO `status:` line — grep both. `giles-thomas`(11L)/`gilesthomas`(250L) richer side flipped again vs older notes — always re-measure `wc -l` this session.
+
+## Addendum — 2026-12-04 run (new interpretation patterns)
+
+1. **Independent resolver via a temp script file (execute_code is cron-blocked).** When you need to cross-check the repo report's counts, `write_file` the analyzer to `/tmp/wiki_graph_analysis.py` and run `terminal: python3 /tmp/wiki_graph_analysis.py` — cleaner than multi-line `python3 - <<EOF` and avoids shell-quoting traps. The analyzer should compute: inbound-edge map, orphan set, dupe-stem + dupe-title groups, broken-target fan-in, stale-by-status. Pitfall when writing a title normalizer: `re.sub(pattern, repl, string)` needs all 3 args — `re.sub(pat, str)` raises `TypeError: sub() missing 1 required positional argument`.
+
+2. **Strip `status: redirect` stubs from the ORPHAN list too, not just the dup list.** 2026-12-04: of 567 raw orphans, 18 were intentional `redirect:` leaf pages (`entities/alex-imus`→`alex-imas`, `concepts/anthropic`→`concepts/anthropic/index`). Filter via `grep -l 'redirect:'`, report the genuine count (549), then split genuine by line count (<30 low-value vs >=30 content-rich worth linking). The raw orphan number always overstates the real problem.
+
+3. **Broken-link top fan-in has 3 stable link-form bugs = ~600 refs, a near-mechanical HIGH-priority fix.** Flag these every run: `[[entities/_index]]` (415 refs; file exists as `_index.md`), `[[concepts/context-engineering]]` (141 refs; hub is `concepts/context-engineering/index`), `[[concepts/local-llm/_index]]` (46 refs; wrong index filename form). One path-normalization pass clears ~16% of all broken links with zero content authoring — recommend it BEFORE any "create missing hub page" advice.
+
+4. **NEW dup category: TOPIC-TREE RELOCATIONS (explains big WoW dupe-count spikes).** 2026-12-04 dupe groups jumped 17→85 because stem/title matching also caught top-level `concepts/<x>.md` vs their relocated twins under `concepts/harness-engineering/**`, `post-training/`, `local-llm/`, `sandbox/`, `inference/`, `coding-agents/` (vllm, llama-cpp, gguf, ollama, subagents, vibe-coding, …). These are NOT content forks — a page was moved into a subdir while the old top-level copy lingered. Fix = choose canonical, `status: redirect` the other. On a dupe spike, FIRST bucket groups into `<top>.md` vs `<subdir>/<same-slug>.md` and discount the benign relocations before reporting a scary number.
+
 ## Report + commit workflow
 
 1. Run `_weekly_graph_report.py` (it cleans old reports automatically).

@@ -69,7 +69,22 @@ request budget, not dead handles, and that coverage continues in later runs (see
 - **Emoji**: Use sparingly — section headers (📡, 🔥, ✍️, 📊) and topic markers (🛠️, 🎙️, 🔒) only
 - **@handles**: Always include with backtick code formatting (`@handle`)
 - **Links**: Use `🔗` prefix for external links, keep URLs compact
-- **Verbatim quotes**: when an author's own words are the evidence (a product tagline, a benchmark claim, a refusal to use a new model), quote them **in the original English inside Japanese quotation marks** and italicize, rather than paraphrasing into Japanese. The report is Japanese; the primary-source text stays English — same rule as the wiki pages themselves. Paraphrasing a sharp judgement ("I don't find myself reaching for the new 6.2 models") into Japanese loses exactly the phrasing worth citing later.
+- **Verbatim quotes**: when an author's own words are the evidence (a product tagline, a
+benchmark claim, a refusal to use a new model, a *self-assessment of another lab's credibility*),
+quote them **in the original English inside Japanese quotation marks** and italicize, rather
+than paraphrasing into Japanese. The report is Japanese; the primary-source text stays English —
+same rule as the wiki pages themselves. Paraphrasing a sharp judgement ("I don't find myself
+reaching for the new 6.2 models") into Japanese loses exactly the phrasing worth citing later.
+Self-deprecating or self-correcting lines are the highest-value category to preserve verbatim —
+*"I need to give google more credit in my mind, have been desensitized after the TurboQuant
+thing"* carries its information in the wording (2026-12-02).
+
+**Priced products get the price, and outcome claims get labeled.** When a tracked account is
+selling something, record the author's own number verbatim in the report and the wiki (e.g.
+*"$0.86 for a full SEO report (first one is free)"*) — per-artifact vs per-seat pricing is itself
+the news. Revenue / traffic / benchmark figures from product accounts are **author-claimed, not
+independently verified**: say so in both the report and the page, ideally in the same sentence,
+rather than reporting them flat.
 - **Evaluations**: Each major discovery gets a `> 💡 **評価**:` block — 1-2 sentences max, focused on AI/agent relevance
 - **AI関連度**: Star rating (⭐〜⭐⭐⭐) for items in the misc section. ⭐ = tangential, ⭐⭐ = somewhat relevant, ⭐⭐⭐ = directly AI/agent
 - **Wiki update table**: Use emoji for operation type — ✏️ update, 🆕 create, 📋 index/log
@@ -117,6 +132,62 @@ scraped? If no, reaction layer only. This is the link-level analogue of rule 7a.
 - Daniel Han reply "Lossless UD-Q8_K_XL is out!" linking to HF model page → ✅ processed (new model quantization)
 - Dax Raad reply "updated:" linking to privacy docs page → ❌ skipped (docs-only, no new substance)
 
+### Registry artifacts ARE articles — do not over-apply the rule above
+
+"Registry" in the rule above means **registry of public knowledge** (encyclopedia, RFC index, package
+*documentation* homepage). It does NOT cover **artifact registries**, where the page IS the primary source
+for something the tracked account built: Hugging Face model / dataset / Space / **Container Image** /
+**Storage Bucket** pages, GitHub releases, PyPI packages, Docker Hub images, npm. Scrape those into
+`raw/articles/`.
+
+HF is the richest case and the scan JSON's `links[].title`/`description` are misleadingly thin:
+- `huggingface.co/containers/<user>/<name>` → size, arch, digest, tag count, the `docker pull cr.hf.co/...` line.
+- `huggingface.co/buckets/<user>/<bucket>/tree/<path>` → per-file name/size/hash table **plus the embedded
+  README rendered as text**, which often carries the entire technical substance (build recipe, commands,
+  author's own field notes). Scrape BOTH URLs in one script when a tweet pairs an image with a bucket.
+  (Confirmed 2026-11-29: `@vanstriendaniel`'s two-line reply "The image ... The script that builds it ..."
+  — all substance lived in the bucket README: 14.7 KB static x86-64 binary, built inside an HF Job, `crane`
+  push to `cr.hf.co`, plus no-KVM / public-image-only / CPU-quota-throttling / noisy-host decode notes. The
+  tweet text alone would have produced a worthless log entry.)
+
+**Reply-value corollary: judge a reply by its LINK, not its prose.** A throwaway two-line reply that links a
+new artifact has standalone value; a witty reply with a non-AI community link (Reddit thread) gets
+activity-log text only. Same table row as "Links to a new model release, tool, or project" — worth reading
+literally, because thin prose tempts you to skip the post before opening the link.
+
+### Account's OWN site re-surfaced: thin raw IS still worth saving (2026-12-07)
+
+When a tracked account re-recommends or re-links its **own** product/site (not an encyclopedic reference
+link, not a third-party article) — e.g. `@BEBischof` recommending `rip-grep.com`, his own technology-death
+index already fully written up on `entities/bryan-bischof.md` — the article substance is NOT new, so rule
+7a applies and you do **not** create a concept page. Add a dated recent-activity note to the entity instead.
+
+BUT "no new concept page" ≠ "no raw". If the site is a **JS single-page app** whose static HTML renders only
+chrome text (this run's rip-grep scrape returned ~228 chars of tagline/nav), the live primary source the
+entity prose describes still deserves a **thin raw file** capturing the current tagline, nav structure, and
+meta description — that text is the author's own framing and is what the entity page paraphrases. Save it as
+`raw/articles/YYYY-MM-DD_<host>_<slug>.md` with a short context block (who shared it, when, the tweet text).
+This is the mirror image of the reference-link rule: a reference work (Wikipedia) is stable and re-fetchable
+so don't snapshot it; an account's own SPA product page is mutable and the entity depends on it, so snapshot
+even when the scrape is thin. Cite the raw file from both the entity note and `log.md`.
+
+### Concurrency: sibling cron jobs edit the same entity pages
+
+Many cron jobs write `wiki/entities/` concurrently. Expect `patch` to return `_warning: ... was modified by
+sibling subagent '<uuid>' but this agent never read it`. It is routine, not an error, and the patch still
+applied. Two consequences:
+1. **Re-read after patching frontmatter.** A sibling can clobber your `updated:` bump between your read and
+   write (hit 2026-11-29: `updated` reverted to an older date after a successful patch on
+   `daniel-van-strien.md`). Verify with the batch YAML check below *after* all patches, and re-patch once if
+   needed.
+2. **Never `git add wiki/` wholesale** — always enumerate your own paths (see Commit & Push Pitfall above).
+
+Post-patch verification one-liner (catches both a clobbered `updated:` and deleted sibling keys):
+```bash
+for f in wiki/entities/x.md wiki/entities/y.md; do python3 -c "
+import yaml; d=yaml.safe_load(open('$f').read().split('---')[1]); print('$f', sorted(d.keys()), d.get('updated'))"; done
+```
+
 ## Wiki Update Workflow During Scan
 
 When processing new posts for wiki updates:
@@ -155,6 +226,44 @@ Also: stage **only** the files this scan touched (`git add wiki/...` explicitly,
 ## Example
 
 See the 2026-07-25 scan report for a full worked example with 12 new posts across 6 accounts.
+
+## Inserting a subsection above a page-typical trailing section — anchor on the heading line, not a bullet (2026-12-02)
+
+Scan ingest usually *inserts* a new dated subsection **before** a page's conventional trailing
+section (`## Key Quotes`, `## Key Projects`, `## Related Wikilinks`, `## Related Concepts`,
+`## Open Questions`, `## Assessment`). The reliable anchor is the bare heading line itself:
+
+```
+old_string: "## Key Quotes"
+new_string: "### New subsection ...\n\n<body>\n\n## Key Quotes"
+```
+
+Five insertions landed cleanly this way on 2026-12-02 (`doug-turnbull.md` before
+`## Key Quotes`, `ian-nuttall.md` before `### Keep iOS app launch`, `seo-skill.md` before
+`## Related`, `semantic-ids.md` before `## Open Questions`,
+`nvdriver-clean-room-reimplementation.md` before `## Assessment`).
+
+Two rules:
+1. **Always `grep -nE "^## " <page>` first** and read the section map, so you insert into the
+   right region rather than dumping at EOF. Entity pages have 6–12 sections and the trailing
+   ones differ per author (`## Related People` vs `## Related Wikilinks` vs `## Related`).
+2. **Never anchor on a bullet inside the trailing section** — that's the sankalp-sinha failure
+   below, and it fires whenever the anchor you picked sits one line inside the target section.
+
+Related: **fixing a just-inserted block is safe** — `patch` with the full block as `old_string`
+replaces it in place (2026-12-02: a malformed tweet URL inside a fresh subsection repaired with
+one patch). What to avoid is running the *insert* patch twice; the heading anchor still matches
+and you get a duplicated subsection. Before any retry,
+`grep -c 'unique-phrase-from-your-new-block' <page>` and expect `1`.
+
+Also worth restating because it causes needless scrubbing: **emoji is fine in wiki bodies**.
+The tirith variation-selector ban is on *shell argv* (heredocs, `git commit -m`) only. Write the
+emoji operation markers (`✏️`/`🆕`/`📋`) in `log.md` via `patch`; keep only the commit message
+ASCII.
+
+## Appending a section to a page whose last section is a link list (sankalp-sinha 2026-11-28)
+
+When adding `## Recent X Activity` to an entity page, do NOT anchor the patch on a single bullet inside a trailing `**Links**`/`## Links`-style bullet list — the fuzzy matcher replaced a `- **Substack**: ...` line with the new activity text mid-list, mangling the link block. Reliable form: anchor on a unique structural marker (the last full heading, or copy the ENTIRE trailing list block verbatim into `old_string` and re-emit it intact plus the new section in `new_string`). After any patch that targets a list region, `read_file` the tail and confirm no list bullet was consumed.
 
 ## Idempotency Guard for Python-patch Bulk Edits
 

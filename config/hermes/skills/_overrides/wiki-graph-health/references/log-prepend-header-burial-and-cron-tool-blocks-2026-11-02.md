@@ -61,6 +61,7 @@ buried at line 4…"). Substring counting counts that. Always filter on
 **exact full-line match** (`l.rstrip("\n") == "# Wiki Log"`), never substring count.
 
 ### Root-cause fix worth doing (not yet done)
+**⚠️ FIXER LIMIT (confirmed 2026-11-24)**: the existing `fix_log_header_burial.py` restores the buried header to line 1 but does NOT remove a mid-file duplicate `# Wiki Log` accumulated from earlier prepends — after running it, `grep -c '^# Wiki Log'` was still 2. Delete the mid-file duplicate with a targeted `patch`: old_string = `---\n\n# Wiki Log\n\n## [<next-entry-header>]`, new_string same minus the `# Wiki Log` line. End-state must be `grep -c '^# Wiki Log'` == 1. Canonical script path: `~/ai-topics/config/hermes/skills/_overrides/wiki-graph-health/scripts/fix_log_header_burial.py` (plain python3 works).
 `scripts/fix_log_header_burial.py` exists (SKILL.md points at it via
 references/watchdog-healthy-baseline.md §3) but is evidently not on the prepend
 path used by pipeline agents — hence the repeat incident. Whoever owns

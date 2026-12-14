@@ -26,6 +26,14 @@ the work actually landed. Before any rerun, check (a) `triage_latest.json` fresh
 `rebuilt_by`/`recovered_by` + decisions count vs latest `latest.json` run_id, and
 (b) `git log --since=today` for the corresponding ingest commit. Both green ⇒ report-only.
 
+**Generalization (2026-12-09)**: a single local-LLM 503 / output-truncation can cascade to
+**several independent jobs at once** (blog-triage + blog-wiki-ingest + active-crawl +
+skeleton-enrich all erroring the same minute). Triage each via: (1) its `## Error` tail —
+503/truncation = transient, not a logic bug; (2) `last_run_at` vs the job's schedule — a
+"16.9h stale" daily job scheduled 19:00 UTC at 17:35 simply hasn't fired, NOT a failure;
+(3) sibling coverage before any rerun. All report-only, no force-rerun. Full recipe + commit
+hashes: `references/watchdog-session-2026-12-09-blog-503-sibling-recovery.md`.
+
 ## Wiki health
 
 - index.md: 0 pipe/line-number/triple-bracket corruption; `validate_index.py` clean (3639 lines).

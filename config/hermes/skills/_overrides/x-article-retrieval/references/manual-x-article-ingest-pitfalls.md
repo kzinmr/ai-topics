@@ -79,6 +79,26 @@ Full-coverage audit recipe:
 
 Before writing a new concept page from an X Article, run one grep batch over `concepts/ entities/ queries/ comparisons/` for the article's **distinctive named claims** — proper nouns of papers/audits/metrics (e.g. `GAUGE`, `Verification Horizon`, `RoPoLL`, `AgentLens`, `GSM1k`, `rank two`) — not just the article's general topic. General-topic greps (`grep -i eval`) hit hundreds of pages and tell you nothing; named-claim greps reveal which claims are ORIGINAL to the wiki (only the raw article matched → dedicated section + a "Relation to existing wiki pages" note naming arXiv IDs) vs already covered (→ update-in-place in the existing page instead of duplicating). This operationalizes the AGENTS.md 既存ページ優先 rule. In the evals ingest it correctly flagged verification-horizon and GAUGE as new-to-wiki while routing kappa/judge-panel content as a dated update section into `concepts/evaluation/llm-as-judge.md`.
 
+## Single-call combined fetch: article body + metadata in one xurl request (2026-11-26, Uber Engineering skill-fleet ingest)
+
+Pitfall #4's two-call minimum is conservative. This verified in one call:
+
+```bash
+xurl --auth oauth2 "/2/tweets/<ID>?tweet.fields=article,public_metrics,created_at,author_id&expansions=author_id&user.fields=name,username,description"
+```
+
+Returned `article.plain_text` (full 20KB body) **and** `article.entities.urls` (canonical blog URL, referenced posts) **and** `public_metrics` **and** `created_at` **and** `includes.users` — everything needed for the raw file and frontmatter from ONE call. (Contrast: the earlier verified failure mode was mixing `note_tweet` + `article` — that combo drops plain_text; `article` + metric/author fields is fine.)
+
+Also: check invisible unicode on this path anyway (`unicodedata.category(ch) in ('Cf','Cc')` scan over plain_text) — corporate-account articles (this one @UberEng) came back clean, but personal accounts paste-styled content frequently carries U+200B (pitfall #7).
+
+## Corporate X Articles often have a canonical blog twin — link both (2026-11-26)
+
+Org accounts (Uber Engineering etc.) publish the same content on their company blog; the X Article's `article.entities.urls` typically contains the canonical URL. Record it as `canonical_url:` in the raw frontmatter (and cite it in the response) alongside `source_url:` (the X status). Same article, one ingest — don't scrape the blog twin separately.
+
+## Sequel-article routing: update-in-place under the prior case study (2026-11-26)
+
+When a tracked org publishes a follow-up to an already-ingested article (Uber's Nov "1M skill invocations" sequel to the Aug "Software Factory"), the best structure proved to be: NEW synthesis concept page for the new operational layer + a dated "Follow-up: ..." subsection appended *under the existing case-study section* of the previously enriched page (e.g. `dark-factory-software-factory.md`'s Aug 2026 Uber section), not a parallel second case study. Grep `wiki/raw/articles/` for `<org>` first to find the prior article/pages. Also cross-link the new concept page into every concept the article independently validates (this session: code-mode, missing-package-manager) — enterprise validation of a concept from another origin (Cloudflare Code Mode → Uber adoption) deserves its own dated adoption section on that concept's page, plus a frontmatter `sources:` entry.
+
 ## Author entity page: bio from the metadata call, no extra research
 
 The two-call metadata response's `includes.users[].description` is sufficient for a first-time author entity page's bio — quote it verbatim with source `https://x.com/<handle>`, build the rest of the page from the article content + engagement metrics. Don't block on web research for first-pass author bios; later enrichment sessions can deepen. Keep `related:`/`[[wikilinks]]` pointing to the new concept page so the 2-wikilink minimum is met.

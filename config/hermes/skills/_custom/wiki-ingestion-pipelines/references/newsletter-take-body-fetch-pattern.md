@@ -72,6 +72,13 @@ After the first pass, read paragraphs 25+ from the saved JSON
 For other domains, the `content-extraction-fallbacks.md` chain (BS4, tagged-text-block,
 Jina Reader `r.jina.ai`) applies.
 
+**If `<article>`/`<p>` extraction returns ≤3 paras BUT the HTML is large (>~200KB)**, the body
+is embedded in the JS-rendered HTML — run the prose-window strip+filter fallback (NOT the
+"SPA = not rescuable" conclusion, which only applies to genuine thin shells <~20KB). Recipe +
+byte-size decision rule: `newsletter-wiki-ingest-2026-12-11-patterns.md` (doubleAI 1.78 MB →
+139 paras). That file also covers the `web_extract`-absent curl fallback and the redirect-stub
+wikilink gotcha.
+
 ## Enrichment Integration
 
 - Write wiki sections with **concrete quotes** from the fetched body (e.g. Flue 2: "There is

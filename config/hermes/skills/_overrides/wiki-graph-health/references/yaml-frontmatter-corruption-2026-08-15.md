@@ -93,6 +93,40 @@ emit block form `sources:\n  - item`. anthropic: 28 sources; nvidia same recipe.
 the quoted URL creates a mapping. Fix: quote the WHOLE line including title:
 `- "https://… — Y Combinator talk: Getting AI to Work in Complex Codebases (August 2025)"`.
 
+## ⚠️ CRITICAL — Frontmatter extraction false-positive trap (2026-12-12)
+NEVER extract frontmatter with `content.split('---',2)[1]`. Many raw-article filenames
+contain `---` (e.g. `...non-fiction---893d1378.md`), so `split` breaks INSIDE a quoted
+scalar and yields phantom errors like `while scanning a quoted scalar ... found
+unexpected end of stream`. Observed: 2 files (`concepts/representation-collapse{,-moc}.md`)
+flagged as broken by split-based check but BOTH were valid — `lines.index('---',1)` scan
+showed no odd-quote lines, and proper-boundary `yaml.safe_load` returned OK.
+
+CORRECT extraction (line-boundary anchored):
+```python
+lines = content.split('\n')
+assert lines[0] == '---'
+end = lines.index('---', 1)        # closing delimiter on its OWN line
+fm  = '\n'.join(lines[1:end])
+try: yaml.safe_load(fm)
+except Exception as e: ...          # genuine error only
+```
+Before "fixing" any reported YAML error, re-extract with this recipe — discard all
+split-artifact FPs. The genuine errors that survive are listed below.
+
+## Pattern 10 (2026-12-12) — unquoted `: ` in a plain scalar value
+`sources_addendum: Note — the "25 years…" quote … Foo Camp talk, 2026-11-25: raw/articles/...`
+→ `mapping values are not allowed here`. A plain (unquoted) scalar value containing `: `
+(colon-space) is parsed as a nested mapping. Fix: wrap the WHOLE value in double quotes,
+escaping inner `"`:
+```python
+val = line[len('sources_addendum:'):].strip()
+new_key = 'sources_addendum: "' + val.replace('"','\\"') + '"'
+```
+Generalizes to any free-text frontmatter key (`description`, `note`, `*_addendum`) whose
+value contains `: `. Same family as Pattern 8 (wikilink values) and the em-dash-URL case —
+all are "plain scalar contains reserved char → quote the whole value." Verify with
+line-boundary `yaml.safe_load` after quoting.
+
 ## Table `||` in L2 pages (not wikilink corruption)
 `grep '||-'` matched 3: two real (whole table `|| ` prefixed — agent paste artifact),
 one false positive (`||---|---|---|` = valid GFM: `|` + separator cell). Real fix is

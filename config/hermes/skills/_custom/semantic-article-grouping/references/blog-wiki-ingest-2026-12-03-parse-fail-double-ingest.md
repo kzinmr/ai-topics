@@ -1,6 +1,7 @@
 # blog-wiki-ingest 2026-12-03 — triage-output parse fail + same-day double-ingest of 2/3 takes
 
 Session: blog-wiki-ingest cron, run against `checkpoint_run_id: 20261203T100030Z`.
+(Original write also landed at `...triage-parse-fail-and-double-ingest.md`; this is the canonical short-named copy the SKILL.md pointers reference. Keep them in sync or delete the longer-named duplicate.)
 
 ## Pattern 1: pre-run `ok:false` with a valid checkpoint (repeat of known false alarm)
 
@@ -11,7 +12,7 @@ Pre-run script reported:
 ```
 The output file was 1,084 lines and 113 KB — it was the **rendered prompt echo** (the whole semantic-article-grouping SKILL.md was inside the `## Prompt` section), so the "Response" JSON was buried/padded and the pre-run parser gave up. `cron/data/blog_ingest/triage_latest.json` was fully valid (13 decisions, correct schema, all `body_excerpt`/`reason_ja` present).
 
-**Action**: read the checkpoint, verify `checkpoint_run_id` + decision count + per-decision field completeness, proceed. Never rebuild a triage that exists. Same class as `references/ingest-pre-run-parse-false-alarm.md` — but note the NEW trigger here is prompt-echo padding (100k+ char skill body), not malformed JSON.
+**Action**: read the checkpoint, verify `checkpoint_run_id` + decision count + per-decision field completeness, proceed. Never rebuild a triage that exists. Same class as `references/ingest-pre-run-parse-false-alarm.md` — but note the NEW trigger here is prompt-echo padding (100k+ char skill body), not malformed JSON. Corollary for skill authors: SKILL.md files near the 100k cap inflate every cron output file that embeds them, which is itself a parser-failure cause.
 
 ## Pattern 2: blog-ingest consumed 2 of 3 triage takes (verify before re-editing)
 

@@ -21,6 +21,27 @@ This is **not** an argument error and not a missing skill (contrast the separate
 `Skill '' not found` error, which means the `name` parameter was dropped/malformed).
 Adding text is impossible until an equal amount is removed.
 
+## The skill_view recursion trap (cron blog-ingest, 2026-12-07)
+
+A SKILL.md at the 100K wall is also a **context bomb** when read via `skill_view`. The tool result
+is the whole 108KB blob, which exceeds the tool-output persistence cap and gets dumped to
+`/tmp/hermes-results/<id>.txt` with only a 1500-char preview returned. The SKILL.md's own body
+carries a "📖 read this when editing pages" pointer into `references/`, so an agent that follows
+it calls `skill_view` again — re-fetching the SAME 108KB into context, repeatedly. This session
+burned three `skill_view` calls on `wiki-ingestion-pipelines` this way before breaking the loop.
+
+**Rules:**
+- Read these mega-skills from disk directly, NOT via `skill_view`:
+  `grep -n "Section\|##" /opt/data/ai-topics/config/hermes/skills/_custom/wiki-ingestion-pipelines/SKILL.md`
+  to locate the section you need, then `read_file` with offset/limit on the on-disk path.
+- NEVER call `skill_view` on an over-cap skill more than once. If you already have it in
+  `/tmp/hermes-results/...`, `grep`/`read_file` that persisted file — do not re-invoke.
+- For blog-ingest specifically, the canonical procedures live in
+  `references/blog-ingest-agent-session-notes.md` (execute_code-blocked note, triage heuristics,
+  log line format, commit pattern) and `references/blog-ingest-unsaved-recovery.md` (the
+  unsaved_articles recovery procedure, cron tooling constraints, per-URL decision tree). Those two
+  small reference files are what you actually need — read them directly, skip the umbrella.
+
 ## The one working procedure
 
 **Two patches, in this order.** Net-negative first, then the pointer.

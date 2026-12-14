@@ -98,7 +98,7 @@ Validated successes:
 - camelAI architecture deep-dive (July 2026): ~10KB of full article text from `article.plain_text`, saved directly.
 - Varick Agents "AI Adoption is a Myth" (Aug 2026): ~11.5KB, saved directly with zero API calls.
 
-**Manual (interactive) ingestion has no bookmark JSON** — when the user pastes an X Article URL directly (not from the bookmark pipeline), skip Tier 0 and go straight to Tier 1.5. It works for corporate/brand accounts (e.g. @UberEng) as well as personal accounts, and one call returns body + engagement metadata for the frontmatter. See `references/ubereng-software-factory-case-study.md`.
+**Manual (interactive) ingestion has no bookmark JSON** — when the user pastes an X Article URL directly (not from the bookmark pipeline), skip Tier 0 and go straight to Tier 1.5. It works for corporate/brand accounts (e.g. @UberEng) as well as personal accounts, and one call returns body + engagement metadata for the frontmatter. See `references/ubereng-software-factory-case-study.md`. Verified again 2026-11-26 (UberEng "1M skill invocations" article): requesting `tweet.fields=article,public_metrics,created_at,author_id&expansions=author_id&user.fields=...` in a single call returned full plain_text + metrics + author + `article.entities.urls` (which carried the canonical company-blog URL — record it as `canonical_url:` in the raw frontmatter and cite it; org X Articles usually twin with a blog post, don't scrape it separately).
 
 Only proceed to lower tiers when `article.plain_text` is missing, empty, or too short to be useful.
 

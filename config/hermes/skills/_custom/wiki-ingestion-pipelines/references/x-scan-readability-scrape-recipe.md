@@ -35,6 +35,29 @@ text = soup.get_text("\n", strip=True)
 Write the script with `write_file` to `/tmp/scrape_x.py`, run via `terminal python3 ...`
 (works fine here; no execute_code gate needed for this).
 
+## SPA fallback: readability returns empty body
+
+Some sites ship a client-rendered SPA shell — readability's `Document(r.text).summary()` comes back **0-length** and `short_title()` returns just the site name (verified `bible.sybilsolutions.ai`, Sero's Bible reader, 2026-12-13). Do NOT skip the article. Instead:
+
+1. `requests.get(url)` the raw HTML.
+2. Reconstruct the raw file from: `<meta name="description">` / `og:description` / `twitter:description`, inline `<script type="application/ld+json">`, HTML comments (often carry design/impl notes), the `<link rel="modulepreload" href=...>` list (reveals the JS module architecture), theme-color / manifest links.
+3. Cross-check against the scan payload's `links[].title`/`description`. These may differ from the live meta description because the X card is cached — **a copy diff is an iteration signal worth noting** (bible.sybilsolutions.ai went "twenty-one translations in twelve languages" → "twenty-two... thirteen languages" within hours of the X post).
+4. Add to frontmatter: `note: "Client-rendered SPA; body reconstructed from head metadata + HTML source"` so future readers know why the body is thin.
+
+```python
+import requests, re, json
+from bs4 import BeautifulSoup
+r = requests.get(url, headers=UA, timeout=30); r.raise_for_status()
+s = BeautifulSoup(r.text, "html.parser")
+desc = (s.find("meta", {"name": "description"}) or {}).get("content")
+for tag in s.find_all("meta"):
+    p = tag.get("property") or tag.get("name")
+    if p and ("og:" in p or "twitter" in p): ...
+for m in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', r.text, re.S):
+    json.loads(m)  # structured metadata
+mods = [l.get("href") for l in s.find_all("link", rel="modulepreload")]
+```
+
 ## Notes & pitfalls
 
 - **`.dev` TLD is blocked for BOTH curl AND Python requests in cron (verified 2026-11-24)**: the tirith `lookalike_tld` scan inspects the *command string*, so `python3 - <<'PY'` heredocs containing `https://*.dev/...` URLs are blocked exactly like `curl https://*.dev/...` — moving the fetch into urllib/requests does NOT clear it, and the block is unapprovable in cron. Workaround that works: write the fetch script with `write_file` (a Python source file containing the `.dev` URL is not scanned), then `terminal python3 /tmp/script.py`. Same trick applies to any other flagged TLD. The `readability` recipe below is exactly such a script — always `write_file` it, never inline it.

@@ -67,3 +67,17 @@ In cron mode, `execute_code` is blocked. Use:
 The `scripts/prepend-log-entry.py` shipped with the skill assumes Variant A. When log.md was rotated or the header was stripped during a log rotation, the script fails silently — the entry lands after older content instead of at the top.
 
 The fix is always to `head -1` the file first to detect which variant is active.
+
+## Assert-trap: pre-existing mid-file duplicate H1 (blog-ingest, 2026-12-07)
+
+A common prepend-validation snippet asserts three invariants: header@line1, `count('# Wiki Log')==1`,
+entry-present. The **`==1` count assertion is wrong on this wiki** and will falsely abort a correct
+prepend. `log.md` is append-only and accumulates historical duplicate `# Wiki Log` H1 lines buried
+mid-file (e.g. one at line ~70) that the watchdog repairs later via
+`wiki-graph-health/scripts/fix_log_header_burial.py`. A prepend that only inserts an entry does NOT
+introduce those duplicates.
+
+Correct invariant set after prepend: (1) `chk.startswith("# Wiki Log")`, (2) entry-present, and
+(3) — instead of a raw count — confirm YOU added no new header via
+`git diff wiki/log.md | grep '^+' | grep '# Wiki Log'` returning empty. Do not gate the commit on
+total-header-count; the watchdog owns mid-file header hygiene.

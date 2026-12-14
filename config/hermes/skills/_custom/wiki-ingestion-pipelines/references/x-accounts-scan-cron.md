@@ -28,6 +28,12 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
     your pages appear and `git log --oneline -1` is your message. To inspect staged files
     use `git diff --cached --stat`; `git status --short --cached` is not a valid git
     invocation (errors with `unknown option 'cached'`).
+   - **Do NOT verify a NEWLY-ADDED raw file with `git show --stat HEAD -- <new-raw-path> | grep`.**
+    The pathspec+`--stat` combo does not render a per-file line for a file first added in HEAD, so
+    that grep returns empty even when the file IS in the commit (false negative that looks like a
+    dropped `git add`). Verify added files with `git ls-tree -r HEAD --name-only | grep <path>` or
+    `git cat-file -e HEAD:<path>` instead — or use the no-pathspec `git show --stat HEAD --name-only
+    | grep <path>`. See `references/x-scan-git-show-stat-newfile-false-negative.md`.
 6. Final response is the Japanese Discord report: per-post sections, wiki actions
    taken, sources with links, and explicit skips.
 
@@ -50,8 +56,21 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   announcement — the scan output often contains only a follow-up reply whose real
   payload lives one or two tweets up (e.g. @teknium's "50% context reduced" reply
   pointed to the actual Hermes Agent v0.21.0 announcement tweet, itself quoting
-  the @NousResearch release tweet).
+  the @NousResearch release tweet). Chain DEPTH is not fixed — probe it, don't assume 2:
+  2026-12-04 @shloked's Lifestream scan post was exactly 1 hop from the substantive root,
+  so after fetching the parent, if its `referenced_tweets` is `None` you're at the root —
+  stop rather than burning a request on a phantom grandparent.
 - Do NOT pass `tweet.mode=extended` — invalid parameter, request rejected.
+- **The scan summary's `referenced_tweet_types` is a hint, not ground truth — and parents can be the whole payload** (verified 2026-12-10, 3 independent cases in one run):
+  - A post tagged `["quoted"]` (Mollick's "25,000 agent swarm" reply) carries its payload in the **quoted** tweet, not a replied_to parent. Fetch the ID in `referenced_tweets[].id` regardless of the type label — the two types need different upstream hops.
+  - A post tagged `["replied_to"]` can be a bare link-drop whose parent is a **root with `referenced_tweets: None`** — the parent IS the full framing (Mollick's "Report <link>" → parent "At some point, expanding autonomous vehicles... has to become a public health issue"). One hop reaches the root; stop when `referenced_tweets` is None, don't burn a request on a phantom grandparent.
+  - A post tagged `referenced_tweet_types: []` in the scan is NOT guaranteed to be a root. Fourrier's `CybelHF` follow-up was tagged `[]` by the scan yet sits in a `replied_to` chain whose **middle** tweet carried the entire model-attribution table (Anthropic 29% / DeepSeek 20% / Google 20% / OpenAI 17% / GLM 7%) that appeared in NONE of the scan snippets. Fetch every candidate of a multi-post burst from one handle, not just the highest-engagement one — the substance of a thread is often in a low-impression reply.
+  - **Batching confirmed cheap**: chain the whole known parent/root ID set into ONE `for id in …; do xurl --auth oauth2 "/2/tweets/$id?tweet.fields=note_tweet,..." > /tmp/xscanRUN/$id.json; done` loop — use a fresh per-run dir (`/tmp/xscan1210/`) so you don't silently read stale same-named files from earlier runs' `/tmp/xscan/`. Read all of them back in ONE `python3 - <<'PY'` heredoc that globs the dir. 12 scan posts + 4 parents fetched in 2 terminal calls, 0 security-scan trips.
+- **`note_tweet` is the un-truncation field for long tweets** (2026-12-04 Daniel Han
+  3-tweet chain): request `tweet.fields=note_tweet,...` and read
+  `t.get('note_tweet',{}).get('text','') or t.get('text','')` — the plain `text` is the
+  t.co-truncated version and silently drops the benchmark sentences that ARE the payload.
+  Always prefer `note_tweet` when present, in both the scan post and every parent/root.
 - **Tirith blocks on the URL STRING, not the URL actually fetched** (confirmed 2026-11-17): a `-H "Referer: https://t.co/"` header fires `tirith:shortened_url`, and a Googlebot UA whose product token contains `http://www.google.com/bot.html` fires `tirith:plain_http_to_sink` — even though neither URL is ever fetched. Neither is approvable in cron. Keep fake UAs to a bare `Mozilla/5.0 (...)` with no URL in the string, and skip shortener Referers.
 - **Pelican/static-site soft-404 trap**: some static blogs serve their ~14 KB ASCII-art 404 page with **HTTP 200** for missing posts, so `curl -w "%{http_code}"` lies. Detect by response size + absence of a content keyword (`grep -ci <term> out.html` returning 0), not status code. When the post IS confirmed in the site's own RSS (`/feed.xml` lists title/pubDate/link, `<description>` is just a one-line lede) but every URL form 404s, the RSS lede + the author's tweet text are enough to write a `status: partial` raw file with a full capture log. Record every URL form tried (extensionless, `.html`, trailing slash, sitemap.xml, r.jina.ai, Wayback) so the next run doesn't redo the dead ends, and cross-link the raw file from the entity page.
 - **tirith `lookalike_tld` scan blocks curl commands touching `.app`/`.dev` URLs even in cron** (confirmed 2026-11-03: chained `curl … linear.app/… ; curl … pydantic.dev/…` returned `pending_approval`, unapprovable in cron, whole command exit -1). Workarounds: one curl per `terminal` call per domain; quoting the URL does NOT clear it; if a single curl stays blocked, fall back to the link `description` already in the xurl/scan output, or scrape a GitHub mirror instead.
@@ -143,6 +162,8 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
 - **Pre-check tags with a WHOLE-FILE scan, not a per-category grep (VERIFIED 2026-10-23)**: SCHEMA.md has DUPLICATE category headings — there are TWO `- **Models**:` lines (~32 and ~35), so checking "the Models category line" inspects only one of them and gives a false sense of validation. Worse, plausible-looking tags that mirror an existing page's tag can still be absent: a fresh `ai-evaluation` tag on an event page was blocked even though `evaluation`/`llm-evaluation`/`llm-as-judge` all exist in the taxonomy. Cheap reliable pre-check before committing, per planned tag `t`:
   `grep -oE "(^|, )$t(,|$)" wiki/SCHEMA.md | head -1`
   This scans the whole file against the comma-delimited taxonomy and returns empty for a genuinely-missing tag. On a miss, either map to an existing canonical tag (`ai-evaluation` → drop, `llm-as-judge` already covers AI-judging-work) or append to a SCHEMA category line + `git add wiki/SCHEMA.md`. Do NOT reach for `--no-verify`.
+  - **Batch the whole tag set in ONE terminal call before writing any page (VERIFIED 2026-12-04)**: `for t in product agent-memory mcp privacy personal-ai local-first quantization gguf …; do printf "%-16s " $t; grep -oE "(^|, )$t(,|$)" wiki/SCHEMA.md | head -1; echo; done`. Cheap, and it catches the near-miss synonyms that the strict comma-token grep reports as MISSING but where a canonical sibling exists — confirmed misses that had to be remapped in one pass: `product`/`paper`/`model`/`release`/`llm-quantization`/`inference-time-scaling`/`neurips`/`ml-researcher`/`personal-data` all ABSENT, while `personal-ai`, `agent-memory`, `local-first`, `quantization`, `gguf`, `conference`, `long-context`, `research`, `tool`, `event`, `announcement` all exist. Decide the final tag list BEFORE authoring, not after the pre-commit hook bounces the commit.
+  - **Same strict-grep false-negative caveat as the sibling-staged section**: a tag that exists ONLY as the leading entry of a line returns empty for the strict pattern yet the validator accepts it. Empirical cross-check before concluding a tag is missing: `grep -rln "  - <tag>" wiki/entities/ | head` — if an existing committed page already uses it, your grep pattern was wrong, not the tag.
 
 ## Sibling-edit warning
 
@@ -200,6 +221,56 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
 - GitHub renders the README server-side inside `<article>…</article>`. Recipe that worked for `0xsero/local-ai-registry` (2026-09-13): `curl -sL -A "<desktop Chrome UA>" <repo-url> -o /tmp/r.html`, then a `python3 -c` script that grabs `<meta name="description">` (repo one-liner) and regex-extracts the `<article>` block, tag-strips with `re.sub(r'<[^>]+>',' ',…)`, `html.unescape`, collapse whitespace. Gives enough to write a substantive raw article without cloning. Slice by char offset for long READMEs. Worked again for `google-gemini/gemini-api-cli` (2026-11-03).
 - Plugin-marketplace / SPA pages (e.g. `plugins.omarchy.org/plugin.html?id=…`) render client-side — curl returns "Plugin not found / Loading…". Don't treat that as a 404; the tweet text + GitHub repo carry the real content. Log such links, scrape the underlying repo instead.
 
+## Embedding / sparse-retrieval model releases: reuse the existing comparison set (verified 2026-11-25)
+
+- When a scan turns up a **new embedding or sparse/late-interaction retrieval model** (SPARSEUP-v2, LateOn, DenseOn, SlideOn, ColBERT variants, blink, KURE, NeoMME, GTE-ModernColBERT), grep these pages FIRST — they already carry the canonical benchmark tables the new model will be compared against, so link rather than re-derive: `concepts/gte-moderncolbert.md` (ModernBERT-based lineage table), `entities/denseon-lateon.md`, `concepts/pylate.md`, `concepts/fast-plaid.md`, `concepts/late-interaction-retrieval.md`, `concepts/modernbert.md`, `concepts/lexical-search.md`, `concepts/information-retrieval.md`, `entities/tom-aarsen.md` (he amplifies most embedding releases).
+- **The standing SOTA bar to cite for sparse encoders <150M params** (vendor-claimed, all on these pages): **LateOn = 57.22 nDCG@10 BEIR-15** (first ColBERT past 57), **DenseOn = 56.20** (first <150M single-vector past 56), **SlideOn = 56.7 BEIR-15 / 58.62 MTEB(eng,v2)**. SPARSEUP-v2 (Nov 24 2026) reached **57.2 BEIR-15 / 59.71 MTEB** = matches LateOn + beats SlideOn at ~7× fewer FLOPS. New sparse models usually frame themselves against exactly these four numbers, so recording them lets the reader place any future release. Label vendor blog numbers "vendor-claimed".
+- **Vendor-blog scrape (linkup.so / any Next.js marketing blog)**: plain `curl -sL -A "<Chrome UA>" -o /tmp/x.html` + a `python3 - <<'PY'` heredoc that strips `<script|style|svg|noscript|head>`, regex tag-strips, `html.unescape`, collapses whitespace, then slices around `.find("<modelname>")` recovers the full TL;DR + benchmark tables + recipe sections in one fetch — no `__NEXT_DATA__` digging needed for marketing blogs (that JSON path is for `huggingface.co/blog`, see the HF section). A 160 KB page yielded the entire three-ingredient recipe (665M-pair sparse CPT + cross-encoder distillation + Matryoshka top-16/32/64/256 budgets, 0.8 unpruned weight).
+- **Pre-commit Japanese hook fires on quoted Japanese even inside `log.md`** (verified 2026-11-25): quoting a sibling triage JSON's Japanese reason verbatim — `flagged it "重複take不要"` — blocked the commit with `NEW Japanese introduced to clean file: wiki/log.md`. The existing note says don't name AGENTS.md principles in Japanese; **the rule generalizes to any inline Japanese quote, including Japanese you paste from a triage/checkpoint JSON to justify a skip.** Write it in English with a gloss instead: `flagged it as a duplicate (Japanese: "no duplicate take needed")`. Never `--no-verify`.
+
+## Vendor quant/docs pages / HF Gradio Spaces / insurance-study pages (scrape-class recipes, verified 2026-12-10)
+
+- **HF Gradio Space pages (`huggingface.co/spaces/<org>/<slug>`)** are client-rendered app shells — a `curl` returns ~200 with only the Gradio bootstrap, NOT the dataset/table content, and the FIRST attempt may 401 then 200 on retry (transient auth-cookie warmup). Do NOT treat the 200 as "scraped". When the scan's `links[]` shows one 401 and one 200 for the same Space, that is this pattern, not two different resources. For a data-bearing Space, the tweet text IS the summary — record the maintainer's own figures as **their summary, not an independent read**, and note in the raw file's capture log that the case-level corpus was not retrieved (needs a real browser pass or the HF datasets API). Do not silently present Space numbers as verified.
+- **Insurance/actuarial study pages (Swiss Re, etc.) and vendor marketing blogs (Knowledgator, etc.)** are server-rendered despite feeling SPA-ish — a plain single-domain `curl -sL -A "<Chrome UA>" -o /tmp/x.html` + `python3 - <<'PY'` tag-strip recovers the FULL body (key-takeaways table, methodology paragraph, publisher's own caveat sentence, contact block) in one fetch, 140–150 KB HTML → clean text. No `__NEXT_DATA__` digging. Locate the payload with `t.find('<model or study name>')` then slice ±4 KB.
+- **arXiv abstract pages**: `curl -sL -A "<Chrome UA>" https://arxiv.org/abs/<id>` (42 KB) → tag-strip → find "Abstract:" → captures title, full abstract, **authors + full submission history (v1/v2 dates), subject classifications, and the DOI** in one fetch. Enough for a complete raw file with zero arXiv-API calls. When author affiliation is NOT on the abstract page, write "affiliation not stated on the abstract page; not inferred" — do NOT guess the lab from the author list.
+
+## Vendor product ANNOUNCEMENTS that a tracked DevRel/employee merely amplifies: enrich the ORG entity page, not the amplifier (and preserve the official account's own framing)
+
+- When the scan post is a tracked employee/DevRel person (@addyosmani pattern) quoting the **official product account's** launch announcement (e.g. @claudeai's "Introducing Claude Explore + Profiles"), the durable payload belongs on the **ORG entity page** (`entities/anthropic` → a dated `## <Product> (<Mon> <Year>, beta)` section), NOT on the amplifier's page. The amplifier's page gets at most a dated sub-section capturing HIS framing (what he foregrounded vs the vendor article's lead — e.g. Osmani pushed the "remix + public `claude.ai/u/<username>` profiles" creator-half while the vendor article led with the enterprise org-page half). Same division of labour as "Two writes when the author didn't write the article", but the org entity page is the page-of-record, not a new event page.
+- **Check whether the HN/trending pipeline already archived the vendor article the SAME DAY before minting a raw file.** This run the full claude.com Explore write-up was already on disk as `raw/articles/2026-12-10_anthropic_explore-artifact-app-store.md` (saved by the HN/trending crane). Do NOT re-scrape or write a second copy. When the X-scan's own payload is the **official announcement tweet text** (a distinct source from the marketing article), you MAY write a thin raw file that preserves just the @official account's verbatim framing + a `related_raw:` frontmatter pointer to the existing article copy — that is the one case where a second raw for the same URL-set is correct (announcement-tweet framing vs scraped article body are different primary sources). Always `grep`/`ls wiki/raw/articles/ | grep <slug>` first.
+- Admin/rollout facts worth capturing on the org page from a product launch: default-on/off per plan tier, plan gating (e.g. public profiles Ultra-only), regional carve-outs (EU/UK, HIPAA orgs), and the vendor's own sharing/security caveat sentence verbatim.
+
+## Support-reply link-drops from a founder that carry a shipping product fact: fold as dated section, don't page
+
+- A bare support reply from a tracked founder (2026-12-11 @danielhanchen: "@allozdemir ... Would huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit help — it auto loads in Unsloth Desktop as well if you select it!") is NOT a thin link-drop to skip — the **HF repo link + the in-thread delivery** encode durable product facts (a new MLX build shipped for a specific hardware bracket; the desktop app auto-loads community HF repos). Do NOT page it (it's a reply), but DO fold ONE dated section on the founder's entity page (X/Twitter Activity) + ONE Recent bullet on the product's concept page (`concepts/unsloth`). Record: repo slug, the target hardware, the "auto-loads in <app>" behaviour, and tie it to the prior technique entry (here the UD3.1→MLX 87%-lower-KLD port). The fetch script's `replied_to` chain confirms it's a support reply, so no root fetch needed beyond confirming the parent is just the user's request.
+
+## Two amplifiers, one article" and vendor-vs-reviewer both showed up this run — reuse the existing rules
+
+- The Knowledgator OmniDeBERTa release arrived ONLY via @tomaarsen's amplifier thread (no author post tracked). Per "Two writes when the author didn't write the article", the vendor blog+paper are the article (one raw file, scraper-named), and the amplifier gets a dated section on HIS page quoting his framing verbatim — because the throughput numbers and the shared-vector-space interop angle were HIS framing, present nowhere in the vendor blog's lead. Attribute the frame to the amplifier, the product to the vendor, explicitly.
+- Every vendor-reported benchmark (Knowledgator's MTEB 66.3, the 5.6×/13× throughput) MUST be labelled "vendor-run / vendor-reported" with a "Notes / gaps: no third-party submission" block — the standing rule; this run it applied to a whole model family.
+
+## Fold promo + re-amplification under existing sections, don't mint (2026-12-10 confirmations)
+
+- @softwaredoug's Dec-10 posts = a relevance-factory re-promotion + a $150 Vector-DB flash sale, BOTH folded as two bullets into the EXISTING "Maven: The Search Relevance Experiment Factory" / promo sections rather than new sections. Durable insight from the promo that ages well: "the search engineer is the one coming up with even the ideas for the big retrieval experiment ideas" — the agentification endpoint of his hidden-holdout argument. Record that thesis; the promo copy is noise. Low-reach utility posts (120 IMP / 0 likes) get one bullet, never a page.
+- Mollick's "Fable 5.2 and Jagged AGI" essay (published Nov 9) re-shared Dec 10 = **logged-only re-amplification** bullet on his page, no new raw/page. Verified via `grep -rn "jagged agi\|fable-52" wiki/` FIRST that the essay was already on file (log.md.bak had extensive coverage). Filename-collision caveat: that grep hits `log.md.bak` heavily — confirm against live `wiki/` files, not the .bak.
+
+## Concept-page routing decisions this run (three NEW concept pages, correct calls)
+
+- A brand-new **benchmark** that is central to the source → `concepts/<name>-benchmark.md` (NOT `concepts/ai-benchmarks/` — that dir is for well-established named benchmarks with their own ecosystem entries; a single fresh arXiv benchmark whose *methodological design* is the insight belongs as a concept page linking INTO ai-benchmarks). Confirmed: `concepts/verticalexploit-benchmark.md`.
+- A **model family** from a tracked org that extends an encoder lineage the wiki already documents → a concept page (`concepts/omnideberta.md`) cross-linked both ways with the org's entity page and its prior-family pages (`concepts/gliner-model-family`, `concepts/gliclass`, `entities/knowledgator`), NOT an `entities/` page. The org entity page gets a product-table row + a condensed section pointing at the concept page.
+- An **independent third-party study** whose value is the measurement methodology → concept page (`concepts/waymo-driver-safety-swiss-re.md`), with an explicit "Retained counter-evidence" section pointing at the skeptic pages (`entities/cory-doctorow`, `concepts/ai-index-report-2026`) per 「矛盾を消さない」. The publisher's own caveat sentence is quoted verbatim so the generalisation limit survives.
+- **Tag pre-check caught two non-taxonomy tags before commit** (`autonomous-vehicles`, `measurement-vs-perception` both ABSENT): mapped to existing `autonomous-driving` and `metrics`. The whole-file `grep -oE "(^|, )$t(,|$)"` pre-check batch-run over the planned tag list BEFORE authoring caught them at zero cost — keep doing the batch pre-check.
+
+## Patch-tool pitfall re-confirmed: two-line frontmatter edits with a shared anchor
+
+- Editing a `sources:`/`related:` frontmatter list by matching only the first entry + trailing newline can SILENTLY JOIN two list items onto one line when a sibling re-saved the file between your read and write (this run: a `gliclass.md` sources edit collapsed two `- https://...` lines into one). The fix was an immediate follow-up `replace` splitting them back. Lesson: for frontmatter list edits, anchor on a LONGER unique multi-line span including the line you are NOT touching, and read the returned diff's `-`/`+` lines carefully before moving on — a fuzzy match can consume a newline you meant to keep.
+
+## One person's multi-topic day-burst = ONE dated X Activity Log with mixed log-only / substantive bullets (verified 2026-12-11)
+
+- When a single prolific tracked account (the Willison pattern) contributes 3-4 scan posts in a run spanning genuinely different classes — a tooling video, a re-share of an already-ingested blog post, a charity/fundraiser promo, a conference CFP deadline — do NOT create a page per post and do NOT skip the off-topic ones entirely. Write ONE `## X Activity Log (<Mon> <Year>)` section (create it if absent, above any prior month's log) carrying every post, tagged inline: substantive-but-no-page items get a cross-link to the existing page they belong on (e.g. sqlite-utils migrations video → link the sqlite-utils 4.0 migrate framework in Major Works); pure logistics/charity/CFP items get `(logged only; no new page)`. Completeness of the person's activity timeline is the goal; the AI-relevance filter applies to PAGES, not to LOG bullets.
+- **A re-share of a post already ingested earlier the same run/day** (e.g. Willison's datasette-llama-server Qwen-local-model tweet re-sharing his Day-9 blog post already in Recent Notes) is an AMPLIFICATION, not a new ingest: one dated bullet noting it's the X amplification of the existing entry, plus any framing delta (his tweet said "custom JS dashboards" vs blog "custom dashboard via Datasette Apps" — worth a parenthetical only if it adds a fact). Do not re-write the substantive entry.
+- **A video link whose payload duplicates an already-covered product** (the 2nd Qwen/Datasette video, YouTube 429 on the scan's unwound_url) → log-only; do not chase the transcript just because the first video in the series was transcribed. The product facts are already on file from the blog ingest.
+
 ## Budget-limited runs: `accounts_skipped_budget` is not an error — report it, don't fix it
 
 - The summary can show `accounts_scanned: 11` of `tracked_accounts: 84` with `accounts_skipped_budget: 73`. That is the 12-request `request_budget` being exhausted, **not** dead handles or API failure (`with_errors: 0`). Do NOT go hunting for `could not resolve user_id` or edit `x-accounts.yaml` in this case — the dead-handle procedure only fires when `errors[]` actually contains one.
@@ -208,7 +279,21 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
 
 ## Same product's recurring course/conference promo = fold under the existing promo section
 
-- When a tracked author re-promotes a Maven course, bootcamp, or conference they already have a dated promo section for, fold the new posts into a single **"… sale week (<Mon> <Year>)"** sub-section with one dated bullet per post, rather than minting a new section per cohort. Link the canonical URL once.
+- When a tracked author re-promotes a Maven course, bootcamp, or **conference poster/session**
+  they already have a dated promo section for, fold the new posts into a single **"... sale
+  week (<Mon> <Year>)"** sub-section with one dated bullet per post, rather than minting a
+  new section per cohort. Link the canonical URL once.
+- **One-off conference appearance = fold into the person's entity page, never a wiki event
+  page** (VERIFIED 2026-12-04): @a1zhang's "I'll be at NeurIPS Atlanta presenting RLMs,
+  Hall C1 #A626 Dec 9 10am–1pm" is person-logistics, not a wiki-worthiness event. Add a
+  `## Conference Presence` section (or a dated bullet under an existing one) with venue,
+  hall/booth number, date+time, the poster URL, and a link to the concept page for the
+  research being presented. Do NOT create `events/neurips-atlanta-2026.md`, do NOT create a
+  raw file, do NOT touch the Events index count. Reserve `events/` for what happened, not
+  for where someone is standing. Note the timezone double-listing trap: the NeurIPS virtual
+  site showed the same session as "Dec 10 2:00–5:00 AM AEDT" while the author said "Dec 9
+  10am–1pm" — record the author's local framing and gloss the virtual-site slot as the same
+  session in another timezone rather than treating them as a contradiction.
 - Valuable non-obvious fact to capture from promo posts: if the author's current public position CONTRADICTS the course syllabus (2026-11-17: Turnbull promoting an "AI-Powered Search" course that teaches LLM-as-a-judge while announcing his consulting practice moved off LLM judges), cross-reference the two sections explicitly so the reader sees the tension. That cross-reference is the durable insight; the promo itself is noise.
 
 ## Vendor-DevRel claims that contradict an independent reviewer = contested section, NOT a replacement (2026-11-15)
@@ -216,6 +301,57 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
 - When a scanned post is a **lab DevRel person's hands-on endorsement** of a model the wiki already documents from an **independent reviewer's** angle, do NOT overwrite the reviewer's finding and do NOT drop the vendor claim. Add a dated `## <Vendor> DevRel framing (contested: <dimension>)` section that keeps BOTH, states which measurement axis each used, and tells the reader how to weight them.
 - Concrete case (2026-11-15): `concepts/gemini/gemini-4-hydrogen.md` carried Simon Willison's "quite stark quality drop" from his pelican-SVG grid. @_philschmid's launch thread claimed "**outperforms Argon on Artificial Analysis**" + Terminal-Bench 4.0 57% + 4 thinking levels. Both retained, labelled `contested: quality`, with the note that AA is a blind-preference arena and Willison's grid is task-specific generative geometry — different axes, not a refutation. This is AGENTS.md 「矛盾を消さない」 applied to the vendor-vs-reviewer case specifically.
 - The DevRel tweet IS worth ingesting even when it looks like two bare links (`"Try it in AI Studio: … What's new guide: …"`) — the payload lives in the `replied_to` parent, which usually carries the benchmarks, pricing, thinking levels, and rollout surfaces the reviewer's write-up lacked. Fetch the parent before judging it thin.
+
+## Personal-app launch tweets from indie makers = full README scrape + event page (verified 2026-12-04)
+
+- When a tracked indie maker announces their OWN product (not a link-drop of someone
+  else's article), the GitHub README IS the durable payload — scrape it, don't settle for
+  the scan's link `description`. Confirmed for @shloked's Lifestream (Dec 2 2026): the
+  README carried 50+ connector names, device requirements, storage/privacy model, MCP
+  agent-sharing semantics and an audit-panel feature that appeared in ZERO of the tweet
+  texts. One event page + one scraper-named raw (`github.com--<owner>-<repo>--<date>.md`)
+  + an activity section on the maker's entity page is the right shape; the "10x more
+  efficient, 2x faster" claim style goes in as an explicitly-labelled first-party claim.
+- **Two entity pages for one person (handle-page vs name-page): product LAUNCHES go on the
+  page matching the posting handle**, research/writing stays on the richer name-page. For
+  @shloked the split was `entities/shloked.md` (product/tool page) vs
+  `entities/shlok-khemani.md` (writing + memory research). Put the launch section on the
+  handle-page and cross-link from it to the name-page with a one-sentence framing of how the
+  product continues the person's research line ("from analyzing memory systems to shipping
+  a local-first one"). Grep both before choosing; do not add a third variant.
+- When the launch tweet is a bare link-pair, the substantive framing lives in the
+  replied_to ROOT — fetch it before writing (reply-chain depth here was only 1, unlike
+  the 2-deep chains above; try the parent first and stop when it has no
+  `referenced_tweets`).
+
+## Budget-limited runs: `accounts_skipped_budget` is not an error — report it, don't fix it
+
+## Deferred-error triage: budget-exhausted runs should NOT chase dead handles
+
+- When the SAME run shows both `accounts_skipped_budget > 0` (12-request budget spent) AND
+  confirmation (`/2/users/by/username/<handle>`) only if budget/report headroom remains;
+  otherwise log it in the Discord report as "deferred to a run with spare budget" and move
+  on. The dead-handle procedure is a 1-request probe, but burning the last requests on it
+  mid-scan starves the ingestion path, and a deleted handle costs nothing to re-check next
+  rotation. Do NOT edit `x-accounts.yaml` without the probe confirming death.
+
+- **Vendor quant/docs pages (GitBook, verified 2026-12-04)**: for `unsloth.ai/docs/models/*`
+  and similar GitBook sites, a plain single-domain
+  `curl -sL -A "<Chrome UA>" -o /tmp/x.html` + a `python3 - <<'PY'` heredoc that strips
+  `<script|style|svg|noscript>` blocks, tag-strips, `html.unescape`, collapses whitespace,
+  then `t.find('<model name>')` slices recovers the whole page — no `__NEXT_DATA__` digging
+  needed (that JSON path is HF-blog-specific). One 2 MB fetch yielded the complete engram
+  precision table (BF16/Q8_0/Q5_1/IQ4_NL × RMSE × mean KLD), hardware table, sampling matrix
+  and RULER results. Locate claim passages cheaply by looping a kwarg list (`for kw in
+  ["KLD","engram","MLX","RULER","BFCL","MMLU"]` printing ±250 chars per hit) before slicing
+  — cheaper than repeated re-slices. When the tweet already quotes the headline finding, the
+  docs scrape's job is the SURROUNDING table + caveats the tweet omitted (here "BF16 showed
+  no improvement" over Q8_0 ⇒ Q8_0 is the practical ceiling). Label everything vendor-run.
+- When the scanned tweet's own text already quotes the finding ("A Q8_0 table reduced KLD
+  by about 6%..."), the docs scrape's job is to capture the SURROUNDING table + the
+  doc-side caveats the tweet omitted (here: "BF16 showed no improvement" over Q8_0 — the
+  non-obvious implication that Q8_0 is the practical ceiling). That contrast between tweet
+  framing and docs detail is the value-add; label everything vendor-run.
 
 ## Author-run product funnel: fold a multi-post promo burst into ONE activity log
 
@@ -267,14 +403,48 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   meanings (`***` = not in IDE, `**` = paid-non-trial only), and **scheduled model
   removal dates** — those dates outlive everything else on the page.
 
-## Scraping Hugging Face blog pages
+## Scraping Hugging Face pages (two different paths — model pages vs blog)
 
-- HF blog articles live inside `<script id="__NEXT_DATA__">` JSON. Recipe:
+- **Model CARD pages** (`huggingface.co/<author>/<model>`): do NOT scrape the HTML — the
+  page dump is dominated by the chat-template Jinja blob (this run's `fetch_article.py`
+  scrape returned 90 K chars whose first ~6 KB was all `format_parameters` macro noise).
+  Read the card with TWO cheap structured calls (verified 2026-12-08):
+  - `GET https://huggingface.co/api/models/<author>/<model>` → JSON with `tags`,
+    `downloads`, `likes`, `createdAt`, `lastModified`, `cardData` (license, base_model,
+    datasets). One call gives the full tag set + lineage + popularity snapshot for the
+    raw file's Context block.
+  - `GET https://huggingface.co/<author>/<model>/raw/main/README.md` → the model card in
+    clean markdown (tables, code fences, all benchmark numbers intact), ~15 KB. Slice by
+    char offset for long cards.
+  Wrap both in a `python3 - <<'PY'` heredoc using `urllib.request` with a bare
+  `Mozilla/5.0` UA (no URL inside the UA string, per the tirith note above). This is the
+  fastest high-fidelity path for HF model links from X scans (verified 2026-12-08,
+  j-raghavan/s1-gemma4-26b-decision).
+- **HF blog articles** live inside `<script id="__NEXT_DATA__">` JSON. Recipe:
   `curl -sL https://huggingface.co/blog/<org>/<slug> -o /tmp/page.html`, then a
   `python3 -c` script that json.loads the __NEXT_DATA__ blob and digs for the
   long `content`/`markdown` string (regex tag-strip as fallback). This recovered
   the full NeoMME post (architecture, ViDoRe tables, compression numbers) in one
   fetch — no browser tool needed.
+
+## Model-release tweets that slot into an existing concept page: fold, don't mint
+
+- When a scanned post links a **community model release that instantiates a class the wiki
+  already documents** (2026-12-08: @_philschmid's link-drop of `s1-gemma4-26b-decision`, a
+  community open System One decision model), do NOT create a per-model page. Add ONE dated
+  `## <model>: <one-line framing> (<date>, community)` section to the class concept page
+  (`concepts/system-one-models.md`) with the benchmark table, the methodological details
+  that make it credible (sample size, McNemar p, calibration fitted on dev only), the
+  operational footguns from the card, and a positioning paragraph relating it to the
+  existing skeptic/vendor debate on that page. Plus ONE scraper-named raw file + a
+  `sources:` line entry + `updated:` bump. The amplifier (Schmid) gets no new page and
+  usually not even an activity bullet when the framing is one sentence — the model card
+  carries all the substance.
+- Before writing, `grep -rn "<model-slug>\|<benchmark-name>" wiki/` to confirm no other
+  crane already ingested it, and read the concept page's existing section headings so the
+  new section's framing does not contradict (and explicitly cites) prior sections — e.g.
+  the new open clone should be positioned against the page's existing "no moat" debate and
+  the prior openjev/Kev clone sections.
 
 ## Thread folding
 
@@ -406,6 +576,26 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   second `**Models**:` line — remember the duplicate headings), `git add wiki/`
   again, re-commit. Verify the tag landed with
   `grep -oE "(^|, )<tag>(,|$)" wiki/SCHEMA.md`.
+  - **MAP-before-ADD (the validator's "Fix options" list is misleading)** (verified
+  2026-12-01): the hook's printed remedy #1 says "Add '<tag>' to SCHEMA.md", but
+  the FIRST move for a sibling's off-taxonomy tag is to find an existing canonical
+  tag and edit the SIBLING FILE to use it — only append to SCHEMA when no real
+  equivalent exists. Dead-giveaway tell: the sibling's tag list already carries the
+  canonical tag RIGHT NEXT to the bad one, i.e. the author double-tagged
+  (`...researcher` + `ml-researcher` in the same `tags:` block → drop `ml-researcher`,
+  `researcher` already there). Confirmed mappings: `ai-agent`→`ai-agents`,
+  `ml-researcher`→`ml-research` (or `researcher` if present), `ai-evaluation`→ drop
+  (`llm-as-judge`/`llm-evaluation` cover it). These map cleanly and avoid bloating
+  the 1191-tag taxonomy.
+  - **The pre-check `grep -oE "(^|, )$t(,|$)"` is STRICT — false negatives.** It
+  matches the tag only as a standalone comma-delimited token, so a tag that exists
+  ONLY as the leading entry of a line (no comma before it) returns empty for that
+  pattern yet the validator still accepts it. Empirical cross-check before
+  concluding a tag is genuinely missing: does it appear in an EXISTING committed
+  wiki page's `tags:` that passed the hook? `grep -rln "  - <tag>" wiki/entities/ |
+  head` — if yes, the tag is in-taxonomy and your grep pattern, not the tag, was
+  wrong. (2026-12-01: this pattern returned MISSING for `concept`, yet every
+  concept page uses it.)
 
   ## Raw-article filename for arXiv links inside tweets
 
