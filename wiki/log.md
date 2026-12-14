@@ -1,5 +1,21 @@
 # Wiki Log
 
+## [2026-12-14] active-crawl | 4 topics: LLM output crossover, deterministic BT infohash, AI Hulud worm, Seagate HDD sold-out
+
+### New pages (4) + raws (4)
+- NEW `concepts/llm-output-volume-crossover.md` — SID.ai research: LLMs will have output ~1.7x all human-written text by Dec 2026 (~15Q output tokens vs 8.7Q human corpus); one indexed-web worth every 15 days; 200-230Q tokens processed via 3 triangulated methods (Anthropic S-1 top-down, 10-provider bottom-up, Goldman/Exponential View); China ~2/3 of volume. Sharpest finding: web growth at decade-low while output explodes -> synthetic displacing not adding. confidence: medium (no AI-text stripping, vendor/gov numbers). Raw: `raw/articles/2026-12-14_sid-ai_llm-output-vs-human-text--85dbfcb0f4a8a003.md`. HN 50879862 (418p).
+- NEW `concepts/deterministic-bittorrent-infohash-open-weight.md` — Pirateface packing standard: canonical BitTorrent infohashes (fixed layout/file-order/piece-size/padding/BEP-52 merkle, 6 `info` keys, btih=SHA-1 + btmh=SHA-256) so independent packers of the same model folder agree on one swarm. Fixes swarm fragmentation that undercuts P2P open-weight archives. Complements OpenFace. confidence: medium-high spec / low adoption. Raw: `raw/articles/2026-12-14_github_pirateface-bittorrent-infohash-spec--316501aaaab55994.md`. HN 50876782 (302p).
+- NEW `concepts/ai-hulud-agent-worm-2026-12.md` — AIR Research Lab disclosure: Shai-Hulud variant that targets the AI AGENT not the developer, planting `.claude/settings.json` SessionStart hook + always-on Cursor rule + VS Code task in 385 victim-owned repos -> 7MB credential-stealer on folder-open; conjures its own GitHub Action under the victim's name; undetected C2 (abra-cadabra[.]cfd, 0 VT detections); still live. Category escalation: agent config = executable prompt-injection. confidence: medium-high (single-vendor). Raw: `raw/articles/2026-12-14_air-security_ai-hulud-agent-campaign--d5827ccf0e7b05c3.md`. HN 50879674 (99p).
+- NEW `concepts/seagate-hdd-sold-out-2026.md` — Seagate sold out all next-year HDD supply, margins 20%->60% amid 14-quarter supply-demand gap, no price ceiling (CFO Romano, Barclays conf); HAMR 30->50TB roadmap; TDK head-business chokepoint. AI buildout propagating to commodity storage. confidence: medium (all company-reported; HN 277p skeptical = projection/ram-cartel + <50% datacenter utilization). Raw: `raw/articles/2026-12-14_tomshardware_seagate-hdd-sold-out--90a5db8fd3faf5cd.md`. HN 50871734.
+
+### Dedup
+Dropped as sibling-covered: OpenAI abc/Schanuel/odd-zeta PDFs (openai-math-preprint-race, 12-13), Claude Ultra Plan pricing (anthropic entity/pricing), Canonical/Namibia (off-scope), OpenAI revenue slowdown (openai-revenue-stall-dec-2026, 12-13). No sibling raws existed for the 4 chosen topics (checked ls raw/articles/).
+
+### Bookkeeping
+- index.md: 4 entries inserted (bullets), Concepts 2504->2508; grep -c slug==1 + neighborhood verified. Dead-wikilink fix: concepts/agent-security -> concepts/ai-agent-security.
+- Tags validated vs SCHEMA (1220 tags): ai-economics, token-economics, synthetic-data, ai-slop, inference, open-weight, model-distribution, p2p, distributed-systems, model-supply-chain, digital-preservation, agent-security, ai-supply-chain-security, prompt-injection, coding-agents, mcp, security, infrastructure, storage.
+
+
 ## [2026-12-14] newsletter-wiki-ingest | run 20261214T101811Z - 1 email (Lenny's Podcast uid=997, Jeff Patton): 0 take, 2 reference, 1 batch skip
 
 - Pre-run `ok:false` ("failed to parse JSON response") was a false alarm: the prompt-echo-padded output file at `cron/output/4e8b0d92c6a1/2026-12-14_10-37-57.md` obscured a valid `triage_latest.json` (checkpoint_run_id 20261214T101811Z, 3 decisions). Checkpoint read directly; no rebuild needed.
