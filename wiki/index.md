@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2510 pages)
+## Concepts (2511 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-cracked-hdcp-keys-dec-2026]] - Vector 35 researcher used an AI agent to pull 12 HDCP 2.x private keys from 814 firmware images across 303 monitor models and build an FPGA decryptor; DCP revocation is blocked by installed-base breakage (Dec 2026)
@@ -1084,6 +1084,7 @@
 - [[concepts/nsa-post-quantum-migration-advisory]] — NSA 2026-12-02 advisory to migrate immediately to NIST PQC (ML-KEM/ML-DSA); 8-lab joint statement, WireGuard v2 + OpenSSH PQC same week, and the NSA-vs-NIST hybrid-deployment fight; first security-policy event whose timing is inseparable from an AI cryptanalysis result
 - [[concepts/nvdriver-clean-room-reimplementation]] - Nvdriver LLM Clean-Room Driver - Rust Nvidia GPU driver; 'clean-room' invalid once an LLM (trained on possible source) is the author; access+substantial-similarity standard
 - [[concepts/objections-to-ai-essay]] — Eugen Rochko "Objections to AI" (robots-naming essay, Dec 2 2026, HN 497p/719c): objections to "AI" as mostly objections to the word; confidence medium (source fetch failed, HN-thread-derived)
+- [[concepts/open-source-agent-harness-and-gitops]] — Open Source Agent Harness & GitOps — Sierra Unity + Warp Open Factory Spec (Dec 2026): agent defined as a folder of plain files (AGENTS.md, skills, config) mountable by any third-party harness, versioned as a commit in the repo that already holds CI/CD; "configuration as context", MIT-licensed spec, vendor early-access artifacts not yet standards
 - [[concepts/open-source-project-sudden-disappearance]] — ONNX Runtime vanishing from GitHub (350p): no-notice repo takedown as supply-chain availability failure; mirror/malware hazard
 - [[concepts/open-weight-bill-push-dec-2026]] — Open-Weight AI Regulation Push (Dec 2026 US Bills) — two House bills adding KYC-on-weight-download and weight-release bans plus the Jacobs frontier-AI oversight bill; the "labs are in on it" allegation is twitter-sourced and unverified. HN rebuttals: archival economics, GigaChat parity, 40-bit crypto-export precedent; credible harm is suppressing domestic use, not a global ban (Dec 11, 2026)
 - [[concepts/openface-open-source-ai-archive]] — OpenFace (openface.co, HN 957p Dec 11 2026) — MIT/non-commercial P2P permanent archive for open-weight models/datasets via BitTorrent v2 + WebSeeds + HF_ENDPOINT mirrors; Tier-0 Noah's Ark / endangered-copy triage; operator identity, funding & legal posture unverified

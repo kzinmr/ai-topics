@@ -1,5 +1,16 @@
 # Wiki Log
 
+## [2026-12-14] wiki-health-fix | orphan registration — 1 concept indexed
+
+### Changes
+- `wiki/index.md`: registered orphan `[[concepts/open-source-agent-harness-and-gitops]]` (Sierra Unity + Warp Open Factory Spec, Dec 2026; 8.3 KB, created 2026-12-13, 2 inbound links from `concepts/agent-integration-platforms` + `entities/sierra`, raw sources present). Inserted alphabetically before `open-source-project-sudden-disappearance`; Concepts header 2510 → 2511.
+
+### Verified clean (no action)
+- Index corruption: pipe_prefix 0, line_number 0, triple_bracket 0, space_prefix 0; `validate_index.py` exit 0.
+- 0 skeleton entities, 0 remaining orphans.
+
+---
+
 ## [2026-12-14] watchdog | auto-fix — 1 broken wikilink + 1 archive snapshot deleted
 
 ### Changes
