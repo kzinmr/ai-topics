@@ -2,11 +2,11 @@
 title: "Amazon Ergo"
 type: concept
 created: 2026-12-02
-updated: 2026-12-07
+updated: 2026-12-14
 tags: [open-weight, amazon, model-release, aws, model-economics, open-source, business-model, us-china-ai-race]
 confidence: medium
 related: ["[[concepts/open-source-ai]]", "[[concepts/open-weight-vs-closed-llm-gap]]", "[[concepts/open-weights-licensing-tightening]]", "[[concepts/open-weight-ai-regulation]]"]
-sources: ["[[raw/articles/2026-12-02_aboutamazon_amazon-ergo]]"]
+sources: ["[[raw/articles/2026-12-02_aboutamazon_amazon-ergo]]", "[[raw/articles/2026-12-14_burritt-ergo_a-1-1-trillion-parameter-ai-on-a-499-laptop-comp]]"]
 ---
 
 # Amazon Ergo
@@ -56,6 +56,20 @@ Ergo is also the launch model for **Trainium3SR (Trn3SR)**, Amazon's new SRAM-ba
 ## Pricing (Bedrock)
 
 Amazon lists Ergo at **$1 per million input tokens** on Bedrock — aggressively cheap, consistent with the strategic reading that the open-weight release is a Bedrock-margin play (draw workloads onto Amazon inference rather than the frontier-lab APIs). Corroborated by the *AI by Aakash* digest (Dec 5, 2026) noting "it's $1 per million input tokens on Bedrock, cheap."
+
+## First CPU-only offline run on a 16 GB laptop (Ken Rheingans, Dec 10, 2026)
+
+Ken Rheingans (The Burritt Center) reports what he believes is the **first CPU-only execution of Ergo on any machine with 16 GB of RAM** — running the full **1.1T-parameter, 622 GB** build (36× the machine's memory), **entirely offline, no network/account/cloud**, on a **$499** Costco-sale Acer Aspire Go 15 (16 GB LPDDR5, 4-core AMD Ryzen 5 Zen 2, iGPU unused). The model is used **exactly as Amazon published it** — MXFP4 expert weights, no further quantization or pruning ("nothing cut, nothing shrunk"); all speed comes from how the engine *reads and schedules* the model.
+
+**Engine — "stream it, don't load it" (four ideas):**
+- **Stream from 3 drives at once** at ~3.7 GB/s, keeping only a small working slice in RAM.
+- **Read ahead** of the processor: 126 reader threads prefetch up to 3 layers ahead.
+- **Read only the experts needed** — MoE sparsity means each token consults 8 of 256 experts, ~3% of expert weights.
+- **Speculative decoding** — a small draft model proposes several tokens, Ergo verifies them in one expensive pass (answer identical, faster).
+
+**Measured:** ≈90 min for a one-page expert answer (a 473-word photosynthesis explanation took 93 min); ~0.21 output tok/s on a translation task. A 2019 Dell Precision 7540 (i7-9850H, 128 GB) ran the same model offline at **0.79 tok/s** (~3.7× faster). Framing is **not agentic/vibe-coding** (needs sub-second calls) but *one hard question answered by a frontier-class model on a machine you own* — air-gapped privacy (lawyer/executive/homeschool docs never leave the room) and resilience. Draws ~44 W under load → a folding solar panel + power station can run it off-grid (~4 h sun per expert answer). HN 50868221 (86p).
+
+Confidence: `medium` — single practitioner report, self-published, no third-party reproduction; but the speed math (0.21 tok/s × 90 min ≈ 1100 tokens) is internally consistent. See [[concepts/local-llm/llama-cpp]] and [[concepts/model-quantization]] for the streaming/quantization mechanics this exploits.
 
 ## Related Pages
 

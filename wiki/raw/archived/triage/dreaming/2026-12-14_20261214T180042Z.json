@@ -1,0 +1,128 @@
+{
+  "archived_at": "2026-12-14T18:30:37.621206+00:00",
+  "triage_run_id": "20261214T180042Z",
+  "source": "dreaming",
+  "summary_ja": "503 により dreaming-group がクラスタリング不能だったため、checkpoint (46 RSS) と check_archive_index_absence で未トリアージの 12-14 sitemap/blog 生記事を検証。genuine gap 2 件 (Ergo CPU-only オフライン実行 → concepts/amazon-ergo.md、Claude Ultra 20x→10x リプライシング → entities/anthropic.md) を enrich 済。trending-topics 収録済み chavda、顧客事例マーケ (ElevenLabs Motorway, Mozilla×OpenAI)、Willison 短引用、non-AI、および blog-triage 評価済み leehanchung アーカイブは skip。",
+  "decisions": [
+    {
+      "item_id": "dreaming-ergo-laptop",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "A 1.1-trillion-parameter AI on a $499 laptop, completely offline",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "raw_path": "wiki/raw/articles/2026-12-14_burritt-ergo_a-1-1-trillion-parameter-ai-on-a-499-laptop-comp.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★★ ☆ Ken Rheingans の CPU 専用 16GB ラップトップでの Ergo 完全オフライン実行。concepts/amazon-ergo.md に CPU-only/offline/16GB/laptop の記述が皆無だった genuine gap。622GB を 3ドライブ ~3.7GB/s ストリーミング、126 reader threads、MoE 8/256 experts、投機デコードで実行、~90分/回答。enrich 済。",
+      "candidate_wiki_path": "concepts/amazon-ergo.md",
+      "body_excerpt": "# A 1.1-trillion-parameter AI on a $499 laptop, completely offline\nSource: The Burritt Center\nURL: https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/\nHN discussion: https://news.ycombinator.com/item?id=50868221 (86 points)\nFetched: 2026-12-14"
+    },
+    {
+      "item_id": "dreaming-claude-ultra-pricing",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Claude Ultra plan repriced from 20x to 10x Pro",
+      "url": "https://claude.com/pricing",
+      "raw_path": "wiki/raw/articles/2026-12-14_claude-pricing_claude-ultra-plan-repriced-from-20x-to-10x-pro.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★ ☆☆ claude.com Ultra プランの usage が 20x Pro から 10x Pro に半減、API クレジットは $100→$200 に倍増。entities/anthropic.md に本リプライシングの記述なし。price ladder (Pro$20/Max$100/Ultra$200) を追記 enrich 済。",
+      "candidate_wiki_path": "entities/anthropic.md",
+      "body_excerpt": "# Claude Ultra plan repriced from 20x to 10x Pro\nSource: Anthropic (claude.com)\nURL: https://claude.com/pricing\nHN discussion: https://news.ycombinator.com/item?id=50869666 (69 points)\nFetched: 2026-12-14"
+    },
+    {
+      "item_id": "dreaming-chavda-superpowers",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Opus & Sonnet keep breaking written rules in skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "raw_path": "wiki/raw/articles/2026-12-14_chavda_opus-sonnet-keep-breaking-written-rules-in-skill.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★ ☆☆☆ HN 50872677 (233p) は同日 trending-topics が concepts/deterministic-gates-vs-instructions.md と entities/superpowers.md に Olson A/B + Chavda 3,787 blocks を収録済み。重複。",
+      "candidate_wiki_path": "concepts/deterministic-gates-vs-instructions.md",
+      "body_excerpt": "# Opus & Sonnet keep breaking written rules in skills\nSource: Ajay Chavda (Hatamoto)\nURL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\nHN discussion: https://news.ycombinator.com/item?id=50872677 (233 points)\nFetched: 2026-12-14"
+    },
+    {
+      "item_id": "dreaming-elevenlabs-motorway",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Motorway handles up to 30% of seller conversations with ElevenAgents",
+      "url": "https://elevenlabs.io/blog/motorway",
+      "raw_path": "wiki/raw/articles/2026-12-14_elevenlabs_motorway.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ 顧客事例マーケ記事 (Motorway 10,000 カスタマー・~30% 自律解決)。技術的新概念なし、既存 elevenlabs エンティティの voice-agent カバレッジで十分。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Motorway Handles Up To 30% Of Seller Conversations With ElevenAgents\n**Source**: [https://elevenlabs.io/blog/motorway](https://elevenlabs.io/blog/motorway)\nCustomer Stories\nMotorway handles 30% of seller conversations autonomously with ElevenAgents\nWritten by\nJack\nEdwards\nPublished\nDec 14, 2026\nLi"
+    },
+    {
+      "item_id": "dreaming-mozilla-firefox-openai",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Mozilla Firefox security with OpenAI (customer story)",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "raw_path": "wiki/raw/articles/openai-com-business-customer-stories-mozilla-firefox-securit--e81222d1.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ OpenAI 顧客事例マーケ。Firefox セキュリティ連携の技術的詳細なし。non-take。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\nDecember 11, 2026\nHow Mozilla used GPT‑6 Cyber to find 146 Firefox bugs\nMozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.\nCompany size:\nEnterprise\nRegion:\nNorth Am"
+    },
+    {
+      "item_id": "dreaming-willison-signin-bluesky",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Sign in with Bluesky (Simon Willison)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "raw_path": "wiki/raw/articles/simonwillison-net-2026-dec-12-sign-in-with-bluesky--809d5ea1.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ Willison の OAuth/Bluesky 単発リンクブログ。AI/LLM 中核外、既存 simon-willison エンティティ十分。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\n12th December 2026 - Link Blog\nSign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12). This video introduces the brand new datasette-auth-atproto plugin for "
+    },
+    {
+      "item_id": "dreaming-willison-astra-beast",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Astra is a beast (Simon Willison)",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "raw_path": "wiki/raw/articles/simonwillison.net--2026-dec-13-astra-is-a-beast--f2e3739d.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★ ☆☆☆ GPT-6.3 Astra への Willison の評価引用投稿。major model release は manual ingest / openai-astra 系ページで既に網羅されている公算が高いが、author entity への 1 行 reference のみ候補。今回はスキップ相当（本体は短引用）。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# GPT-6.3 Astra is a beast at video creation and 3D modeling\nSource: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nGPT-6.3 Astra is a beast at video creation and 3D modeling\n13th December 2026\nIt’s only been generally available for about 48 hours, but it’s quickly becoming apparent that on"
+    },
+    {
+      "item_id": "dreaming-pluralistic-vaderism",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Vaderism (Cory Doctorow, Pluralistic)",
+      "url": "https://pluralistic.net/2026-12-12/vaderism/",
+      "raw_path": "wiki/raw/articles/pluralistic.net--2026-12-12-vaderism--0c6336b8.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ Doctorow の技術・競争政策論説。AI 中核外。既存 pluralistic/doctorow エンティティでカバー。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)\nSource: https://pluralistic.net/2026/12/12/vaderism/\nToday's links\nThe Darth Vader MBA enshittified Windows Solitaire (\npermalink\n)\nIt's been a quarter-century since a team from Microsoft came to EFF to tell us about the"
+    },
+    {
+      "item_id": "dreaming-leehanchung-batch",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "leehanchung.github.io 2024-2025 archive batch (22 posts)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ leehanchung 2024〜2025 アーカイブ一括流入。同日 blog-triage (20261214T101435Z) が評価済み (2 take: Spearman/Kendall 順位一致 + Claude Code 2025-03 逆向、5 reference、13 skip)。dreaming では重複評価しない。",
+      "candidate_wiki_path": "entities/han-lee.md",
+      "body_excerpt": "(link-stub / no body)"
+    },
+    {
+      "item_id": "dreaming-nonai-batch",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "non-AI batch (shkspr zx-81 jokes, dfarq electronics/train track, jim-nielsen friction, jyn.dev rust/oss-funding, johndcook math, lwn kernel, it-notes openssh, lucumr language-for-nobody, rogueamoeba soundsource, 2007.mobile, construction-physics reading list, kidscreen)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "★ ☆☆☆☆ AI/LLM/agent 中核外の一括スキップ（レトロコンピューティング、電子工作、OSS インターフェース設計論、数学、macOS ユーティリティ、カーネル）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(link-stub / no body)"
+    }
+  ]
+}

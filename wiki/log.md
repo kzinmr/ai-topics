@@ -224,6 +224,23 @@ Dropped as sibling-covered: OpenAI abc/Schanuel/odd-zeta PDFs (openai-math-prepr
 
 _Log of all wiki changes. Newest entries at top._
 
+
+## [2026-12-14] dreaming wiki-ingest | 503 upstream recovery — Pattern E, 2 enrichments
+
+Upstream dreaming-group (18:10 UTC) failed with `HTTP 503: Local LLM server is busy` — it echoed the prompt + checkpoint but never rendered `## Theme Clusters` (output file `c4a9e8d2f671/2026-12-14_18-22-28.md` is 5,904 lines of prompt echo + checkpoint, no decisions). triage_latest.json was stale (2026-12-13, consumed). Recovery ran Pattern E over the never-triaged pool.
+
+- Checkpoint `latest.json` (`p["payload"]`): total_articles 46, recent_raw_articles 293, existing_wiki_pages 3594.
+- Decisive probe: `check_archive_index_absence.py` → 103 never-archived 12-14/12-13 raws. Filtered vs same-day log.md (active-crawl 4 topics, trending-topics HDCP+deterministic-gates, blog-triage 20261214T101435Z 20 candidates).
+
+**Enrichments (2 genuine gaps, patched directly):**
+- `concepts/amazon-ergo.md` — NEW section "First CPU-only offline run on a 16 GB laptop" (Ken Rheingans, Burritt Center): 1.1T-param / 622 GB Ergo run entirely offline on a $499 Acer Aspire Go 15 (16 GB, 4-core Ryzen 5), MXFP4 weights uncut. Engine: stream from 3 drives @~3.7 GB/s, 126 reader threads 3-layers-ahead, MoE 8-of-256 experts read (~3%/token), speculative decoding. ~90 min/one-page answer, ~0.21 tok/s (Dell Precision 7540 128 GB → 0.79 tok/s). Air-gapped privacy + off-grid (44 W, solar). HN 50868221 (86p). confidence: medium (single practitioner). Added wikilinks to concepts/local-llm/llama-cpp + concepts/model-quantization.
+- `entities/anthropic.md` — NEW section "Claude Ultra plan repriced 20x → 10x Pro" (claude.com/pricing, Dec 14): Ultra weekly usage halved 20x→10x Pro at $200/mo held; API credits doubled $100→$200. Plan ladder Pro$20/Max$100(5x)/Ultra$200(10x). HN 50869666 (69p).
+
+**Skips (verified covered or low-value):** chavda Superpowers A/B (HN 50872677 — already in concepts/deterministic-gates-vs-instructions.md + entities/superpowers.md from trending-topics), ElevenLabs Motorway + Mozilla×OpenAI customer stories (marketing, no new concept), Willison sign-in-with-Bluesky / Astra-is-a-beast (short quote-posts), pluralistic vaderism, leehanchung 2024-25 archive batch (evaluated by blog-triage 20261214T101435Z), non-AI batch (shkspr/dfarq/jyn.dev/johndcook/lwn/rogueamoeba/etc.).
+
+- Triage JSON: `${HERMES_HOME}/cron/data/dreaming/triage_latest.json` (10 decisions: 0 take, 3 reference, 7 skip).
+- Archive: `wiki/raw/archived/triage/dreaming/2026-12-14_20261214T180042Z.json` (10 candidates, 10 new archived, running total 3,770 URLs).
+
 ## [2026-12-12] dreaming wiki-ingest | Take=4 (all applied as existing-page updates) + 4 references
 
 Upstream dreaming-group (18:00) saved triage_latest.json (14 decisions) before its response render failed (Pitfall #12 recovery — no re-triage). Independent Deep Sleep verification over all 11 non-skip candidates; 4 takes + 4 references confirmed as genuine gaps and applied.
