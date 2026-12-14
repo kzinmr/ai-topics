@@ -1,5 +1,16 @@
 # Wiki Log
 
+## [2026-12-14] blog-triage | run 20261214T101435Z - 20 candidates: 2 take, 5 reference, 13 skip
+
+- Batch was dominated by a **back-catalog dump** from Han, Not Solo (leehanchung.github.io / Han Lee): 18 posts from 2024-08 to 2025-03, none previously triaged. The two rich entity pages (`entities/han-lee.md`, `entities/hanchunglee.md`) document only the 2026 "Hidden Technical Debt" series, so the 2024-25 archive was unassessed backlog.
+- **Takes (2):**
+  - `Measuring Rank Agreement Between AI Agents` (Spearman rho / Kendall tau) -> new `concepts/evaluation/rank-agreement-statistics.md` (consider consolidating with the Cohen's kappa / bootstrap raws into one inter-annotator-agreement statistics page). Greenfield: the wiki had only a one-line Kendall Tau mention in `concepts/evaluation/judgment-list.md` and Spearman values inside a table in `concepts/evaluation/llm-as-judge.md`.
+  - `Poking Around the Claude Code Agent` (Mar 2025, 34 KB) -> update `concepts/claude-code/claude-code-source-patterns.md`. First-party anatomy (npm pack, 20 MB obfuscated `cli.mjs`, prettified ~200k lines, system prompts recovered from function returns, Sonnet 3.7 Thinking + Haiku 3.5 split) absent from the 2026-era source-patterns page.
+- **References (5):** Cohen's kappa and bootstrap CIs (`concepts/evaluation/evals-how-to-know-whether-an-ai-system-works.md` already carries better numbers: kappa 0.15 / 0.6 gate / 0.8 unsupervised, 95% CI reporting, detection floor); Deep Research vendor comparison -> `concepts/deep-research.md`; LLM-as-a-Judge (held, existing 295-line page is deeper); `shot-scraper video` Datasette Advent Day 13 -> `entities/simon-willison.md` (feature already covered at its Jun 30 release).
+- **Skips (13):** 2024-era reasoning / post-training / test-time-scaling overviews superseded by `concepts/test-time-scaling.md`, `concepts/post-training/`, `concepts/reasoning-models.md`; SaaS-metrics and AI-influencer commentary (out of scope); xeiaso.net "Bullying works" (systemd-slice memory limit, no AI content).
+- Triage JSON: `${HERMES_HOME}/cron/data/blog_ingest/triage_latest.json`. Archived 18 skip+reference items -> `wiki/raw/archived/triage/blog/2026-12-14_20261214T101435Z.json` (running total 3,759 URLs).
+- Patterns recorded in skill `semantic-article-grouping` -> `references/blog-triage-2026-12-14-patterns.md`.
+
 ## [2026-12-13] x-accounts-scan | ingest — Sero Bible reader PWA
 
 ### Changes
