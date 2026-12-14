@@ -86,3 +86,12 @@ When evaluating integration platforms, consider:
 - **Governance depth**: Audit logs, RBAC, data access policies — verify what's included at your plan tier
 - **Security track record**: Assess incident history and remediation
 - **Agent-native primitives**: Sessions, triggers, context-awareness beyond basic tool calling
+- **Harness drivability (Dec 2026)**: whether the customer's own coding-agent harness (Codex / Claude Code / in-house) can reach the platform's configuration as files, not only through a vendor-hosted copilot
+
+## The "third user" argument (Sierra Unity, Dec 11, 2026)
+
+[[entities/sierra]]'s Unity launch supplies the cleanest articulation of why harness portability is a *purchasing* problem, not a developer-preference one. Twenty years of software was designed for two users — a UI for people, an API for software — and "now we have a third type of user — agents — and neither interface gives them the context they need to understand the application and build with it." Coding agents are effective on source code because a harness hands them a folder plus `AGENTS.md` and skills; bought software is not, because configuration lives in database rows and the vendor's own code. Each vendor's answer was its own copilot, "really a harness, customized for one app and kept behind closed doors", which yields "a dozen copilots, and a person or team operating each one."
+
+Market consequence: the harness is becoming a procurement surface. An integration layer that cannot be driven from the customer's own Codex/Claude Code inherits the copilot-fragmentation cost it was supposed to remove, and its configuration cannot ride the enterprise's existing CI/CD, security-scan and approval-gate machinery. Counter-consideration: the argument is made by the vendor selling the alternative, and file-portability does not by itself make the underlying runtime portable. See [[concepts/open-source-agent-harness-and-gitops]].
+
+**Source:** [[raw/articles/sierra-ai-blog-unity--b824292d]]

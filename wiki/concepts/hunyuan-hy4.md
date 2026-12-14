@@ -34,6 +34,8 @@ confidence: medium
 - GameDev +19.1%, GameLogic +9.8% vs Preview (Unreal/Unity/Godot integration with Tencent IEG).
 - Science: TenureTrail 123 executable tasks across 7 disciplines; open-sourced HyCell (single-cell) and HyPDE (physics fields) foundation models built with Hy4 + **Hyra 2.0 harness** — framed by Tencent as the "next stage of Recursive Self-Improvement."
 
+**Tencent Hy4 flash (Dec 12, 2026 practitioner study)** — Fireworks' 12-partner SII evaluation of the 220B MoE **Hy4 flash** (Tencent, 2026-11-04) is currently the strongest independent-ish cost/perf evidence for that planned Flash tier: at **$0.07/M input on Fireworks serverless** it came within a few points of the nearest closed model on 16 practitioner benchmarks at a median ~**39x** lower cost per task, and beat Claude Opus 4.6 on pentest precision at 1/112 the cost. Caveat: it is Fireworks/Tencent-affiliated evaluation, not Artificial Analysis-style independent scoring. Full numbers and the verifier-retry economics (49.2%→58.3% on Rogo for $0.015/task) are in [[entities/fireworks-ai]] and the raw source below.
+
 ## Safety posture
 
 - Defensive-security training only (PoC development, vuln remediation, reverse engineering, analysis-purpose pentesting); offensive exploitation material explicitly excluded. Xuanwu Lab + Keen Security Lab assessments found "no significant concerns" on offensive cyber capabilities.

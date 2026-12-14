@@ -55,6 +55,21 @@ Providers store prompts/responses for operational purposes, training, safety/abu
 - **Semantic gaps**: ZDR is defined per *request*, but retention happens via datasets, caches, logs, search indexes, and downstream scrapers.
 - **Chain opacity**: routers report a single upstream that is often another router; the Dragos traceroute method is currently the only public tool for unwinding real paths.
 
+## The lifecycle taxonomy (Fireworks, Dec 2026)
+
+Fireworks' ZDR explainer is the first vendor document in this wiki's coverage to state, per product, what it keeps and for how long — and to name the term's drift: "the term is defined differently across providers, and few publish exactly what they keep." Its organizing distinction is *who owns the data lifecycle*:
+
+| Pattern | Flow | Examples (per Fireworks) | Retention obligation |
+|---|---|---|---|
+| **Customer-managed retention** | upload, use, delete | AWS Bedrock model customization, Gemini tuning on Google Cloud | Platform must store because it cannot know when data is unneeded; deleted on request, account-closure backups purged in 35 days |
+| **Ephemeral processing** | send, compute, return | OpenAI Chat Completions, AWS Bedrock Converse, Gemini text generation, Fireworks Chat Completions | None — the customer's application owns history |
+
+Fireworks' own commitments: no prompts/outputs after the request except an **account-private prompt cache deleted within 24h** (hashed prefixes + KV caches, not raw text, further separable by an **isolation key**); no human review by Fireworks staff; no training of shared models on customer inference content by default. ZDR is default on serverless, dedicated deployments, Nexus and the Training API **without configuration or an Enterprise agreement** — a direct answer to the guidance above that ZDR should be the default rather than an enterprise-contract entitlement. Nexus keeps routing metadata only (scores, model-selection signals), explicitly excluding prompts, outputs, system prompts and tool-call content, while third-party providers' own terms govern routed requests — i.e. the first-hop-binding limitation above still holds at the routing boundary. Training artifacts (checkpoints on a 30-day lifecycle, trained weights) are deliberately **outside** ZDR, encrypted at rest with CMEK available, which is the same category boundary the Notion incident exposed: dataset-style retention is not request-level ZDR.
+
+**Caveat**: this is a vendor's self-description of its own policy, written months after the November 2026 Fireworks/Notion transcript leak. It documents intent and controls, not verified behavior — the attestation gap below is unresolved by it, and a forthcoming whitepaper on encryption/lifetime controls had not been published at time of writing.
+
+**Source:** raw/articles/2026-12-12_fireworks-ai_what-zero-data-retention-means-at-fireworks.md — see also [[entities/fireworks-ai]].
+
 ## Related
 
 - [[concepts/dragos-inference-canary-study]] — the empirical audit of ZDR violations

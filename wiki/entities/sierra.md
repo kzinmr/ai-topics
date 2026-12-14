@@ -399,6 +399,20 @@ Design-principle framing that complements the retail "one agent before and after
 
 Source: raw/articles/sierra-ai-blog-ship-the-experience-not-the-org-chart--74849c24.md
 
+## Unity: bring your own harness (Dec 11, 2026)
+
+Sachi Shah announced **Unity** (early access, 15+ companies across banking/healthcare/telecom/travel/retail; also how Sierra's own engineers build agents), the operational sequel to "Ship the experience, not the org chart": if customers get one conversation-owning agent, every team has to be able to build on it without adopting a new tool.
+
+**The diagnosis — SaaS has no interface for agents.** Twenty years of software served two users: a UI for people, an API for software. Agents are a third, and neither interface gives them the context to change an application. To update a returns policy an agent needs to know where the policy is defined and what depends on it; an API covers the data, while configuration and the platform's interpretation of it "are scattered across database rows and the vendor's own code." Each SaaS vendor has responded with its own copilot — "really a harness, customized for one app and kept behind closed doors" — which cannot be managed centrally or driven from the customer's harness, so enterprises end up with "a dozen copilots, and a person or team operating each one."
+
+**The design — agent as an explorable folder.** Sierra argues applications should be built **harness first**: the files that configure the app live in a folder any coding agent can explore in the harness it already uses. A Unity agent folder holds `AGENTS.md` (what the agent does, how it is organized, what to run after a change), **Journeys** (use cases), **Tools**, **Knowledge bases**, and **Simulations** (test conversations), plus Sierra-authored skills for building, running and testing agents that any harness can follow — the same files Ghostwriter runs on. Customers mount the folder in **Codex, Claude Code, or a company-built harness**; the agent can live in its own repo or as one folder inside a larger repo next to the code it depends on, which is where cross-system discovery pays: a harness asked to change a website promotion can find the Sierra agent tool quoting the same offer, update both, and re-test with Sierra's skill.
+
+**GitOps mechanics.** Agent Studio stays in sync with the repo — a business edit becomes a commit on the same branch as an engineer's change, so "code and no-code become two views of one artifact, not two copies that drift apart," and one PR can change the agent, the website and the backend together. Every agent change is a commit, so existing CI/CD, security scans, compliance checks and branch protections apply with no separate release process; **Simulations run in CI** so a change that breaks a conversation fails the build like a broken unit test, and merge approval routes to the owning expert (compliance for authentication, CX for escalations, sales for outbound campaigns) under Sierra's release governance (Agent Checks, staged rollouts). Sierra's line: "It's not only configuration as code. It's **configuration as context**." Because the agent is files, Sierra can also **run headless** — maintained by customer automations without opening Agent Studio.
+
+**Why it matters**: the concrete counter-move to per-vendor closed copilots and to harness lock-in, and the first published case of conversational-agent configuration travelling through the same review/CI/rollback pipeline as application code. See [[concepts/open-source-agent-harness-and-gitops]] for the cross-vendor pattern (Warp's same-week Open Factory Spec) and the limits of the claim.
+
+**Source:** [[raw/articles/sierra-ai-blog-unity--b824292d]]
+
 ## Related
 
 - [[entities/bret-taylor]] — Co-founder, former Salesforce co-CEO
