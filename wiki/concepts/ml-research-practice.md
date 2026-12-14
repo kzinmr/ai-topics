@@ -111,7 +111,7 @@ Even in the 2026 LLM era, foundational understanding of optimization theory and 
 
 ### 5. ε-Greedy Exploration (Agent Design as Multi-Armed Bandit)
 
-In [[concepts/agent-architecture/agent-architecture]] design, balancing the main strategy with exploration is a critical design decision. [[concepts/test-time-scaling]] is itself about the explore-exploit tradeoff during inference.
+In [[concepts/agent-architecture/_index]] design, balancing the main strategy with exploration is a critical design decision. [[concepts/test-time-scaling]] is itself about the explore-exploit tradeoff during inference.
 
 ## Related
 

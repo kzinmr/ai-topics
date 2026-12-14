@@ -1,5 +1,14 @@
 # Wiki Log
 
+## [2026-12-14] watchdog | auto-fix — 1 broken wikilink + 1 archive snapshot deleted
+
+### Changes
+- `concepts/ml-research-practice.md`: `[[concepts/agent-architecture/agent-architecture]]` (non-existent) → `[[concepts/agent-architecture/_index]]` (dir hub). Verified via live scan; the weekly report's "9 missing hub pages ≈110 refs" claim was a generator false positive — only this 1 real broken link among those slugs.
+- Deleted `queries/2026-10-04-uncommitted-wip-snapshot-query.md` (3,680-line git-diff dump, `status: archived`, self-declared "safe to once changes properly committed"). All files it snapshotted exist in HEAD (e.g. `wiki-graph-analysis-weekly-2026-08-28.md` committed `9cb80bdda`, deleted by sibling watchdog `b8d4778b5` on 2026-10-22 — content recoverable in git history). Index line removed.
+- Pipeline alert `blog: triage_ok_but_wiki_ingest_failed` = STALE FALSE POSITIVE: run `20261214T101435Z` triaged (2 take), both take articles ingested (`21ccaaf82`, `ced8c8ea8` Anubis-bypass retry) before the 12:00 watchdog snapshot. No action.
+- index.md verified clean (validate_index.py exit 0); empty `[][]` refs = 0; bare `[[agent-evaluation]]` = 0. Weekly report is 3 days stale — these were fixed since.
+
+---
 
 ## [2026-12-14] trending-topics | AI-cracked HDCP keys + deterministic gates vs instructions
 
