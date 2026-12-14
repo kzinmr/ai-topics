@@ -1,5 +1,14 @@
 # Wiki Log
 
+## [2026-12-14] newsletter-wiki-ingest | run 20261214T101811Z - 1 email (Lenny's Podcast uid=997, Jeff Patton): 0 take, 2 reference, 1 batch skip
+
+- Pre-run `ok:false` ("failed to parse JSON response") was a false alarm: the prompt-echo-padded output file at `cron/output/4e8b0d92c6a1/2026-12-14_10-37-57.md` obscured a valid `triage_latest.json` (checkpoint_run_id 20261214T101811Z, 3 decisions). Checkpoint read directly; no rebuild needed.
+- Batch: single Lenny's Podcast episode "A grounding conversation on what AI is not changing | Jeff Patton" (publication_id=10845, post_id=227884920). All 20 checkpoint links were Substack tracking/player chrome; body verified via canonical lennysnewsletter.com fetch (34 paragraphs, main body Substack Paid).
+- Reference 1 applied: `concepts/ai-adoption-failures-and-enterprise-psychosis.md` gained "Grounding Counter-Voices: Jeff Patton (December 2026)" section — "AI makes teams do dumb things faster", dancing bearware, ceremony-vs-thinking, Slow Software Movement; canonical URL added to `sources`; `updated` bumped.
+- Reference 2 applied: `entities/lenny.md` gained "Jeff Patton" subsection under AI & Podcast Coverage of AI Evals, incl. the Story Mapping Claude plugin (jpattonassociates.com) as a skeptic-authored agent tooling example; `updated` bumped.
+- Skip: 18 Substack UI/tracking links (batch entry). No takes — product-management topic, AI scope peripheral, paid-gated body.
+- Archive: `archive_triage.py newsletter --keep-reference` reported all items already archived (dedup) by the triage run.
+
 ## [2026-12-14] blog-triage | run 20261214T101435Z - 20 candidates: 2 take, 5 reference, 13 skip
 
 - Batch was dominated by a **back-catalog dump** from Han, Not Solo (leehanchung.github.io / Han Lee): 18 posts from 2024-08 to 2025-03, none previously triaged. The two rich entity pages (`entities/han-lee.md`, `entities/hanchunglee.md`) document only the 2026 "Hidden Technical Debt" series, so the 2024-25 archive was unassessed backlog.

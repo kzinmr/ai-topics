@@ -10,7 +10,7 @@ sources:
   - https://www.lennysnewsletter.com
   - raw/articles/2026-11-08_lennys-podcast_tulsee-doshi-frontier-models-pm.md
 created: 2026-04-30
-updated: 2026-11-09
+updated: 2026-12-14
 type: entity
 ---
 
@@ -129,6 +129,10 @@ Raw: `raw/articles/2026-11-08_lennys-podcast_tulsee-doshi-frontier-models-pm.md`
 **Referenced primary sources** (useful leads): Gemini 4 Argon announcement on blog.google ("our next era of frontier intelligence"), aistudio Nano Banana, DeepMind Lyria/Gemma/Gemini Audio pages, plus prior Lenny episodes with **Emmanuel Ameisen** (Anthropic) and **Logan Kilpatrick** (OpenAI devrel).
 
 **Why it matters here**: this is the second Lenny episode (after Dan Shipper's "PMs and full-stack designers will thrive") to argue that **frontier-lab product judgment becomes scarcer, not redundant**, as models commoditize — a claim about the PM role that runs against the "AI kills product jobs" framing in [[concepts/ai-employment-displacement]]. Treat the framework details as **advertised-but-unverified** until the paid body or a transcript is captured; if a transcript becomes available, promote the 60-20-20 and evals-vs-vibes material to its own section or a `concepts/` page.
+
+### Jeff Patton: "A grounding conversation on what AI is not changing" (Dec 2026)
+
+Guest Jeff Patton (*User Story Mapping* author) argued AI is not changing the fundamentals of product development — "AI just makes a lot of teams do dumb things faster" — coining **dancing bearware** for impressive-looking-but-hollow automation and advocating a **Slow Software Movement**. The episode's show notes include Patton's own [Story Mapping Claude plugin](https://jpattonassociates.com/story-mapping-claude-plugin) ("I taught Claude to map my way, time will tell if I regret it") — a notable example of a prominent AI skeptic authoring agent tooling for his own methodology. Main body is Substack Paid; synthesized on [[concepts/ai-adoption-failures-and-enterprise-psychosis]] (Grounding Counter-Voices section).
 
 ## Key Ideas & Philosophy
 

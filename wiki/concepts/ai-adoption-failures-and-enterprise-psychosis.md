@@ -1,7 +1,7 @@
 ---
 title: "AI Adoption Failures and Enterprise AI Psychosis"
 created: 2026-07-26
-updated: 2026-07-26
+updated: 2026-12-14
 type: concept
 tags:
   - ai-adoption
@@ -14,6 +14,7 @@ tags:
   - game-theory
 sources:
   - raw/articles/ludic.mataroa.blog--blog-ai-mania-is-eviscerating-global-decision-making--bc68f656.md
+  - raw/newsletters/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton.md
 ---
 
 # AI Adoption Failures and Enterprise AI Psychosis
@@ -122,6 +123,19 @@ The essay acknowledges several counterpoints:
 - The coordination problem means some executives making absurd claims are "not as dull as they might seem" — they're in genuinely fraught political environments
 - The author and Thomas Ptacek ("My AI Skeptic Friends Are All Nuts") agree on the core point even while disagreeing on AI utility: "people are being really, really stupid about this"
 - Vibe coding has genuine value for non-technical people building tools — the criticism is about its misapplication to expert contexts
+
+## Grounding Counter-Voices: Jeff Patton (December 2026)
+
+In a December 2026 Lenny's Podcast episode, Jeff Patton (author of *User Story Mapping*) offered a practitioner-side grounding perspective aligned with this page's thesis:
+
+- **"AI just makes a lot of teams do dumb things faster"** — AI does not change the fundamentals of product development; it accelerates whatever process (good or bad) a team already runs.
+- **"Dancing bearware"** — Patton's coinage for automation that merely *looks* impressive to observers, echoing this page's Demo Trap and AI-washing dynamics.
+- **Ceremony vs. thinking** — he criticises the user story template as ceremony that replaced actual thinking, and distinguishes output vs. outcome vs. impact — the same output-metric-gaming failure mode seen in token leaderboards above.
+- **The Slow Software Movement** — Patton advocates deliberately slowing adoption, a direct counter to the hype → mandated-adoption cycle in the Structural Analysis.
+
+His empirical stance is nuanced: rather than a 0% failure claim, he frames AI adoption as mostly theater when teams lack outcome discipline — a constructive complement to the anonymous ludic.mataroa.blog account. He also built a Claude plugin applying his User Story Mapping method ("I taught Claude to map my way, time will tell if I regret it", jpattonassociates.com), illustrating a skeptic authoring agent tooling on his own terms.
+
+Source: [A grounding conversation on what AI is not changing | Jeff Patton](https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what) (Lenny's Podcast, Dec 2026; main body Substack Paid — takeaways and show notes free).
 
 ## Related
 
