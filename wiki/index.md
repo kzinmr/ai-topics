@@ -382,7 +382,7 @@
 - [[entities/grant-slatton]] — Grant Slatton
 - [[entities/grantslatton-com]] — Grant Slatton
 - [[entities/greg-brockman]] — Greg Brockman
-- [[entities/greg-ceccarelli]] — Greg Ceccarelli (SpecStory / ex-Pluralsight CPO / ex-GitHub data science)
+- [[entities/greg-ceccarelli]] — Greg Ceccarelli (gceccarelli): SpecStory team (SpecStory/RunStory); ex-Pluralsight CPO, ex-GitHub data science; PR-as-bottleneck agentic workflow
 - [[entities/grok-4-3]] — Grok 4.3
 - [[entities/grok-build]] — Grok Build
 - [[entities/grok-imagine]] — Grok Imagine 1.0
@@ -3695,6 +3695,7 @@
 - [[queries/2026-12-06-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-06: 6 tag-pile stubs resolved (safety cluster hub w/ alignment-control-oversight-interpretability 2×2, eval×harness×MCP composite hub, military-governance cluster index w/ usage-policy-as-pricing argument, memory bitter-lesson disambiguation, 2 lean aliases); tag-pile = routing-problem rule
 - [[queries/2026-12-05-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-05: 2 stubs enriched (gaia-benchmark canonical backfill fixing a redirect loop, multi-agent disambiguation hub); broken-reference-loop + inbound-link prioritisation heuristic
 - [[queries/2026-12-14-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-14: 0 skeleton backlog (streak since 10-17); wasteland-annotated factually corrected (CRPG -> T.S. Eliot poem, Claude Fable 5.1) + agent-generated-software case backfilled; lesson: confidence:low is a correctness signal, not just depth
+- [[queries/2026-12-15-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-15: 0 skeleton backlog (streak since 10-17); enriched sole remaining stub greg-ceccarelli (37->69 lines, SpecStory team / PR-as-bottleneck); lesson: Jina Reader via curl when web_search absent
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs

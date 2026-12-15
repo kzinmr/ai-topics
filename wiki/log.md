@@ -1,3 +1,13 @@
+## [2026-12-15] skeleton-enrich-daily: 0 skeleton backlog (streak since 10-17); greg-ceccarelli stub enriched
+
+Whole-tree frontmatter scan found **0 `status: skeleton` pages** (backlog empty since 2026-10-17). Per the established fallback pattern, triaged the sole remaining thin non-redirect `status: stub` entity.
+
+- **`entities/greg-ceccarelli.md`** (37 → 69 lines): `status: stub` removed. Added Overview (Pluralsight CPO → GitHub data science → SpecStory team), SpecStory/RunStory product context (scraped specstory.com + specstory.com/about — team roster Jake/Sean/Greg; RunStory = AI-QA sandbox agent), Views & Theses (PR-as-bottleneck, verification-over-specification), expanded Appearances (Show Us Your Agent Skills Ep. 7 with Lee Hanchung), Sources section, and a confidence note (LinkedIn/Grokipedia auth-walled/unwritten; exact start dates thin). Sources bumped: +leehanchung raw talk, specstory.com, specstory.com/about, github.com/gceccarelli. Tags +developer-tools.
+- **`index.md`**: updated `greg-ceccarelli` one-line description.
+- `validate_index.py`: clean.
+
+SpecStory has no entity page yet (linked as plain text). Snapshot query: [[queries/2026-12-15-skeleton-enrich-stub-action]].
+
 ## [2026-12-15] watchdog | wiki-health-fix: clean run, 1 orphan registered
 
 ### Changes
