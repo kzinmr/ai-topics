@@ -1,3 +1,13 @@
+## [2026-12-15] watchdog | wiki-health-fix: clean run, 1 orphan registered
+
+### Changes
+- index.md corruption scan: pipe/line-number/triple-bracket/space-prefix all 0 (clean)
+- Ghost entries: 0 (recursive scan incl. dir-hubs)
+- Registered 1 orphan query page in index.md: [[queries/wiki-graph-analysis-weekly-2026-12-15]] (Queries header 75 -> 76)
+- validate_index.py: clean (3707 lines)
+
+---
+
 # Wiki Log
 ## [2026-12-15] watchdog | auto-fix — graph-analysis generator repaired (os.walk + resolver)
 
