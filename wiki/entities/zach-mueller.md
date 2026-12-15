@@ -3,7 +3,7 @@ title: Zach Mueller
 type: entity
 handle: "@TheZachMueller"
 created: 2026-04-10
-updated: 2026-11-01
+updated: 2026-12-15
 tags:
   - person
   - model
@@ -174,6 +174,7 @@ Mueller launched **The Mueller Minute** (https://muellerminute.substack.com/) in
 | **Mueller Minute** | Weekly Substack newsletter on distributed training, optimization, and deep learning infrastructure. Launched early 2025. |
 | **H100 Performance Tests** | Open-source repository benchmarking T-FLOPS on 8×H100 nodes (CoreWeave). Found 25% improvement with FP8 vs BF16 on H100s. |
 | **Hugging Face Docker Spaces** | Pioneered using HF Hub as Docker registry for reproducible research. Published tutorial Apr 2024. |
+| **nemotron-decision-a10-kernels** (Dec 2026) | Published under the **Lambda** org as `lambda/nemotron-decision-a10-kernels`; source repo `muellerzr/nemotron-decision-a10-kernels`. Three HF-Kernels operators (`attend_last`, `scaled_mm`, `rmsnorm_quantize`) plus a Docker adapter that converts NVIDIA's `nemotron-3.5-decision-8b-nvfp4-ea3_v3.0` mixed NVFP4/FP8 weights to calibrated INT8 **at load time**, fusing residual+RMSNorm+quant. Target: ~100 ms decision latency on a single **NVIDIA A10**. See [[raw/articles/2026-12-15_huggingface_lambda-nemotron-decision-a10-kernels]]. |
 
 ## LLM Fine Tuning Course — Office Hours (Jan 2024)
 
@@ -188,6 +189,14 @@ Mueller was a guest on the **LLM Fine Tuning** course (Maven, taught by Dan Beck
 **Full transcript:** [[transcripts/2024-01-12_maven_fsdp-deepspeed-accelerate-office-hours|Office Hours: FSDP, DeepSpeed and Accelerate]]
 
 ## Recent X Activity
+
+### Dec 15, 2026 — Nemotron Decision kernels on a single A10
+
+Mueller released his first open-source project in a while: `lambda/nemotron-decision-a10-kernels` on the Hugging Face Hub (source at `muellerzr/nemotron-decision-a10-kernels`), tagged `cuda`/`triton`/`vllm`/`int8`. His framing:
+
+> "First OSS in a bit. I was challenged to try and get the model down to as close to 100ms on an A10 as possible. Still some room to grow, but honestly some really good latency here off such an old hardware! The @huggingface kernels"
+
+Three HF-Kernels operators (`attend_last` single-row attention readout, `scaled_mm` INT8 GEMM with CUTLASS tile variants, `rmsnorm_quantize` fused RMSNorm+INT8 quant) plus a Docker adapter pinned to NVIDIA's Dec 4 vLLM build that converts the early-access `nemotron-3.5-decision-8b-nvfp4-ea3_v3.0` mixed NVFP4/FP8 checkpoint to calibrated INT8 at load time across the first 33 layers. The ~100 ms figure is Mueller's own claim; the Hub card publishes no latency table. Fits his standing interest in squeezing modern workloads out of older/cheaper silicon — compare [[entities/pi]] and his H100 T-FLOPS benchmarking. Full notes: [[raw/articles/2026-12-15_huggingface_lambda-nemotron-decision-a10-kernels]].
 
 ### Nov 12, 2026 — reaction to the NVIDIA CEO transition
 

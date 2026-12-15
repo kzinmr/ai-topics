@@ -3,7 +3,7 @@ title: Pratik Bhavsar
 type: entity
 handle: "@ptkbhv"
 created: 2026-04-13
-updated: 2026-06-05
+updated: 2026-12-15
 tags:
   - person
   - x-account
@@ -194,6 +194,12 @@ Founded in 2019, now 1,000+ members:
 - **Enterpret** — Former employer; VOC analytics platform where Pratik was founding engineer
 - **Andrew Ng** — Featured Pratik's Hallucination Index in his newsletter
 - **DAIR.AI** — Collaborated on Agent Evaluation Playbook webinar
+
+## Recent X Activity
+
+### Dec 12–15, 2026 — promoting splunk/token-meter
+
+Pratik threaded a launch-style promotion of **Token Meter** (`github.com/splunk/token-meter`), an MIT-licensed, local-first usage/cost dashboard for coding agents that he links from the top of his own 30x-taste essay under the line *"Optimise your tokens"*. Tweet (Dec 12): *"It's open source and runs on your machine. No API keys. Get started in a minute. Works on Claude, Codex, Cursor, OpenCode, Kiro, Pi, Antigravity and Grok."* Three days later he re-linked the 30x essay in a reply calling taste *"a hard to acquire speciality unless a person is just natural at it"* — a notably nativist framing next to an essay whose whole premise is that taste can be developed deliberately. See [[concepts/token-meter]], [[raw/articles/2026-12-12_github_splunk-token-meter]], [[raw/articles/2026-12-15_pakodas_token-meter-token-optimization-stub]].
 
 ## X Activity Themes
 

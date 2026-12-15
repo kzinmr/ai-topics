@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2519 pages)
+## Concepts (2520 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-content-fatigue]] — AI Content Fatigue — consumer-side AI-slop backlash; Luminate: Gen Alpha/Z aversion to AI-made film/TV deepening (May-Nov 2025); SID: LLMs out-produced all human digital text ~1.7x (an "indexed web" of output every 15 days in 2026, 1-2 days by 2028); HN 577p/447p
@@ -2951,7 +2951,7 @@
 - [[concepts/pierre-carl-langlais]] — Pierre-Carl Langlais
 - [[concepts/placeiq]] — PlaceIQ
 - [[concepts/plandex-coding-engine]] — Plandex — AI Coding Engine for Large Projects
-- [[concepts/pleias]] — Pleias
+- [[concepts/pleias]] — Pleias — French open-model lab; SYNTH-driven specialized pretraining (medibaguette-2b, Pleias-OCR)
 - [[concepts/polars]] — polars
 - [[concepts/polars-hf]] — polars-hf — HF Buckets IO Plugin for Polars
 - [[concepts/polecats]] — Polecats
@@ -3350,7 +3350,7 @@
 - [[concepts/sycophancy-in-llms]] — Sycophancy in LLMs
 - [[concepts/symphony]] — symphony
 - [[concepts/smithdb-agent-trace-datastore]] — SmithDB — LangChain's purpose-built columnar datastore for agent traces (LangSmith 0.17+, replaces ClickHouse by v0.19); needed for deeply nested spans, huge payloads, runs open for hours, events arriving over time, full-text + JSON-path queries; 2nd instance of 'AI observability is a database problem' after Brainstore
-- [[concepts/synth]] — SYNTH
+- [[concepts/synth]] — SYNTH — Pleias synthetic Q/A/reasoning generation pipeline used for pretraining (17.4M medical samples, Dec 2026)
 - [[concepts/synthetic-data]] — synthetic-data
 - [[concepts/synthetic-research-interns]] — Synthetic Research Interns
 - [[concepts/system-one-models]] — System One Models — models that only *decide* (classify/route/score, single-pass, input-only pricing), never converse; Jev/TypeSafe coined Sep 2026, 6 clones in 2 days incl. ekzhang's openjev-sglang, Jev-as-a-Judge; Oct 19 2026 Cloudflare Clairic adds first System One *extraction* sub-class; **Nov 11 2026 frontier-lab SKUs arrive: GPT-6 Luna + Gemini Decision 1** (three-vendor pricing/modality table)
@@ -3396,6 +3396,7 @@
 - [[concepts/together-dci]] — Together AI Dedicated Container Inference (DCI)
 - [[concepts/token-capital]] — Token Capital
 - [[concepts/token-economics]] — Token Economics — LLM Inference Cost & Optimization
+- [[concepts/token-meter]] — Token Meter — local-first coding-agent cost observability (Splunk OSS); cache-write 25x, dead tool definitions, subagent cost levers
 - [[concepts/token-pooling]] — token-pooling
 - [[concepts/token-to-outcome-attribution]] — Token-to-Outcome Attribution
 - [[concepts/tokenization]] — Tokenization

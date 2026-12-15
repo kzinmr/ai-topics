@@ -2,7 +2,7 @@
 title: "Token Economics — LLM Inference Cost & Optimization"
 type: concept
 created: 2026-04-18
-updated: 2026-10-30
+updated: 2026-12-15
 tags:
   - inference
   - optimization
@@ -11,7 +11,7 @@ tags:
   - ai-economics
   - token-economics
 aliases: ["cost-per-token", "inference-unit-economics"]
-sources: [raw/newsletters/2026-05-28-altman-walks-back-job-apocalypse.md, raw/newsletters/2026-06-30-tokenbudgeting-our-conversations-with-enterprises-on-token-spend.md, raw/articles/2026-05-27_jayagup10_token-budget-wars.md, "[[raw/articles/2026-06-03_solo-ai-agency-kimi-2-6]]", "[[raw/articles/2026-06-03_glean_token-yield-architecture]]", raw/articles/idiallo.com--blog-how-many-tokens-did-you-burn-today--8732644d.md, raw/articles/2026-06-10_semianalysis_subscription-vs-api-business-model.md, raw/articles/epoch.ai--publications-the-plunging-price-of-thought--e7c1a0f3.md, raw/articles/simonwillison.net--2026-oct-29-api-credits--2686ec1e.md, raw/articles/martinalderson.com--posts-making-agents-fast--5a2940ba.md]
+sources: [raw/newsletters/2026-05-28-altman-walks-back-job-apocalypse.md, raw/newsletters/2026-06-30-tokenbudgeting-our-conversations-with-enterprises-on-token-spend.md, raw/articles/2026-05-27_jayagup10_token-budget-wars.md, "[[raw/articles/2026-06-03_solo-ai-agency-kimi-2-6]]", "[[raw/articles/2026-06-03_glean_token-yield-architecture]]", raw/articles/idiallo.com--blog-how-many-tokens-did-you-burn-today--8732644d.md, raw/articles/2026-06-10_semianalysis_subscription-vs-api-business-model.md, raw/articles/epoch.ai--publications-the-plunging-price-of-thought--e7c1a0f3.md, raw/articles/simonwillison.net--2026-oct-29-api-credits--2686ec1e.md, raw/articles/martinalderson.com--posts-making-agents-fast--5a2940ba.md, raw/articles/2026-12-12_github_splunk-token-meter.md]
 ---
 
 # Token Economics
@@ -358,6 +358,8 @@ Epoch AI's September 2026 report [[entities/epoch-ai|"The plunging price of thou
 
 Author-stated caveats: benchmaxxing, frontier-switching user assumption, and noisy 3-year data mean the numbers "should not be read as exact." The report supersedes/extends Epoch's March 2025 estimate (9–900×/year, per-token) and sits alongside Gundlach et al. (Mar 2026). It is the anchor event for the Sep 2026 frontier price war ([[events/claude-opus-5-5-gpt-6-release-sep-2026]]).
 
+**Instrumenting the micro side: splunk/token-meter (Dec 2026).** If the macro curve makes tokens cheap, the remaining question is which of your own habits mint them. Splunk's open-source, local-first `token-meter` reads coding-agent session logs on the laptop (no API keys, stdlib only, loopback only) across Claude Code, Codex, Cursor, OpenCode, Kiro, Pi, Antigravity, Grok and Freehand, and its headline findings are exactly the mechanism-level attribution that per-vendor billing omits: **6% of tokens accounted for 55% of dollars**; on Claude Opus 5.5 **cache writes cost 25× cache reads**; **83,907 tokens of tool definitions were loaded and never called**; scoped-down **subagent runs fell $6.04 → $0.96** each in a month; cutting xhigh reasoning from 70% to 22% of spend helped lift **output per dollar 73% in three months**. All figures are **author-claimed from a single engineer's laptop at list prices** — the README says so explicitly. Methodologically the notable part is its honesty rule: *"Estimates are labelled; missing evidence stays unavailable, never zero."* See [[concepts/token-meter]].
+
 **Open questions:** whether falling token prices expand the frontier of viable agent workloads (Jevons) or whether context-window growth simply re-spends the savings; whether a GAAP-equivalent for per-session agent spend ever standardizes; and how much of the ~50×/yr decline is algorithmic progress vs. hardware subsidy.
 
 ## Related
@@ -372,6 +374,7 @@ Author-stated caveats: benchmaxxing, frontier-switching user assumption, and noi
 - [[concepts/ai-lab-subscription-vs-api-economics]] — How token economics shapes the subscription vs API business model debate
 - [[concepts/kimi-k2-thinking]] — early "verbosity tax" datapoint: extended thinking generated ~2.5x more tokens than competitors
 - [[concepts/llm-cost-crisis]] — The growing tension between inference demand and infrastructure capacity
+- [[concepts/token-meter]] — Local-first session-level instrument for the micro side (Dec 2026)
 
 ## Sources
 

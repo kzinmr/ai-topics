@@ -1,13 +1,14 @@
 ---
 title: "Coding agents on obsolete and exotic hardware"
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-15
 type: concept
 tags: [coding-agent, ai-hardware, retro-computing, vibe-coding, agent-skills]
 sources:
   - raw/articles/2026-11-21_ricapar_clawdos.md
   - raw/articles/2026-11-20_ankitg_vibecoding-an-inference-chip.md
   - raw/articles/jayd.ml--2026-11-01-llms-are-going-to-crush-every-bug-html--b5609894.md
+  - raw/articles/2026-12-15_huggingface_lambda-nemotron-decision-a10-kernels.md
 ---
 
 # Coding agents on obsolete and exotic hardware
@@ -42,6 +43,14 @@ Ankit Goyal vibe-coded an AWS F2 FPGA into running an LLM: a DeepGrove ternary-w
 ## Claude vs. neglected open-source bugs on a 9-year-old tablet (Nov 1, 2026)
 
 Jayd Milne used Claude to bring modern Linux up on a Galaxy Tab S3: in a single one-hour exchange Claude backported an unmerged WIP GPU patch from LKML, fixed a freedreno driver bug existing since 2018, found two Kwin bugs and an Alpine file-capabilities packaging bug, and prepared forks + MR descriptions. His thesis: even accepting the "stochastic averages" framing, most code mostly works, so average-quality generation compounds against a huge backlog of neglected OSS bugs. See [[entities/jayden-milne]].
+
+## Case study: NVIDIA's Nemotron Decision on a single A10 (Dec 15, 2026)
+
+Zach Mueller's `lambda/nemotron-decision-a10-kernels` is the production-grade version of the same move: an NVIDIA early-access **8B decision model shipped as NVFP4/FP8** — dtypes the **A10 (SM86, 2021) has no tensor cores for** — brought down toward ~100 ms per decision on one card. Not agent-written (this is hand kernel work), but the same constraint-shape: rather than upgrade the silicon, Mueller re-expressed the checkpoint in the dtype the old card *is* fast at.
+
+Three HF-Kernels operators (`attend_last`, `scaled_mm` with CUTLASS tile variants, `rmsnorm_quantize`) plus a Docker adapter that performs the **NVFP4/FP8 → calibrated INT8 conversion at load time** across the first 33 layers, fusing residual add + RMSNorm + activation quantization, and switches the final layer to a **single-row attention readout** when the runner can prove only the trailing decision row is consumed. Pinned to NVIDIA's Dec 4 vLLM build `27fe0d9d` and `nemotron-3.5-decision-8b-nvfp4-ea3_v3.0`.
+
+Reproducing it requires an authorized NVIDIA installation (the checkpoint and base image are early-access), and the ~100 ms figure is Mueller's own claim — the Hub card carries no latency table. See [[entities/zach-mueller]], [[raw/articles/2026-12-15_huggingface_lambda-nemotron-decision-a10-kernels]].
 
 ## Assessment
 

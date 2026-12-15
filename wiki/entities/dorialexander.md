@@ -2,7 +2,7 @@
 title: "Pierre-Carl Langlais"
 type: entity
 created: 2026-04-10
-updated: 2026-11-14
+updated: 2026-12-15
 source: pleias.fr
 tags:
   - person
@@ -71,6 +71,8 @@ Langlais blogs at [Vintage Data](https://vintagedata.org/blog/), where he publis
 | **Mar 2026** | Releases **French-Science-Commons**, the largest open corpus for sciences in French |
 | **Mar 2026** | Co-authors *"Fine-Tuning as a Service"* — evaluates managed fine-tuning platforms for synthetic data generation workflows |
 | **Jun 2026** | Speaks at PanoramAI Summit 2025, Lausanne on "RAG on SLMs" and "Thinking Models" |
+| **Dec 11, 2026** | **Pleias-OCR** released as part of an "Advent of models" daily-release run — document-processing model using **Engram** in its handwriting modules |
+| **Dec 14–15, 2026** | **medibaguette-2b** (base + chat) published: 2B healthcare model pretrained on ~100B tokens of the **medical SYNTH** pipeline (17.4M synthetic Q/A/reasoning samples), **one of 5 winning teams of the NVIDIA Open Model Codefest 2026**. Also released: `PleIAs/medical-synth`, `medical-synth-combined-dataset`, `MIRIAD-translated`, `PARHAF-translated`, and `Pleias/megatron-engram` (Engram plug-in for Megatron-LM + vLLM) |
 
 ## Core Ideas
 
@@ -124,6 +126,16 @@ A **56.7 million parameter** reasoning model — claimed as the smallest viable 
 
 **Known issue & training-free fix (Nov 2026):** under greedy decoding Monad loops on 34.2% of answers (76% on IFEval). Oskar Austegard's agent Muninn cut loops to 5.8% and lifted IFEval 5.3%→13.3% by deleting a single direction from the attention output projections of layers 27–34, being careful to preserve Monad's attention sink — see [[concepts/activation-steering]] ("Training-Free Weight Editing…"). Langlais amplified the writeup on X (Nov 3): "By Austegard on the blue site… Currently too deep in synth data mines to give it a try."
 
+### medibaguette-2b
+
+A **2B parameter healthcare model** (1.97B active / 3.97B total), one of **5 winning teams of the NVIDIA Open Model Codefest 2026**, presented at the NVIDIA GTC Berlin Public Sector Forum on Oct 20, 2026 by François Remy, Yannick Detrois and Pieter Delobelle with NVIDIA's David Montero as mentor. Full write-up: [[raw/articles/2026-12-14_pleias_medibaguette-2b-healthcare]]; lab-level context on [[concepts/pleias]] and [[concepts/synth]].
+
+- **Data (the point of the exercise)**: 2 epochs of a medical SYNTH mix — **17.4M synthetic questions with reasoning traces** from MIRIAD passages, public drug leaflets and health-authority pages in five languages; Ultra-FineWeb-L3 filtered to medical rows; reused Qwen traces from Intelligent-Internet/OpenMed; synthetic QAs from the Open-Access-Commercial PubMed subset; TranslateGemma 12B translated 4.49M MIRIAD QA pairs into FR/DE/NL.
+- **Architecture**: Qwen3.5-2B shape (32 layers, hidden 2,048, ctx 4,096); **24 Gated DeltaNet + full attention every 4th layer (3:1)**; **two Engram (DeepSeek 2026) table memories totalling 2.0B params** before layers 1 and 19, keyed on hashes of the last 2 and 3 token ids — a lookup, so tables cost only ~2% per training step and each token reads 16 of 15.6M rows. Rationale is tokenizer granularity: multi-word medical terms stay split even in a medical-tuned BPE.
+- **Post-training**: two TRL RL rounds, each under 4h on one b300 node (verifiable-reward medical MCQs; then HealthBench-style synthetic conversations graded by Gemma-4-31B), **combined as a weighted sum of weight updates added to the base**.
+- **Results** (9 medical MCQs, 10,963 Qs): base 50.9 / chat 55.1 vs **Qwen3.5-2B 59.4**. HealthBench (5,000 convs): base 34.7 / chat **38.8** vs Qwen3.5-2B 34.2. Author-stated caveat: the HealthBench judge is Gemma-4-31B and also supplied the round-2 RL reward, so these scores are not comparable with published HealthBench numbers. Note the post quotes both "just 100B tokens" and "only 92B tokens of pretraining" for the same run.
+- **Claimed thesis**: *"carefully chosen data can beat quantity"* — the strongest concrete instance yet of Langlais' synthetic-pretraining program, and the first where the student model beats the reference 2B on a health benchmark while also covering FR/DE/NL.
+
 ### OCRonos-Vintage
 A **124M parameter** model for OCR correction in cultural heritage documents. Trained end-to-end from 18 billion tokens using llm.c. Part of Pleias's "specialized pre-training" approach — building small models for specific domains rather than one-size-fits-all generalist models.
 
@@ -172,6 +184,12 @@ Long-time Wikipedia contributor since ~2006, elected administrator in 2012 with 
 > *"Little known fact: in the time of word2vec there were so few weights, no HuggingFace, we frequently typed them by hand."* — X/Twitter post, 2025
 
 > *"You can count all these companies on your hands: Prime Intellect, Moondream, Arcee, Nous, Pleias, Jina, the HuggingFace pretraining team... Along with a few more academic actors (Allen AI, Eleuther) they build and support most of the current training ecosystem."* — The Model is the Product, March 2025
+
+## Recent X Activity
+
+### Dec 15, 2026 — medibaguette release announcement
+
+Langlais announced the medical model run in his characteristic cadence: *"Since winter break is getting closer, each day a new release: we publish the winning models trained on the medical SYNTH pipeline. Straight synthetic pretraining on 17.4 million synthetic questions/answers/reasoning."* The post quotes the Pleias blog post [[raw/articles/2026-12-14_pleias_medibaguette-2b-healthcare]] and continues an "Advent of models" pattern (Pleias-OCR on Dec 11, Synth-Ethics alongside). Worth reading against his Feb 2026 *"Training as We Know It Will End"* thesis: medibaguette is the first release where the synthetic-pretraining claim has a head-to-head number against a strong 2B reference rather than only against same-size peers.
 
 ## Related
 

@@ -1,3 +1,25 @@
+## [2026-12-15] x-accounts-scan | 4 new posts / 11 accounts (budget 12, cursor 23->34) — token-meter, medibaguette, A10 kernels
+
+Scan covered 11 of 84 tracked accounts (request budget, 73 deferred to later runs; 0 errors, 0 API errors). 4 substantive candidates, all processed.
+
+### Changes
+- NEW `concepts/token-meter.md` — splunk/token-meter: local-first coding-agent cost observability. Design decisions table (loopback-only / no API keys / stdlib-only / `unavailable != 0` honesty rule), the five README cost findings labelled author-claimed single-laptop list-price, supported harness matrix, cautious-reading section.
+- ENRICH `concepts/pleias.md` (stub -> full) — SYNTH-first specialized pretraining thesis, release table (medibaguette-2b Dec 14, Pleias-OCR Dec 11, Synth-Ethics), medibaguette architecture/results summary, open questions.
+- ENRICH `concepts/synth.md` (stub -> full) — medical SYNTH mix construction (17.4M synthetic QA+reasoning, MIRIAD/Ultra-FineWeb-L3/PubMed OA-Commercial/TranslateGemma), what SYNTH is *not*, open questions (domain ceiling, teacher-trace provenance, missing synthetic-fraction ablation).
+- NEW raw x4: `2026-12-15_huggingface_lambda-nemotron-decision-a10-kernels.md` (HF model card: 3 operators + load-time NVFP4/FP8->INT8 adapter), `2026-12-12_github_splunk-token-meter.md` (README + repo metadata), `2026-12-14_pleias_medibaguette-2b-healthcare.md` (full blog scrape), `2026-12-15_pakodas_token-meter-token-optimization-stub.md` (reply re-linking the Feb 2026 taste essay -> reaction layer only, no re-scrape).
+- UPDATE `entities/zach-mueller.md` — Dec 15 Recent X Activity entry (verbatim tweet, operator list, ~100 ms labeled author-claimed) + Key Projects table row.
+- UPDATE `entities/pratik-bhavsar.md` — Dec 12-15 Recent X Activity: token-meter promotion + the nativist taste reply noted as a tension with his own essay thesis.
+- UPDATE `entities/dorialexander.md` — Timeline rows (Pleias-OCR Dec 11, medibaguette Dec 14-15), new Key Projects section for medibaguette-2b, Recent X Activity entry.
+- UPDATE `concepts/token-economics.md` — new "Instrumenting the micro side" paragraph in the Plunging Price of Thought section + Related/source.
+- UPDATE `concepts/coding-agents-on-obsolete-hardware.md` — A10 case study (production-grade mirror of the old-hardware pattern; explicitly noted as hand kernel work, not agent-written).
+- `index.md`: +1 concepts (2520), refreshed pleias/synth/token-meter descriptions. `validate_index.py`: clean.
+
+### Notes
+- The A10 checkpoint (`nemotron-3.5-decision-8b-nvfp4-ea3_v3.0`) and base container are NVIDIA early-access, so the kernel repo is not independently reproducible; ~100 ms latency is Mueller's own figure with no published table.
+- medibaguette HealthBench scores are self-judged (Gemma-4-31B is both round-2 RL reward and evaluator) -> not comparable with published numbers; post quotes both 100B and 92B tokens for the same run.
+
+---
+
 ## [2026-12-15] skeleton-enrich-daily: 0 skeleton backlog (streak since 10-17); greg-ceccarelli stub enriched
 
 Whole-tree frontmatter scan found **0 `status: skeleton` pages** (backlog empty since 2026-10-17). Per the established fallback pattern, triaged the sole remaining thin non-redirect `status: stub` entity.
