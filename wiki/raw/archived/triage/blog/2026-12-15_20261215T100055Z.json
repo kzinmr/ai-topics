@@ -1,0 +1,152 @@
+{
+  "archived_at": "2026-12-15T10:29:03.200504+00:00",
+  "triage_run_id": "20261215T100055Z",
+  "source": "blog",
+  "summary_ja": "2026-12-15 blog checkpoint (17 candidates + 3 unsaved) の triage。take は 1 件: Steve Blank の Lean Educator Conference 報告で、vibe coding により day one に完成品を持参する学生に対し MVP に代わる新語 Initial Untested Product (IUP) を導入したという創業教育の再定義を報告する。entities/steve-blank.md (2026-11-16 以降未更新) と concepts/lean-startup.md (status: stub) のいずれも IUP テーゼを未収録。reference は 10 件で、うち 6 件 (Modal Windows Sandboxes / Apple 27.3 3本 / WorkOS Agent Auth / Mat Duggan の LLM 来歴証明) は 既に同日更新済みのページに本文が収録されており sources と updated を確認して reference として確定。残る Drasner WASM quote、Pluralistic、tinyhand、dynomight feed reader 論は低優先度の隣接追加。skip は 2 エントリ (非 AI 一般テック・数学 4 本のバッチ + unsaved_articles 3 件)。朝の blog-ingest 直後で同日の blog-wiki-ingest は未実行のため、本チェックポイントは未処理。",
+  "decisions": [
+    {
+      "item_id": "blog-1",
+      "source": "blog",
+      "source_name": "",
+      "title": "A quote from Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-14-sarah-drasner--873ef391.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Willison の quote-post (824B)。Drasner の Recalculating How We Use WebAssembly から、AI が (a) WASM を敬遠させた toolchain / FFI / binding フリクションを吸収し、同時に (b) エージェント生成コード用の高速で移植可能なサンドボックスへの巨大な需要を生んだという二重効果の論旨を引用。結論は対象読者のシフトで、Google 規模のプラットフォームチームが無くても plugin system / edge compute / マルチクライアント共有ロジック / agent-generated code のサンドボックスを構築するなら再評価する価値がある、というもの。simon-willison エンティティには 12-14 エントリとして引用込みで収録済みだが、被引用元の concepts/webassembly.md が status: stub の 25 行・TODO のみで本文が空。stub は take シグナルではあるものの、本文が 4 行の抜粋に留まるため、Drasner の主張を concepts/agent-sandbox-patterns や concepts/sandbox/infrastructure の WASM 側補足として扱う reference とする。",
+      "candidate_wiki_path": "concepts/webassembly.md",
+      "body_excerpt": "# A quote from Sarah Drasner\nSource: https://simonwillison.net/2026/Dec/14/sarah-drasner/\n14th December 2026\nAI has changed things\n: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [."
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "",
+      "title": "Agent Auth by WorkOS",
+      "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/agentauth.com----f0e748ea.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** agentauth.com から抽出できたのは 565B のローンチ標語のみ (Introducing WorkOS Agent Auth / One front door for agents / You decide which agents get in and what they can do)。製品詳細・API・プロトコル対応は本文に含まれず、これ以上の評価は不可。concepts/workos-auth-md.md (68行, updated 2026-12-15) が同一 raw を sources に持ち 48-58 行目で三文の標語を全文引用し、Auth.md との関係、[[concepts/aauth]] / [[concepts/mcp-enterprise-oauth]] / [[concepts/agent-identity-and-reputation]] との対比 (ベンダー管理 front door vs プロトコルレベルの credential 発行) まで本文化済み。ランディングページ抜粋として reference、実質確認済み。",
+      "candidate_wiki_path": "concepts/workos-auth-md.md",
+      "body_excerpt": "# Agent Auth by WorkOS\nSource: https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026\nIntroducing WorkOS Agent Auth\nOne front door for agents.\nWorkOS Agent Auth handles every way agents connect to your app. You decide which agents get in and what they can do.\n"
+    },
+    {
+      "item_id": "blog-11",
+      "source": "blog",
+      "source_name": "",
+      "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+      "url": "https://pluralistic.net/2026-12-14/filial-piety-2/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/pluralistic.net--2026-12-14-filial-piety-2--b295dd0d.md",
+      "recommended_action": "reference",
+      "reason_ja": "** Doctorow の恒例父女ポッドキャスト紹介が主軸で AI 本文は薄い。唯一 wiki に関連するのは 25 年のブログ記録を stock-taking の道具として評価する箇所で、構造的な記録の定期性が判断を明確にするという論点であり、これは dynomight の feed reader 論 (blog-7) と同じ curator / personal-information-management 系の論点。entities/pluralistic-net.md の Core Ideas に日記・定期性に関する項が無く、AI 関連でも concepts/web-substrate-decay と feed-reader デザインの系譜が未接続のため、低優先度の reference として 1 行追加する価値がある程度。",
+      "candidate_wiki_path": "entities/pluralistic-net.md",
+      "body_excerpt": "# Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)\nSource: https://pluralistic.net/2026/12/14/filial-piety-2/\nToday's links\nDaddy-daughter podcast, 2026 edition (\npermalink\n)\nIt was my daughter's fourth Christmas, in 2012, and the nursery closed a day before my wife's workplace, so it"
+    },
+    {
+      "item_id": "blog-12",
+      "source": "blog",
+      "source_name": "",
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Modal の Windows Server 2025 microVM 公開ベータ。Cloud Hypervisor + native KVM のテナント分離、1920x1080 headless デスクトップで Windows UI Automation が exec() から到達可能、computer-use RL rollout や eval trajectory スイープを数十万並列へ burst、CPU に 1.5x のライセンス倍率、メモリ bursting 未対応といった技術・価格詳細を全文読了。ただし同一 raw ファイルが既に concepts/modal-sandboxes.md (128行, 100-116行目に Windows Sandboxes セクション) と entities/modal-labs.md (339行, 333-339行目に同節) に 2026-12-15 付で収録済みで、frontmatter sources にも raw パスが入っている。内容は完全に収録済みのため reference (実質確認済み)。",
+      "candidate_wiki_path": "concepts/modal-sandboxes.md",
+      "body_excerpt": "# Windows Sandboxes: a window into the software that powers the world\nSource: https://modal.com/blog/windows-sandboxes-available-beta\nWindows Sandboxes\nare isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in pu"
+    },
+    {
+      "item_id": "blog-13",
+      "source": "blog",
+      "source_name": "",
+      "title": "a tiny hand pointer for your Mac",
+      "url": "https://tinyhand.app/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/tinyhand.app----e49d6295.md",
+      "recommended_action": "reference",
+      "reason_ja": "** Daring Fireball 経由の tinyhand.app 抜粋は 3 行のランディングページ文言のみ (free and open source, 37 pointers, points at things on your screen, click to tap, hold and drag to draw, Homebrew cask, macOS 13+)。抽出不能な JS 描画サイトであり本文評価は不可能。DeepMind の AI マウスポインタや computer-use エージェントのポインタ操作という論点に隣接するが、単なるデスクトップ小物アプリの紹介で wiki の computer-use / GUI-agent 各ページに追加する具体的中身がない。低優先 reference とし、追加するなら concepts/computer-use の雑項行に留める。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# a tiny hand pointer for your Mac\nSource: https://tinyhand.app/\nfree and open source · 37 pointers\nA tiny hand for your Mac.\nIt points at things on your screen. Click to tap. Hold and drag to draw.\nor with Homebrew\n$\nbrew install --cask tinyhand\nVersion\n1.1.0\n· macOS 13 or later · Apple silicon and"
+    },
+    {
+      "item_id": "blog-14",
+      "source": "blog",
+      "source_name": "",
+      "title": "Apple releases 27.3 updates with a new Health app and more, but no Siri Recap",
+      "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/sixcolors.com--post-2026-12-apple-releases-27-3-updates-with-a-new-health-a--e40a8e2c.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Six Colors の 27.3 レビュー。Siri Recap / Live Rewind がユーザーとコミュニティからのフィードバックを理由に撤回された点 (2026年9月発表時に即批判を受けた) と、常時マイクとして 2026 モデルの Apple Watch を扱う設計への反対という文脈を提供。健康年齢メトリクスへの懐疑 (tabloid-like approach to health) や iPhone Duo の Face Unlock / Close to Lock 評も収録。concepts/siri-ai.md の 162-163 行目に Siri Recap and Live Rewind: withheld after backlash 見出しとして撤回事実と批判の帰趨が既に本文化されており、同一 raw も sources に登録済み。AI 関連部分は収録済みで、残りは Health / Fitness の製品レビュー。",
+      "candidate_wiki_path": "concepts/siri-ai.md",
+      "body_excerpt": "# Apple releases 27.3 updates with a new Health app and more, but no Siri Recap\nSource: https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/\nApple releases 27.3 updates with a new Health app and more, but no Siri Recap\nApple has released ve"
+    },
+    {
+      "item_id": "blog-6",
+      "source": "blog",
+      "source_name": "",
+      "title": "Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates (Daring Fireball)",
+      "url": "https://daringfireball.net/linked/2026-12-14/siri-ai-273-updates",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Daring Fireball による Apple 27.3 の Siri AI 拡張への論評。Gruber は (1) Siri の最大の課題は長く弱かったためにユーザーに期待値がないことで、写真のアルバム自動整理という例は従来式でも別に苦ではないと疑義を呈し、(2) 自分の iPhone Duo 27.3 で健康データ問い合わせを実測した結果を記録: Health 権限ダイアログへの同意前に I could not find any sleep score data を返し、Look again と打つだけで 85.5 という平均スコアと 213 泊の集計を返した。権限プロンプトの順序と初回失敗という agent 評価上有用な一次観察。concepts/siri-ai.md は 2026-12-15 更新で 148 行目以降に 27.3 expansion と Siri Recap / Live Rewind 撤回を収録、本 raw も sources に登録済み。Gruber の実測失敗ログのみ未収録のため reference。",
+      "candidate_wiki_path": "concepts/siri-ai.md",
+      "body_excerpt": "# ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’\nSource: https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates\nApple Newsroom:\nThe more conversational, capable, and personal Siri AI can help\nwith complex tasks and queries across Apple apps, including\nCalendar, "
+    },
+    {
+      "item_id": "blog-7",
+      "source": "blog",
+      "source_name": "",
+      "title": "Feed readers have colossal screaming design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/dynomight.net--feed-readers--86c0b711.md",
+      "recommended_action": "reference",
+      "reason_ja": "** dynomight (Dianety) による feed reader デザイン論 33KB を全文読了。三箇条 (未読カウントを持つなかれ / 全記事の平坦リストを出すなかれ / ユーザーに煩わしい選択を強いるなかれ) と、未読カウントが恐怖を生む心理、flat list が投稿頻度の軍拡競争 (memetic Kessler syndrome) を生むという設計論が中核。AI 技術そのものではなく、curated media diet と推薦アルゴリズムの対比という文脈で concepts/web-substrate-decay や personal-information-management 系に隣接する。wiki 側に feed reader / RSS デザインの概念ページは無く、本ブログのエンティティページもないため新規ページの閾値には届かない。低優先 reference (隣接分野の雑項) として保留。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Feed readers have colossal screaming design issues\nSource: https://dynomight.net/feed-readers/\nWe, as a civilization, have issues. Tiny snippets of text can’t deal, because stuff is complicated. Formal papers can deal, but they’re slow and kind of boring. So blogs are good.\nAlso, the things we’re "
+    },
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "",
+      "title": "Untitled (How can I prove this was not written by an LLM?)",
+      "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Mat Duggan が自分の投稿を HN で LLM trash と即座に否定された経験から、人間性の証明手段を構築した記録。Ghost CMS の auto-save webhook をあえて濫用し、ドラフトのリビジョン差分を逐次公開する Cloudflare Worker (provenance-worker) を実装、OpenTimestamps による改ざん耐性タイムスタンプも計画。責任は作者ではなく LLM 事業者の法的 watermarking 義務がないことにある (We watermark money. We chip dogs) という帰責判断が中核。entities/matduggan-com.md (245行, updated 2026-12-15) の 188-202 行目に同一 raw を source とする専用セクションがあり、実装詳細・帰責クォート・さらに auto-save 証拠が反証不能である構造的限界 (プロセスの来歴であって生物学の証明ではない) まで本文収録済み。",
+      "candidate_wiki_path": "entities/matduggan-com.md",
+      "body_excerpt": "# Untitled\nSource: https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/\nRecently I was notified that something I wrote was submitted to Hacker News. Since I don't submit my stuff there, I was as surprised as anyone. The thought \"what have I done to deserve this\" passed through my head"
+    },
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "",
+      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates (Apple Newsroom)",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/apple.com--newsroom-2026-12-apple-expands-siri-ai-to-be-even-more-helpf--9107fa53.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Apple 公式プレスリリース (10.9KB) を全文読了。一次情報として (1) Siri AI が iOS/iPadOS/watchOS/tvOS では依然 EU 未提供で macOS / visionOS のみ (DMA 係争未解決, Apple is working constructively with the EU)、(2) HomePod mini 2 と Apple TV 4K への展開、(3) 対応言語 4 言語追加、(4) AFM 3 Cloud models を含むサーバー側モデルの daily usage limits、(5) Siri Recap / Live Rewind は beta のまま据え置き、を確定できる。concepts/siri-ai.md (176行, updated 2026-12-15) が同一 raw を sources に持ち 27.3 セクションで EU 制限・beta 扱い・Recap 撤回まで本文収録済み。公式文面のみの追加価値のため reference。",
+      "candidate_wiki_path": "concepts/siri-ai.md",
+      "body_excerpt": "# Apple expands Siri AI to be even more helpful with 27.3 software updates\nSource: https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/\nDecember 14, 2026\nUPDATE\nApple expands Siri AI to make it even more helpful, redesigns the Health app, b"
+    },
+    {
+      "item_id": "batch-skip-1",
+      "source": "blog",
+      "source_name": "",
+      "title": "レガシーハードウェア / 数論 / 書評 / コンピュータ史 (4件)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* AI と無関係な一般テック・数学ブログ。jeffgeerling.com の Xserve RAID バッテリ内に iBook G3 バッテリ (Apple 内部構造分解), johndcook.com 2本 (binary field discrete logarithm と log-gamma asymptotic coefficients の数論), shkspr.mobi の The Wizard of the Kremlin 書評 (プーチン・プロパガンダ論, AI 不在), dfarq.homeip.net の Jeff Bruette が Jack Tramiel を trolling した Atari 史。wiki スコープ外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(バッチスキップ) Xserve RAID battery teardown; binary field discrete log; log-gamma asymptotic coefficients; Kremlin book review; Atari/Tramiel anecdote."
+    },
+    {
+      "item_id": "batch-skip-2",
+      "source": "blog",
+      "source_name": "",
+      "title": "unsaved_articles 3件 (抽出不可)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles 配列で本文抽出不可のため take 判定不能。(1) simonwillison.net Refactoring tables in Datasette with extract columns (Datasette Advent Day 14) — 同日の sqlite-utils 4.4 と並び、既存の entities/simon-willison.md / entities/datasette の Advent シリーズ記録に対するリリースノートの追記で新事実なし。(2) sqlite-utils 4.4 — バージョン bump のみ。(3) OpenAI × NORAD Tracks Santa — 季節の広報企画で AI 技術的価値なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(unsaved_articles - 抽出不可) Datasette Advent Day 14 extract columns; sqlite-utils 4.4; OpenAI and NORAD bring more holiday magic to NORAD Tracks Santa."
+    }
+  ]
+}
