@@ -2,7 +2,7 @@
 title: "AI Adoption as an Org Design Problem"
 type: concept
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-15
 tags:
   - ai-adoption
   - ai-organization
@@ -12,6 +12,7 @@ tags:
   - hn-popular
 sources:
   - raw/articles/2026-12-03_ai-adoption-org-design-problem.md
+  - raw/newsletters/2026-12-14-how-i-ai-gpt-6-3-astra-review-how-metaview-hit-90-ai-adoption-company-wide.md
 related:
   - "[[concepts/ai-adoption-barbell|AI Adoption Barbell]]"
   - "[[concepts/enterprise-ai-scaling-patterns|Enterprise AI Scaling Patterns]]"
@@ -55,6 +56,10 @@ Three concrete steps: (1) **isolate** to a few candidate AI-native teams as proo
 ## Goalposts on wheels
 
 His closing systems point engages the cliché *"this is the worst the models will ever be"*: like Moore's law in the 90s/00s, build not for today's capability but for what's guaranteed ~6 months out. A mandate solves today but **calcifies a structure** that may need another top-level intervention to change next year. Treat org design as an organic creature — arrange atomic units and their relationships so pieces can be rearranged as capabilities leap.
+
+## Case candidate: Metaview's 90% company-wide AI adoption (pending transcript)
+
+The Dec 14, 2026 *How I AI* episode (Lenny's Newsletter) includes **"How Metaview hit 90% AI adoption company-wide"** ([YouTube](https://youtu.be/keqwPfcIDgU)) as its second segment — a candidate case study for this page once the transcript is processed (the email body carries only the show title, sponsor links, and two chatprd.ai workflows: querying company AI-adoption data via a custom Claude connector, and a Slack agent for automated meeting prep). Metaview currently has zero wiki coverage. Track alongside Bowne-Anderson/Debo's agentic-organization work: [[entities/hugo-bowne-anderson]].
 
 ## See also
 

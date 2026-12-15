@@ -1,5 +1,25 @@
 # Wiki Log
 
+## [2026-12-15] ingest | newsletter-wiki-ingest 20261215T101439Z — Interconnects #26, How I AI, Dean Ball insurance
+
+Pre-run reported `ok:false` (JSON parse failure on the newsletter-triage output file) — a false alarm: `triage_latest.json` (run_id 20261215T101439Z) was valid and unapplied, so it was used directly without rebuilding. 5 newsletter batch (Interconnects Latest open artifacts #26, Lenny's How I AI, beehiiv GPT-6.3 Astra promo, Hyperdimensional, Vanishing Gradients): 5 takes, 7 references, 5 batch skips (already archived by the triage step: `raw/archived/triage/newsletter/2026-12-15_20261215T101439Z.json`).
+
+**Takes (5)**
+- `concepts/deepseek-v4.md` — new V4.1-Flash-1214 section (Dec 14: MIT 550B MoE, 2nd-3rd smartest open model, coding-vs-science gap per Epoch, internal RSI progress, DoD-contractor ban; lineup row added).
+- `concepts/inkling-2-small.md` — new Inkling-2-Mini section (26.4B-A3.4B looped transformer, published base model, free Tinker tier); `entities/thinking-machines-lab.md` line-up section extended.
+- `concepts/qwen-4-35b-a3b.md` — NEW page: first Qwen 4 open-weight release (35B-A3B, Qwen3.8-Flash-Next arch, 20B n-gram embeddings, fastest-growing GGUF ever); `concepts/qwen.md` release table + section added.
+- `concepts/openai/gpt-6-3-astra.md` — new practitioner-evidence section: Claire Vo's 72-hour field review (250k lines removed, 70-subagent overnight run, Persistent Mode operating rules); Cloudflare-blocked beehiiv promo covered in the same section.
+- `concepts/ai-insurance-loss-of-control.md` — NEW page: Dean Ball's insurance-as-governance-mechanism proposal; `entities/dean-ball.md` gained a dated section.
+
+**References (7)**
+- `concepts/interaction-probes.md` — NEW stub for Reflection Iris-Cyber-Probe (first creator-released activation probe); cross-linked from monitorability-metrics.
+- `concepts/cyber-frontier-models.md` — Kimi-K3.1-Pro cyber-data-removal case + probe complement.
+- `concepts/open-weight-bill-push-dec-2026.md` — Lambert's Dec 14 follow-up framing (10^26 FLOPs, licensing-regime reading, state cascade, DoD ban).
+- `concepts/ai-adoption-org-design.md` — Metaview 90%-adoption case candidate pending transcript.
+- `entities/hugo-bowne-anderson.md` — Dec 15 AI Engineer Sydney multiplayer-org experiment section + log entry.
+- Claire Vo entity page deliberately not created (single podcast appearance; revisit on accumulation).
+
+
 ## [2026-12-15] ingest | blog-wiki-ingest 20261215T100055Z — Steve Blank IUP take
 
 **Source**: `blog-wiki-ingest` cron consuming `cron/data/blog_ingest/triage_latest.json` (13 decisions: 1 take, 10 reference, 2 batch skip). The pre-run script reported a JSON parse failure on the blog-triage output file; that was a **false alarm** — the file was a prompt-echo-padded wrapper, and `triage_latest.json` itself was valid and complete.

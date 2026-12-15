@@ -2,7 +2,7 @@
 title: "Cyber Frontier Models"
 type: concept
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-12-15
 tags:
   - security
   - model
@@ -11,6 +11,7 @@ tags:
 aliases: ["cyber frontier LLMs", "security-focused frontier models"]
 sources:
   - raw/articles/blog.cloudflare.com--2026-05-18_cyber-frontier-models--9cce0b5a.md
+  - raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md
 ---
 
 # Cyber Frontier Models
@@ -40,6 +41,7 @@ Cyber frontier models present unique challenges:
 - **Additional safeguards required**: Organic guardrails alone are not sufficient for general availability — any publicly released cyber frontier model must include extra safety layers
 - **Dual-use is inherent**: The same capability that finds bugs defensively accelerates attacks offensively
 - **Controlled access model**: Project Glasswing's gated release to vetted security partners is the current paradigm
+- **Capability withholding by open labs** (Dec 2026): Moonshot's **Kimi-K3.1-Pro** explicitly excluded cyber-related tasks from post-training "to not advance the (open) frontier" — the lab observed vulnerability-research performance rising steadily as post-training scaled, found cyber content embedded in the general mid-training corpus and cyber tasks in the RL environment mix, and removed cyber data from **both stages**, reporting that "without data removal at either the mid-training or the RL stage, downstream cyber capability would increase substantially... a concrete lever for control." It remains the top-scoring open-weight model on most benchmarks ([HF](https://huggingface.co/moonshotai/Kimi-K3.1-Pro); source: `raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md`). Complement: Reflection released **Iris-Cyber-Probe**, the first activation probe for offensive-cyber activations shipped by a model creator itself — [[concepts/interaction-probes]].
 
 ## The Harness Requirement
 

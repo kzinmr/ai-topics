@@ -1,7 +1,7 @@
 ---
 title: Qwen Model Family
 created: 2026-04-25
-updated: 2026-11-06
+updated: 2026-12-15
 type: concept
 tags:
   - model
@@ -14,6 +14,7 @@ sources:
   - raw/articles/2026-04-15_qwen-3.6-35b-a3b.md
   - raw/newsletters/2026-05-22-nvidia-s-ai-factory-boom-hits-81-6b.md
   - raw/newsletters/2026-05-23-ainews-all-model-labs-are-now-agent-labs.md
+  - raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md
 ---
 
 # Qwen Model Family
@@ -62,6 +63,10 @@ Qwen3.6-35B-A3B is the first open-weight Qwen3.6 model, achieving 73.4% on SWE-b
 Qwen3.7 Max represents Alibaba's frontier push. The 56.6 AA Intelligence Index score places it competitively against GPT-5.5 and Claude Opus 4.5 on scientific reasoning and coding benchmarks.
 
 **Caveat**: The 4.8-point jump is partially attributable to increased abstention rates (the model declines to answer when uncertain rather than guessing) and higher token usage per prompt. This means the apparent gain may not translate linearly to real-world agentic performance where answering is required.
+
+### Qwen 4 open weights: Qwen4-35B-A3B (December 14, 2026)
+
+The first **open-weight** release of the Qwen 4 generation (after the closed [[concepts/qwen-4-max]] flagship): **35B-total / 3B-active MoE adopting the Qwen3.8-Flash-Next architecture — big (20B) n-gram embeddings**, making it fast in VRAM-constrained environments. Its **GGUF variant is the fastest-growing model of all time** (per danielhanchen/Unsloth download tracking) — the strongest quantitative evidence yet of the local-small-model demand trend. Details: [[concepts/qwen-4-35b-a3b]].
 
 ## Key Characteristics
 

@@ -1,7 +1,7 @@
 ---
 title: "Dean W. Ball"
 created: 2026-05-05
-updated: 2026-11-19
+updated: 2026-12-15
 type: entity
 tags: [person, governance, safety, policy, blogger, superintelligence, philosophy]
 sources: [raw/articles/2026-05-04_aviate-navigate-communicate-dean-ball.md, raw/newsletters/2026-05-28-a-cascade-of-conscientiousness.md, raw/articles/2026-06-16_dean-ball_leviathan-waking.md, raw/newsletters/2026-06-18-that-untravell-d-world.md, raw/newsletters/2026-06-26-what-should-be-done.md, raw/newsletters/2026-11-18-the-silent-consensus.md]
@@ -144,6 +144,12 @@ Human claim to authority rests on the collective history of "coming up out of th
 From primacy Ball derives an accountability-and-agent-design stance relevant to his OpenAI role: retaining primacy means retaining human accountability (developers *and* users/firms alike), and building agents **"whose permissions are intelligible and limited, whose actions can be audited, and whose authority users can withdraw."** He explicitly disclaims this as a complete blueprint, offering it only as "a place to begin," and calls for collectively **naming the silent consensus aloud** to expose it to the light of day.
 
 Source: [Hyperdimensional — The Silent Consensus](https://open.substack.com/pub/hyperdimensional/p/the-silent-consensus) (November 18, 2026)
+
+## "Is Insurance the Answer?" (December 2026)
+
+Ball proposes **liability insurance against loss-of-control events** as the missing mechanism between FDA-style approval (innovation-throttling) and purely advisory assessment (toothless): insurers impose a **"discipline of prices"**, and **assessors would be picked for industry by the insurer** rather than self-selected by developers. Loss of control is attractive as the insurable event because it is a **binary condition**, letting the market financially engineer around the catastrophic-tail problem, and because **internal deployments** (not just released models) are where novel risks first appear — the OpenAI–Hugging Face incident as proof. Underwriting would require insight into testing practices, internal-infra security, alignment properties, and CoT-monitoring tooling, plus a risk document with paired confidence ratings from developer and assessor. Obstacle: no such product exists yet. Full treatment: [[concepts/ai-insurance-loss-of-control]].
+
+Source: `raw/articles/2026-12-14_hyperdimensional_is-insurance-the-answer.md` (Dec 14, 2026; opinions his own, not OpenAI's)
 
 ## Related
 

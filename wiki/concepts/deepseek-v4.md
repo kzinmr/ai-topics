@@ -1,7 +1,7 @@
 ---
 title: DeepSeek-V4
 created: 2026-05-08
-updated: 2026-12-07
+updated: 2026-12-15
 type: concept
 tags:
   - model
@@ -25,6 +25,7 @@ sources:
   - raw/newsletters/2026-08-02-deepseek-s-flash-sale-google-s-gemini-finds-its-feet-and-music-copyright-bites-b.md
   - raw/articles/simonwillison.net--2026-aug-12-deepseek-v4-pro-0813--f7172b1e.md
   - https://api-docs.deepseek.com/news/news260813/
+  - raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md
 ---
 
 # DeepSeek-V4
@@ -39,6 +40,7 @@ DeepSeek-V4 is a Mixture-of-Experts (MoE) model series achieving ultra-efficient
 | **V4-Flash** | 284B | 13B | 1M tokens | MIT |
 | **V4-Flash-0731** (Jul 31, 2026) | 304B | n/d (167GB HF weights) | 1M tokens | MIT |
 | **V4-Pro-Max** | 1.6T+ | 49B+ (reasoning) | 1M tokens | MIT |
+| **V4.1-Flash-1214** (Dec 14, 2026) | 550B | n/d | n/d | MIT |
 
 ## Architectural Innovations
 
@@ -386,6 +388,17 @@ In June 2026, RuntimeWire reported that **DeepSeek V4 Pro beat GPT-5.5 Pro on pr
 This result reinforces the [[concepts/model-labs-to-agent-labs|model-labs-to-agent-labs]] thesis: open-weight models are closing the capability gap with proprietary alternatives, accelerating the commoditization of model quality.
 
 **Source**: [RuntimeWire](https://runtimewire.com/article/deepseek-v4-pro-beats-gpt-5-5-pro-on-precision) (June 7, 2026), HN discussion (284 points, 135 comments)
+
+## V4.1-Flash-1214 (December 14, 2026)
+
+On December 14, 2026 DeepSeek dropped **DeepSeek-V4.1-Flash-1214** (announced via [X thread](https://x.com/deepseek_ai/status/2132452693746864478)): the usual open-licensed **MIT, 550B-parameter MoE**, improving moderately across the board on key benchmarks. Per Interconnects' assessment it is **likely the second or third smartest open model** across benchmark indices while being **meaningfully smaller** than the leaders.
+
+- **Asymmetric capability gains**: gains relative to top closed models on **coding benchmarks are closing much faster**, while the model **lags on scientific tasks** — highlighted by Epoch AI on Terminal-Bench-Science ([X post](https://x.com/EpochAIResearch/status/2131525189716599070)). Interconnects reads this as rational: frontier labs are investing disproportionate data and personnel in scientific-task data.
+- **Internal RSI progress**: DeepSeek reported **steady improvement on internal RSI (recursive self-improvement) tasks** with the new model — see [[concepts/recursive-self-improvement]].
+- **Adoption outlook & China open-model context**: Interconnects expects rapid adoption across open-model platforms, noting DeepSeek has been **the most consistent open model builder in China this fall**, while Kimi's large models see slower adoption and Zhipu's **GLM 5.4 looped transformer** was seen as an underwhelming release ([z.ai blog](https://z.ai/blog/glm-5.4)).
+- **Regulatory headwind (new enforcement event)**: a ban on **DeepSeek models in DoD contractors** is filtering through the administration; Interconnects flags what to watch — (a) expansion to all Chinese models (likely) and (b) extension to all federal agencies and then the public sector. See [[concepts/open-weight-bill-push-dec-2026]] and [[concepts/trace-act]].
+
+Source: `raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md` (Nathan Lambert & Florian Brand, Interconnects, Dec 14 2026)
 
 ## Historical Significance
 

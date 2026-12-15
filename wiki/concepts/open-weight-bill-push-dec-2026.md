@@ -2,13 +2,14 @@
 title: "Open-Weight AI Regulation Push (Dec 2026 US Bills)"
 type: concept
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-15
 tags: [open-weight, ai-regulation, regulation, policy, geopolitics, ai-governance, open-source, industry, controversy]
 sources:
   - https://news.ycombinator.com/item?id=50847856
   - https://news.ycombinator.com/item?id=50842509
   - https://news.ycombinator.com/item?id=50833479
   - raw/articles/idiallo.com--byte-size-where-is-open-source-ai--63fac3d3.md
+  - raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md
 related_concepts:
   - open-weight-ai-regulation
   - open-weights-licensing-tightening
@@ -55,6 +56,18 @@ A fourth, distinct instrument surfaced Dec 11 and became HN's #1 (item 50852005,
 Ibrahim Diallo's "Are we ever gonna have open source AI?" (idiallo.com, Dec 2026) supplies the structural frame for why weight-release bans land harder than their sponsors acknowledge: **the "source" of AI can never be open** — training content is "illegal or illegally obtained" (his comparison: a single downloaded movie risks a $250,000 copyright claim while "Facebook torrents every Hollywood movie ever made"), and training compute is astronomical (Llama 3 alone: 7.7M GPU hours). The industry "extended the definition of open source and renamed it to open weight to be more technically correct" — meaning open weights are the *entire* content of the openness claim in AI. Regulating the weight artifact therefore does not trim an excess of openness; it extinguishes the only openness the ecosystem ever had, which is why practitioners in the HN threads treat the bills as a de facto ban on non-lab frontier competition rather than a safety measure.
 
 Source: raw/articles/idiallo.com--byte-size-where-is-open-source-ai--63fac3d3.md
+
+## Nathan Lambert's follow-up framing (Interconnects, Dec 14, 2026)
+
+In *Latest open artifacts (#26)*, written "155 days after" his "6 months to live for open models" warning, Lambert frames the moment as **the biggest wave of anti-open-source AI regulation in years** and adds interpretive layers the earlier pages did not state:
+
+- **SAFE AI Act**: he emphasizes the **10^26 FLOPs threshold** and reads the "mandatory safety framework" as **"likely to become a licensing regime for models through a permitting process"** — and calls the SAFE Act "a much more direct attack on the open model economy" than TRACE, since open model makers lack established DC presences and the option of higher safety standards for open-weight releases.
+- **TRACE Act**: his framing stresses the **automatic KYC slotting of models from China and other "countries of concern."**
+- **Pass-prospects caveat + state cascade**: both bills are "very unlikely to pass with the current administration," but controlling AI is bipartisan, and **"many states will likely follow"** the federal proposals in 2027 — making the regulatory debate faster and harder to track.
+- **Opinion-southing**: he is "caught off guard by just how fast the opinion of prominent political observers has soured on open-weight models" — influencers skipping the trade-off deliberation "right to the assumption that they'll be banned."
+- **Enforcement precedent**: the **DoD-contractor ban on DeepSeek models** is the concrete administration action to watch for expansion (to all Chinese models, then federal agencies, then public sector).
+
+Source: `raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md`
 
 ## Related
 

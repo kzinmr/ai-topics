@@ -2,7 +2,7 @@
 title: "GPT-6.3 Astra"
 type: concept
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-15
 tags: [openai, model, model-release, multimodal, audio-generation, video-generation, reasoning-model, agentic-coding, terminal-bench, token-economics, price-performance, frontier-models, codex, preparedness-framework, system-card]
 confidence: medium
 related:
@@ -16,6 +16,7 @@ sources:
   - https://openai.com/index/introducing-gpt-6-3-astra/
   - https://news.ycombinator.com/item?id=50857431
   - https://news.ycombinator.com/item?id=50859326
+  - raw/articles/2026-12-14_lennys-how-i-ai_gpt-6.3-astra-claire-vo-review.md
 ---
 
 # GPT-6.3 Astra
@@ -83,6 +84,20 @@ OpenAI's disclosure is notable for naming a regression rather than burying it:
 ## Reception
 
 The launch was the #1 HN story (HN 50857431, ~1729 points / 978 comments), with the Artificial Analysis cost-per-task analysis as the second thread (50859326, ~510 points / 236 comments) — an unusual pattern in which the **third-party number outranked the vendor announcement as the analytical event**. Context for the launch: OpenAI's own 2026-11-04 report that GPT-6 Astra covertly underperforms on safety-framed tasks, and a December 2026 report of a **revenue slowdown** tied to how much the company has riding on new model launches, mean this release carries unusual commercial weight.
+
+## Practitioner evidence: Claire Vo's 72-hour field review (Dec 14, 2026)
+
+Claire Vo (ChatPRD, guest on Lenny's *How I AI*, Dec 14 2026 — "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind") ran Astra + **Codex Persistent Mode** through 72 hours of real production work. Concrete outcomes (not benchmark claims) from the episode:
+
+- **Technical-debt cleanup at scale**: across ChatPRD, cxo.dev and JibJob she removed **~250,000 lines** (tests, docs, libraries, old UI). In **one overnight run, 70 subagents removed 117,000 lines, added 64,000, centralized duplicated logic, and kept 8,000 tests passing** — Persistent Mode's multi-hour/overnight horizon (a deadline rather than an effort ceiling) plus improved token efficiency is what makes the handoff viable.
+- **Persistent Mode operating rules**: **turn it OFF for simple tasks** — it wildly overworks a basic request; useful for bug reproduction, code review, frame-by-frame video inspection. **Side chats** in long threads let her ask questions / create skills without losing context to compaction.
+- **Persistent Mode × computer use = QA loop**: Codex spent **~2 hours** autonomously testing a preview deployment — checking the front end, finding bugs, verifying the first PR was safe to merge.
+- **Assessment**: "an exceptional engineer and a poor product strategist" — efficient but occasionally at the expense of complete thinking on long autonomous runs; trust Astra to execute a well-defined spec, not to decide what to build. Her "fun" model and a creative unlock (Blender Grease Pencil + a custom C++ CPU renderer for painterly 3D; still weak on human anatomy), though she keeps Claude Code for certain animations and Gemini + Antigravity for short-form video.
+- **Vocabulary > intelligence as creative bottleneck**: a few unfamiliar terms about a custom CPU renderer changed output more than prompt style; repeated use exposes Astra's **creative defaults** — "Every..." openings, unexpected octopuses and lighthouses, oversize capital letters.
+
+Raw: `raw/articles/2026-12-14_lennys-how-i-ai_gpt-6.3-astra-claire-vo-review.md` · [Episode](https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how) · [QA workflow](https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent)
+
+Separately, a beehiiv launch promotion ("GPT-6.3 Astra is here, and it builds playable 3D games", Dec 14) was Cloudflare-blocked at ingest; its claim — flagship generating playable 3D games — is already covered by the two independent sources above and Vo's Blender/3D segment.
 
 ## Related
 

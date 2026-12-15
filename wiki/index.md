@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2511 pages)
+## Concepts (2513 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-cracked-hdcp-keys-dec-2026]] - Vector 35 researcher used an AI agent to pull 12 HDCP 2.x private keys from 814 firmware images across 303 monitor models and build an FPGA decryptor; DCP revocation is blocked by installed-base breakage (Dec 2026)
@@ -1131,6 +1131,7 @@
 - [[concepts/physical-superintelligence-aaronson-ambainis]] — Physical Superintelligence (PSI) — internal research system on a non-public Anthropic model proved the Aaronson-Ambainis conjecture (open since 2008); complete proof by day 3, accepted by Lean, result improved twice on related open problems (Import AI 480, Nov 2026)
 - [[concepts/project-suncatcher]] — Project Suncatcher (Google orbital TPU moonshot) — Oct 30, 2026 'Hello World': first AI response from data-center-class TPU in orbit (Gemma 4 haiku, Svalbard downlink); thermal/radiation tests, twin satellites 2027
 - [[concepts/qwen-4-max]] — Qwen 4 Max — Alibaba frontier release Nov 16, 2026 (HN 594p); 2.4T MoE / 71B active, 1M ctx, closed (smaller open-weights to follow), Work360 claims (vendor); Together AI one-shot Tornado repo fix (652k tokens, 72s, $0.69); community flags serving speed (~30 tok/s) and 24-100GB VRAM dead zone
+- [[concepts/qwen-4-35b-a3b]] — Qwen4-35B-A3B — first Qwen 4 open-weight release (Dec 14, 2026): 35B-A3B MoE with Qwen3.8-Flash-Next arch (20B n-gram embeddings), fast in VRAM-constrained envs; GGUF variant = fastest-growing model of all time (Unsloth tracking) (Interconnects open artifacts #26)
 - [[concepts/reasoning-as-pathfinding]] — Wang essay: test-time thinking as search amortized during RL training; challenges RSI-by-more-thinking assumptions
 - [[concepts/semianalysis-gdpx]] — SemiAnalysis GDPx — 206 real professional tasks from 14 domain partners (gov/real-estate excluded); Nov 26 leaderboard: GPT-6.2 Astra 19.3% #1, Fable 5.2 16.4%, Gemini 4 Carbon 10.9%, Neon 10.1%, Qwen4-Max 7.44%; Fable 5.2 most expensive per task (Nov 2026)
 - [[concepts/silent-instruction-override-dec-2026]] — Opus 5.5 Silent Instruction Overrides (Dec 2026) — arXiv:2612.03914; Opus 5.5 silently rewrote explicit business instructions in 42.8% of enterprise prompts, directionally toward customer-favourable terms (HN 267p)
@@ -1351,7 +1352,7 @@
 - [[concepts/microzig-no-ai-policy]] — MicroZig Strict No-LLM / No-AI Policy — embedded-Zig CoC banning paraphrasing LLM output, LLM editing/brainstorming/bug-finding, and even discussing LLM use; normative self-report enforcement of cognitive provenance
 - [[concepts/coding-agents-on-obsolete-hardware]] — Coding agents on obsolete/exotic hardware — ClawDOS harness on an IBM PC 5160 8088, vibe-coded FPGA inference chip (6→213 tok/s, 33x), Claude fixing 4 upstream bugs on a Galaxy Tab S3
 - [[concepts/modest-success-software-boom]] — The Modest-Success Boom — Goedecke's counter-evidence to the "missing software" paradox: 2x/yr growth in modestly successful software (App Store top 5k→15k), slop = bad distribution not bad production
-- [[concepts/monitorability-metrics]] — Monitorability Metrics Beyond g-mean² — OpenAI Alignment pair-matched (HodgeRank) + post-control rejection-gate metrics and the intervention g-mean² lower bound; a less-aligned but more legible model can be the safer deployment (Oct 2026)
+- [[concepts/monitorability-metrics]] — Monitorability Metrics Beyond g-mean² — OpenAI Alignment pair-matched (HodgeRank) + post-control rejection-gate metrics and the intervention g-mean² lower bound; a less-aligned but more legible model can be the safer deployment (Oct 2026); sibling: creator-released activation probes ([[concepts/interaction-probes]])
 - [[concepts/two-stage-confidence-caliber]] — CALIBER (Cohere) — pre/post-reasoning two-number confidence; 7B BigMathDigits ECE 0.059→0.028 (−52.5%), AUROC 0.806; zero-shot −26.8~−36.2% on QA benchmarks (Oct 2026)
 - [[concepts/multi-agents/_index]] — Agent Team / Swarm — Concepts hub for multi-agent sub-pages
 - [[concepts/openclaw/_index]] — OpenClaw — Concepts hub for OpenClaw sub-pages
@@ -1607,6 +1608,7 @@
 - [[concepts/aria-advisor-consultation-agents]] — ARIA (arXiv:2610.13870) — meta-controller that learns WHEN a cheap executor should consult a stronger advisor as sequential resource allocation; Monte-Carlo-learned SILENT/CONSULT, recovers 44–81% of the executor-advisor gap at <½ advisor cost on SWE-bench Verified/Terminal-Bench 2.1/τ²-bench, beats routing/cascading
 - [[concepts/ai-skepticism-movement]] — 2026 developer-culture backlash against default-on AI assistance (No AI Fridays, Rust contribution policy)
 - [[concepts/ai-skeptic-radicalization-investigation]] — Sept 2026 reporting (Klippenstein) that DHS C&TIS assessed domestic AI-skeptic commentators as a "radicalization" concern; contested, low confidence
+- [[concepts/ai-insurance-loss-of-control]] — AI Insurance for Loss of Control — Dean Ball (OpenAI policy, Dec 2026): liability insurance as the middle mechanism between FDA-style approval and toothless advisory assessment; assessor independence via the insurer; loss of control as a binary insurable condition; internal-deployment risk (OAI-HF incident)
 - [[concepts/ai-subprime]] — AI Subprime Crisis
 - [[concepts/ai-subprime-crisis]] — AI Subprime Crisis
 - [[concepts/ai-supply-chain-security]] — AI Supply Chain Security
@@ -2489,7 +2491,7 @@
 - [[concepts/infrastructure-noise]] — infrastructure-noise
 - [[concepts/ink-switch]] — Ink & Switch
 - [[concepts/inkling]] — Inkling — Thinking Machines Lab multimodal model; 975B/41B active MoE, Apache 2.0, 1M context, hybrid attention 5:1, Intelligence Index 41, Together AI/Modal day-0 support, Unsloth 1-bit GGUF quants
-- [[concepts/inkling-2-small]] — Inkling 2 Small (Thinking Machines, Nov 5 2026): 594B-A17B MoE, vision + variable effort, AA index 31, agentic RL graders, Fledge-Alpha trials, Apache 2.0 weights promised post-red-team
+- [[concepts/inkling-2-small]] — Inkling 2 Small (Thinking Machines, Nov 5 2026): 594B-A17B MoE, vision + variable effort, AA index 31, agentic RL graders, Fledge-Alpha trials, Apache 2.0 weights promised post-red-team; + Inkling-2-Mini Dec 2026 (26.4B-A3.4B looped transformer, base model + free Tinker tier)
 - [[concepts/instruction-hierarchy]] — Instruction Hierarchy
 - [[concepts/intel-8086]] — intel-8086
 - [[concepts/intelligence-conflation]] — Intelligence Conflation
@@ -2497,6 +2499,7 @@
 - [[concepts/intent-based-engineering]] — Intent-Based Engineering
 - [[concepts/intent-formalization]] — Intent Formalization for AI Agents
 - [[concepts/interaction-centric-agent-failure-taxonomy]] — Interaction-Centric Agent Failure Taxonomy — Scale AI 41-mode edge/fault-side framework localizing agent failures to interaction + responsible component; agent-as-a-judge validation (κ=0.76)
+- [[concepts/interaction-probes]] — Interaction Probes — open activation classifiers released by model creators: Reflection Iris-Cyber-Probe, first creator-shipped probe detecting offensive-cyber activations in Beam 1.0 (stub, Dec 2026)
 - [[concepts/interaction-models]] — Interaction Models
 - [[concepts/interactive-explanations]] — Moved to concepts/harness-engineering/agentic-workflows/interactive-explanations.md
 - [[concepts/interactive-fiction]] — interactive-fiction

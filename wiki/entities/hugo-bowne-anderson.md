@@ -432,6 +432,10 @@ Named after Philip K. Dick's *Ubik* (ubique = "everywhere") — it fights entrop
 
 Raw: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md`.
 
+## "What happens when everyone can talk to the company?" (Dec 15, 2026)
+
+At **AI Engineer Sydney** (Dec 2026), Bowne-Anderson and **Brad Morris** ran a live experiment: gave a roomful of people **and their own AI agents** an organisation to run, with the ability to change how it works — **by the end of the morning the organisation was building its own tools**. Teasers from the accompanying newsletter: a model scoring **74% beat five models that scored 100%**; what **Matt Honnibal** noticed moving coding agents from familiar ground to Kubernetes; and what the **shared UBIK agent knows** that neither Hugo's nor Eleanor Berger's personal agents does (extending the [[#UBIK: The Smallest Possible Multiplayer AI Organisation (Dec 9, 2026)|UBIK]] work). Substantive interview content ("10 Things People Building Agentic Organizations Told Me") was gated behind a Dec 16 free Lightning Lesson and a January four-hour workshop. Raw: `raw/articles/2026-12-15_vanishinggradients_everyone-can-talk-to-the-company.md`.
+
 ## Key Quotes
 
 > *"You're not launching a product: You're launching a hypothesis."*
@@ -475,6 +479,7 @@ Raw: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplay
 
 ## Log
 
+- **2026-12-15**: Added "What happens when everyone can talk to the company?" — AI Engineer Sydney multiplayer-org experiment with Brad Morris; org built its own tools by mid-morning; 74%-vs-five-100% model teaser; UBIK shared-agent observations.
 - **2026-12-10**: Added UBIK section — "We Built the Smallest Possible Multiplayer AI Organisation" (Dec 9, 2026, with Eleanor Berger): N=2 agent-native org, shared always-on agent on pi-durable/Railway/Turso/GitHub, principles list incl. "own your context, rent your intelligence", Agent Management Science 35%→78% result.
 - **2026-11-24**: X Activity Log — Nov 19 Grok Bot real-time recap-page demo (agent-as-publisher).
 - **2026-11-16**: X Activity Log — Nov 7 amplifications of Anthropic components-of-agent-memory (Lance Martin) and Block "From Hierarchy to Intelligence" (Jack Dorsey).
