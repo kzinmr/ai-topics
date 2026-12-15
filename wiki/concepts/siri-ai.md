@@ -1,13 +1,16 @@
 ---
 title: Siri AI
 created: 2026-06-10
-updated: 2026-06-13
+updated: 2026-12-15
 type: concept
 tags: [apple, on-device, model, multimodal, privacy, voice-ai, platform, edge-ai]
 sources:
   - raw/articles/apple.com--newsroom-2026-06-apple-introduces-siri-ai-a-profoundly-more---6ef8c2d4.md
   - raw/articles/apple.com--newsroom-2026-06-due-to-dma-siri-ai-delayed-in-eu-for-ios-27--dec9fef2.md
   - raw/articles/linkedin.com--posts-thomas-regnier-24a05810b-what-is-the-true-story-behind--19130e43.md
+  - raw/articles/apple.com--newsroom-2026-12-apple-expands-siri-ai-to-be-even-more-helpf--9107fa53.md
+  - raw/articles/sixcolors.com--post-2026-12-apple-releases-27-3-updates-with-a-new-health-a--e40a8e2c.md
+  - raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
 ---
 
 # Siri AI
@@ -141,6 +144,30 @@ Source: [[raw/articles/linkedin.com--posts-thomas-regnier-24a05810b-what-is-the-
 This case represents the first major test of how the EU DMA interacts with AI platform capabilities. Unlike the EU AI Act (which governs high-risk AI systems directly), the DMA's provisions on gatekeeper platform obligations are being interpreted by the European Commission to require AI systems to have unrestricted device access as a competition remedy. This creates a direct conflict with Apple's privacy and security architecture.
 
 Source: [[raw/articles/apple.com--newsroom-2026-06-due-to-dma-siri-ai-delayed-in-eu-for-ios-27--dec9fef2.md]]
+
+## 27.3 expansion and the Siri Recap / Live Rewind withdrawal (Dec 14, 2026)
+
+Apple shipped the **27.3** updates for iOS/iPadOS/macOS/watchOS/visionOS/tvOS/HomePod on 14 December 2026. For Siri AI it is a capability-and-reach release rather than an architecture change — plus one notable retreat.
+
+### Cross-app task execution
+Siri AI now handles multi-object mutations across Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather and Health, e.g. *"organize all my photos from Mexico into a new album titled Girls Trip"* / *"move all of the emails from my son's school from the past two weeks into the Family folder."* In Safari it can move, sort and close tabs and manage history by voice, and answer from **the entire page content including off-screen text** (packing list → Notes; gluten-free items on a menu without scrolling). Health queries are explicitly carved out as a **recognized-query class processed on-device or via Private Cloud Compute, "not stored or made accessible to anyone, not even Apple"** — with a separate per-domain permission grant (see the failure mode documented in [[concepts/computer-use#Siri AI × Computer Use]]).
+
+### Reach expansion
+- **Four new languages** across iPhone/iPad/Mac/Watch/Vision Pro: Chinese (Traditional), Norwegian, Turkish, Vietnamese (joining English, French, Japanese, Korean, Portuguese, Spanish).
+- **Apple TV 4K** gains Siri AI in French, Japanese, Korean, Portuguese, Spanish; **HomePod mini 2** gains Siri AI, using a connected iPhone for personal context and world knowledge.
+- **iPad Camera app** gains Siri mode; **Visual Intelligence with Apple Pencil** (circle anything on screen).
+- Still **beta**, and still unavailable in the EU on iOS/iPadOS/watchOS/tvOS and HomePod mini 2 (macOS and visionOS only) — the June 2026 DMA dispute above is unresolved as of 27.3, with Apple saying it is "working constructively with the EU in an attempt to find a path forward."
+- **Server-side features are now explicitly rate-limited**: "Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and **AFM 3 Cloud models in Shortcuts**," with expanded access sold through **select iCloud+ plans**. This is the first Apple statement in this release line putting a meter on the server-side model tier — relevant to the [[concepts/apple-foundation-models]] economics and the OpenAI/Apple relationship in [[events/openai-apple-conflict-2026]].
+
+### Siri Recap and Live Rewind: withheld after backlash
+The two **audio-intelligence** features announced in September 2026 — treating 2026-model Apple Watches as always-on microphones — **did not ship**, remaining in developer and public betas. Live Rewind: double-click the Digital Crown for an instant transcript of the preceding 10 seconds. Siri Recap: with opt-in on, the Watch captures surrounding conversations and generates summaries in the Siri app on iPhone. Six Colors reports Apple is withholding them on the basis of feedback from users and "the community", and that they received immediate criticism when introduced.
+
+This is the most significant item in the release for assistant-policy purposes: **an Apple Intelligence flagship was pulled pre-ship on consent backlash rather than on technical grounds**, and it targets precisely the ambient-capture pattern that the wiki's screen/agent-capture privacy work treats as the hard case ([[concepts/os-agent-screen-capture-privacy]], [[concepts/security-and-governance/os-agent-capture-privacy]]). Whether they return in 27.4 or are dropped is the open question.
+
+### Adjacent (non-Siri)
+Redesigned Health app with an Insights tab, a Longevity tab and a **"Health Age"** metric (which Six Colors' Jason Snell attacks as "phony-baloney nonsense… an almost tabloid-like approach to health"); Safari vertical tabs and Adaptive Dark Mode; iPhone Duo Face Unlock on the outer camera plus Close-to-Lock; StandBy for all supported iPhones; Fitness+ Gym Strength (four-week progressive plans, plus a GLP-1 user program); video podcasts in the Apple TV app.
+
+Sources: raw/articles/apple.com--newsroom-2026-12-apple-expands-siri-ai-to-be-even-more-helpf--9107fa53.md · raw/articles/sixcolors.com--post-2026-12-apple-releases-27-3-updates-with-a-new-health-a--e40a8e2c.md · raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
 
 ## Related
 

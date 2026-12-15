@@ -1,7 +1,7 @@
 ---
 title: Modal Sandboxes
 created: 2026-04-30
-updated: 2026-11-13
+updated: 2026-12-15
 type: concept
 tags: [ai-agents, infrastructure, coding-agents, sandbox, cpu]
 sources:
@@ -9,6 +9,7 @@ sources:
   - raw/articles/modal.com--blog-unpacking-sandbox-startup-latency--b8f065a9.md
   - raw/articles/modal.com--blog-nvidia-vera-sandboxes--1cb9000c.md
   - raw/articles/modal.com--blog-sandbox-bursting--538a1b6f.md
+  - raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md
 ---
 
 # Modal Sandboxes
@@ -95,6 +96,24 @@ Modal's resourcing/pricing thesis for agent sandboxes: **"Across Modal, a typica
 **Why pooling works**: law of averages — co-tenant sandboxes run unrelated workloads and rarely spike simultaneously, so a machine needs room for the *max simultaneous* usage, not the *sum of peaks* ("the same reason a power grid can be much smaller than the sum of every household's peak demand"). On CPU contention bursting sandboxes simply slow down; on memory contention they may be OOM-evicted — Modal backs this with an **SLO: <0.0001% OOM rate per minute for bursting sandboxes under 8 GiB (~1 eviction per 694 Sandbox-days)**. Mitigations: exit snapshots, filesystem snapshots, Volumes, termination-reason SDK for retry-on-eviction.
 
 Source: raw/articles/modal.com--blog-sandbox-bursting--538a1b6f.md
+
+## Windows Sandboxes — serverless Windows for computer-use agents (Dec 15, 2026, public beta)
+
+Modal opened **Windows Sandboxes** to public beta: isolated, fully licensed **Windows Server 2025 microVMs** exposed through *the same Sandbox API* used for Linux. The pitch is that agents have already conquered OS-agnostic work (Linux servers, APIs, files, websites — "anything engineers were doing in the SaaS / web 2.0 era"), but the enterprise desktop is still Windows: **~71% of the world's desktops (20% macOS), ~1.4 billion monthly active Windows devices** — hospital PowerChart installations, mortgage systems, the Excel models behind billion-dollar transactions. Modal's own framing of the gap: "They need a Windows desktop, Computer Use that works, and they'd best learn Excel macros and Ctrl+Alt+Del."
+
+| Aspect | Detail |
+|---|---|
+| Isolation | One **Cloud Hypervisor microVM on native KVM** per Sandbox; no shared kernel with host or other tenants |
+| Display | Pre-configured **1920×1080 headless desktop**; GUI apps, screenshots, mouse/keyboard automation and **Windows UI Automation** available via `exec()` — "Computer Use works out of the gate" |
+| Ecosystem parity | Volumes, Cloud Bucket Mounts, Secrets, Tunnels, Connect Tokens and Outbound Policies work unchanged from Linux Sandboxes |
+| Scale | Same autoscaling microVM substrate as Linux Sandboxes — **hundreds of thousands of concurrent Windows desktops**; target workloads are computer-use **RL rollouts**, sweeping **thousands of eval trajectories**, and parallel .NET/Win32 test suites |
+| Images | Install apps/SDKs once via `sandbox.exec()`, snapshot the filesystem into a **named image**; disk blocks stream lazily across the **512 GiB** root disk so multi-GB desktop apps stay fast to boot |
+| Pricing | CPU **$0.00005913/CPU/s** ($0.2129/CPU·hr), memory **$0.00000667/GiB/s** ($0.0240/GiB·hr) — memory priced identically to Linux, **CPU carries a 1.5× multiplier to cover per-CPU Windows licensing** |
+| Resourcing | Recommended: set **no CPU request** and let it burst; billed per second on `max(request, actual)`. **Memory bursting is not yet supported on Windows** — request expected peak memory |
+
+The pricing detail is the conceptually interesting one: the 1.5× CPU multiplier is the first place Modal has had to expose **OS licensing economics** inside an otherwise serverless, pay-for-what-you-use sandbox abstraction — Windows arrives in the agent-cloud cost model as a per-core tax rather than as a provisioning workflow. It also supplies the missing substrate for [[concepts/computer-use]] benchmarks and evaluations that need real Win32/GUI apps rather than a browser, and for the "agent needs the enterprise desktop" argument in [[concepts/agent-sandbox-patterns]].
+
+Source: raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md
 
 ## Related Concepts
 

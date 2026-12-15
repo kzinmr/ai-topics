@@ -1,7 +1,7 @@
 ---
 title: "Computer Use Agents"
 created: 2026-05-31
-updated: 2026-11-19
+updated: 2026-12-15
 type: concept
 tags:
   - ai-agents
@@ -13,6 +13,7 @@ sources:
   - https://www.pointer.ai/blog/sota
   - https://uncensoredhub.ai/news/2026-05-29-claude-opus-4-8-orchestrates-hundreds-of-parallel-subagents-hits-84-on-browser-a
   - raw/articles/2026-11-17_openai.com_computer-use-healthcare-teams.md
+  - raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
 ---
 
 # Computer Use Agents
@@ -95,6 +96,25 @@ OpenAI's *"Advancing computer-use agents for healthcare teams"* (HN 53 pts) repo
 **Confidence caveat:** safety/helpfulness figures are OpenAI's own review methodology; the one genuinely third-party number is Stanford's HealthAdminBench. The "99% safe" rating is on a curated 325-task sample, not production-wide safety.
 
 This is the most concrete *regulated-industry* deployment of [[concepts/computer-use]] yet, contrasting with the consumer/desktop demos above — and CVS's open-sourced CUA agent kit is an early reusable pattern for production computer-use.
+
+## Siri AI × Computer Use: the "acting on your behalf" tier (27.3, Dec 14, 2026)
+
+The 27.3 updates move Siri AI from answering questions to **taking cross-app actions**, which is the computer-use capability set rendered inside an OS assistant rather than through a screenshot-and-click agent loop. Two Apple-supplied examples show the scope: *"organize all my photos from Mexico into a new album titled Girls Trip"* and *"move all of the emails from my son's school from the past two weeks into the Family folder"* — batch mutations over the user's own data, addressed by natural-language description rather than by selection. Safari adds the same shape: move/sort/close tabs and manage history by voice, and Siri can *"draw on the entire content of a web page — even content that is not currently in view"* to compile a packing list into Notes or surface gluten-free items from a menu without scrolling.
+
+Three properties make this a useful contrast case for the computer-use literature rather than just a feature note:
+
+| Property | Siri AI (27.3) | Typical screenshot-based computer-use agent |
+|---|---|---|
+| How it sees the screen | Structured OS access (App Toolbox, Spotlight index); reads **off-screen** page content | Pixels + accessibility tree of the visible viewport |
+| How it acts | Typed app APIs via the system orchestrator | Synthetic mouse/keyboard events |
+| Capability gate | Explicit per-domain permission grant (Health) | Tool/credential grants to the sandbox |
+| Failure disclosure | Standing "powered by AI and may make mistakes" disclaimer on the response | Rarely surfaced to the end user |
+
+The documented failure is the instructive part (Gruber's live transcript, 14 Dec): asking *"What's my average sleep score?"* the assistant replied **"I couldn't find any sleep score data in your health records"** *after* the Health permission prompt had already been granted — and a bare **"Look again"** produced the correct answer (85.5 across 213 nights, 7.55 h asleep / 7.89 h in bed). That is the **permission-check-then-answer race** that also plagues tool-calling agents: the first turn's retrieval ran before the grant propagated, but the failure was reported as *absence of data* rather than *absence of access*, which is the misleading direction — the user learns their data is missing, not that the assistant failed to read it. Apple's own disclaimer wording ("may make mistakes. Always verify important details") is appended to the *content* of the failure, not its cause. Gruber's independent read of the broader adoption problem is also worth keeping: Siri's handicap is that "it's been around for so long in far less capable form that users just don't expect to be able to do things like this," and his test of the photo-organizing example is that selecting chronologically-contiguous trip photos by hand "doesn't strike me as more of a chore than asking Siri to do it" — i.e. the demo may not beat the incumbent gesture, which is a distinct objection from capability.
+
+Cross-reference: [[concepts/agent-sandbox-patterns]] (what an acting agent is allowed to reach), [[concepts/os-agent-screen-capture-privacy]] (the consent surface for OS-level agents).
+
+Source: raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
 
 ## Related Pages
 - [[entities/pointer-ai]] — Pointer AI, SOTA computer use agent developer

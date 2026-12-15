@@ -2,7 +2,7 @@
 title: "AI Content Transparency"
 type: concept
 created: 2026-06-02
-updated: 2026-07-26
+updated: 2026-12-15
 tags:
   - ai-content-detection
   - ai-transparency
@@ -15,6 +15,7 @@ sources:
   - https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/
   - raw/newsletters/2026-07-25-the-good-the-bad-and-the-ugly-of-ai-writing.md
   - https://thesignal.substack.com/p/the-good-the-bad-and-the-ugly-of
+  - raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md
 related:
   - concepts/ai-ethics-governance
   - concepts/generative-ai
@@ -110,6 +111,19 @@ Substack's approach represents the first major deployment of AI content detectio
 3. **Classifier-Based Detection**: ML models trained to distinguish AI vs. human content
 4. **Consistency Analysis**: Detecting artifacts characteristic of specific AI models
 5. **Stylistic/Linguistic Analysis**: For written-content platforms, detecting AI stylistic patterns — formulaic phrasing, structural tells, and statistical distributions of word choice. Pangram (used by Substack) is a leading example, achieving ≤0.5% false positive rate on benchmark testing.
+
+### Author-Side Provenance: the Ghost auto-save webhook (Mat Duggan, Dec 2026)
+
+The detection methods above all answer "is this text machine-generated?" from the *reader's* side. Mat Duggan's December 2026 build answers the inverse question — "how can an individual author prove they wrote it themselves?" — and is the best current illustration of why the reader-side toolkit is insufficient. After an HN thread dismissed his writing as "LLM trash", he wired the **Ghost CMS auto-save webhook** (which he stresses he is "abuse[ing]", since Ghost never built it for this) to a Cloudflare Worker that logs every incremental edit of a draft, exposed at a public per-post verification endpoint, with OpenTimestamps planned for tamper-evident timestamps. He explicitly rejected the git-repo answer (forgot commits mean "it'll just look like a giant blob of text suddenly appeared") and signing alone ("It'll be signed by me, but it doesn't solve my fundamental problem").
+
+Two things make it a transparency datapoint rather than a blog anecdote:
+
+- **It is an argument for mandated provider watermarking from the author's side.** *"I'm deeply annoyed that there is not a reliable watermarking that all LLM providers are legally required to adhere to. We watermark money. We chip dogs."* Note the alignment problem this exposes with the platform-side view: Gruber's August 2026 attack on Anthropic's semantic watermarking ([[concepts/synthid]]) is that adulterating *output* text corrupts writing and makes every Claude word suspect; Duggan's complaint is the mirror image — that in the *absence* of a mandated mark, honest human authors pay the verification cost. Both are anti-burden arguments about the same missing standard, from opposite ends of the pipeline.
+- **Its evidentiary limit is the same limit as every classifier above.** Auto-save logs demonstrate *a* writing process, not a human one — an LLM-assisted author can also type slowly into an editor. So Duggan does not claim proof, only burden-shifting: the log exists so that "people who care a lot about whether stuff is LLM generated" can "do their own detective work". Compare the Substack/Pangram model below, which shifts the burden the other way — onto the accused writer, via a third-party classifier.
+
+Full writeup: [[entities/matduggan-com]].
+
+Source: raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md
 
 ### Challenges
 

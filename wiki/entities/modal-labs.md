@@ -1,7 +1,7 @@
 ---
 title: "Modal Labs"
 created: 2026-05-08
-updated: 2026-12-12
+updated: 2026-12-15
 type: entity
 tags:
   - company
@@ -22,6 +22,7 @@ sources:
   - raw/articles/modal.com--blog-spec-is-all-u-need--42b624c7.md
   - raw/newsletters/2026-05-22-ainews-new-ai-infra-unicorns-exa.md
   - raw/articles/modal.com--blog-unpacking-sandbox-startup-latency--b8f065a9.md
+  - raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md
   - raw/articles/modal.com--blog-achieve-sota-specdec--da236272.md
   - raw/newsletters/2026-07-08-why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto.md
   - raw/articles/modal.com--blog-nvidia-vera-sandboxes--1cb9000c.md
@@ -328,3 +329,11 @@ Modal published a customer case study on **Kepler** (CEO/co-founder **Vinoo Gane
 **Why it matters beyond the marketing.** Two reusable ideas: (1) the **portability constraint** — every model is bundled offline into versioned artifacts, paired with standard open-source serving engines and exposed as plain HTTP APIs, so the *same artifact* built and benchmarked on Modal ships into a client's cloud account or on-prem hardware ("a firm's most sensitive documents should never have to travel to a model... the models travel to the documents"). This is a concrete deployment pattern for the regulated-workload/on-prem discussion around [[concepts/self-hosted-inference]]. (2) Kepler is the clearest quantitative instance yet in the wiki of the **task-specific fine-tuned model beating frontier models on accuracy by ~2× at ~1/1000th the cost**, complementing the qualitative "deterministic extraction, probabilistic prose" argument in [[concepts/document-intelligence]] and the cost-side economics in [[concepts/token-economics]]. Kromwijk's line captures the workflow shift: *"An experiment used to be a decision: which one idea do we test tonight? Now we launch a wave of them, go to sleep, and read the results off the Volume in the morning."*
 
 Source: raw/articles/modal.com--blog-kepler-case-study--1e794358.md
+
+## Windows Sandboxes (public beta, Dec 15, 2026)
+
+Modal extended its Sandbox API to **Windows Server 2025 microVMs** — fully licensed, one **Cloud Hypervisor microVM on native KVM** per tenant, pre-configured 1920×1080 headless desktop with Windows UI Automation reachable through `exec()`. The strategic argument is that agents have saturated OS-agnostic workloads but not the enterprise desktop: **~71% of the world's desktops / ~1.4B monthly active Windows devices** run the software agents still cannot touch (PowerChart, mortgage systems, Excel macro models). Target workloads are computer-use RL rollouts, large eval-trajectory sweeps, and parallel .NET/Win32 test suites at "hundreds of thousands" of concurrent desktops.
+
+The economics are the notable wrinkle for the agent-cloud pricing model: memory is priced identically to Linux, but **CPU carries a 1.5× list-price multiplier to absorb per-CPU Windows licensing**, and **memory bursting is not yet supported on Windows** — so the "burst, don't reserve" model described in [[concepts/modal-sandboxes]] only half-applies. Full table, pricing and image-snapshot workflow: [[concepts/modal-sandboxes#Windows Sandboxes — serverless Windows for computer-use agents (Dec 15, 2026, public beta)]].
+
+Source: raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md

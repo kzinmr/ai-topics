@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-07
+> Last updated: 2026-12-15
 
 ## Entities (991 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
@@ -556,7 +556,7 @@
 - [[entities/martin-kleppmann]] — Martin Kleppmann
 - [[entities/martinfowler]] — Martin Fowler — Chief Scientist at Thoughtworks; PRINCE case study (Agentic RAG + Text-to-SQL for Bayer AG) published on martinfowler.com bliki (June 23)
 - [[entities/mastra]] — Mastra
-- [[entities/matduggan-com]] — Mat Duggan
+- [[entities/matduggan-com]] — Mat Duggan — Danish-resident DevOps/sysadmin blogger; Dec 2026 provenance-log worker (Ghost auto-save webhook → Cloudflare Worker) as DIY human-authorship attestation + mandated-LLM-watermarking argument; 'So all software is free as in money now?' (HN 604 pts)
 - [[entities/matei-zaharia]] — Matei Zaharia — CTO of Databricks (pre-$175B), co-creator of Apache Spark/MLflow, creator of Omnigent open-source meta-harness; new entity page (June 25)
 - [[entities/mathematical-methods]] — Philosophical paper by Terence Tao and Tanya Klowden examining the impact of AI on mathematical practice and human th...
 - [[entities/matklad-github-io]] — Aleksey Kladov; "Rust Glancer" post (Aug 21: three-tier "glance analyzer" architecture for rust-analyzer — syntax trees for open files, Stub Trees for project, `.rmeta` for dependencies; Sorbet-style plugin for proc macros)
@@ -859,7 +859,7 @@
 - [[entities/stefano-marinelli]] — Stefano Marinelli
 - [[entities/stepfun-step-5]] — StepFun Step 5 — Chinese flagship agentic model: 1M-token context, $1.00/$0.10 cached/$2.70 per 1M on Together; AA Intelligence Index 29→40 vs Step 5 Preview with 45–63% fewer output tokens per task; Together-measured 52/60 cache hits ~95%, 894,064-token request = $0.8942, 19/20 tool-call success (Dec 2026)
 - [[entities/stella-biderman]] — Stella Biderman — Executive Director and co-founder of EleutherAI; open-weight safety, interpretability over time, Pythia, The Pile, lm-eval
-- [[entities/steve-blank]] — Steve Blank
+- [[entities/steve-blank]] — Steve Blank — entrepreneur/educator; Customer Development, Lean LaunchPad, Hacking for Defense; 2026 IUP ("AI killed the MVP") thesis
 - [[entities/steve-yegge]] — Steve Yegge — Veteran software engineer, blogger, AI industry commentator; builds Wyvern MMO with multi-agent fleets via Wheelhouse harness
 - [[entities/stripe]] — Stripe — Payments infrastructure company; default stablecoin is now OUSD across Treasury/Issuing/Payouts/Onramp/Payments (Tempo-default, Sep 30 2026); Knowledge AI platform (Kai) enterprise-RAG reference
 - [[entities/stochi]] — Independent AI researcher focused on post-training, agents, RL, model architectures, and ML systems. Previously shipp...
@@ -1530,7 +1530,7 @@
 - [[concepts/ai-coding-workflows]] — AI Coding Workflows
 - [[concepts/ai-consciousness-debate]] — AI Consciousness Debate
 - [[concepts/ai-consulting-playbook]] — AI Consulting Playbook
-- [[concepts/ai-content-transparency]] — AI Content Transparency
+- [[concepts/ai-content-transparency]] — AI Content Transparency — YouTube/Substack labeling, detection methods, plus author-side provenance (Duggan Ghost auto-save log) and its burden-shifting vs mandated-watermarking tension
 - [[concepts/ai-control]] — AI Control — DeepMind's technical roadmap for system-level mitigations against adversarial AI agents; TRAIT&amp;R taxonomy, capability-based defense ladders (D1-D4, R1-R3), 15 concrete mitigations, security mindset as second line of defense beyond alignment (June 25)
 - [[concepts/ai-for-customer-and-voice-work]] — AI for Customer and Voice Work — Sierra's four-layer failure model (knowledge, action design, experience, evaluation), shadow→assist→autonomous rollout, rubric scoring + failure clustering; deployment discipline as the real bottleneck (Sep 5, 2026)
 - [[concepts/ai-criticism-politics]] — Anti-AI Arguments Are Conservative Arguments
@@ -1931,7 +1931,7 @@
 - [[concepts/cryptographic-capability-concealment]] — Provably hiding arbitrary capabilities (arXiv:2610.13928) — backdoors embedding encrypted NNs in model weights behind a digital-locker trigger are provably hard to elicit/interpret even with full weight access; a hard limit on elicitation-based capability evals and open-weight auditability
 - [[concepts/computer-architecture]] — computer-architecture
 - [[concepts/computer-science-education]] — Computer Science Education
-- [[concepts/computer-use]] — Computer Use; enriched with Gemini 3.5 Flash Computer Use (June 2026) — native integration, multi-environment support, safety architecture (June 25)
+- [[concepts/computer-use]] — Computer Use; Gemini 3.5 Flash Computer Use (June 2026); OpenAI healthcare CUA (Nov 2026); Siri AI 27.3 cross-app 'acting on your behalf' tier + permission-check-then-answer failure transcript (Dec 2026)
 - [[concepts/computer-using-agent]] — Computer-Using Agent (CUA) — screenshot→reason→GUI-action paradigm; OpenAI CUA, Anthropic computer use, CUA vs API-first tradeoffs, OSWorld/WebArena
 - [[concepts/computing-history]] — Computing History
 - [[concepts/consciousness]] — Consciousness
@@ -2558,7 +2558,7 @@
 - [[concepts/latent-identity-reversion]] — Latent Identity Reversion — long-running persona agents quietly revert to harness identity while conversation looks normal; persona depends on system-prompt anchoring, not history (represented ≠ enacted identity) (arXiv:2610.01490, Oct 2026)
 - [[concepts/latent-terms]] — Latent Terms
 - [[concepts/lean-software]] — lean-software
-- [[concepts/lean-startup]] — lean-startup
+- [[concepts/lean-startup]] — Lean Startup — Customer Development method; how AI broke the MVP and Blank's IUP/Snippet redesign (2026)
 - [[concepts/learning-llms-in-2025]] — Learning LLMs in 2025 (Yoav Goldberg)
 - [[concepts/learning-to-rank]] — Learning to Rank
 - [[concepts/legacy-behavioral-parity]] — Legacy Behavioral Parity — independently approved obligations, material-field comparator, state/effects and falsifiable acceptance
@@ -2731,7 +2731,7 @@
 - [[concepts/mlops]] — ML lifecycle engineering (pipelines, tracking, serving, eval-gated deploys); classic vs. LLM-era practice table
 - [[concepts/mlx]] — MLX — Apple's unified-memory array framework for ML on Apple Silicon; Oct 2026: RDMA over Thunderbolt enables 4x Mac Studio M5 Ultra cluster running Muse Spark Open 816B at 36 tok/s
 - [[concepts/mlx-llm]] — MLX for LLM Inference
-- [[concepts/modal-sandboxes]] — Modal Sandboxes; 5-stage lifecycle + Readiness Probes GA; burst-don't-reserve active-resource pricing (Nov 2026): request/burst/limit, 58% savings vs reservation, OOM SLO (June 23); host CPU choice section — NVIDIA Vera Arm CPUs, 2x sandbox throughput under load, spiky/unknown workload shapes and packing-density trade-offs (Oct 2026)
+- [[concepts/modal-sandboxes]] — Modal Sandboxes; Windows Sandboxes public beta (Dec 2026) — licensed Windows Server 2025 Cloud Hypervisor microVMs, headless 1920x1080 desktop, 1.5x CPU multiplier for Windows licensing, no memory bursting; 5-stage lifecycle + Readiness Probes GA; burst-don't-reserve active-resource pricing (Nov 2026): request/burst/limit, 58% savings vs reservation, OOM SLO (June 23); host CPU choice section — NVIDIA Vera Arm CPUs, 2x sandbox throughput under load, spiky/unknown workload shapes and packing-density trade-offs (Oct 2026)
 - [[concepts/modal-vm-sandboxes]] — Modal — VM Sandboxes and Infrastructure Updates
 - [[concepts/model-context-protocol-mcp]] — Model Context Protocol (MCP) — Open protocol for connecting LLMs to external tools, data sources, and services
 - [[concepts/model-distillation]] — Model Distillation
@@ -3251,7 +3251,7 @@
 - [[concepts/simulacrum-of-knowledge-work]] — Simulacrum of Knowledge Work
 - [[concepts/single-agent-ceiling]] — Single-Agent Ceiling
 - [[concepts/single-transformer-layer-rl]] — Single Transformer Layer RL — Finding that training only 1-2 middle transformer layers matches full-parameter RL post-training across 7 models and 3 algorithms (arXiv 2607.01232, July 5)
-- [[concepts/siri-ai]] — Siri AI
+- [[concepts/siri-ai]] — Siri AI — reimagined assistant (June 2026); 27.3 expansion (Dec 2026): cross-app task execution, 4 new languages, HomePod mini 2/Apple TV, daily usage limits on server-side AFM 3 Cloud models, unresolved EU DMA gap; Siri Recap/Live Rewind withheld pre-ship on ambient-mic consent backlash
 - [[concepts/sitecove-ship]] — Sitecove HyperCache Inference Protocol (SHIP)
 - [[concepts/skill-co-installation-conflict]] — Skill Co-Installation Conflict (arXiv:2610.11647) — 15-skill × 24-scenario benchmark; co-installed Claude Code skills silently override each other through a description-mediated race (trigger-keyword collision + priority ambiguity) whose outcome is decided by install location (project > personal); no precedence or exclusivity primitive in the namespace
 - [[concepts/omnara]] — Omnara — Apache-2.0 self-hostable managed agent platform vs Claude Managed Agents / OpenAI Agents API; any model, agent daemon on your machines or 11 sandbox providers, agent history in your own Postgres (Oct 2026)
@@ -3482,7 +3482,7 @@
 - [[concepts/windows-95]] — Windows 95
 - [[concepts/windows-nt]] — Windows NT
 - [[concepts/work-depth-analysis]] — Work-Depth Analysis
-- [[concepts/workos-auth-md]] — WorkOS Auth.md — Open Protocol for Agent Registration
+- [[concepts/workos-auth-md]] — WorkOS Auth.md — Open Protocol for Agent Registration; plus commercial WorkOS Agent Auth (Dec 2026) — 'one front door for agents', admission vs authorization split
 - [[concepts/world-id-4-agentkit]] — World ID 4.0 and AgentKit
 - [[concepts/world-model-taxonomy]] — Functional Taxonomy of World Models
 - [[concepts/world-models-for-agents]] — World Models for AI Agents

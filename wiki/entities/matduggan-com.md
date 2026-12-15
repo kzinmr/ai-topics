@@ -1,9 +1,10 @@
 ---
 title: "Mat Duggan"
 tags: [person]
-sources: []
+sources:
+  - raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md
 created: 2026-04-24
-updated: 2026-12-08
+updated: 2026-12-15
 type: entity
 ---
 
@@ -183,6 +184,22 @@ His blog is built on **Ghost CMS** with a custom minimal Handlebars theme. He ch
 ## "So all software is free as in money now?" (December 2026, 604 pts)
 
 Duggan's Dec 7, 2026 essay "So all software is free as in money now?" hit the HN front page (604 pts, HN 50792816), arguing that LLM agents now produce "good enough" reverse-engineered and vibe-coded equivalents of niche commercial tools, collapsing the price floor for paid utility software. The thread is a useful sentiment sample for his audience: agreement for simple tools ("I replaced my password manager with basically a single Claude prompt" [ryanbrunner]) but strong pushback on the generalization — Lightroom/LightCraft adoption reality ([fg137]), the "open-source equivalent" argument's 10-year failure history ([serial_dev]), and the HFT/proprietary-algorithm exception ([rvz], tying it to the SWE job market). A contrarian sub-thread argues closed-source desktop software is structurally doomed while open source + agent-modifiability is strictly strengthened ([hellohello2]), and several commenters question whether copyright survives "the greatest copyright violation in history" as a moat ([vincent-uden], [pluc]). One of the strongest 2026 data points for the AI-impact-on-software-themes section of this page. HN: https://news.ycombinator.com/item?id=50792816
+
+## "How Can I Prove This Wasn't Written by an LLM?" — the provenance-log worker (Dec 14, 2026)
+
+After an HN thread dismissed his writing wholesale as "LLM trash", Duggan built a **do-it-yourself human-authorship attestation** rather than argue the point — the most concrete instance in the wiki of an individual writer answering the [[concepts/ai-slop]] attribution problem without vendor cooperation.
+
+**Rejected approaches (worth keeping — they are the ordinary answers, and they fail):**
+- *Public git repo of everything he writes*: he writes in the Ghost CMS editor rather than Vim, forgets to commit, "and then it'll just look like a giant blob of text suddenly appeared" — a signed blob proves nothing about *how* it was made. He also refuses to publish every failed draft ("if you hate the stuff I actually publish, god help you if you saw my drafts").
+- *Signing alone*: "It'll be signed by me, but it doesn't solve my fundamental problem."
+
+**What shipped:** he **"abuse[d]" the Ghost CMS webhook system** — the operating word in his own sentence, since Ghost never built it for this — firing a webhook on **every CMS auto-save of a draft**, so readers can inspect the incremental diffs of a post being revised piece by piece ("I'm an obsessive re-writer, so it's not like I bang out one of these in one pass"). The implementation is a Cloudflare Worker (`provenance-worker`) living in his existing minimal-Ghost-theme repo, with a public per-post verification endpoint; he plans to add **OpenTimestamps** for tamper-evident timestamps but explicitly balks at more crypto ("crypto stuff makes me want to throw up"). The log now ships underneath all his posts.
+
+**Where he puts the blame — the load-bearing claim:** *"I'm deeply annoyed that there is not a reliable watermarking that all LLM providers are legally required to adhere to. We watermark money. We chip dogs."* His framing of the fallback is deliberately modest: "the best least work way that will allow me to continue to do stuff while allowing people who care a lot about whether stuff is LLM generated to **do their own detective work**" — i.e. shift the verification burden onto the skeptic instead of making the author carry it.
+
+**Structural weakness (his own, not ours):** auto-save evidence is author-side and unfalsifiable in the direction that matters — a sufficiently determined LLM-assisted author could also drive a CMS editor slowly, so the log demonstrates *a* writing process, not a human one. It is provenance of process, not proof of biology. That gap is precisely why regulatory watermarking (his actual ask) and third-party attestation ([[concepts/artifact-provenance-gates]]) are the load-bearing versions of this problem; his build is the honest stopgap in between.
+
+Source: raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md · [provenance log](https://provenance-log.mat-2fe.workers.dev/verify/how-can-i-prove-this-wasnt-written-by-an-llm) · [worker source](https://gitlab.com/matdevdug/minimal-ghost-theme/-/tree/main/provenance-worker)
 
 ## Related
 

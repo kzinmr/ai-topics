@@ -2,7 +2,7 @@
 title: AI Slop
 type: concept
 created: 2026-05-25
-updated: 2026-12-13
+updated: 2026-12-15
 tags:
   - ai-slop
   - coding-agents
@@ -18,6 +18,7 @@ sources:
   - raw/articles/2026-05-30_exm7777_fix-ai-slop-using-hermes.md
   - raw/articles/krebsonsecurity.com--2026-08-whos-tracking-you-use-this-new-service-to-find-out--2df50888.md
   - raw/articles/seangoedecke.com--how-to-protect-yourself-from-workslop--b1b3e70a.md
+  - raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md
   - raw/articles/news.smashingmagazine.com--2026-09-02-ai-design-quietly-undermining-accessibility--7c28e822.md
   - raw/articles/blog.jim-nielsen.com--2026-art-directed-blog-posts--c62c93ea.md
 ---
@@ -148,6 +149,19 @@ Source: HN https://news.ycombinator.com/item?id=50869673; raw `raw/articles/2026
 - [[concepts/open-source-ai-destruction]] — Broader tension between AI and open source
 - [[concepts/coding-agents/ai-coding-reliability]] — Reliability challenges in AI-assisted coding
 
+
+## December 2026: author-side provenance as a slop defense (Mat Duggan)
+
+The mirror image of slop detection is **author-side provenance**, and Duggan's "How Can I Prove This Wasn't Written by an LLM?" is the cleanest individually-authored implementation in the wiki. Triggered by an HN thread dismissing his writing as "LLM trash", he rejected both obvious answers — a public git repo of his writing (he forgets to commit, so "it'll just look like a giant blob of text suddenly appeared"; signing "doesn't solve my fundamental problem") — and instead wired the **Ghost CMS auto-save webhook** to a Cloudflare Worker that logs every incremental edit of a draft, exposing a public per-post verification endpoint, with OpenTimestamps planned for tamper-evident timestamps.
+
+Two claims make it worth citing in this debate rather than as a curiosity:
+
+1. **The blame assignment is at the providers, not the audience:** *"I'm deeply annoyed that there is not a reliable watermarking that all LLM providers are legally required to adhere to. We watermark money. We chip dogs."* Auto-save logs are what one gets in the *absence* of mandated watermarking — a private stopgap standing in for a public-good failure.
+2. **The stated goal is burden-shifting, not proof:** the log exists "to allow me to continue to do stuff while allowing people who care a lot about whether stuff is LLM generated to **do their own detective work**." It is designed to make unfounded accusations cheap to check, not to settle them.
+
+Its limit should be stated whenever the example is used: auto-save evidence proves *a* writing process, not a human one (an LLM-assisted author can also type slowly into an editor), so it fails to discriminate exactly where the accusation lives. That gap is why the durable versions of this problem are provider watermarking and third-party attestation ([[concepts/artifact-provenance-gates]]) rather than self-published logs. Full writeup: [[entities/matduggan-com]].
+
+Source: raw/articles/matduggan.com--how-can-i-prove-this-wasnt-written-by-an-llm--963990b4.md
 
 ## LLM-Generated Security Vulnerabilities
 
