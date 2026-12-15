@@ -44,107 +44,113 @@ def main():
                         canonical_tags.add(item)
 
     # 2. Single pass over all L2 pages
+    # FIXED 2026-12-15: os.walk (recursive) instead of os.listdir — subdir pages
+    # (concepts/ai-benchmarks/*, concepts/claude/*, entities/<person>/* etc.) were
+    # invisible to the flat scan, producing ~600 false 'stale index entries' and
+    # undercounting L2 pages by ~600.
     for subdir in ['entities', 'concepts', 'comparisons', 'queries', 'events']:
         dir_path = os.path.join(wiki, subdir)
         if not os.path.isdir(dir_path):
             continue
-        for f in sorted(os.listdir(dir_path)):
-            if not f.endswith('.md'):
-                continue
-            path = os.path.join(dir_path, f)
-            try:
-                with open(path, encoding='utf-8', errors='replace') as fh:
-                    content = fh.read()
-            except:
-                continue
-
-            slug = f.replace('.md', '')
-            key = f"{subdir}/{slug}"
-            lines = content.split('\n')
-
-            # Extract frontmatter
-            fm_match = re.match(r'^---\n(.*?)\n---', content, re.DOTALL)
-            has_frontmatter = bool(fm_match)
-            tags, sources, page_type, created, updated, status = [], None, None, None, None, None
-
-            if fm_match:
-                fm = fm_match.group(1)
-                # Extract tags ONLY from the tags: section (not sources, aliases, etc.)
-                tags = []
-                in_tags_section = False
-                for line in fm.split('\n'):
-                    # Detect if we're entering a top-level key
-                    key_match = re.match(r'^(\w+):', line)
-                    if key_match:
-                        in_tags_section = (key_match.group(1) == 'tags')
-                    # Capture list items only if in tags section
-                    if in_tags_section:
-                        tag_match = re.match(r'^\s*-\s+([a-z][a-z0-9-]+)', line)
-                        if tag_match:
-                            tags.append(tag_match.group(1))
-                # Also handle inline format: tags: [tag1, tag2]
-                inline_tags = re.search(r'tags:\s*\[([^\]]+)\]', fm)
-                if inline_tags:
-                    tags = [t.strip() for t in inline_tags.group(1).split(',') if t.strip()]
-                # Extract scalar fields via pattern matching
-                for field_name in ['sources', 'type', 'created', 'updated', 'status']:
-                    m = re.search(r'^' + field_name + r':\s*(.+)$', fm, re.MULTILINE)
-                    if m:
-                        val = m.group(1).strip()
-                        if field_name == 'sources':
-                            sources = val
-                        elif field_name == 'type':
-                            page_type = val
-                        elif field_name == 'created':
-                            created = val
-                        elif field_name == 'updated':
-                            updated = val
-                        elif field_name == 'status':
-                            status = val
-
-            wikilinks = re.findall(r'\[\[([^\]|]+)', content)
-
-            results['pages'][key] = {
-                'path': path, 'size': len(content), 'lines': len(lines),
-                'tags': tags, 'sources': sources, 'type': page_type,
-                'created': created, 'updated': updated, 'status': status,
-                'has_frontmatter': has_frontmatter, 'wikilinks': wikilinks
-            }
-
-            missing = []
-            if not has_frontmatter:
-                missing.append('frontmatter')
-            if sources is None or sources == '':
-                missing.append('sources')
-                results['no_sources_pages'].append(key)
-            if page_type is None:
-                missing.append('type')
-            if created is None:
-                missing.append('created')
-            if updated is None:
-                missing.append('updated')
-            if missing:
-                results['frontmatter_issues'].append({'page': key, 'missing': missing})
-
-            if status == 'skeleton':
-                results['status_skeleton_pages'].append(key)
-
-            non_canonical = [t for t in tags if t and t not in canonical_tags]
-            if non_canonical:
-                results['tag_violations'].append({'page': key, 'tags': non_canonical})
-
-            if len(lines) > 200:
-                results['oversized_pages'].append({'page': key, 'lines': len(lines)})
-
-            if updated:
+        for root, _dirs, files in os.walk(dir_path):
+            for f in sorted(files):
+                if not f.endswith('.md'):
+                    continue
+                path = os.path.join(root, f)
                 try:
-                    updated_dt = datetime.strptime(updated[:10], '%Y-%m-%d').replace(tzinfo=timezone.utc)
-                    now = datetime.now(timezone.utc)
-                    days_stale = (now - updated_dt).days
-                    if days_stale > 90:
-                        results['stale_pages'].append({'page': key, 'updated': updated, 'days_stale': days_stale})
-                except ValueError:
-                    pass
+                    with open(path, encoding='utf-8', errors='replace') as fh:
+                        content = fh.read()
+                except:
+                    continue
+
+                rel = os.path.relpath(path, dir_path)
+                slug = rel[:-3] if rel.endswith('.md') else rel
+                key = f"{subdir}/{slug}"
+                lines = content.split('\n')
+
+                # Extract frontmatter
+                fm_match = re.match(r'^---\n(.*?)\n---', content, re.DOTALL)
+                has_frontmatter = bool(fm_match)
+                tags, sources, page_type, created, updated, status = [], None, None, None, None, None
+
+                if fm_match:
+                    fm = fm_match.group(1)
+                    # Extract tags ONLY from the tags: section (not sources, aliases, etc.)
+                    tags = []
+                    in_tags_section = False
+                    for line in fm.split('\n'):
+                        # Detect if we're entering a top-level key
+                        key_match = re.match(r'^(\w+):', line)
+                        if key_match:
+                            in_tags_section = (key_match.group(1) == 'tags')
+                        # Capture list items only if in tags section
+                        if in_tags_section:
+                            tag_match = re.match(r'^\s*-\s+([a-z][a-z0-9-]+)', line)
+                            if tag_match:
+                                tags.append(tag_match.group(1))
+                    # Also handle inline format: tags: [tag1, tag2]
+                    inline_tags = re.search(r'tags:\s*\[([^\]]+)\]', fm)
+                    if inline_tags:
+                        tags = [t.strip() for t in inline_tags.group(1).split(',') if t.strip()]
+                    # Extract scalar fields via pattern matching
+                    for field_name in ['sources', 'type', 'created', 'updated', 'status']:
+                        m = re.search(r'^' + field_name + r':\s*(.+)$', fm, re.MULTILINE)
+                        if m:
+                            val = m.group(1).strip()
+                            if field_name == 'sources':
+                                sources = val
+                            elif field_name == 'type':
+                                page_type = val
+                            elif field_name == 'created':
+                                created = val
+                            elif field_name == 'updated':
+                                updated = val
+                            elif field_name == 'status':
+                                status = val
+
+                wikilinks = re.findall(r'\[\[([^\]|]+)', content)
+
+                results['pages'][key] = {
+                    'path': path, 'size': len(content), 'lines': len(lines),
+                    'tags': tags, 'sources': sources, 'type': page_type,
+                    'created': created, 'updated': updated, 'status': status,
+                    'has_frontmatter': has_frontmatter, 'wikilinks': wikilinks
+                }
+
+                missing = []
+                if not has_frontmatter:
+                    missing.append('frontmatter')
+                if sources is None or sources == '':
+                    missing.append('sources')
+                    results['no_sources_pages'].append(key)
+                if page_type is None:
+                    missing.append('type')
+                if created is None:
+                    missing.append('created')
+                if updated is None:
+                    missing.append('updated')
+                if missing:
+                    results['frontmatter_issues'].append({'page': key, 'missing': missing})
+
+                if status == 'skeleton':
+                    results['status_skeleton_pages'].append(key)
+
+                non_canonical = [t for t in tags if t and t not in canonical_tags]
+                if non_canonical:
+                    results['tag_violations'].append({'page': key, 'tags': non_canonical})
+
+                if len(lines) > 200:
+                    results['oversized_pages'].append({'page': key, 'lines': len(lines)})
+
+                if updated:
+                    try:
+                        updated_dt = datetime.strptime(updated[:10], '%Y-%m-%d').replace(tzinfo=timezone.utc)
+                        now = datetime.now(timezone.utc)
+                        days_stale = (now - updated_dt).days
+                        if days_stale > 90:
+                            results['stale_pages'].append({'page': key, 'updated': updated, 'days_stale': days_stale})
+                    except ValueError:
+                        pass
 
     # 3. Build inbound link graph
     inbound = defaultdict(list)
@@ -158,7 +164,9 @@ def main():
 
     # 4. Orphans (no inbound links from other pages)
     for key in sorted(results['pages'].keys()):
-        if key.endswith('/_index'):
+        if key.endswith('/_index') or key.endswith('/index'):
+            continue
+        if results['pages'][key].get('status') == 'redirect':
             continue
         # Orphan = page never targeted by any wikilink (no inbound links).
         # Fixed 2026-08-14: previous `any(key in targets ...)` checked source
@@ -178,19 +186,40 @@ def main():
                 'size': size, 'outbound': len(results['pages'][key]['wikilinks'])
             })
 
+    # Resolution helpers (FIXED 2026-12-15): a target resolves if a page exists at the
+    # slug, at <slug>/_index, at <slug>/index, or if <slug> is a directory (dir-hub).
+    dir_paths = set()
+    for subdir in ['entities', 'concepts', 'comparisons', 'queries', 'events']:
+        dir_path = os.path.join(wiki, subdir)
+        for root, dirs, _files in os.walk(dir_path):
+            for d in dirs:
+                dir_paths.add(os.path.relpath(os.path.join(root, d), wiki))
+
+    def resolves(target):
+        if target in all_slugs:
+            return True
+        if target in dir_paths:
+            return True
+        for suffix in ('/_index', '/index'):
+            if target + suffix in all_slugs:
+                return True
+        return False
+
     # 5. Broken wikilinks
     for key, data in results['pages'].items():
+        if data.get('status') == 'redirect':
+            continue  # redirect stubs intentionally hold a single pointer link
         for link in data['wikilinks']:
             target = link.split('#')[0].split('|')[0].strip()
             if target.startswith(':') or target in ('wikilinks', 'index', 'Index', 'log'):
                 continue
-            if target not in all_slugs:
+            if not resolves(target):
                 parts = target.split('/')
                 if len(parts) == 2:
                     ns, slug = parts
                     other_ns = 'concepts' if ns == 'entities' else 'entities'
                     other_target = f"{other_ns}/{slug}"
-                    if other_target in all_slugs:
+                    if resolves(other_target):
                         results['broken_links'].append({
                             'source': key, 'link': f'[[{target}]]',
                             'issue': 'cross-namespace', 'fix': other_target
@@ -204,7 +233,7 @@ def main():
                     found = None
                     for prefix in ['entities', 'concepts', 'comparisons', 'events', 'queries']:
                         candidate = f"{prefix}/{target}"
-                        if candidate in all_slugs:
+                        if resolves(candidate):
                             found = candidate
                             break
                     if found:
@@ -225,8 +254,14 @@ def main():
     for m in re.finditer(r'\[\[((?:entities|concepts|comparisons|queries|events)/(?:[^|\]]+))\]\]', index_content):
         index_entries.add(m.group(1))
 
-    not_indexed = sorted(all_slugs - index_entries)
-    not_on_disk = sorted(index_entries - all_slugs)
+    def strip_hub_suffix(s):
+        return s[:-7] if s.endswith('/_index') else (s[:-6] if s.endswith('/index') else s)
+
+    index_entries_norm = {strip_hub_suffix(e) for e in index_entries}
+    not_indexed = sorted(s for s in all_slugs
+                         if s not in index_entries and strip_hub_suffix(s) not in index_entries_norm)
+    not_on_disk = sorted(e for e in index_entries
+                         if e not in all_slugs and not resolves(e))
     results['index_gaps'] = {
         'not_indexed': not_indexed,
         'not_on_disk': not_on_disk,
@@ -238,10 +273,15 @@ def main():
     duplicates = defaultdict(list)
     for subdir in ['entities', 'concepts', 'comparisons']:
         dir_path = os.path.join(wiki, subdir)
-        for f in sorted(os.listdir(dir_path)):
-            if f.endswith('.md'):
-                normalized = f.replace('.md', '').lower().replace('-', '').replace('_', '')
-                duplicates[normalized].append(f"{subdir}/{f.replace('.md', '')}")
+        if not os.path.isdir(dir_path):
+            continue
+        for root, _dirs, files in os.walk(dir_path):
+            for f in sorted(files):
+                if f.endswith('.md'):
+                    rel = os.path.relpath(os.path.join(root, f), dir_path)
+                    slug = rel[:-3]
+                    normalized = slug.lower().replace('-', '').replace('_', '')
+                    duplicates[normalized].append(f"{subdir}/{slug}")
     results['duplicates'] = {k: v for k, v in duplicates.items() if len(v) > 1}
 
     # --- OUTPUT ---
