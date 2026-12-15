@@ -1,0 +1,152 @@
+{
+  "archived_at": "2026-12-15T10:44:37.705112+00:00",
+  "triage_run_id": "20261215T101439Z",
+  "source": "newsletter",
+  "summary_ja": "5 通のニュースレター（Interconnects Latest open artifacts #26、Lenny's How I AI、GPT-6.3 Astra beehiiv 告知、Dean W. Ball の保険論説、Vanishing Gradients）を triage。inbox pre-triage summary は本 run 分が存在しないため、Substack のカスタムドメイン / open.substack.com から本文を直接 curl 解決して全記事の本文を読了。beehiiv 20 本は Cloudflare Just a moment で本文取得不能（per-link 判定）。take 5 件: DeepSeek-V4.1-Flash-1214（wiki 全体で 1214 は 0 件）、Thinking Machines Inkling-2-Mini（looped transformer 26.4B-A3.4B＋base 公開）、Qwen4-35B-A3B（Qwen4 初のオープンウェイト、GGUF 成長史上最速）、Claire Vo による GPT-6.3 Astra / Codex Persistent Mode の 72 時間実務レビュー（25 万行削除・70 サブエージェント）、Dean Ball の loss-of-control 保険によるフロンティアガバナンス論（新規 concept 相当）。reference 6 件、skip は Substack UI クロム 5 バッチに束ねた。",
+  "decisions": [
+    {
+      "item_id": "<20261214134603.3.d36222e202df26cd@mg-d0.substack.com>-4",
+      "source": "newsletter",
+      "source_name": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+      "title": "Reflection Iris-Cyber-Probe — first model-creator-released open activation probe",
+      "url": "https://huggingface.co/reflection/Iris-Cyber-Probe",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 本文は短い紹介のみ（アクティベーション分類器で Beam 1.0 の攻撃的サイバー活性を検出、モデル作成者自身が公開した初のオープンソースプローブ、という主張）。リファレンス的に価値はあるが単独 concept 化するほどの中身がない。monitorability / ai-security / model-integrity 系の既存ページ、または reflection 関連ページでの 1 行追記が妥当。",
+      "candidate_wiki_path": "concepts/model-integrity.md",
+      "body_excerpt": "# Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty\n> Note: the \"Our picks\" model roundup section is behind the paid-subscriber wall; the\n> free portion (regulatory essay + DeepSeek-V4.1-Flash-1214 news + section anchor"
+    },
+    {
+      "item_id": "<20261214134603.3.d36222e202df26cd@mg-d0.substack.com>-5",
+      "source": "newsletter",
+      "source_name": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+      "title": "Kimi-K3.1-Pro — cyber data deliberately removed from mid-training and RL",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** cyber データ除去による能力抑制という主題は wiki の cyber-capability-withholding 系ページで既に扱われており（release で明示的にサイバータスクを post-training から除外したという論旨は重複）、本文から追加できる具体数は除去前 RL 環境ミックスの内訳など有料部分で閲覧不能。cyber-capability-withholding ページの事例リストに K3.1-Pro を 1 行追記する reference に留める。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty\n> Note: the \"Our picks\" model roundup section is behind the paid-subscriber wall; the\n> free portion (regulatory essay + DeepSeek-V4.1-Flash-1214 news + section anchor"
+    },
+    {
+      "item_id": "<20261214134603.3.d36222e202df26cd@mg-d0.substack.com>-6",
+      "source": "newsletter",
+      "source_name": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+      "title": "Interconnects regulatory essay: SAFE AI Act (10^26 FLOPs, finetune liability) & TRACE Act KYC",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek#safe-ai-act",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-latest-open-artifacts-26-new-deepseek-today-thinking-machines-on-top-and-finally.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** concepts/open-weight-bill-push-dec-2026.md（12/11 作成・12/12 更新）と concepts/trace-act.md が両法案を既に詳細収録済み（Sara Jacobs 草案 HN 438pts、TRACE の KYC 機構、labs are in on it 論争 665pts まで）。本文の追記は 10^26 FLOPs 閾値、finetune・改変の責任を元開発者に遡及、強制安全枠組みが免許制に転化しうるという著者解釈、2027 年の州レベル波及予測、そして 6 months to live for open models（155 日前）からの自己参照に限られ、既存ページの補強程度。",
+      "candidate_wiki_path": "concepts/open-weight-bill-push-dec-2026.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-m…\n**Collected:** 2026-12-15T10:14:30.999143+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0"
+    },
+    {
+      "item_id": "<20261214160157.3.1aad0f63bec7bdc7@mg-d0.substack.com>-2",
+      "source": "newsletter",
+      "source_name": "How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "title": "How I AI second segment: How Metaview hit 90% AI adoption company-wide",
+      "url": "https://youtu.be/keqwPfcIDgU",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-how-i-ai-gpt-6-3-astra-review-how-metaview-hit-90-ai-adoption-company-wide.md",
+      "recommended_action": "reference",
+      "reason_ja": "** Metaview は wiki 全体 grep で 0 件だが、メール本文には番組タイトルとスポンサーリンク、chatprd.ai のワークフロー 2 本（カスタム Claude コネクタでの AI 導入データ照会、Slack エージェントによる会議準備自動化）が入っているだけで、面談の内容は YouTube / chatprd.ai 側にあり本文を読了できない（BODY-READING MANDATE 上 take に不可）。AI 導入率 90% の手法は concepts/ai-adoption-org-design.md（68 行）の事例候補として将来 transcripts 処理時に再評価する価値あり。",
+      "candidate_wiki_path": "concepts/ai-adoption-org-design.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** 🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide\n**Collected:** 2026-12-15T10:14:32.689149+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci"
+    },
+    {
+      "item_id": "<20261214160157.3.1aad0f63bec7bdc7@mg-d0.substack.com>-3",
+      "source": "newsletter",
+      "source_name": "How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "title": "Claire Vo (ChatPRD) — author of the GPT-6.3 Astra / Persistent Mode review",
+      "url": "https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-14_lennys-how-i-ai_gpt-6.3-astra-claire-vo-review.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/ に ChatPRD / Claire Vo の実体ページが存在しない（grep 0 件）。25 万行削除・70 サブエージェント運用・Persistent Mode の ON/OFF 運用則といった再現性の高い実践は hermes-s6 / agentic-coding / ai-organization 系ページでも参照価値のある人物情報だが、単発のポッドキャスト出演のみに基づく人物ページ新設は SCHEMA の page threshold に照らして時期尚早。将来の出演・投稿が蓄積してから entities/chatprd-claire-vo.md として起票するのが妥当。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide\nYouTube: https://youtu.be/L5Hz5RimWWY · Spotify: episode 4A48dn46wKMY3nKKCaFYzv\nWorkflows:\n- Automate Front-End QA Testing for a Preview Deployment Using an AI Agent — https://www.chatprd.ai/how-i-ai/workflows/automate-"
+    },
+    {
+      "item_id": "<20261215080616.3.51b054cae892130e@mg2.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "What happens when everyone can talk to the company?",
+      "title": "Vanishing Gradients: multiplayer AI organisation experiment at AI Engineer Sydney",
+      "url": "https://www.vanishinggradients.com/p/what-happens-when-everyone-can-talk",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-15_vanishinggradients_everyone-can-talk-to-the-company.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 本文を読了: AI Engineer Sydney で Brad Morris と参加者＋各自のエージェントに一つの組織を運用させた実験（午前中の終わりに組織が自前のツールを作り始めていた）、Matt Honnibal が Kubernetes で符号エージェントを使った時の気づき、Eleanor Berger との 2 人組織で共有エージェントが個人エージェントより知っていること、74% のモデルが 100% の 5 モデルに勝った件など钩子は魅力的。ただし実質の中身は 12/16 の無料 Lightning Lesson（10 Things People Building Agentic Organizations Told Me）と 1 月の有料 4 時間ワークショップにゲートされており、メール本文は告知中心。entities/hugo-bowne-anderson.md（500 行）・concepts/ai-adoption-org-design.md に最近の活動として日付付き 1 項目追記する reference。",
+      "candidate_wiki_path": "entities/hugo-bowne-anderson.md",
+      "body_excerpt": "# What happens when everyone can talk to the company?\nWhat happens when you give a roomful of people and their AI agents an organisation to run, and the ability to change how it works?\nLast week at AI Engineer Sydney, Brad Morris and I did exactly that. By the end of the morning, the organisation wa"
+    },
+    {
+      "item_id": "<20261214.210835.3225540c@mta26>-1",
+      "source": "newsletter",
+      "source_name": "GPT-6.3 Astra is here, and it builds playable 3D games",
+      "title": "GPT-6.3 Astra playable 3D games (beehiiv promotion, Cloudflare blocked)",
+      "url": "https://link.mail.beehiiv.com/v2/c/63c94b3bbafe973b06e07a85a855c559ce011ab6ee60014b31f265592736a586839e9b3baebe3670eeae9ffbea0169ed05bcfdb6016a1f82aca6b16bca45c4cb6569c695f28631ddc688053693ee82eed8afe0cc113facd3b9d24ec669012f14978c4ef2c15e7ddad2dd9981e0e80427b520444cbadb6ac5f7bf34951a66bff7f7f7c815da7523b892bcf562bc26b215de6efdcf4e5782de2cde448f2ec25ab3/99f9a6d4f726bdbb",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-gpt-6-3-astra-is-here-and-it-builds-playable-3d-games.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 全 20 本の beehiiv tracking URL を代表して Link 1 を解決 → HTTP 200 だが title が Just a moment... の Cloudflare チャレンジで本文 0 段落（per-link 判定のため再試行せずスキップ）。件名 GPT-6.3 Astra builds playable 3D games の主題は concepts/openai/gpt-6-3-astra と entities/openai-astra の GPT-6.3 Astra セクション（native audio+motion、Persistent Mode、AA Index 64、272K 価格クリフ、alignment regression、HN 50857431）で既に厚くカバー済み。専有情報は取得不能であり既存ページの sources にニュースレター 1 行を追記する reference に留める。",
+      "candidate_wiki_path": "concepts/openai/gpt-6-3-astra.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** GPT-6.3 Astra is here, and it builds playable 3D games\n**Collected:** 2026-12-15T10:14:34.276963+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/63c94b3bbafe973b06e07a85a855c559ce011ab6ee60014b31f265592736a586839e9b"
+    },
+    {
+      "item_id": "<20261214134603.3.d36222e202df26cd@mg-d0.substack.com>-batch-noise-1-20",
+      "source": "newsletter",
+      "source_name": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+      "title": "Links 4-20 (Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty)",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-latest-open-artifacts-26-new-deepseek-today-thinking-machines-on-top-and-finally.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Substack UI クロムのまとめスキップ: オーサープロフィール（substack.com/@handle）、like/comment/share ボタン、read-in-app 誘導、app-store リダイレクト、OAuth base64 redirect（宛先メールセッション用の署名付きトークンで外部解決不能）、UUID tracking redirect（同セッション認証必須、解決試みず）。これらの URL はキュレーション済み記事を含まず、記事本文は上記の個別 decision で既に読了済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-m…\n**Collected:** 2026-12-15T10:14:30.999143+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0"
+    },
+    {
+      "item_id": "<20261214160157.3.1aad0f63bec7bdc7@mg-d0.substack.com>-batch-noise-1-20",
+      "source": "newsletter",
+      "source_name": "How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "title": "Links 4-20 (How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide)",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-how-i-ai-gpt-6-3-astra-review-how-metaview-hit-90-ai-adoption-company-wide.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Substack UI クロムのまとめスキップ: オーサープロフィール（substack.com/@handle）、like/comment/share ボタン、read-in-app 誘導、app-store リダイレクト、OAuth base64 redirect（宛先メールセッション用の署名付きトークンで外部解決不能）、UUID tracking redirect（同セッション認証必須、解決試みず）。これらの URL はキュレーション済み記事を含まず、記事本文は上記の個別 decision で既に読了済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** 🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide\n**Collected:** 2026-12-15T10:14:32.689149+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci"
+    },
+    {
+      "item_id": "<20261214.210835.3225540c@mta26>-batch-noise-1-20",
+      "source": "newsletter",
+      "source_name": "GPT-6.3 Astra is here, and it builds playable 3D games",
+      "title": "Links 2-20 (GPT-6.3 Astra is here, and it builds playable 3D games)",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-gpt-6-3-astra-is-here-and-it-builds-playable-3d-games.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Substack UI クロムのまとめスキップ: オーサープロフィール（substack.com/@handle）、like/comment/share ボタン、read-in-app 誘導、app-store リダイレクト、OAuth base64 redirect（宛先メールセッション用の署名付きトークンで外部解決不能）、UUID tracking redirect（同セッション認証必須、解決試みず）。これらの URL はキュレーション済み記事を含まず、記事本文は上記の個別 decision で既に読了済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** GPT-6.3 Astra is here, and it builds playable 3D games\n**Collected:** 2026-12-15T10:14:34.276963+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/63c94b3bbafe973b06e07a85a855c559ce011ab6ee60014b31f265592736a586839e9b"
+    },
+    {
+      "item_id": "<20261214213044.3.eaf8b56f5c799fde@mg-d1.substack.com>-batch-noise-1-14",
+      "source": "newsletter",
+      "source_name": "Is Insurance the Answer?",
+      "title": "Links 1-14 (Is Insurance the Answer?)",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-14-is-insurance-the-answer.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Substack UI クロムのまとめスキップ: オーサープロフィール（substack.com/@handle）、like/comment/share ボタン、read-in-app 誘導、app-store リダイレクト、OAuth base64 redirect（宛先メールセッション用の署名付きトークンで外部解決不能）、UUID tracking redirect（同セッション認証必須、解決試みず）。これらの URL はキュレーション済み記事を含まず、記事本文は上記の個別 decision で既に読了済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-14\n**Subject:** Is Insurance the Answer?\n**Collected:** 2026-12-15T10:14:36.388335+00:00\n**Articles linked:** 14\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuaHlwZXJkaW1lbnNpb25hbC5jby9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ24"
+    },
+    {
+      "item_id": "<20261215080616.3.51b054cae892130e@mg2.substack.com>-batch-noise-1-20",
+      "source": "newsletter",
+      "source_name": "What happens when everyone can talk to the company?",
+      "title": "Links 2-20 (What happens when everyone can talk to the company?)",
+      "url": "",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-15-what-happens-when-everyone-can-talk-to-the-company.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Substack UI クロムのまとめスキップ: オーサープロフィール（substack.com/@handle）、like/comment/share ボタン、read-in-app 誘導、app-store リダイレクト、OAuth base64 redirect（宛先メールセッション用の署名付きトークンで外部解決不能）、UUID tracking redirect（同セッション認証必須、解決試みず）。これらの URL はキュレーション済み記事を含まず、記事本文は上記の個別 decision で既に読了済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-15\n**Subject:** What happens when everyone can talk to the company?\n**Collected:** 2026-12-15T10:14:37.966333+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291cmNl"
+    }
+  ]
+}
