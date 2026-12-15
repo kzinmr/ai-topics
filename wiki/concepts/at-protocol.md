@@ -5,7 +5,7 @@ aliases:
   - at-protocol
   - atproto
 created: 2026-04-25
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - concept
   - protocol
@@ -40,6 +40,10 @@ Until late 2026 everything published on AT Protocol was public and extensively m
 ## dbshare.town: SQLite databases on AT Protocol (Dec 9, 2026)
 
 **dbshare.town** by Alex Garcia is a platform that stores **public SQLite database files directly on your PDS**, with private databases supported through Spaces. A shared database exposes an "Open in Datasette Lite" link that points Datasette at the PDS blob URL — so a SQLite dataset published via AT Protocol becomes queryable through Datasette without any central hosting. Willison's own example shared the NYC squirrel census as a SQLite DB (decoded blob URL stored under his own DID/CID). This is the concrete demonstration that AT Protocol is emerging as a decentralized publishing substrate for structured data, not just social posts — and it stitches together two recurring Willison threads (Datasette, see [[concepts/datasette-llm]]; decentralized protocols).
+
+## AI Dublin Protocol: safety artifacts + AT-Proto auth (Dec 12, 2026)
+
+OpenAI and Anthropic announced the **AI Dublin Protocol**, an open standard for publishing signed, verifiable AI-safety/transparency artifacts on AT-Protocol infrastructure — see [[concepts/ai-dublin-protocol]]. Willison's contemporaneous Datasette Advent posts show the same identity substrate from the developer side: **datasette-auth-atproto** implements "Sign in with Bluesky" (AT-Proto handle as the login identifier, "a lot like OpenAI" per Willison, and **zero setup** versus GitHub/Google OAuth dashboard configuration). Together the two threads mark AT Protocol's expansion from social publishing (Spaces, dbshare.town) into *verifiable institutional attestation* and *commodity authentication*.
 
 ## Related Pages
 

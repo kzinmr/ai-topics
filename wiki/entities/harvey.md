@@ -2,7 +2,7 @@
 title: "Harvey"
 type: entity
 created: 2026-05-08
-updated: 2026-12-10
+updated: 2026-12-15
 tags:
   - security
   - company
@@ -64,6 +64,7 @@ sources:
   - raw/articles/2026-12-08_harvey_building-excel-understanding-for-harveys-agents.md
   - raw/articles/2026-12-08_harvey_building-differentiation-on-harvey.md
   - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
+  - raw/articles/2026-12-15_harvey_how-harvey-uses-harvey-2026.md
 ---
 
 # Harvey
@@ -1187,4 +1188,23 @@ Harvey co-authored **"Full-Stack AI: Building and Evaluating Agentic Products"**
 - **Harvey Tenet**, the company's first legally-native model, was trained in realistic legal environments graded by expert rubrics; on **LAB assignments excluded from training it completed almost twice as many as its base model while keeping inference cost stable** — the report's flagship evidence that the *training layer* (not just prompting/routing) yields gains, mirroring Sierra's Linnaeus/Darwin retrieval-model results.
 
 **Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
+
+## "How Harvey Uses Harvey" 2026 — CLO dogfooding report: agents, Contract Intelligence, model routing (Dec 14, 2026)
+
+Harvey's Chief Legal Officer published the third annual dogfooding report (John LaBarre, Dec 14, 2026). Its value is as a **first-party in-house-legal-department adoption datapoint** — a legal team describing what agentic AI changed about legal *staffing economics*, from inside an AI vendor that is itself the case study.
+
+**The three-phase adoption model.** Phase 1 *Adoption and Trust* (tools available, self-serve exploration) → Phase 2 *Efficiency* (everyone uses AI their own way, uneven) → Phase 3 *Capacity* (Legal Ops coordinates usage, builds a **"golden set of agents"** reflecting multiple lawyers' input on best practice, rolled out at team level). Harvey's legal team is on the Phase 2→3 cusp and is hiring **embedded legal engineers** into the department, mirroring the 250+ legal-engineer customer-success model. Phase 3 thinking reframes the unit of work: not "which of our ten steps can AI speed up" but "blow up the process and rebuild it AI-native."
+
+**Concrete rebuilds with numbers:**
+- **Invention Disclosure Agent** (built by Senior IP Counsel on Agent Builder, run from an "Inventions Hub" Shared Space): engineer's invention-disclosure effort from **~30 minutes to as little as 5 minutes**, disclosure lands in a Vault.
+- **Procurement Legal Agent**: layered playbook review (universal playbook → category playbook → conditional overlays like DPA), retrieves vendor supplemental terms itself, one pass produces tracked-changes redlines for all documents + a material-issues-only risk memo. First pass on complex multi-document deals: **2–4 hours → under 20 minutes**, follow-up cycles **under 10 minutes**.
+- **Contract Intelligence** (Harvey's own legal team was a design partner; ~60% of its lawyers are commercial attorneys): intercepts inbound sales requests, proactively asks the rep for missing context, runs playbooks + an "acceptable contracts" Vault vault for a **first-pass review with redlines and position-explaining comments**. CLO-reported saving: **60–80% of the overall review process** (five lawyer-hours → one to two). Human gate preserved: nothing returns to a sales rep without lawyer review/editing. Currently all SMB + Mid-Market deals run through it; Procurement migrating at publication, entire Commercial Legal team by early 2027.
+
+**Model routing as product philosophy.** The CLO explicitly does not want lawyers choosing models ("we don't want to tell Harvey to use Gemini 3.5 Pro for reformatting but Opus 5 or ChatGPT 5.6 Sol on a deep agentic task") — Harvey's legal-optimized harness auto-routes light tasks to cheap models and mission-critical work to frontier models, with [[entities/fireworks-ai|Harvey Tenet]] once live for post-trained legal tasks and a model selector for manual override. The strategic argument against single-provider buying — "the state of the art is a moving target that no single provider owns for long," so multi-provider routing means the better model "simply shows up" without re-platforming — is a customer-facing restatement of the abstraction-layer moat documented in [[#Multi-Model Routing]] and the [[concepts/inference-provider-wrapper-problem]].
+
+**Staffing: Jevons, not cuts.** Direct answer to the "does AI shrink legal" question: **no headcount reduction so far** — fewer lawyer-hours on first drafts and doc review, more tokens, human time reallocated to judgment/strategy/client work. Harvey-specific caveat: the company doubles roughly every six months, so rising output per lawyer funded a *bigger* legal team (units of work grew faster than per-lawyer capacity); the CLO deliberately declines to generalize — other teams may harvest the same gain as budget absorption, insourcing, or real headcount efficiency. This is the in-house-legal instance of [[concepts/jevons-paradox-token-demand]] and parallels the token-share-up/headcount-flat pattern in [[entities/anyscale]].
+
+**Roadmap mention**: Intake, Horizon Scanning, and the **Fact Graph** for litigation (see [[#Harvey Fact Graph — one evolving fact record for disputes and investigations (Nov 5, 2026)]]) named as the next platform layers beyond Contract Intelligence.
+
+**Source:** [[raw/articles/2026-12-15_harvey_how-harvey-uses-harvey-2026.md]]
 

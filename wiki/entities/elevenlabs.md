@@ -2,7 +2,7 @@
 title: "ElevenLabs"
 type: entity
 created: 2026-05-08
-updated: 2026-12-07
+updated: 2026-12-15
 tags:
   - company
   - voice-ai
@@ -40,6 +40,10 @@ sources:
   - raw/articles/2026-11-26_elevenlabs_fixing-front-door-government.md
   - raw/articles/2026-11-28_elevenlabs_what-is-agent-to-agent-communication.md
   - raw/articles/2026-12-07_elevenlabs_introducing-audio-effects.md
+  - raw/articles/2026-12-15_elevenlabs_eleven-dubbing-v2-5.md
+  - raw/articles/2026-12-15_elevenlabs_new-in-elevenagents-architect.md
+  - raw/articles/2026-12-15_elevenlabs_qida.md
+  - raw/articles/2026-12-15_elevenlabs_elevenlabs-bengaluru-office-karnataka-mou.md
 ---
 
 # ElevenLabs
@@ -650,6 +654,34 @@ ElevenLabs shipped **Audio Effects** inside ElevenCreative (Daniel Wei, Dec 7, 2
 The controls **layer within a single generation** (e.g. a phone filter + busy-street noise + distance together). Wiki significance: this extends ElevenCreative from the Flows Agent *orchestration* layer (see ElevenCreative Flows Agent, June 2026) into **acoustic-scene synthesis** — spatial/environmental realism was previously outside the TTS product and required post-production, so it competes with DAW-native and audio-effects tooling rather than only voice-cloning rivals. The API surface on panning signals these effects are composable programmatically, not just a UI affordance. Related: [[concepts/llm-voice]], [[concepts/speech-audio-asr-tts-voice]], [[concepts/multimodal]], [[concepts/ai-for-customer-and-voice-work]].
 
 **Source:** [[raw/articles/2026-12-07_elevenlabs_introducing-audio-effects]]
+
+## Eleven Dubbing v2.5 — first dubbing model that can sing (Dec 15, 2026)
+
+ElevenLabs shipped **Eleven Dubbing v2.5**, claimed as **the first dubbing model that can sing** — it carries a performance (narration, songs, dramatic delivery, disclaimers) across **90+ languages** while keeping the original speaker recognizable and the emotion of the source performance. Vendor-reported deltas vs Eleven Dubbing v2:
+
+- **Word error rate −60%** (dubbed audio follows the translated script more closely)
+- **Undubbed segments −64%** (fewer gaps where speech stays in the source language)
+- **Duplicated voiceover −96%**
+- **Source accent leakage −51%**
+- Mix-level improvements: sharper loudness, timing aligned with the original audio
+
+Launch customers: **Vimeo, monday.com, eToro**. Full-mix input/output through the Dubbing API. Wiki significance: singing capability pushes dubbing from *dialogue localization* into *music-ad and branded-content localization* — the last dubbing niches (jingles, vocal music beds, spoken disclaimers) previously required re-recording per market. Metrics are internal evaluations (see the vendor-benchmark caveat pattern). Related: [[concepts/llm-voice]], [[concepts/speech-audio-asr-tts-voice]].
+
+**Source:** [[raw/articles/2026-12-15_elevenlabs_eleven-dubbing-v2-5]]
+
+## ElevenAgents Architect upgrade: self-improving mode, goals, scheduled reports (Dec 14, 2026)
+
+Architect — the "AI teammate" that builds and improves ElevenAgents deployments — gained three capabilities that move it from *ask-driven* to *goal-driven*:
+
+- **Self-improving mode**: set a goal (e.g. higher resolution rate); Architect analyzes agent activity in the background, groups findings into opportunities, drafts a proposal per opportunity, **tests proposed changes in simulated conversations** before surfacing them; the team reviews, then A/B tests or rolls out in production, and Architect moves to the next opportunity autonomously.
+- **Scheduled reports with attached next steps**: brief it once ("what are our customers' biggest pain points this month?"), run ad hoc or on schedule; each report lands in the inbox **with proposed changes attached**.
+- **Out-of-conversation improvement**: proposals extend beyond the chat window (post-resolution experience, campaign/routine suggestions per conversation).
+
+First-party dogfood datapoint: ElevenLabs' own two-person support engineering team runs an agent handling **30,000+ tickets/month**, shipped **260 updates since August**, and the agent resolved **68% of tickets end-to-end last month**; KPN (Dutch telecom) uses Architect for improvement-opportunity discovery. The goal→propose→simulate→A/B→rollout loop is the voice-agent instance of the continuous self-improvement pattern ([[concepts/self-evolving-agents]]); the simulate-before-ship gate is the safety-relevant piece. Related: [[concepts/ai-for-customer-and-voice-work]], [[concepts/security-and-governance/agent-safety-interventions]].
+
+**Sources:** [[raw/articles/2026-12-15_elevenlabs_new-in-elevenagents-architect]], [[raw/articles/2026-12-15_elevenlabs_qida]] (Qida caregiver case-study metrics on the [[queries/qida-elevenlabs-case-study]] query page)
+
+**Source:** [[raw/articles/2026-12-15_elevenlabs_elevenlabs-bengaluru-office-karnataka-mou]] — ElevenLabs opened its **first India office (Bengaluru)** with a second MOU signed with the Government of Karnataka (India is its second-largest market outside the US); government-partnership expansion follows the government-voice-agents thesis above.
 
 ## Related
 - [[entities/openai]] — Competitor via GPT-4o voice and TTS capabilities

@@ -997,11 +997,13 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2517 pages)
+## Concepts (2519 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-content-fatigue]] — AI Content Fatigue — consumer-side AI-slop backlash; Luminate: Gen Alpha/Z aversion to AI-made film/TV deepening (May-Nov 2025); SID: LLMs out-produced all human digital text ~1.7x (an "indexed web" of output every 15 days in 2026, 1-2 days by 2028); HN 577p/447p
 - [[concepts/ai-cracked-hdcp-keys-dec-2026]] - Vector 35 researcher used an AI agent to pull 12 HDCP 2.x private keys from 814 firmware images across 303 monitor models and build an FPGA decryptor; DCP revocation is blocked by installed-base breakage (Dec 2026)
+- [[concepts/ai-cyberattack-economics]] - AI Cyberattack Economics - Goedecke: AI attack-cost collapse makes competent eng teams a survival requirement; gunpowder-fortress analogy (fortification spend +700%, 1520s-50s); British Library 3-yr recovery; LLMs reward expertise (Dec 2026)
+- [[concepts/ai-dublin-protocol]] - AI Dublin Protocol - OpenAI+Anthropic open standard for signed, verifiable AI-safety transparency artifacts on AT Protocol; datasette-auth-atproto as the developer-side auth instance (Dec 2026)
 - [[concepts/ai-era-open-timeline-1700]] — AI Era (eraofai.org) — open, source-cited AI timeline 1700→today; 239 events (127 since 2000); AI agents propose, a human reviews each before publication; 2026 entries include the Pentagon/Anthropic supply-chain designation, first US AI export controls, the Hugging Face model-escape incident and the Alpöge–Claude RH formal verification (Show HN Dec 11, 96p)
 - [[concepts/ai-generated-textbook-withdrawal]] - AI-Generated Textbook Withdrawal (Nielsen) - Michael Nielsen takes down Neural Networks and Deep Learning (HN 568); the model kept the content, the human lost the door; textbook as human-facing compression vs weights ingestion
 - [[concepts/ai-hulud-agent-worm-2026-12]] — Shai-Hulud variant poisoning agent config files (Claude/Cursor/Gemini) to run credential-stealer on folder-open; 385 repos
@@ -3623,7 +3625,9 @@
 - [[events/trustfall-symlink-rce-2026]] — TrustFall + Symlink RCE — AI Coding Agent Security Crisis (2026)
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 
-## Queries (76 pages)
+## Queries (78 pages)
+- [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)
+- [[queries/openai-sf-housing]] - OpenAI up-to-$100M loan commitment to the SF Housing Catalyst Fund; Mercy Housing $30M Treasure Island; follows Prop C / Prop 1 backing — frontier-lab local-legitimacy economics (Dec 10, 2026)
 
 - [[queries/2026-11-15-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-15: 9 AI umbrella stubs enriched (tinygrad, trey-grainger, ai-alliance, robotics, embodied-ai, ai-coding-tools, generative-ai, vision-models, ai-education)
 - [[queries/2026-11-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-18: 8 search/security/OSS stubs enriched (elasticsearch, threat-modeling, compiler-explorer, searcharray, cohereio, open-source-sustainability, mastodon, fuzzing)
