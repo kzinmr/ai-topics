@@ -1,4 +1,28 @@
 # Wiki Log
+## [2026-12-15] watchdog | auto-fix — graph-analysis generator repaired (os.walk + resolver)
+
+### Verified clean (no action needed)
+- index.md: 0 pipe-prefix / 0 line-number / 0 triple-bracket; `validate_index.py` clean (3706 lines)
+- Pipeline watchdog: no alerts (report 5.6h old)
+- wiki_health.py: orphan_count 0, skeleton_entities 0, all L2 frontmatter fields present except minor gaps (8 missing `type`, 33 `created`, 1 `updated` — legacy)
+- 2026-12-11 report claims all resolved upstream: 68 empty `[[]]` refs → 0, 25 bare `agent-evaluation` → 0, `queries/2026-10-04-uncommitted-wip-snapshot` deleted in b8d4778b5, 9 "missing hub pages" have zero live wikilink refs (report overcounted; creation would violate no-new-pages rule → needs human)
+
+### Auto-fixed
+- `scripts/wiki_graph_analysis_weekly.py` (recommendation #1 of the 2026-12-11 adjudicated report):
+  - `os.listdir` → `os.walk` in page scan + duplicate scan (subdir pages were invisible: L2 count 3054 → 3685)
+  - broken-link resolver now honors dir-hubs, `<slug>/_index`, `<slug>/index`; skips `status: redirect` stubs
+  - index reconciliation normalizes `/_index` and `/index` slugs
+  - A/B verified: false "stale index entries" 630 → 0, broken links 6160 → 3407, matching last week's manual adjudication
+- Quadruple-bracket (`[[[[`) corruption scan: only 3 hits, all inside log archives quoting the corruption itself — not page corruption
+
+### Residual (needs human)
+- ~2,300 unique genuinely-missing link targets (~3.3k refs) — high-frequency ones (`entities/swyx`, `entities/sourcegraph`, `entities/google-deepmind`, `concepts/quantization`, `concepts/reasoning`, `concepts/diffusion` …) need aliasing to existing hubs or page creation
+- 471 orphan pages (467 content-rich) — hub-linking per 2026-12-11 report recommendation #3
+- 2,524 stale >90d pages — dedicated stale-skeleton review recommended
+- `concepts/harness-engineering/context-engineering` unreferenced in index.md (top-level orphan, 6 bare refs)
+
+COST: graph generator fix commit f952dfeca
+
 ## [2026-12-15] trending-topics — 3 new concept pages (OpenAI Skydive, Gemini Agent, AI Content Fatigue) + 3 raws; report
 
 
