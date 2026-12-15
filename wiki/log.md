@@ -1,4 +1,6 @@
 # Wiki Log
+## [2026-12-15] trending-topics — 3 new concept pages (OpenAI Skydive, Gemini Agent, AI Content Fatigue) + 3 raws; report
+
 
 ## [2026-12-15] ingest | newsletter-wiki-ingest 20261215T101439Z — Interconnects #26, How I AI, Dean Ball insurance
 
