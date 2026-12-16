@@ -135,6 +135,14 @@ Datasette Advent Day 8 introduced (via a video walkthrough) the **Datasette 1.0 
 
 Source: raw/articles/simonwillison-net-2026-dec-8-the-datasette-json-api--dfd26292.md
 
+### Sandboxed code execution on Fly Sprites (Advent Day 15, Dec 15, 2026)
+
+Willison published the sandboxing leg of Datasette Advent: **`datasette-agent-sandbox` 0.1a0** (a plugin that defines the sandbox interface Datasette Agent uses for executing model-written code) and **`datasette-agent-sandbox-sprites` 0.1a0** (a backend that runs that code inside **Fly Sprites**, Fly.io's on-demand disposable micro-VMs). The split keeps the execution substrate pluggable — a self-hosted backend and a rented-VM backend can sit behind the same interface — and is the small-OSS counterpart to the managed-sandbox vendors (see [[concepts/agent-sandbox-patterns]], which classifies this as the managed-SaaS form of "isolate the tool").
+
+Shipped the same day: **`datasette-secrets` 0.3a1**, the encrypted per-user secrets store that supplies credentials a sandboxed agent must never hold. Releasing the two together makes the control-plane / zero-secret split explicit inside a plugin architecture rather than a bespoke service. Also in the same window: **datasette 1.0a49** (Dec 16) — column-to-table extraction, a new API explorer, and a permission-check debugger that records the 200 most recent permission checks and marks checks "used" when they gate a real user action, with a new `request_permission_checks()` hook for plugins.
+
+Source: raw/articles/simonwillison.net--2026-dec-15-datasette-secrets--91774060.md · raw/articles/simonwillison.net--2026-dec-16-datasette--800a7211.md (Fly Sprites posts: simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/, …/datasette-agent-sandbox/, …/datasette-agent-sandbox-sprites/ — not yet scraped)
+
 ## Related
 
 - [[entities/datasette-llm-limits]] — Datasette LLM Limits

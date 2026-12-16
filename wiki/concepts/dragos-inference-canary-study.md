@@ -24,6 +24,7 @@ related:
   - concepts/fireworks-notion-transcript-breach
   - concepts/sglang-cross-request-kv-cache-exposure
   - concepts/prompt-injection
+  - concepts/agentic-attack-platforms
 ---
 
 # Dragos Inference Canary Study (2026)
@@ -81,3 +82,4 @@ Key framing: *"where your prompts go is a decision, and if you don't make it, th
 - [[entities/openrouter]] — router at the center of the marketplace model this study indicts
 - [[concepts/prompt-injection]] — agents exfiltrating credentials they can read
 - [[concepts/agent-trust-boundary-violations]] — adjacent failure-mode catalog
+- [[concepts/agentic-attack-platforms]] — the ARTEX-class tooling this study caught in its CloudTrail telemetry

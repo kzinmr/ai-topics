@@ -1,7 +1,7 @@
 ---
 title: "Agent Sandbox Patterns (Isolate-the-Tool vs Isolate-the-Agent)"
 created: 2026-08-29
-updated: 2026-11-14
+updated: 2026-12-16
 type: concept
 tags: [concept, ai-agents, agent-safety, sandbox, isolation, security, infrastructure]
 sources:
@@ -9,6 +9,7 @@ sources:
   - raw/articles/2026-10-16_mlejva_sandboxes-are-dead.md
   - raw/articles/martinalderson.com--posts-interesting-systemd-features--ef189b6f.md
   - raw/articles/2026-11-14_frontier.replit_sandbox-engine-microvms-part-1.md
+  - raw/articles/simonwillison.net--2026-dec-15-datasette-secrets--91774060.md
 confidence: high
 ---
 # Agent Sandbox Patterns
@@ -27,6 +28,16 @@ A taxonomy for isolating an AI agent that can **execute arbitrary code**, drawn 
 | Deploy count | One service | Three (sandbox + control plane + backend) |
 
 Browser Use started with Pattern 1 and **migrated to Pattern 2**. The motivating pain under Pattern 1: the agent loop shared a process with the REST API — a redeploy killed all running agents, and a memory-hungry agent slowed the API. Two fundamentally different workloads in one process.
+
+## Pattern 3 variant: rent a disposable micro-VM per agent session (Fly Sprites, Dec 2026)
+
+Simon Willison's Datasette Advent Day 15 shipped **`datasette-agent-sandbox` 0.1a0** and **`datasette-agent-sandbox-sprites` 0.1a0** — a plugin split that makes the *execution substrate* a swappable backend for Datasette Agent's code-execution tool: a generic sandbox interface plus a concrete implementation backed by **Fly Sprites**, Fly.io's on-demand disposable micro-VM product. The pattern is a **third point on the spectrum** between the two above: the *tool* is isolated (Pattern 1's shape — the agent loop stays in the Datasette process) but the isolation is delivered by a **third-party per-session micro-VM** rather than a self-hosted container, and the VM is **disposable per session** rather than pooled.
+
+Why this matters for the taxonomy:
+
+- It is the **managed-SaaS form** of Pattern 1 — the same "call the sandbox over HTTP" contract, with the operator's remaining exposure (host kernel, host network, host secrets) outsourced to the provider. This is exactly the trade the self-hosted crowd is trying to avoid, and the reason Pattern 2's zero-secret control plane exists.
+- Substrate choice is becoming **pluggable**: gVisor / Firecracker microVMs / Kata / Monty-style in-process interpreters / Fly Sprites-style rented VMs are converging on the same interface shape, which is what lets an OSS project ship two 0.1-alpha plugins to swap between them. See [[concepts/sandbox]], [[concepts/infrastructure-level-sandbox]], [[concepts/modal-sandboxes]], [[concepts/monty-sandbox]].
+- **Credential scoping is still the open problem.** Willison shipped **`datasette-secrets` 0.3a1** the same day — encrypted per-user secrets storage for Datasette, the credential-holding side that a sandboxed agent must not be able to read. The pairing (sandbox plugin + secrets plugin, same day) is Pattern 2's control-plane split re-appearing inside a plugin architecture, even when the agent loop itself is unsandboxed.
 
 ## Pattern 2 anatomy (control-plane model)
 

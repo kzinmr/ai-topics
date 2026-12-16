@@ -6,7 +6,7 @@ aliases:
   - geohot
   - tomcr00se
 created: 2026-04-25
-updated: 2026-12-01
+updated: 2026-12-16
 tags:
   - entity
   - person
@@ -29,6 +29,7 @@ sources:
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-29-dario-amodei-html--b480a4e8.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-30-ai-is-smarter-than-me-html--465b7be7.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-01-get-in-losers-were-building-ai--e4fd0478.md
+  - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md
 ---
 
 # George Hotz
@@ -128,6 +129,7 @@ Hotz had a brief 12-week internship at **Twitter** in late 2022, joining to fix 
 | **2026 (Nov 18)** | Publishes "My Empire of Sunshine and Roses / the singularity is nearer" — the coda to the four-essay November arc: differential history via counterfactuals, critique of the OpenAI ad, "Nature did not collapse to a singleton" + agent-swarm exponential-cost argument, and a positive vision of millions of independent power centers with no central planner. |
 | **2026 (Nov 23)** | Publishes "the singularity is nearer (slopcore)" — declares the **orthogonality thesis "hogwash"** and the "naive doomer a fool"; anti-regulation demand for 10,000+ GPUs in private hands; multi-polar accelerationism ("a plurality of AIs"); "slop core" cultural critique of despising-yet-consuming AI output; claims **GPT-6.2 micro-programming better than him** for the first time. |
 | **2026 (Nov 29)** | Publishes "the singularity is nearer (anti-singleton polemic)" — file name `dario-amodei.html`, i.e. a direct reply to [[entities/anthropic|Anthropic]] CEO Dario Amodei's safety argument. Narrows AI's *only* catastrophic path to a **singleton** (one entity stronger than everyone else combined) or an offense-over-defense reality; makes believing "the average actor is good / yin-yang balance" the ethical precondition ("If you don't believe that, we are doomed no matter what; no point building your fascist world"); concludes **more sovereign entities is better**, life's mission is a good world for children "be they carbon or silicon based", and the singularity is coming — "don't panic. Think long term." |
+| **2026 (Dec 15)** | Publishes "the singularity is nearer (**technofeudalism**)" — the settlement essay of the November arc: a five-empire map (EA, the "Elonian empire", distributed hacker culture, China, the dependent rest), an explicitly optimistic read of the politics, the American empire "splitting in two vaguely along the party lines", Anthropic lobbying as possibly "the straw that breaks the camel's back" for lobbying itself, and the "US dollar is the second most popular cryptocurrency" currency-as-empire aside. See [[entities/geohot-github-io]] for the full breakdown. |
 
 ---
 
@@ -380,6 +382,23 @@ Same-day follow-up clarifying the Nov 30 post after it "got a lot of traction" (
 
 Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-12-01-get-in-losers-were-building-ai--e4fd0478.md]]
 
+### the singularity is nearer — "technofeudalism" (Dec 15, 2026)
+
+The eighth entry in the series and the **settlement essay** the November arc was building toward: the anti-singleton polemic (Nov 29) established that a singleton is contingent, not destiny; this one describes the **multipolar order that actually forms**. Full breakdown: [[entities/geohot-github-io]].
+
+Opens by deflating the question — *"Well, what did you think the singularity would feel like?"* — over a tomcr00se lyric about having everything you ever wanted. Then maps **five empires**: **EA** (guaranteed a seat at the geopolitical table, "not tolerant of others", but monotheistic certainty is not new — "There's been a religion like this for millennia"), the **Elonian empire** ("Elon first" as evidenced by the lack of open source, yet "they play fair and seem to genuinely want progress", preferring the lead but not "fighting dirty to slow others down"), **hacker culture** (a *distributed* empire "as it has since the birth of computers" — "You may stop this individual, but you can't stop us all"; it survives because **enough of the other empires want these people to continue to exist**; "I live here. Hello."), **China** ("going nowhere", neighbours must (re)pick sides, "the century of humiliation is over"), and **the rest of the world** (choosing between empires, "retaining some sovereignty but still dependent").
+
+New positions worth recording:
+
+- **Explicit political optimism**: "I'm actually pretty optimistic about how the political landscape from this is going to shake out," with the specific bet that **the Anthropic lobbying situation may be "the straw that breaks the camel's back" for lobbying in general** — a decade's shift from soft power to hard power, "the illusion of anything like the current American democracy representing us is over."
+- **The American empire splits in two**, "vaguely along the party lines" — which makes the whole arrangement "basically the current status quo" minus the unity illusion.
+- **Currency-as-empire aside**: China's economic maxim is "money comes into China, not out" (hence Beijing's reluctance over NVIDIA GPUs) — "You send us valuable money and we send you manufactured crap"; the US maxim is the reverse — "fake pieces of paper that cost us nothing to print while you send us valuable stuff." Kicker: **"The US dollar is the second most popular cryptocurrency."**
+- **Two speculative tails**: a fully AI-controlled **autonomous state** can survive if it is enough of an ally and not enough of a threat; and the **libertarians** may finally get "a machine that can coordinate their resources well enough to form a physical state", with the **"Malfoid trend"** cited as grounds for hope (in framing he concedes the post cannot explain).
+
+Continuity: this is the **positive-sociology complement** to the Nov 17–18 empire essays and the Nov 29 creed — plural power centres persisting through mutual usefulness rather than virtue, with hacker culture's survival guaranteed structurally rather than morally. Pairs with [[concepts/moloch-multipolar-trap]] and [[concepts/technological-singularity]].
+
+Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md]]
+
 ## Key Writings & Tweets
 
 ### Blog: "the singularity is nearer" (geohot.github.io)
@@ -436,6 +455,17 @@ Notable posts include:
 ### Twitter/X Presence
 
 Hotz is active on X/Twitter as @realgeorgehotz, posting frequently about tinygrad, AI infrastructure, open-source philosophy, and contrarian political commentary.
+
+### Technofeudalism: the five-empire map (Dec 15, 2026)
+
+Coda to the November "singularity is nearer" arc (First Strike → My Empire of Dirt → Sunshine and Roses → slopcore → anti-singleton polemic). Where the earlier essays argued *against* a singleton, this one argues about **what replaces it**. Full text analysis: [[entities/geohot-github-io]]. Core claims:
+
+- Five empires share the post-singularity table: **EA** (intolerant but historically ordinary — "there's been a religion like this for millennia"), the **Elonian empire** ("Elon first", no open source, but "plays fair" and produces wealth for others), **hacker culture** (a *distributed* empire that survives because enough other empires want it to exist — "I live here. Hello."), **China** ("the century of humiliation is over"), and **the dependent rest** that picks sides while keeping nominal sovereignty.
+- The **American empire splits in two** along party lines, yielding "basically the current status quo" minus the democratic illusion. His one concrete political bet: **Anthropic's lobbying may be the straw that breaks lobbying's back**.
+- **Currency as empire**: China's maxim ("money comes into China, not out") vs the US's ("fake pieces of paper that cost us nothing to print") — hence Beijing's reluctance over NVIDIA GPUs; "The US dollar is the second most popular cryptocurrency."
+- Optimistic register, explicitly stated; plus two speculative tails — a survivable **AI-controlled autonomous state**, and libertarians finally getting **a machine that coordinates their resources into a physical state** (via the "Malfoid trend").
+
+Reads as applied [[concepts/moloch-multipolar-trap]]: plural power centres held in place not by goodwill but by mutual usefulness. Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md`
 
 ---
 

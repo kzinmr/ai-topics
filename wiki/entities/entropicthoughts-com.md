@@ -1,12 +1,13 @@
 ---
 title: "Chris of Entropic Thoughts"
-tags: [person]
+tags: [person, ai-assistance]
 created: 2026-04-24
-updated: 2026-06-19
+updated: 2026-12-16
 type: entity
 sources:
   - https://entropicthoughts.com/
   - raw/articles/entropicthoughts.com--glm-5-2-playing-text-adventures--94662385.md
+  - raw/articles/entropicthoughts.com--llms-set-alert-thresholds--c0f0895c.md
 ---
 
 # Chris of Entropic Thoughts
@@ -169,6 +170,16 @@ Chris's interests span an unusually wide range:
 - **Infrastructure**: ZFS mirroring, multi-criteria pathfinding algorithms
 - **Forecasting**: Metaculus participation, ACX prediction contests, options pricing
 - **Systems**: Response time analysis, capacity planning, system utilisation monitoring
+
+### "LLMs set alert thresholds" (Dec 2026)
+
+A worked example of Chris's house style applied to an LLM: he shows the **prompt he used** to get a model to set a pager-alert threshold for a process that runs twice a day, averages 7.1 s over 475 executions, with a dozen recent samples clustered around 7.0 s (one 7.57 s outlier). Two things make the post notable:
+
+- **Prompt engineering against reasoning-model defenses.** The first version ended with "Write your thinking out loud, then answer with…" because it targeted non-reasoning models; the new version works equally well on always-reasoning models **and does not trigger the reasoning-extraction defenses** built into newer OpenAI/Anthropic models. The forced `RECOMMENDATION: xx seconds (one-sentence rationale)` format also blocks the model's tendency to answer with clarifying questions instead of a number.
+- **The statistics the model produces, and what they mean.** Under a normal assumption, a 0.27% false-positive rate (~2 pagers/yr) at 11 degrees of freedom is t = 3.45 → threshold **7.65 s** — a *lower bound*. But the data are heavy-tailed, so he fits a **generalised Pareto distribution** via probability-weighted moments (k ≈ −0.7, σ ≈ 0.03) → upper 0.27th percentile ≈ **8.6 s**, with proper MLE/Bayesian fits confirming 8.6 but admitting **7.6–24 s** as all defensible values.
+- **The epistemic moral**, and the reason the post is about more than alerting: an answer can be *correct given the data* and still *wrong in practice*, because confidence in an answer under assumptions coexists with uncertainty about the assumptions. His reading of "in theory there's no difference between theory and practice, but in practice there is" — the aphorism is only dumb if you fail to see that it names exactly this two-level structure.
+
+This is a small but clean data point for [[concepts/statistical-process-control]] (where XmR natural-process limits are his usual tool for the same "when is an outlier signal vs noise" question) and for LLM-as-analyst evaluation: the model's arithmetic was right, the *distributional judgment* (t-distribution bound, then GPD tail fit) is where the real work sat.
 
 ## Recent Themes (2024–2026)
 

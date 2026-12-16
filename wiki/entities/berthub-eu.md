@@ -2,7 +2,7 @@
 title: Bert Hubert
 type: entity
 created: 2026-04-10
-updated: 2026-08-04
+updated: 2026-12-16
 tags:
   - person
   - blogger
@@ -14,6 +14,7 @@ sources:
   - raw/articles/berthub.eu--articles-posts-ai-voor-wie-erover-gaat--4bd1470e.md
   - raw/articles/berthub.eu--articles-posts-ai-for-decision-makers--50c2a644.md
   - raw/articles/berthub.eu--articles-posts-digitale-autonomie-2-0-surf-privacy-security--5620d737.md
+  - raw/articles/berthub.eu--articles-posts-it-ai-en-digitale-autonomie--3d681836.md
 ---
 
 
@@ -101,6 +102,16 @@ Bert Hubert serves as a part-time technical AI policy advisor to Dutch governmen
 
 **Recommendation:** Most organizations face no real urgency — "AI will still be there next year." Wait for legal clarity (AI Act enforcement, lawsuit outcomes), learn from early adopters' mistakes, and define concrete metrics before any deployment. The AI bubble may burst, making sudden dependency ruinously expensive.
 
+### "IT, gehacked worden via AI, digitale autonomie" (Dec 15, 2026)
+
+Hubert's December essay fuses his [[concepts/lean-software]] thesis, his digital-sovereignty critique, and the new [[concepts/agentic-attack-platforms]] threat into a single argument aimed at the Dutch government:
+
+- **The premise**: "Everyone is getting hacked left and right, even by AI that isn't even all that good. Because the AI-hacker has enormous time to hack, and always finds a hole." That week DigiD (Dutch government auth) was down for whole day-parts "and it isn't even remarkable"; overnight the email of nine ministries went down "and nobody talks about it."
+- **The digital-autonomy contradiction** (quoting Rick Pastoor): you cannot pursue digital autonomy when you do not even have control over your *existing* IT — you cannot replace systems you cannot keep running safely. Hubert's own reply to Pastoor names the root causes at DigiD: wrong steering, too little knowledge, excessive outsourcing, no grip. The government's new *routekaart digitale autonomie* is "excellently designed" but consists mostly of plans to make plans in 2028.
+- **What to do** (decades-old generic advice, restated as emergency): truly inventory what software runs where; turn things off ("what you don't run doesn't get hacked"); anything unmonitored for months must go or be managed; scan everything with the best tools — "you will immediately find thousands of holes"; stop buying from repeatedly-leaky suppliers (Citrix, Fortinet, Ivanti). He contrasts the UK, where PM Burnham speaks about it regularly and large-scale software scans have already closed mountains of vulnerabilities.
+- **What not to do**: publish more roadmaps; produce long reports that appear heavily censored a year later; and above all **do not free up hundreds of millions for new AI applications that get stacked on top of the already-leaky pile**. His prediction, verbatim in spirit: "otherwise I predict we will be completely hacked before a single AI project makes government more effective."
+- **Timing hook**: a Tweede Kamer committee debate on AI's consequences for competitiveness and national security was scheduled for Dec 16 at 15:00; Hubert's ask is that it address how hard government must work "to get off the IT again" in order to keep AI-hackers at bay.
+
 ## Key Quotes
 
 > *"The cloud is not a chemical plant."*
@@ -117,6 +128,7 @@ Bert Hubert serves as a part-time technical AI policy advisor to Dutch governmen
 
 - [[concepts/powerdns]] — Open-source DNS software Bert founded in 1999
 - [[concepts/lean-software]] — Software minimalism as security strategy
+- [[concepts/agentic-attack-platforms]] — the ARTEX-class threat framing his Dec 2026 IT-hygiene argument
 
 ## Sources
 

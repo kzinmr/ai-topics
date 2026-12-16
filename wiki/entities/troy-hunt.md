@@ -3,8 +3,9 @@ title: "Troy Hunt"
 tags: [person]
 sources:
   - raw/articles/troyhunt.com--weekly-update-528--1249e07d.md
+  - raw/articles/troyhunt.com--introducing-pwned-rewind-your-data-breach-history-in-review--28ca03b7.md
 created: 2026-04-24
-updated: 2026-11-23
+updated: 2026-12-16
 type: entity
 ---
 
@@ -160,6 +161,8 @@ His teaching philosophy is **offensive-first**: understand how attacks work befo
 ## Recent Themes (2024–2026)
 
 - **HIBP "AI/SI first" operating policy (Oct 2026)**: Weekly Update 526 — "Building HIBP AI/SI First" — announced a shift in HIBP's operating priorities toward AI / security-intelligence work. Only the title was captured by the RSS scrape (body not extracted); concrete technical claims pending a re-fetch of [krebsonsecurity-adjacent weekly post](https://www.troyhunt.com/). Consistent with his existing "AI as transformative tool, not replacement" stance (see [[#AI as Transformative Tool, Not Replacement]]).
+
+- **Pwned Rewind (Dec 16, 2026)**: shipped a Spotify-Wrapped-style breach-history timeline as an exploratory side project, built entirely with GitHub Copilot on **Astra 6.3** and open-sourced. The engineering substance is the privacy handoff — breach lists passed as **partial hashes, base64-encoded, after the URL hash fragment**, so no email address reaches the Rewind app and the list never hits a server; Rewind itself is a **static Cloudflare Pages site** that joins the encoded payload against the full HIBP API breach list client-side. Sensitive breaches are filtered at render time even if hand-injected into a URL. See [[concepts/have-i-been-pwned]] for the full pattern writeup.
 
 - **Privacy ethics**: Universal privacy rights, even for morally stigmatized populations
 - **Breach verification**: Transparent methodology for validating and attributing breach data

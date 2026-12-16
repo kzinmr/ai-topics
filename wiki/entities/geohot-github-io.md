@@ -3,7 +3,7 @@ title: "George Hotz (geohot)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-12-01
+updated: 2026-12-16
 type: entity
 ---
 
@@ -118,6 +118,31 @@ Two consecutive geohot posts, both high-signal HN stories, mark a personal and p
 
 Both are consistent with geohot's long-standing open-weights / anti-export-control / anti-centralization stance. Raw: `raw/articles/2026-11-30_geohot-ai-is-now-smarter-than-me.md`, `raw/articles/2026-12-01_geohot-get-in-losers-were-building-ai.md`.
 
+## "Technofeudalism" (Dec 15, 2026)
+
+Published under the file name `technofeudalism.html` but titled **"the singularity is nearer"** — geohot's standing blog title, now a running series. Subtitle epigraph is a tomcr00se lyric ("You can have everything you ever wanted"). It is the **geopolitical settlement essay** the November arc ([[entities/george-hotz|george-hotz]] Timeline: First Strike → My Empire of Dirt → Sunshine and Roses → anti-singleton polemic) had been building toward: not *whether* a singleton forms, but **which empires share the table**.
+
+His opening move re-frames the singularity question itself: *"Well, what did you think the singularity would feel like?"* — not a robot apocalypse, but the ordinary dissolution of everything previously worth working for.
+
+The five empires he maps:
+
+| Empire | Character (Hotz's account) |
+|---|---|
+| **EA / effective altruism** | "Will have a seat at the global geopolitical table, and they are not tolerant of others." Their monotheistic certainty ("the only righteous and true path") does not mean world takeover — "there's been a religion like this for millennia." |
+| **The Elonian empire** | "Elon first" — evidenced by the lack of open source — but "they play fair and seem to genuinely want progress." Wants the lead, "won't fight dirty to slow others down," and produces wealth for others through its products. |
+| **Hacker culture** | A **distributed empire**, as it has been since the birth of computers: "You may stop this individual, but you can't stop us all." Needs constant defence ("you can never grow complacent"), and survives because **enough of the other empires want these people to continue to exist**. "I live here. Hello." |
+| **The Chinese empire** | "Going nowhere"; neighbours must (re)pick sides. Immense material wealth, huge trading partner; "the century of humiliation is over." |
+| **The rest of the world** | Chooses between empires, "retaining some sovereignty but still dependent." |
+
+Two structural observations carry the political content:
+
+- **American empire splits in two** "vaguely along the party lines," producing "basically the current status quo" minus the illusion of unity. He is **explicitly optimistic about how the politics shakes out**, and floats the idea that the **Anthropic lobbying situation may be "the straw that breaks the camel's back" for lobbying in general** — a decade's drift from soft power to hard power, "the illusion of anything like the current American democracy representing us is over."
+- **The currency-as-empire aside**: the Chinese maxim is "money comes into China, not out" (hence the government's reluctance over NVIDIA GPUs) — "you send us valuable money and we send you manufactured crap"; the US maxim reverses it — "fake pieces of paper that cost us nothing to print while you send us valuable stuff." His kicker: **"The US dollar is the second most popular cryptocurrency."** (Compare his June 2026 "Prices Can't Go Down" in [[concepts/ai-industry-economics]].)
+
+Two speculative tails: a **fully AI-controlled autonomous state** can survive if it is ally-enough and threat-enough-not, and the **libertarians** may finally get "a machine that can coordinate their resources well enough to form a physical state" — crediting the "Malfoid trend" as grounds for hope, in a framing he says is beyond what the post can explain.
+
+Continuity: the empire taxonomy is the positive-sociology counterpart to his anti-singleton polemic (Nov 29) — plural power centres, with hacker culture's persistence guaranteed not by virtue but by being **useful to several masters at once**. Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md`
+
 
 ## Related
 
@@ -125,6 +150,7 @@ Both are consistent with geohot's long-standing open-weights / anti-export-contr
 - [[entities/grant-slatton]] — AI alignment and technocapital; contrasting views on AI governance and open-source
 - [[entities/jayden-milne]] — AI culture and society; Hotz is more infrastructure-focused, Milne more culture-focused
 - [[concepts/deep-learning]] — Minimalist deep learning framework-  — Rich Sutton's essay that heavily influences Hotz's philosophy
+- [[concepts/moloch-multipolar-trap]] — the coordination-failure frame his "empire" taxonomy is arguing against
 
 ## Sources
 

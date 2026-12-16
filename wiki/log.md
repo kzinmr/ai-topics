@@ -1,5 +1,32 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-16] watchdog | auto-fix: commit blog-ingest run 20261216T100039Z (truncated-output recovery)
+
+### Context
+Pipeline watchdog alert `blog chain broken: triage_ok_but_wiki_ingest_failed`. Root cause (two-stage, both **Class 4 output-truncation**, cf. `wiki-watchdog-auto-fix/references/watchdog-session-2026-11-14-truncated-ingest-and-dedup.md`):
+- `blog-ingest` (1bf4c6492c1e @10:00) did all the work — 42 collected, 17 raws saved, 1 new concept + 8 enrichments, index.md refreshed — then hit `RuntimeError: Response truncated due to output length limit` before `log.md` append + commit/push.
+- `blog-wiki-ingest` (9a7d1e3c4b20 @10:46) then died the same way while improvising around a pre-run parse error (`ok:false, failed to parse JSON response from blog-triage output`).
+
+### Verification before acting (no blind commit)
+- `triage_latest.json` run_id == current ingest run (`20261216T100039Z`) ⇒ triage genuinely ran & was consumed. Triage report itself was committed at `daa45b4d9` (2 takes, 3 refs, 14 skips).
+- The 2 triage **takes** were both applied earlier: Beal-conjecture/OpenAI batch landed via hot-post commit `342e09c4c`; Ed Zitron SkyVault was triage-skipped for low AI signal (raw kept for `dreaming`). ⇒ **no re-ingest needed** (Class-2c APPLY not triggered).
+- New concept `concepts/agentic-attack-platforms.md` passed the gate: complete frontmatter, 11 `[[wikilinks]]`, 65 lines, all 9 tags present in SCHEMA.md, `sources` populated, and already registered in `index.md` (ingest had committed the index line before truncating — no orphan registration required).
+- Every untracked raw article is referenced by a committed wiki page or a staged wiki edit (`grep` over `git diff` + `git show`), or is an explicitly triage-skipped source retained for `dreaming` consolidation.
+
+### Actions
+- Staged **only** `wiki/` files owned by this run: 10 modified L2 pages, 1 new concept page, 43 raw articles + 5 raw newsletters. Left the 8 dirty `config/hermes/skills/**` files (other jobs' skill WIP) and `scripts/hierarchy_report.json` untouched — scope discipline, no `git add -A`.
+- No other auto-fix was needed. Verified-clean baseline: `index.md` 3,720 lines, `validate_index.py` exit 0, pipe-prefix / line-number / triple-bracket / double-pipe = 0; L2 `^\|- [[` scan (entities+concepts) = 0; no-frontmatter scan (entities, concepts, comparisons, events, queries) = 0; orphan `### 2026-` timestamp lines in log.md = 0; tag audit = 0.
+
+### Notes / follow-ups
+- `wiki_watchdog_fix_context.py` `wiki_snapshot` counts (entities 984 / concepts 1,909) are **filesystem** counts, not index-line counts — do not "reconcile" index headers against them.
+- Weekly graph report `2026-12-11` items (9 missing hub pages ≈110 refs, top-20 orphan hub-linking, stale-skeleton bulk, generator `os.walk()` fix) remain deferred to the Friday `wiki-graph-analysis` job / human — see NEEDS-HUMAN section of the watchdog report.
+- Header-at-line-1 re-verified after this prepend per the self-reburial rule (fixer runs LAST).
+
+---
+
 ## [2026-12-16] trending-topics (12:00 UTC)
 
 7 new concept pages + 6 appends + 9 raw articles from the Dec 16 HN/blog sweep.
@@ -407,7 +434,6 @@ Dropped as sibling-covered: OpenAI abc/Schanuel/odd-zeta PDFs (openai-math-prepr
 - Index Concepts 2494 -> 2497.
 
 
-_Log of all wiki changes. Newest entries at top._
 
 
 ## [2026-12-14] dreaming wiki-ingest | 503 upstream recovery — Pattern E, 2 enrichments
