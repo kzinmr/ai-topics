@@ -3,7 +3,7 @@ title: "Brian Krebs"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-06-02
+updated: 2026-12-16
 type: entity
 ---
 
@@ -130,6 +130,12 @@ His coverage of the Kimwolf story revealed how botnet operators were tunneling t
 - 2016: Survived 620 Gbps DDoS attacks, among the largest ever recorded against a single target
 - Consistently breaks stories before major outlets — his investigative methodology has become a model for security journalism
 - Named among the most influential voices in cybersecurity by multiple industry publications
+
+## AI Attack Tools are Making Margin Calls on Tech Debt (Dec 2026)
+
+Krebs' December 2026 investigation into the **ARTEX** attack-platform family and its **CyberStrikeAI** / **Cairn** forks is the definitive account of AI-driven offensive automation's first mass incident wave. Key reporting: the July-to-October GitHub window was long enough for permanent proliferation, so the takedown accomplished nothing; the platforms require "little to no technical sophistication, apart from connecting them to accounts at large language model providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails," locating the failure point on the **provider's** alignment policy rather than in the attack code. Interviews include **Snorre Fagerland** (NorForge) on Cairn's open blackboard dashboards, **Chris Krebs** (ex-CISA) on criminal/state-actor attribution collapse, and **Patrick Gray** (Risky Business): "for too long people really have relied on the fact that there aren't enough man hours in the underground to go and exploit everything, and AI changes that." HN 260 pts (item 50914441). See [[concepts/autonomous-attack-platforms-tech-debt]].
+
+Source: `raw/articles/2026-12-16_krebsonsecurity_com_ai-attack-tools-margin-calls-tech-debt.md`
 
 ## References
 

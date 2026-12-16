@@ -1,7 +1,7 @@
 ---
 title: "Open-Weight AI Regulation — The Kubernetes Moment Policy Debate"
 created: 2026-07-27
-updated: 2026-12-11
+updated: 2026-12-16
 type: concept
 tags:
   - open-weight
@@ -132,6 +132,12 @@ The July 2026 "Kubernetes Moment" debate hardened into statute in December 2026:
 - [[concepts/open-weights-licensing-tightening|Open Weights Licensing Tightening]] — The counter-trend of restrictive licensing.
 - [[concepts/ai-regulation-2026|AI Regulation (2026)]] — Comprehensive regulatory landscape overview.
 - [[entities/llama-3|Llama 3]] — Meta's open-weight model family and its ecosystem role.
+
+## Constitutional framing enters the debate (Dec 16, 2026)
+
+The Open Intelligence Foundation's open letter (870 HN pts, item 50913048) is the first prominent attempt to argue open-weight defence on **speech grounds** rather than competition or enforceability grounds — weights as "computational architectures and learned mathematical parameters that encode knowledge," downloads as reading. Its precedent stack (Lamont / Bernstein / Junger / Sorrell / McIntyre) is aimed specifically at TRACE's platform record-keeping duty. See [[concepts/open-weights-free-speech-coalition]].
+
+Source: `raw/articles/2026-12-16_openintelligence-foundation_protect-open-models.md`
 
 ## Sources
 

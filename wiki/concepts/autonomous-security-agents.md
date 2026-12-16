@@ -1,7 +1,7 @@
 ---
 title: Autonomous Security Agents (AI-Powered Autonomous Security Research)
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-16
 type: concept
 tags: [concept, ai-agents, agent-security, security, autonomous-security-agents, vulnerability-discovery, ci-cd-security, ai-software-engineering, agent-training]
 sources: [raw/articles/2026-08-19_wiz_red-agent-snowflake-copilot-cicd.md]
@@ -42,6 +42,13 @@ sources: [raw/articles/2026-08-19_wiz_red-agent-snowflake-copilot-cicd.md]
 - **Arms race vs net security improvement**: do autonomous attackers lower the bar faster than autonomous defenders raise it? Early evidence (5-day discovery window) suggests defenders can still win *if* they short-listen the loop
 - **AI-generated-code accountability**: when Copilot co-authors a vulnerable PR and its review says "all clear," where does liability sit — model provider, tool vendor, or the org that merged? No regulatory answer yet (see also [[concepts/ai-agent-permission-oversight]])
 - **Benchmarks**: no standard "autonomous pentest" benchmark yet; τ-bench / SWE-bench don't cover exploit chains
+- **Offense may be winning the same race**: the December 2026 ARTEX wave shows the identical agent loop with no defensive constraints achieving a 5–10% breach rate against unpatched estate, and a 13-hour post-patch compromise of 81 government servers. The "defenders can still win if they short-listen the loop" assumption above is the load-bearing claim under stress — see [[concepts/agentic-attack-platforms]].
+
+## The offensive mirror: ARTEX, CyberStrikeAI and Cairn (Dec 2026)
+
+Krebs on Security documents the attacker-side counterpart to defensive autonomous agents. **ARTEX**, an AI autonomous pentesting tool released on GitHub in **July 2026**, was pulled by its developer in **October** after media coverage — by which point it had been forked into **several dozen** open-source variants including **CyberStrikeAI** and **Cairn**. The FBI warns these platforms succeed **without zero-days**, by "identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations." Operatives supply natural-language goals; the platform spawns worker agents that chain low-severity misconfigurations, exposed credentials, password spraying, and leaked API keys mined from employees' public commits. **Cairn** panels observed by NorForge (Snorre Fagerland; Reuters) were openly accessible and exposed a **blackboard** architecture — workers post discovered "facts" to a shared board. Attribution collapses: former CISA director Chris Krebs notes a Chinese criminal group may run "the exact same operational setup as an MSS actor." Krebs' framing is economic — these tools are **"making margin calls on tech debt"**, repricing the previously-rational bet that there are not enough attacker-hours to exploit everything. HN 260 pts (item 50914441). See [[concepts/autonomous-attack-platforms-tech-debt]].
+
+Source: `raw/articles/2026-12-16_krebsonsecurity_com_ai-attack-tools-margin-calls-tech-debt.md`
 
 ## Related
 
@@ -49,5 +56,6 @@ sources: [raw/articles/2026-08-19_wiz_red-agent-snowflake-copilot-cicd.md]
 - [[concepts/prompt-injection]] — the LLM-specific attack primitive
 - [[concepts/enterprise-coding-agent-security]] — enterprise coding-agent risk profile
 - [[concepts/vulnhunter-agentic-code-security]] — Capital One's agentic code-security tool (adjacent)
+- [[concepts/agentic-attack-platforms]] — the offensive twin: ARTEX-class platforms with zero defensive intent
 - [[entities/wiz]] — vendor behind Red Agent
 - [[concepts/agent-approval-spoofing]] — related UI-level agent vulnerability class

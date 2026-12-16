@@ -2,7 +2,7 @@
 title: "Open-Weight AI Regulation Push (Dec 2026 US Bills)"
 type: concept
 created: 2026-12-11
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [open-weight, ai-regulation, regulation, policy, geopolitics, ai-governance, open-source, industry, controversy]
 sources:
   - https://news.ycombinator.com/item?id=50847856
@@ -68,6 +68,12 @@ In *Latest open artifacts (#26)*, written "155 days after" his "6 months to live
 - **Enforcement precedent**: the **DoD-contractor ban on DeepSeek models** is the concrete administration action to watch for expansion (to all Chinese models, then federal agencies, then public sector).
 
 Source: `raw/articles/2026-12-14_interconnects_latest-open-artifacts-26--deepseek-v4.1-flash-1214.md`
+
+## The free-speech coalition responds (Dec 16, 2026)
+
+Within four days of the TRACE Act reporting, the **Open Intelligence Foundation** published an open letter to Congress reframing the entire December cluster as a **First Amendment** question rather than an innovation-economics one: "Knowledge is not contraband. Code is expression." It cites *Lamont v. Postmaster General* (1965, foreign political publications), *Bernstein* (1996) and *Junger* (2000) (code as expression), *Sorrell v. IMS Health* (2011), and *McIntyre v. Ohio Elections Commission* (1995, anonymous expression), while conceding that courts have not addressed the status of model weights. It targets six bills plus Commerce regulations — Ban ASI, SAFE AI, MONITOR, RSI Safety, the Remote Access Security Act, export restrictions — with TRACE "perhaps most concerning." 870 HN points (item 50913048). HN's top comment was sceptical of the messenger rather than the argument, and no funding or signatory list was disclosed in the fetched copy. See [[concepts/open-weights-free-speech-coalition]].
+
+Source: `raw/articles/2026-12-16_openintelligence-foundation_protect-open-models.md`
 
 ## Related
 

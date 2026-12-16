@@ -1,7 +1,7 @@
 ---
 title: "Gemini Decision 1 (Google decision model)"
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-16
 type: entity
 tags: [google, gemini, decision-model, structured-outputs, small-models, announcement, token-economics, multimodal]
 sources:
@@ -29,6 +29,12 @@ Simon Willison's video test (Yonkers robot video, 4 yes/no questions) showed Gem
 - Validates Sean Goedecke's September prediction that frontier labs would ship official fast-decision variants once Jev gained traction — OpenAI did first, Google now follows, complete with Jev's own vocabulary ("Noul").
 - Output-free / input-only pricing is now the category standard across all three vendors.
 - Multimodality is Google's differentiator: decision-making over video/audio/PDF state is something neither Jev nor Luna offers.
+
+## Successor: Gemini Decision 2 (Dec 15, 2026)
+
+One month after Decision 1's launch, DeepMind released **Gemini Decision 2**: Artificial Analysis Decision Index **79** (+13, tied for top), end-to-end latency **120-170 ms**, same **$0.10 / 1M input tokens with $0 output**, native text/image/audio/video/PDF, up to **256K** context. Google reports **>30 billion decisions scored** through the API since the Decision 1 launch — the first adoption figure any vendor has published for the category. Biggest gains: long-context compliance/rubric checks over multi-turn agent histories, image/video judgment (**verify screen state before clicking**), agentic routing/tool selection, and in-context reranking. Price held flat while accuracy rose, i.e. Google competes on multimodality and concedes the price floor to Jev. HN 457 pts (item 50911482); the thread's practical interest was decision models as a **cheap verifier layer in front of untrusted small open models**. See [[concepts/gemini/gemini-decision-2]].
+
+Source: `raw/articles/2026-12-16_blog_google_gemini-decision-2.md`
 
 ## Related
 

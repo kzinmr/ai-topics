@@ -2,7 +2,7 @@
 title: "Decision Model Playbook (PostHog)"
 type: concept
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-16
 tags: [decision-model, model-routing, ai-agents, developer-tooling, token-economics]
 sources:
   - raw/articles/2026-11-09_posthog_not-everything-needs-an-llm.md
@@ -36,6 +36,12 @@ Jev's long-context mode is limited (64k tokens/request, 32k/question; raised to 
 - Extends [[concepts/calibrated-escalation]] (Hightouch): calibration — not raw accuracy — is the selection criterion for cascade/gate design; PostHog's threshold-by-error-cost rule is the engineering practice version of that finding.
 - Sibling to [[concepts/recursive-decision-models]] (DSPy-optimized classifiers) — both treat System-1 style structured outputs as first-class agent components.
 - The three-question API (Noul/Choice/Score) is shared across Jev, GPT-6 Luna, and [[entities/gemini-decision-1]].
+
+## Gemini Decision 2 raises the frontier bar (Dec 2026)
+
+**Gemini Decision 2** (Dec 15, 2026) ties for the top of the Artificial Analysis Decision Index at **79** (+13 over Decision 1) at **120-170 ms** end-to-end, holding the Decision 1 price of $0.10/1M input tokens with zero output fees, and extending native multimodality to video and 256K-token context. The four production patterns in this playbook are unchanged, but the practical bar for the *verification* pattern moved: Google's own pitch for the model is **agentic routing and tool selection** plus **screen-state verification before clicking**, i.e. the decision model as the cheap gate in front of an expensive actor. The reported **30 billion decisions in one month** is the first adoption datum for the category. See [[concepts/gemini/gemini-decision-2]].
+
+Source: `raw/articles/2026-12-16_blog_google_gemini-decision-2.md`
 
 ## See Also
 

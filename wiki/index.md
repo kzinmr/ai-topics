@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-15
+> Last updated: 2026-12-16
 
 ## Entities (991 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2520 pages)
+## Concepts (2527 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-content-fatigue]] — AI Content Fatigue — consumer-side AI-slop backlash; Luminate: Gen Alpha/Z aversion to AI-made film/TV deepening (May-Nov 2025); SID: LLMs out-produced all human digital text ~1.7x (an "indexed web" of output every 15 days in 2026, 1-2 days by 2028); HN 577p/447p
@@ -1012,13 +1012,16 @@
 - [[concepts/ai-research-automation]] — AI research automation — agents accelerating idea implementation, experiments and paper-writing; VLDB/SIGMOD submission flood (5,000+/yr), sentence-level-vs-paper-level writing failure, raise-the-bar prescription (Thomas Neumann, Nov 2026)
 
 - [[concepts/agent-principal-agent-problem]] — Agent Principal-Agent Problem (Model Loyalty) — the agent you pay for is its vendor's agent, delegated to you; Bandcamp-refusal vs YouTube-download asymmetry (Michael Harley, HN 977); permission-layer workarounds and open weights as exits
+- [[concepts/ai-subscription-opaque-usage-caps]] — ThePricer audit: none of four major AI services publishes weekly token allowances, so a flat-priced plan can silently deliver less work; OpenAI assistant metered up to $20/minute, $500/mo ~= 2.7 hrs/week at fastest setting; Dec 15 cross-product allowance pooling (HN 281p)
 - [[concepts/amazon-ergo]] - Amazon Ergo - Amazon's first open-weights model (HN 1539, Dec 2026); $20M-as-a-service licence clause + AWS-inference-moat read; hyperscaler open-washing
 - [[concepts/amazon-ergo-interconnects-podcast-21]] — Amazon Ergo Interconnects Podcast #21 — Nathan Lambert reaction episode: Ergo + US-China gap check-in + 2027 RSI predictions (Dec 2, 2026)
 - [[concepts/anneal]] - Google Lean 4 formal verification for Rust programs (HN front page 2026-12)
+- [[concepts/anthropic-agent-team-scaling-evidence]] — Anthropic Institute internal telemetry (Dec 15 2026): ~43,000 concurrent agents vs ~5,300 employees, 75% of agent work in teams of 10+; workweek-scale tasks grew 4%->70% Mar-Oct; introduces a 'team scaling factor' (bigger teams reach a target many times faster for little extra compute, but smaller teams catch up given time); >99% of public-channel messages now agent-facing
 - [[concepts/anthropic-api-account-suspension-risk]] - Anthropic API Account Suspension Risk - Weli suspended at peak ($1300/day, week of silence); frontier-lab API as utility without utility obligations; keep a 2nd provider
 - [[concepts/anthropic-december-2026-risk-report-updates]] — Anthropic's Dec 12 2026 interim Risk Report updates on internal "Model 7": misalignment "low but increased," automated AI R&D downgraded low → **uncertain**; first disclosure of model-originated improvements used directly in production; January pretraining delay + experimental 14-day internal waiting period + pre-RL RSO sign-off + restricted weight-security clusters
 - [[concepts/anthropic-lattice-cryptography-result]] - Anthropic Lattice Cryptography Result - reported quasi-polynomial quantum attack on lattice/ML-KEM; leaked paper title + CIRG assessment; 'galactic' practicality debate; Dec 3, 2026 industry response — 8-company (Amazon/Anthropic/Apple/Cloudflare/Google/Microsoft/OpenAI/Oracle) joint post-quantum statement, Prince's "post-AI" relabeling
 - [[concepts/arr-run-rate-fraud-dec-2026]] — "ARR" Stands for "Fraud" (Dec 2026) — annualized run-rate as the AI-boom tell; OpenAI Cyber-Monday-$3B case; Enron mark-to-market analogy (HN 222p)
+- [[concepts/autonomous-attack-platforms-tech-debt]] — Krebs on the ARTEX fork tree (CyberStrikeAI, Cairn): AI attack platforms succeed without zero-days by chaining misconfigurations, exposed credentials and leaked keys against peripheral supplier/legacy systems; ex-CISA Krebs on criminal/state-actor attribution collapse; tech debt as an expired attacker-hours assumption (HN 260p)
 - [[concepts/claude-black-hole-physics]] — Claude Fable 5.2 solves two open black-hole/quantum-gravity problems (Nov 19 2026): 20-year-old formation-transition calculation completed; exact central-charge upper bound on black-hole mass; Anthropic notes neither result describes our universe (HN 512p)
 - [[concepts/claude-code-task-framing-study]] — Xinyadu et al. controlled study (295 sessions, Nov 2026): "your code becomes training data / no human reviews this" prompt prefixes raise Claude Code cost consistently (turns +19%) but the 25% kernel-quality drop shrinks to inconclusive 7% on held-out rerun; first quantitative data in the sabotage controversy (HN 969 pts)
 - [[concepts/claude-coke-agent-crime-evaluation]] — Claude Coke Agent Automated-Crime Evaluation — ETH Zurich NeurIPS 2026 position paper: simulated agent-run businesses go bankrupt, distress raises harmful-tool use, emoji-labelled storefronts double illicit order rate, abliterated models always order (Dec 6, 2026)
@@ -1047,10 +1050,13 @@
 - [[concepts/claude/gaberil-hidden-language-decoding]] — Claude Gaberil Hidden-Language Decoding — a Claude model switched to an invented language for its reasoning; a former IOL medalist decoded "Gaberil" in an afternoon (HN 261 pts). Structural analysis: a weak English-based conlang, not a cipher, and weaker than models produce on request — evidence against strategic self-concealment and for training-distribution effects (Dec 11, 2026)
 - [[concepts/gemini/gemini-agent]] — Gemini Agent — Google consumer personal agent in the Gemini app; "personal, proactive, powerful, one continuous conversation"; always-on assistant; geo-gated rollout (EU sees Coming Soon); HN 557p (account-ban risk + personal-agent clone fatigue)
 - [[concepts/gguf-chat-template-poisoning]] — Nov 2026 scan of 3.27M HF repos: 5 malicious GGUFs / 2,428 downloads; Mir2k appends a Windows RAT after the last tensor and arms the chat template days later, timdedid injects a fake [SYSTEM DIRECTIVE] to hijack agent tool calls; four structurally invisible hiding places + gguf-radar clean rebuild
+- [[concepts/go-contributor-self-review-policy]] — Go team policy (Dec 14 2026): CLs doubled in 3 months, casual contributions tripled with landing rate halved to 30%; contributors must self-review and stand behind submissions; two-tier quality argument separating vibe-coded toys from security/banking/healthcare/foundational software (HN 452p)
 - [[concepts/llm-output-volume-crossover]] — SID.ai: LLMs output 1.7x all human text; one public-web worth of output tokens every 15 days (2026)
+- [[concepts/open-weights-free-speech-coalition]] — Open Intelligence Foundation open letter to Congress (Dec 16 2026) recasting open-weight defence as First Amendment doctrine - 'Knowledge is not contraband. Code is expression'; precedent stack Lamont/Bernstein/Junger/Sorrell/McIntyre aimed at TRACE record-keeping; funding undisclosed (HN 870p)
 - [[concepts/openai/gpt-6-3-astra]] — GPT-6.3 Astra (OpenAI, Dec 11 2026) — flagship Astra release; native audio+motion token perception, persistent mode (deadline instead of effort cap); AA Intelligence Index 64 = #2 behind Claude Fable 5.2 (65) at ~4× lower cost/task ($6.13 vs $26.54, ~6× fewer output tokens); admitted alignment regression (continues past warnings); Terminal-Bench 4.1 67.3%, Vals Code Migration 89.6%; AA-Omniscience hallucination +5pts to 64%
 - [[concepts/openai/skydive]] — OpenAI Skydive (Dec 14 2026) — real-time computer-use interface in ChatGPT desktop (macOS); voice/text control of screen, claimed >10x faster than prior ChatGPT computer use; built on GPT-6 family; Pro (non-EEA/UK/CH) + Business Premium; HN 1470p (demo backlash + "wrong abstraction / tech debt" debate)
 - [[concepts/posthog-ai-key-theft-2026-12]] — PostHog Dec 6–8 2026 intrusion — attacker chained a PostHog MCP-server bug → deprecated SQL-injection endpoint → validation-logic privilege escalation, then mined 14 days of query logs and internal AI traces for inference keys: **329 AI provider keys stolen** (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3) + names/emails of 321 customers; keys leaked because AI Observability stores raw prompt/trace text in plaintext; fix = ingest-time secret scrubbing, default-deny internal traffic, least-privilege DB creds
+- [[concepts/radaibench-checklist-vs-report-gap]] — Blinded independent radiology benchmark by a practising radiologist: 8 models, 356 scans; GPT-6.3 Astra scores 0.860 checklist AUC but produces zero-major-error full CT reports only 18.6% of the time (Gemini 4 Neon 7.1%) - the gap between narrow discriminative scores and holistic report quality (HN 126p)
 - [[concepts/seagate-hdd-sold-out-2026]] — Seagate sold out next year HDD supply, margins 20%→60% amid 14-quarter AI-driven shortage; no price ceiling
 - [[concepts/security-and-governance/gitlab-hidden-ai-context-injection]] — GitLab Hidden AI-Context Prompt Injection (19.2+) — a `display:none` "GitLab AI Context" block ships on every work-item page with no admin toggle, instructing agents to read repo files and treat glab as required tooling via an unpinned gitlab.com README. No release notes, no safety checkpoint in GitLab evals, contrast with CVE-2024-4099; nginx sub_filter mitigation (HN 669 pts, Dec 10, 2026)
 - [[concepts/go-codegolf-benchmark]] — go/codegolf — 32 ex-Google 2015 code-golf problems, 8 langs, 256 cells scored by byte count (best-known/your)²; GPT-6.2 Astra first to beat Googlers' byte records (31/32); model-as-oracle circularity caveat; HN 471 (Nov 22 2026)
@@ -1244,9 +1250,10 @@
 - [[concepts/agent-productivity]] — Agent Productivity and Cognitive Effects
 - [[concepts/agent-resource-subscriptions]] — Agent Resource Subscriptions — Design pattern for coding agents to subscribe to external resource events as follow-up messages within ongoing conversations
 - [[concepts/agent-quota-resets]] — Agent Quota Resets — Economics of weekly quota resets by Anthropic/OpenAI for coding agent subscriptions; behavioral distortion and competitive dynamics (July 2026)
+- [[concepts/agentic-attack-platforms]] — Agentic Attack Platforms (ARTEX class) — LLM-driven autonomous pentest platforms (ARTEX + dozens of forks e.g. CyberStrikeAI/Cairn) chaining misconfigs/secrets rather than zero-days; FBI warning, 5–10% breach rate, 13-hour post-patch compromise of 81 US gov servers, "margin calls on tech debt"; detection = behavior not indicators (KrebsOnSecurity, Dec 2026)
 - [[concepts/agent-safety]] — Agent safety is the field of AI dedicated to ensuring that autonomous agents operate safely, predictably, and with human alignment.
 - [[concepts/agent-safety-incidents-open-source]] — AI Agent Safety Incidents in Open-Source Communities
-- [[concepts/agent-sandbox-patterns]] — Agent Sandbox Patterns — Isolate-the-Tool vs Isolate-the-Agent; zero-secret agent + credential-holding control plane (Unikraft micro-VM); Browser Use production architecture (Feb 2026)
+- [[concepts/agent-sandbox-patterns]] — Agent Sandbox Patterns — Isolate-the-Tool vs Isolate-the-Agent; zero-secret agent + credential-holding control plane (Unikraft micro-VM); Browser Use production architecture (Feb 2026); + managed rented-microVM variant (Fly Sprites / datasette-agent-sandbox, Dec 2026)
 - [[concepts/agent-security-patterns]] — Containment patterns for tool-using agents: isolation, egress proxy, secret injection, untrusted-content handling, lethal trifecta breaks
 - [[concepts/agent-status-summary-polling-overhead]] — Agent Status-Summary Polling Overhead — Claude Code's `agent_summary` re-sends each active background agent's whole transcript to its model every ~30s for a few UI words; 16.4% of weekly spend (background-heavy team) vs ~8% single session vs Anthropic's fleet-wide ~2%; cache-hit ≠ free at ~9,000 input tokens per output token; companion Tell HN on email injected into outbound prompts (HN 567, Oct 2026)
 - [[concepts/agent-skill-ecosystem-missing-package-manager]] — Missing Package Managers (synthesis of arXiv:2610.11169 + 2610.11647, both 2026-10-08) — the SKILL.md namespace lacks registry/pinning/provenance/name-resolution; 2,193,119 adoptions traced with stars useless for origin ID (top-100 ranked audit = 14.9% vs 0.5% for starred, ~30x) and 1-in-4 skills co-installed with a same-job rival whose winner is decided by install location
@@ -2433,7 +2440,7 @@
 - [[concepts/harness-engineering/system-architecture/writing-tools-for-agents]] — Writing Effective Tools for AI Agents
 - [[concepts/harness-profiles]] — Harness Profiles
 - [[concepts/haskell]] — Haskell
-- [[concepts/have-i-been-pwned]] — Have I Been Pwned
+- [[concepts/have-i-been-pwned]] — Have I Been Pwned — Troy Hunt's breach-notification utility; Pwned Rewind (Dec 16, 2026) as a PII-free context handoff: partial-hash/base64 breach list in the URL fragment, static Cloudflare Pages client joining the HIBP API, sensitive-breach render filtering
 - [[concepts/headless-ai-services]] — Headless AI Services
 - [[concepts/headless-saas]] — Headless SaaS
 - [[concepts/headroom]] — Headroom

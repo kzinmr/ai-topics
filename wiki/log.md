@@ -1,3 +1,28 @@
+# Wiki Log
+
+## [2026-12-16] trending-topics (12:00 UTC)
+
+7 new concept pages + 6 appends + 9 raw articles from the Dec 16 HN/blog sweep.
+
+**New pages**
+- `concepts/open-weights-free-speech-coalition.md` - Open Intelligence Foundation open letter; First Amendment frame on TRACE (HN 50913048, 870p)
+- `concepts/autonomous-attack-platforms-tech-debt.md` - Krebs on ARTEX / CyberStrikeAI / Cairn; tech-debt margin call (HN 50914441, 260p)
+- `concepts/go-contributor-self-review-policy.md` - Go team contributor self-review policy; CLs doubled, casual landing rate 30 pct (HN 50905666, 452p)
+- `concepts/anthropic-agent-team-scaling-evidence.md` - 43k agents vs 5.3k employees; team scaling factor (HN 50902486)
+- `concepts/radaibench-checklist-vs-report-gap.md` - 0.860 checklist AUC vs 18.6 pct clean full CT reports (HN 50917761, 126p)
+- `concepts/ai-subscription-opaque-usage-caps.md` - ThePricer: no vendor publishes weekly token allowances (HN 50911359, 281p)
+- `concepts/gemini/gemini-decision-2.md` - Decision Index 79 (+13), 120-170 ms, 0.10 USD/1M input and 0 output, 30B decisions in a month (HN 50911482, 457p)
+
+**Appends** - concepts/open-weight-bill-push-dec-2026, concepts/open-weight-ai-regulation, entities/gemini-decision-1, concepts/decision-model-playbook, concepts/autonomous-security-agents, entities/krebsonsecurity-com
+
+**SCHEMA mints** - AI Agents: agent-team-scaling, ai-workforce, usage-limits, ai-dependency; Domain Concepts: llm-based-compression, radiology, ai-attack-tools, obfuscated-proofs
+
+**Raw** - 9 articles to raw/articles/2026-12-16_* (openintelligence.foundation, krebsonsecurity, go.dev, radaibench.org, anthropic.com/institute, thepricer.org, jo3-l.dev, blog.google, nubank)
+
+**Report** - inbox/rss-scans/daily-scan-2026-12-16-trending.md
+
+**Covered by siblings, not duplicated** - GPT-6.3 Astra video/3D teardown and HF download-metric (newsletter-wiki-ingest), OpenAI Skydive (existing concept), TRACE Act (existing concept)
+
 
 ## [2026-12-16] ingest | newsletter-wiki-ingest 20261216T101830Z — HF downloads metric (Lambert), Astra video/3D (Willison)
 
@@ -55,7 +80,6 @@ SpecStory has no entity page yet (linked as plain text). Snapshot query: [[queri
 
 ---
 
-# Wiki Log
 ## [2026-12-15] watchdog | auto-fix — graph-analysis generator repaired (os.walk + resolver)
 
 ### Verified clean (no action needed)
