@@ -2,6 +2,32 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-16] dreaming group | run 20261216T180014Z (10 decisions: 0 takes, 6 references, 4 skips)
+
+RSS-scan pool 2026-12-09..12-16 (46 articles, recent_raw_articles 300). Grouped into 7 clusters.
+Duplicate check: 14 of the pool (borretti copes, Zitron SiliConspiracy, Goedecke low-output factories,
+anildash gacha + cancer-capital x3, Hillel formal-methods-theater, Willison orjson/quote-posts, dbshare.town)
+were already decided in the 2026-12-09/10/11/12 dreaming archives (archive_index.json hit) — skipped, not re-triaged.
+
+**Reference candidates (genuine gaps) for downstream dreaming-wiki-ingest:**
+- `entities/daringfireball-net.md` — ChatGPT Classic retirement (Gruber) UI/back-compat loss argument
+- `concepts/esmfold2.md` — OpenAI "Reconstructing molecular structures with AI" (AI-for-science adjacent)
+- `entities/openai.md` — OpenAI SF housing investment (corporate civic policy; log.md 0 hits)
+- `concepts/datasette-llm.md` (70 lines) — Datasette Advent Dec 9 local-Qwen + datasette-llama-server / -mac releases
+- `concepts/at-protocol.md` (57 lines) — Sign in with Bluesky for Datasette (Dec 12) auth design
+- `concepts/coding-agents/model-routing.md` — Anyscale Opus->self-hosted GLM Claude Code migration (ops data)
+
+**Skipped (saturated / low-value / unsaved):** Earshot+Cohere Transcribe2 (covered, log 5x), Sierra x Harvey
+full-stack + multi-agent org chart (entities/sierra, entities/harvey), Anyscale independence, Modal any-image,
+Character.AI $10M data sale (log 4x + consumer-ai-data-liquidation), PSF fundraiser, uvx livereload,
+Old New Thing opcode, Video Toaster 1990, Flyrail font, iPhone Duo, Backblaze pixel, Mastroianni essay,
+Microsoft Exchange 0-day; 2 YouTube talks (Composio/Factory) -> youtube-content skill on transcript.
+
+Archive: 10 candidates, 6 newly archived, 4 dedup-skipped, total_archive_urls 3810.
+No takes — the checkpoint pool was dominated by already-archived essays and saturated coverage.
+
+
+
 ## [2026-12-16] auto-fix | wiki-health: register orphan gemini/gemini-decision-2, recount Concepts header
 
 ### Changes
