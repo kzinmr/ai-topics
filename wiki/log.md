@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-16] auto-fix | wiki-health: register orphan gemini/gemini-decision-2, recount Concepts header
+
+### Changes
+- Registered `[[concepts/gemini/gemini-decision-2]]` in index.md Concepts section (alphabetical, between gemini-managed-agents and gemini-robotics-2) — orphan page created by upstream ingest today, real content (5.6 KB, sources set)
+- Corrected Concepts header count 2527 → 2528 (recomputed from section lines)
+- Index corruption scan clean: 0 pipe/line-number/triple-bracket/space-prefix issues; validate_index.py passes
+
+---
+
+
 
 ## [2026-12-16] watchdog | auto-fix: commit blog-ingest run 20261216T100039Z (truncated-output recovery)
 

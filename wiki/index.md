@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2527 pages)
+## Concepts (2528 pages)
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-content-fatigue]] — AI Content Fatigue — consumer-side AI-slop backlash; Luminate: Gen Alpha/Z aversion to AI-made film/TV deepening (May-Nov 2025); SID: LLMs out-produced all human digital text ~1.7x (an "indexed web" of output every 15 days in 2026, 1-2 days by 2028); HN 577p/447p
@@ -2261,6 +2261,7 @@
 - [[concepts/gemini/gemini-cli]] — Gemini CLI
 - [[concepts/gemini/gemini-enterprise-agent-platform]] — Gemini Enterprise Agent Platform; updated Interactions API status to Generally Available (June 24)
 - [[concepts/gemini/gemini-managed-agents]] — Gemini Managed Agents
+- [[concepts/gemini/gemini-decision-2]] — Gemini Decision 2 (Dec 15, 2026) — Google DeepMind's second decision model: single-step per-option probability scoring vs autoregressive generation; 1 month after Decision 1
 - [[concepts/gemini/gemini-robotics-2]] — Gemini Robotics 2 — whole-body humanoid control family (3 models); Apptronik Apollo 2 demo, 32–92% multi-finger success, <200-example adaptation, ER 2 long-horizon planning (Aug 2026)
 - [[concepts/gemini/gemini-spark]] — Gemini Spark
 - [[concepts/gemini/index]] — Google Gemini; Gemini 3.7 Flash release confirmed via llm-gemini 0.33 (Aug 13) — minimal thinking effort removed, server-side CodeExecution, gemini-embedding-2/001; Gemini 4 Hydrogen (Nov 12) — cheapest Gemini 4 member, free-tier + Google Search model, $1.50/$0.075/$7.50 per MTok
