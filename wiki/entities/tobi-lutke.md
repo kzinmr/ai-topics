@@ -1,7 +1,7 @@
 ---
 title: "Tobi Lütke"
 created: 2026-05-11
-updated: 2026-05-23
+updated: 2026-12-16
 type: entity
 status: L2
 tags:
@@ -152,6 +152,7 @@ In his 2018 essay "The Future Role of Human Excellence," Lütke used the Kasparo
 
 ## Sources
 
+- **Dec 2026 — "insufficiently ambitious prompting"**: quoted in Ben's Bites, "Computers and feet" (Dec 15, 2026). Lütke's anecdote on under-asking frontier models: he told the AI that a made-up engineering friend had found a way to make his code run 10× faster — the model apologized and "managed 6x." Ben Tossell uses it as the thesis that "we're insufficiently ambitious about what we ask AI to do, and what we imagine a computer could be." Raw: `raw/newsletters/2026-12-15-computers-and-feet.md` ([post](https://www.bensbites.com/p/computers-and-feet))
 - [Tobi's Personal Blog](https://tobi.lutke.com/) — Essays and philosophy
 - [Wikipedia: Tobias Lütke](https://en.wikipedia.org/wiki/Tobias_Lutke) — Biography
 - [GitHub: @tobi](https://github.com/tobi) — Open source profile

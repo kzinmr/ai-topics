@@ -2,7 +2,7 @@
 title: "GPT-6.3 Astra"
 type: concept
 created: 2026-12-13
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [openai, model, model-release, multimodal, audio-generation, video-generation, reasoning-model, agentic-coding, terminal-bench, token-economics, price-performance, frontier-models, codex, preparedness-framework, system-card]
 confidence: medium
 related:
@@ -17,6 +17,7 @@ sources:
   - https://news.ycombinator.com/item?id=50857431
   - https://news.ycombinator.com/item?id=50859326
   - raw/articles/2026-12-14_lennys-how-i-ai_gpt-6.3-astra-claire-vo-review.md
+  - raw/articles/2026-12-16_simonwillison.net_gpt-63-astra-beast-video-3d--f2e3739d.md
 ---
 
 # GPT-6.3 Astra
@@ -98,6 +99,19 @@ Claire Vo (ChatPRD, guest on Lenny's *How I AI*, Dec 14 2026 — "I Hated GPT-6.
 Raw: `raw/articles/2026-12-14_lennys-how-i-ai_gpt-6.3-astra-claire-vo-review.md` · [Episode](https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how) · [QA workflow](https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent)
 
 Separately, a beehiiv launch promotion ("GPT-6.3 Astra is here, and it builds playable 3D games", Dec 14) was Cloudflare-blocked at ingest; its claim — flagship generating playable 3D games — is already covered by the two independent sources above and Vo's Blender/3D segment.
+
+## Creative generation: video and 3D modeling (Simon Willison, Dec 13 2026)
+
+Within ~48 hours of GA, Willison identified 2D/3D animation and modeling as one of Astra's standout capabilities ([post](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)). Key mechanics from his teardown of a "most AI-slop video possible" run (ChatGPT iOS, GPT-6.3 Astra Ultra):
+
+- **Code, not a video model**: after Sora's retirement, Astra produces video by combining its `image_gen` tool (likely ChatGPT Images 2.6, Nov 4) with generated code. It created six "triptych" reference images, then **wrote a custom C++ animation engine** for the 30-second video — 1,635 lines of C++, 660 of Python, 158 of JavaScript, shipped as a buildable repo ([simonw/zero-likes](https://github.com/simonw/zero-likes)). Specialized components: `tears.h` (fluid simulation), `money.h` (code-generated coins/banknotes), `cycling.h` (image-deformation leg animation), CMU **Flite** TTS via Python `ctypes`, **FluidSynth** + TimGM6mb soundfont for the score, a Node `type.js` caption renderer.
+- **Astra "seems keen to use C++"** — Willison: the first model he's used that reaches for C++ unprompted.
+- **Memory-driven Easter egg**: the video featured a pelican-on-a-bicycle rescue — not learned from weights but injected by **ChatGPT's memory feature**, which silently supplied Willison's personal context (his signature pelican benchmark) without being asked; Willison reiterates his dislike of the feature.
+- **3D modeling**: produced a 130 MB Blender Kākāpō file that modeled only the parts of the bird that appear in the shot; game projects share an obvious "Astra aesthetic" (David Cramer: "I've seen a half dozen that look like this today").
+- **Cost note**: defaulting to **Ultra mode** stays within the $200/month plan thanks to the 3× usage allowance vs 6.2.
+- Also drove an ambitious branch on his Claude-built **BattleDrones** RTS via Codex (new "arcade mode", graphical upgrades, tire tracks).
+
+Raw: `raw/articles/2026-12-16_simonwillison.net_gpt-63-astra-beast-video-3d--f2e3739d.md` · [Ben's Bites "Computers and feet" on Skydive×Astra prompting](https://www.bensbites.com/p/computers-and-feet)
 
 ## Related
 

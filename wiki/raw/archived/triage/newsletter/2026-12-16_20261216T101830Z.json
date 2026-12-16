@@ -1,0 +1,56 @@
+{
+  "archived_at": "2026-12-16T11:02:10.119154+00:00",
+  "triage_run_id": "20261216T101830Z",
+  "source": "newsletter",
+  "summary_ja": "ニュースレター5件をtrier未実行（上流503失敗）のためingest側で再triage。InterconnectsのHFダウンロード計測変動（resolve_revision起因の40-50%減、ローカル形式急増）と、Simon WillisonのGPT-6.3 Astra動画/3D生成解剖（C++アニメーションエンジン、zero-likesリポジトリ）をtakeとして採用、raw記事2本を保存済み。Lenny'sのMelvin Johnson回とBen's Bitesはreference、Skydive beehiiv_digestは既存conceptページカバー済みでskip。",
+  "decisions": [
+    {
+      "item_id": "nl-20261216-ref-lenny-deepmind",
+      "source": "newsletter",
+      "source_name": "Lenny's Newsletter (pub 10845, uid=1005)",
+      "title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier (Melvin Johnson)",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-15-google-is-cooking-inside-deepmind-s-non-stop-push-to-win-the-frontier.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Lenny's Podcastのエピソード（Melvin Johnson出演、Gemini 4 Neonのモデル・オブ・ザ・イヤー化とDeepMindの組織論）。本文は有料音声+リンク集のみでテキスト本文は薄い。Neon自体はconcepts/gemini/gemini-4-neon.md、Argon/Carbonもconcepts/gemini/に既存。entities/deepmind.md(更新11/27)にMelvin Johnson/Neon成功の組織論は不在のため、参考出典としてDeepMindエンティティへの追記のみ推奨。ポッドキャスト単体ではtake閾値未満。",
+      "candidate_wiki_path": "entities/deepmind.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-15\n**Subject:** Google is cooking: Inside DeepMind’s non-stop push to win the frontier\n**Collected:** 2026-12-16T10:18:22.737168+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic"
+    },
+    {
+      "item_id": "nl-20261216-ref-bensbites-feet",
+      "source": "newsletter",
+      "source_name": "Ben's Bites (pub 4379299, uid=1006)",
+      "title": "Computers and feet",
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-15-computers-and-feet.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Ben Tossellのエッセイ。本文を実読: xQcがフットペダルでAIと対話してゲームを作る話、Skydiveが勝手にプロンプトを書いて送信した体験談、Tobi Lutkeのinsufficiently ambitious prompting、エージェントが自前でトランスクリプト用ソフトを書いた話。Skydiveはconcepts/openai/skydive.md(12/15作成)が詳細カバー済みで新規情報なし。insufficiently ambitious prompting論はentities/tobi-lutke.mdがあれば参考追記、なければスキップ相当の低価値。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-15\n**Subject:** Computers and feet\n**Collected:** 2026-12-16T10:18:24.544939+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYmVuc2JpdGVzLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic"
+    },
+    {
+      "item_id": "nl-20261216-skip-skydive-beehiiv",
+      "source": "newsletter",
+      "source_name": "beehiiv AI digest (uid=1007)",
+      "title": "Hands off the mouse! OpenAI's Skydive runs your Mac while you talk",
+      "url": "https://link.mail.beehiiv.com/v2/c/ec4c84... (expired tracking token)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-15-hands-off-the-mouse-openai-s-skydive-runs-your-mac-while-you-talk.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 全beehiiv tracking URLがリダイレクト Chains を経ず失効扱いで本文到達不可。主題のOpenAI Skydiveはtrending-topicsが12/15にconcepts/openai/skydive.mdを新規作成済み（official raw 2026-12-15_openai_skydive.md付き）で、このニュースレターが加える具体情報は確認できないためスキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-15\n**Subject:** Hands off the mouse! OpenAI's Skydive runs your Mac while you talk\n**Collected:** 2026-12-16T10:18:26.396058+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ec4c84efe6e43aff85347294c8888d2cea1be0027f91d3b6ced562661e"
+    },
+    {
+      "item_id": "nl-20261216-skip-batch-noise",
+      "source": "newsletter",
+      "source_name": "5 newsletters (uid=1004-1009)",
+      "title": "Substack/beehiiv tracking wrapper links (batch)",
+      "url": "",
+      "raw_path": "",
+      "recommended_action": "skip",
+      "reason_ja": "* 各ニュースレター20リンクのうち実体リンクを除く全リンクがplay_card/share/like/comment/app-link/@profile/tracking redirectのUIラッパー。checkpointの全candidateは上記5件の親トピックに帰属し、個別判断済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Substack UI chrome (play buttons, share/like/comment links, @author profiles, redirect/2 OAuth tokens) — no standalone content."
+    }
+  ]
+}

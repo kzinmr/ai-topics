@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind
 created: 2026-05-15
-updated: 2026-11-27
+updated: 2026-12-16
 type: entity
 tags:
   - company
@@ -145,6 +145,12 @@ Two days after Genie 4, DeepMind announced **Gemini 4 Carbon**, its strongest mo
 On Google's podcast (reported 25 Nov, The Decoder), **Koray Kavukcuoglu** (VP of Research, Gemini development) said AI agents now control part of DeepMind's compute to run their own experiments for the next Gemini model, while insisting the lab remains far from full recursive self-improvement. Two other claims in the same appearance: DeepMind has consolidated specialized project teams (AlphaFold, nuclear fusion) onto **a single general-purpose algorithm** for both science and products, and each Gemini generation is a **hand-built one-off** rather than a fixed architecture, with parallel teams on successors.
 
 Stated safety measure: DeepMind does **not reward the agents' internal Chain of Thought** during training, so intentions stay unfiltered and reviewable. HN context (samuelknight): once models run experiments better than humans, "the last ingredient for RSI is research taste"; theptip links METR's 2026-11-05 and 2026-11-24 posts on interpreting recent AI R&D acceleration as the adjacent evidence base. Company framing, single source - confidence medium on the quotes, low on how much autonomy "control part of the compute" actually implies. Raw: `raw/articles/2026-11-25_the-decoder_deepmind-agents-control-compute.md`.
+
+## 2026-12-15: Melvin Johnson on DeepMind's frontier turnaround (Lenny's Podcast)
+
+Lenny's Newsletter ran "**Google is cooking: Inside DeepMind's non-stop push to win the frontier**" (Dec 15, 2026) — a podcast episode with **Melvin Johnson** subtitled "How on earth did Google take the AI lead?", framing the arc from "cooked" to shipping **the model of the year with Neon** ([[concepts/gemini/gemini-4-neon]]). The free page exposes only the shownotes, which anchor the story in: Elon Musk's "Neon seems to be a banger" endorsement, developers daily-driving Gemini Neon in Cursor, Logan Kilpatrick's "most ambitious pre-training run" announcement, and links to the [[concepts/gemini/gemini-4-carbon]] and Gemini 4 Argon launch posts. Substance of the interview is audio-gated, so organizational claims are not captured here — logged as a reference candidate for a future DeepMind-organization section if a transcript surfaces.
+
+Source: https://www.lennysnewsletter.com/p/google-is-cooking (raw: `raw/newsletters/2026-12-15-google-is-cooking-inside-deepmind-s-non-stop-push-to-win-the-frontier.md`)
 
 ## Related Entities
 

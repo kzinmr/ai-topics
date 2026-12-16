@@ -1,3 +1,18 @@
+
+## [2026-12-16] ingest | newsletter-wiki-ingest 20261216T101830Z — HF downloads metric (Lambert), Astra video/3D (Willison)
+
+Pre-run reported `ok:false` (JSON parse failure on the newsletter-triage output) — confirmed genuine this time: the triage agent died with `HTTP 503: Local LLM server is busy` and produced no decisions. Rebuilt the triage in-ingest from the checkpoint (5 newsletters, run 20261216T101830Z): 2 takes, 2 references, 2 batch skips; saved to `cron/data/newsletter/triage_latest.json`.
+
+**Takes (2):**
+- `entities/nathan-lambert.md` — new section on "Can you trust Hugging Face downloads as a metric of success?" (Dec 15): resolve_revision caching change (vLLM Aug 10, Transformers Sep 30, Diffusers v0.41.0) broke the HF download metric with a 40-50% curve bend on ~1,900 tracked core models since July; HF web-traffic caps secondary factor; GGUF/MLX/AWQ/GPTQ/ONNX/LiteRT/NVFP4 local formats accelerating all year, December expected record month. Raw saved: `raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md`.
+- `concepts/openai/gpt-6-3-astra.md` — new "Creative generation: video and 3D modeling" section from Simon Willison's Dec 13 post: post-Sora video = image_gen (ChatGPT Images 2.6) + generated code; custom C++ animation engine (1,635 C++ / 660 Python / 158 JS lines, simonw/zero-likes; tears.h fluid sim, Flite TTS via ctypes, FluidSynth score, type.js captions); ChatGPT memory silently injected the pelican-on-bicycle benchmark; 130MB Blender Kakapo modelled only in-shot regions; Ultra mode within $200 plan on 3x allowance. Raw saved: `raw/articles/2026-12-16_simonwillison.net_gpt-63-astra-beast-video-3d--f2e3739d.md`.
+
+**References (2):**
+- `entities/deepmind.md` — logged Lenny's Podcast Melvin Johnson episode ("Google is cooking", Neon model-of-the-year arc); audio-gated, shownotes-only coverage.
+- `entities/tobi-lutke.md` — "insufficiently ambitious prompting" anecdote (made-up-friend 10x -> model managed 6x) from Ben's Bites "Computers and feet".
+
+**Skips (2):** beehiiv "Hands off the mouse! Skydive" digest (expired tracking URLs; topic already covered by `concepts/openai/skydive.md` created by trending-topics 12/15) + Substack UI-wrapper link batch. Skips+references archived via archive_triage.py.
+
 ## [2026-12-15] x-accounts-scan | 4 new posts / 11 accounts (budget 12, cursor 23->34) — token-meter, medibaguette, A10 kernels
 
 Scan covered 11 of 84 tracked accounts (request budget, 73 deferred to later runs; 0 errors, 0 API errors). 4 substantive candidates, all processed.

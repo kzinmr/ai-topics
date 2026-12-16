@@ -2,12 +2,13 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-12
+updated: 2026-12-16
 type: entity
 aliases:
   - natolambert
   - nathan-lambert
 sources:
+  - raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md
   - raw/articles/2026-12-11_interconnects_advice-for-new-people-in-ml.md
   - raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md
   - raw/newsletters/2026-11-14-open-source-ai-without-jensen-body.md
@@ -434,6 +435,17 @@ Written-up playbook from an invited talk at the **New in ML workshop at NeurIPS 
 2. **Excellent communicator within their area** (oral communication matters more than discussed)
 3. **Complete knowledge of their experimental stack** (a post-training person must explain exactly how their data becomes tokens, through every abstraction layer — learned by fixing bugs in all of them)
 4. **Rarely settles for good enough** (ruthlessly sees around corners to the questions people will ask)
+
+## "Can you trust Hugging Face downloads as a metric of success?" (Dec 15, 2026)
+
+Open-model-economy series installment showing that the ecosystem's **primary adoption metric just broke**. Concrete findings from the body:
+
+- **The measurement artifact**: `model.from_pretrained(...)` in Transformers/vLLM previously counted every load as a download; a `resolve_revision` flag now short-circuits to the local cache and **no longer counts**. Rolled out in **vLLM on Aug 10** and **Transformers on Sep 30** (Diffusers default at v0.41.0); many libraries still haven't adopted it, so the correction will roll out over **6–12 months** as pins rotate.
+- **Magnitude**: downloads of Interconnects' ~1,900 tracked "core models" (full precision) have **declined precipitously since July** — a **40–50% bend** in the curve per period, aligning with the tooling commits. A secondary, smaller factor: Hugging Face's per-user/org **web traffic caps** throttling heavy downloaders.
+- **Counter-trend**: "local" formats — GGUF, MLX, AWQ, GPTQ, ONNX, LiteRT, ModelOpt/NVFP4 — were a rounding error before 2026 and have been **accelerating all year**, with December expected to be a record month. The diverging curves are partly measurement, partly genuine local-model adoption.
+- **Lambert's conclusion**: meaningful open-LLM usage is still growing rapidly; this is a **one-time adjustment in how the ecosystem is measured**, not a usage decline. He is updating Interconnects' analysis tooling (building on the earlier RAM — Relative Adoption Metric) to represent "success" properly.
+
+Raw: `raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md` (post: interconnects.ai/p/can-you-trust-hugging-face-downloads; data set freely available, deeper visuals paywalled).
 
 ## Related
 
