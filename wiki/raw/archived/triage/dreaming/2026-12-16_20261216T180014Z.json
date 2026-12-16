@@ -1,0 +1,86 @@
+{
+  "archived_at": "2026-12-16T18:16:37.285812+00:00",
+  "triage_run_id": "20261216T180014Z",
+  "source": "dreaming",
+  "summary_ja": "2026-12-09〜12-16のRSSスキャン46件をグループ化。大半は先週dreamingアーカイブ（12/09〜12/12）で既判定か既存wikiで飽和済み。真のギャップは6件のreference候補に集約: ChatGPT Classic退役(Gruber), OpenAI分子構造再構成, OpenAI SF住宅投資, Datasette local-LLMシリーズ, Sign in with Bluesky, AnyscaleのOpus→GLM移行。新規take（新ページ）は必要なし。",
+  "decisions": [
+    {
+      "item_id": "dreaming-rss-edat-gpt",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "ChatGPT Classic retirement, looking for a replacement",
+      "url": "https://daringfireball.net/linked/2026-12-05/chatgpt-classic-looking-for-replacement",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/daringfireball.net--linked-2026-dec-05-chatgpt-classic-looking-for-replacement--pending.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** GruberのChatGPT Classic廃止反応はfrontier modelのUI/API後方互換性喪失という具体的論点。既存concepts/consumer-voice-assistents.mdおよびentities/daringfireball-net.mdに本ポストの具体的論拠（レガチャUI退役によるワークフロー喪失）は未収録。",
+      "candidate_wiki_path": "entities/daringfireball-net.md",
+      "body_excerpt": "",
+      "cluster": null
+    },
+    {
+      "item_id": "dreaming-rss-anyscale-glm",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "Migrating our Claude Code traffic from Opus to self-hosted GLM",
+      "url": "https://anyscale.com/blog/migrating-claude-code-traffic",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/anyscale.com--blog-migrating-claude-code-traffic--pending.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Anyscale公式の実運用データ付き移行報告（Opus→自前GLMホスティング）。entities/anyscale.mdとconcepts/coding-agents/model-routing.mdに本ケースの具体的なコスト/品質トレードオフは未収録。モデルルーティング実例として価値あり。",
+      "candidate_wiki_path": "concepts/coding-agents/model-routing.md",
+      "body_excerpt": "",
+      "cluster": null
+    },
+    {
+      "item_id": "dreaming-skip-batch-prior-archived",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "Batch skip: 14 RSS articles already decided in 2026-12-09/10/11/12 dreaming archives",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** 以下は既に wiki/raw/archived/triage/ のアーカイブIndexに登録済み（再トリアージ不要）: Thought-Terminating Copes (borretti), The Great SiliConspiracy (Ed Zitron), Software factories should have a low output volume (Goedecke), AI Makes Your Job a Gacha Game (anildash), Cancer Capital 3本 (anildash), Formal Methods Theater (Hillel Wayne), Unpatched critical vulnerabilities in orjson (Willison), A quote from Anthropic, A quote from Claude Model 4, dbshare.town。**",
+      "candidate_wiki_path": null,
+      "body_excerpt": "batch skip — URL present in archive_index.json",
+      "cluster": "prior-archived"
+    },
+    {
+      "item_id": "dreaming-skip-batch-lowvalue",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "Batch skip: non-AI / release-note / community items",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** 低wiki価値: datasette 1.0a48 / 0.65.7 / sqlite-utils 4.3 / release-notes-to-Markdown（既存concepts/datasette-llm.mdがカバーするリリースノート）、PSF Fundraiser（慈善）、uvx livereload（汎用ツールTips）、undefined opcode fault vs trap（Old New Thing, OS歴史）、Video Toaster 1990（計算機歴史）、Flyrail font（フォント）、iPhone Duo（Apple販促）、Backblaze tracking pixel（プライバシー事件だがAI非関連）、Life has seven secrets（Mastroianni随筆, AI周辺のみ）、Microsoft 1,300+ flaws / Exchange 0-day（汎用セキュリティ）。**",
+      "candidate_wiki_path": null,
+      "body_excerpt": "batch skip — non-AI or release-note noise",
+      "cluster": "low-value"
+    },
+    {
+      "item_id": "dreaming-skip-youtube-talks",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "YouTube talks: Composio agent swarms (Karan Vaidya), Factory workstreams (Luke Alvoeiro)",
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** unsaved_articles相当（YouTube動画, 本文抽出不可）。youtube-contentスキルで文字起こし取得時のみ再評価。エージェントスワーム運用論はconcepts/multi-agents/agent-swarms.mdに既存の一般論があり、動画固有の知見がない限りskip。**",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — YouTube transcript not fetched）",
+      "cluster": "youtube"
+    },
+    {
+      "item_id": "dreaming-skip-dupe-coverage",
+      "source": "dreaming",
+      "source_name": "dreaming-rss",
+      "title": "Batch skip: already-covered / saturated topics",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** Earshot（Cohere Transcribe 2 Nano ONNX 4-bit WebAssembly）はconcepts/cohere-transcribe-2.mdとlog.mdの既存5件でカバー済み。Sierra full-stack-ai / ship-the-experience（Harvey共同レポート, multi-agent org chart）はentities/sierra.md, entities/harvey.md, concepts/multi-agents/agent-swarms.mdでカバー済み。Anyscale multi-cloud独立宣言はentities/anyscale.md既存。Modal any-image-any-gpuはconcepts/modal-sandboxes.md / entities/modal-labs.md既存。Character.AI 10Mデータ売却はlog.md 4件+concepts/consumer-ai-data-liquidation-in-bankruptcy.md既存。**",
+      "candidate_wiki_path": null,
+      "body_excerpt": "batch skip — saturated coverage",
+      "cluster": "saturated"
+    }
+  ]
+}

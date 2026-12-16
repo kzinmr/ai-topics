@@ -94,6 +94,7 @@
     "https://anyscale.com/blog/fast-flexible-scalable-data-loading-for-ml-training-with-ray-data",
     "https://anyscale.com/blog/how-ant-group-uses-ray-to-build-a-large-scale-online-serverless-platform",
     "https://anyscale.com/blog/introducing-anyscale-job-queues",
+    "https://anyscale.com/blog/migrating-claude-code-traffic",
     "https://anyscale.com/blog/multi-model-composition-with-ray-serve-deployment-graphs",
     "https://anyscale.com/blog/online-resource-allocation-with-ray-at-ant-group",
     "https://anyscale.com/blog/rag-at-scale-10x-cheaper-embedding-computations-with-anyscale",
@@ -347,6 +348,7 @@
     "https://daringfireball.net/linked/2011/10/27/bilton-itv",
     "https://daringfireball.net/linked/2014/01/29/haynes-aapl",
     "https://daringfireball.net/linked/2015/03/20/bilton-pseudoscience",
+    "https://daringfireball.net/linked/2026-12-05/chatgpt-classic-looking-for-replacement",
     "https://daringfireball.net/linked/2026-12-14/siri-ai-273-updates",
     "https://daringfireball.net/linked/2026/06/01/the-metaverse-fever-dream",
     "https://daringfireball.net/linked/2026/06/22/gurman-iphone-air-2",
@@ -3709,6 +3711,7 @@
     "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
     "https://www.youtube.com/watch?v=O_zcc6Xl12g",
     "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+    "https://www.youtube.com/watch?v=UexsaUJzmjg",
     "https://www.youtube.com/watch?v=WkBPX-oDMnA",
     "https://www.youtube.com/watch?v=Yk87oUPVaxU",
     "https://www.youtube.com/watch?v=ZyIoTOAbRfs",
@@ -3808,5 +3811,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-16T11:02:10.119979+00:00"
+  "updated": "2026-12-16T18:16:37.286631+00:00"
 }
