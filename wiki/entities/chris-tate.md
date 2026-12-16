@@ -2,7 +2,7 @@
 title: Chris Tate
 type: entity
 created: 2026-04-10
-updated: 2026-11-23
+updated: 2026-12-16
 source: "x-account"
 related: [entities/simonw, entities/antirez-com, entities/geoffreylitt-com, entities/mitsuhiko]
 tags:
@@ -149,6 +149,18 @@ He occasionally shares **technical threads** explaining the reasoning behind his
 - **Nov 23 — [scriptc: the "no Node required" pitch](https://github.com/vercel-labs/scriptc):** In a reply, Tate restated [[concepts/scriptc-typescript-native-compiler|scriptc]]'s value proposition in one line: *"Compiled to one tiny native binary: instant startup, native speed, a fraction of the memory, no Node required."* The framing targets cold-start cost rather than language politics — the same axis that matters for short-lived agent-executed scripts and edge/serverless invocations, where V8 startup and Node's footprint dominate a sub-second workload.
 - **Nov 23 — emulate passes 1M weekly downloads:** Announced the npm milestone for [[#emulate|emulate]] (see above).
 - **Nov 23 — [ui-feed](https://ui-feed.dev), a weekend project:** Tate shipped a scrolling gallery of **89 live interface components** built with the **Vercel UI SDK** — *"A feed of live interface components. Scroll through and try each one."* Each entry is a working component (prism, VCR timer, mercury-tilt switch, Newton's-cradle switch, darkroom enlarger timer, Morse-key autocomplete…) with a copyable prompt and an internal ID, presented as a "ui sdk system / Inspiration for your next UI" feed. Functionally it is the **prompt-and-component catalogue** for Tate's Generative-UI line: instead of describing a component to a model, an agent can be pointed at an existing rendered example plus its prompt. Same substrate as [[#X Activity Log (Nov 2026)|WebMCP]] and SPEC-01, one week later.
+
+## X Activity Log (Dec 2026)
+
+- **Dec 16 — [wterm](https://wterm.dev), a DOM-rendering web terminal.** Tate praised both the speed
+  of his own TUI work and **wterm**, a terminal emulator for the web by **@RaillyHugo** (Vercel OSS):
+  *"@RaillyHugo is doing an exceptional job making wterm fast. It's the perfect blend of a11y and
+  performance. And wterm is showing up on more websites you use."* wterm renders to the **DOM** (not a
+  canvas), so native selection/copy-paste/browser-find/screen-reader support come for free; pluggable
+  **Zig/WASM** or **Ghostty VT** cores, dirty-row tracking, synchronized output (mode 2026), and a
+  **WebMCP API** + "Copy for LLM" surface — i.e. an agent-consumable terminal substrate, adjacent to
+  Tate's own [[#agent-browser|agent-tooling]] line. Raw:
+  `raw/articles/2026-12-16_wterm_dev_terminal-emulator-for-the-web.md`.
 
 ## Notable Quotes & Statements
 

@@ -3,7 +3,7 @@ title: "Vivek 'Varun' Trivedy (@vtrivedy10)"
 type: entity
 handle: "@vtrivedy10"
 created: 2026-04-14
-updated: 2026-06-16
+updated: 2026-12-16
 tags: [person, langchain, harness-engineering, ai-agents, deep-agents]
 aliases: ["vtrivedy10", "Vivek Trivedy", "Varun Trivedy"]
 sources:
@@ -227,6 +227,17 @@ In June 2026, Viv co-authored a study with Fireworks AI on fine-tuning open mode
 This work directly connects to his **Open Model Cost Advantage** thesis (Point 6 of his May 2026 manifesto): fine-tuned open models delivered better accuracy than Haiku-class models while being dramatically cheaper at production scale. The trace judge approach treats evaluation as a harness optimization problem — the same model architecture, retrained on domain-specific signals, outperforms much larger frontier models.
 
 **Source:** [[concepts/llm-trace-judge]]
+
+## Recent X Activity (Dec 2026)
+
+- **Dec 16 — agent-built explainer videos for agent/eval work.** Viv recommended pairing
+  **HyperFrames** (agent-built video as HTML → MP4) with a **local `kokoro-tts-82M`** model for
+  narration/characters: *"short explainer vids have been a big quality of life improvement for quickly
+  understanding agent/eval work: hyperframes + local kokoro-tts-82M for narration/characters. ask your
+  agent to set it up, can attach them to PRs too."* This extends the HyperFrames-for-video workflow
+  (already documented in [[concepts/agentic-engineering]]) with a local, low-compute TTS so an agent
+  can render narrated explainers and attach them to PRs. Raw:
+  `raw/articles/2026-12-16_huggingface_kokoro-tts-space.md`.
 
 ## Related People
 

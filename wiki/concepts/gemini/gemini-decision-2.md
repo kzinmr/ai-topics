@@ -6,6 +6,7 @@ updated: 2026-12-16
 tags: [decision-model, gemini, google-deepmind, model-release, benchmark, pricing, inference, llm-evaluation]
 sources:
   - raw/articles/2026-12-16_blog_google_gemini-decision-2.md
+  - raw/articles/2026-12-16_googlecloud_gemini-decisions-api-overview.md
   - https://news.ycombinator.com/item?id=50911482
 related_concepts:
   - decision-model-playbook
@@ -66,6 +67,17 @@ The thread's practical interest clustered on **cheap verification** rather than 
 - Another framed the opportunity as fixing the **reliability gap of small open models** (Qwen4-35B, Inkling-2 Mini): use a decision model as a cheap, deterministic-feeling **verifier/validator layer** in front of models you cannot trust for long-form work.
 
 Both are the same architectural insight: decision models are being adopted as the **judge**, not the **worker** — consistent with the `llm-as-judge` cost-collapse thesis.
+
+## Availability
+
+- **Dec 16, 2026 — Decisions API on Google Cloud.** Google DeepMind DevRel **Philipp Schmid**
+  ([[entities/philipp-schmid]]) announced the capability's move into the Google Cloud documentation
+  surface (*"In Cloud now"* / *"Now supported"*), pointing at the new
+  [Decisions API overview](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions) —
+  *"a stateless single-pass interface for evaluating yes-or-no, multiple-choice, and rubric-scored
+  questions with calibrated probabilities."* This is the Vertex/Gemini-Enterprise (Agent Platform)
+  deployment path for the model, complementing the consumer AI Studio + Gemini API line. Raw:
+  `raw/articles/2026-12-16_googlecloud_gemini-decisions-api-overview.md`.
 
 ## Open questions
 

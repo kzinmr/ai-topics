@@ -3,7 +3,7 @@ title: Philipp Schmid
 type: entity
 handle: "@_philschmid"
 created: 2026-04-10
-updated: 2026-12-01
+updated: 2026-12-16
 tags:
   - person
   - model
@@ -197,6 +197,20 @@ Schmid's X activity (@_philschmid) typically covers:
 6. **Developer education** — Tutorials, guides, and workshop materials for the broader AI development community
 7. **Industry commentary** — Thoughts on the shift from model-centric to infrastructure-centric AI development, the economics of AI deployment
 8. **Gemini API CLI + agent skill** (Nov 3, 2026): announced the `gemini-api-cli` skill for the experimental Gemini API CLI — "It gives your agent a CLI to call Gemini models (images, TTS, video, files) without writing one-off scripts" (`npx skills add google-gemini/gemini-skills --skill gemini-api-cli`). See [[events/gemini-api-cli-agent-skill]].
+
+## X Activity Log (Dec 2026)
+
+- **Dec 16 — Gemini Decision 2 + Decisions API on Google Cloud.** Schmid amplified the
+  **Gemini Decision 2** launch blog (*"Read more"*) and, in two replies, pushed its availability in
+  **Google Cloud**: *"In Cloud now"* / *"Now supported"*, both pointing at the new
+  [Decisions API overview](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions).
+  The Decisions API is described as *"a stateless single-pass interface for evaluating yes-or-no,
+  multiple-choice, and rubric-scored questions with calibrated probabilities"* — i.e. the production
+  Cloud deployment surface for the [[concepts/gemini/gemini-decision-2|Gemini Decision 2]] decision
+  model (and the `concepts/decision-model-playbook` pattern). For agents the calibrated-probability
+  output is what makes a decision model usable as a cheap routing / gating / scoring primitive. This
+  continues his DevRel pattern of surfacing same-day Gemini capabilities at the agent-useful angle.
+  Raw: `raw/articles/2026-12-16_googlecloud_gemini-decisions-api-overview.md`.
 
 ## X Activity Log (Nov 2026)
 

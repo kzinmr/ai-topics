@@ -2,7 +2,7 @@
 title: Hynek Schlawack
 type: entity
 created: 2026-04-10
-updated: 2026-11-24
+updated: 2026-12-16
 tags:
   - person
   - developer-tooling
@@ -194,6 +194,15 @@ Hynek's blog at [hynek.me/articles](https://hynek.me/articles) covers Python dev
 - [[concepts/python]] — Python's creator; Hynek's attrs work directly influenced PEP 557 (dataclasses)
 - [[entities/eugene-yan]] — ML practitioner who shares Hynek's focus on production-first practices
 - [[entities/andrew-nesbitt]] — Ruby developer with similar open-source maintenance philosophy
+
+## X Activity Log (Dec 2026)
+
+- **2026-12-15 — endorsement of "Go Contributions in the LLM Era"**: Hynek (also a Go developer)
+  enthusiastically signed off on the Go team's policy post: *"I don't say it often, but the Gophers
+  get it. Cosigned the whole thing."* The post (`go.dev/blog/llm-era`) sets **expectations and policy
+  for LLM-generated contributions to Go** — directly in line with his
+  [[#Fighting Misinformation in Open Source|sustainable-maintenance]] stance on rationing maintainer
+  attention. Raw: `raw/articles/2026-12-16_go_dev_blog_go-contributions-in-the-llm-era.md`.
 
 ## X Activity Log (Nov 2026)
 
