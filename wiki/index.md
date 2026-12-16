@@ -2524,7 +2524,7 @@
 - [[concepts/jack-morris]] — Jack Morris
 - [[concepts/jagged-frontier]] — Jagged Frontier — Mollick/BCG concept: AI capability is unevenly distributed across tasks (758-consultant study, centaurs/cyborgs)
 - [[concepts/jane-jensen]] — jane-jensen
-- [[concepts/javascript-runtimes-for-ai-agents]] — JavaScript Runtimes for AI Agents
+- [[concepts/javascript-runtimes-for-ai-agents]] — JS runtimes for agents (lean alias; see [[concepts/ai-cost-of-js-frameworks]])
 - [[concepts/jay-v]] — Jay V — OpenCode co-founder (June 2025, with Dax Raad, Frank Wang, Adam Elmore)
 - [[concepts/jeremy-howard]] — jeremy-howard
 - [[concepts/jinja2]] — Jinja2
@@ -2604,7 +2604,7 @@
 - [[concepts/llm-evaluation]] — LLM Evaluation
 - [[concepts/llm-expertise-amplification]] — LLM Expertise Amplification — How LLMs steepen the skill curve, amplifying expert output while creating cognitive debt for novices who copy-paste without understanding; adds Goedecke's Oct-2026 "practice side" (four durable skills, agency as binding constraint, centaur-age-lasting-decades answer)
 - [[concepts/llm-inference]] — LLM Inference
-- [[concepts/llm-inference-optimization-performance]] — Llm Inference Optimization Performance
+- [[concepts/llm-inference-optimization-performance]] — redirect hub alias → [[concepts/inference/_index]] (engines, quantization, batching, parallelism)
 - [[concepts/llm-integration-patterns]] — LLM Integration Patterns — A Comparative Taxonomy
 - [[concepts/llm-landscape-nov-2025-to-may-2026]] — LLM Landscape: November 2025 – May 2026
 - [[concepts/llm-memory-architecture]] — LLM Memory Architecture
@@ -3058,7 +3058,7 @@
 - [[concepts/prompts-as-technical-debt]] — Prompts as Technical Debt; enriched with Drew Breunig's "The Problem is Prompt Debt" framework — three-stage spiral, fighting the weights, Goedecke vs Breunig comparison, prevention via DSPy/GEPA (June 23)
 - [[concepts/proof-of-useful-work]] — Proof of Useful Work (PoUW)
 - [[concepts/property-based-testing]] — Property-Based Testing — domain/generator design, shrinking, false-additivity counterexample and weak-property limits
-- [[concepts/proprietary-context-ai-era-governance-diamond-chart]] — Proprietary Context — Organizational Governance in the AI Era and the Diamond Organizational Chart
+- [[concepts/proprietary-context-ai-era-governance-diamond-chart]] — redirect → [[concepts/ai-organization/ai-org-context-as-moat]] (proprietary context moat + Reworked Diamond Org Chart)
 - [[concepts/pxpipe-code-to-image-cost-reduction]] — pxpipe Code-to-Image Cost Reduction — Local proxy that reduces Claude API costs 59-70% by converting text context to PNG images exploiting vision vs text token pricing asymmetry (July 5)
 - [[concepts/pycon]] — PyCon
 - [[concepts/pycparser]] — pycparser
@@ -3405,7 +3405,7 @@
 - [[concepts/token-capital]] — Token Capital
 - [[concepts/token-economics]] — Token Economics — LLM Inference Cost & Optimization
 - [[concepts/token-meter]] — Token Meter — local-first coding-agent cost observability (Splunk OSS); cache-write 25x, dead tool definitions, subagent cost levers
-- [[concepts/token-pooling]] — token-pooling
+- [[concepts/token-pooling]] — Token Pooling — cluster+mean + asymmetric quantization for late-interaction indexes; NeoMME: 1.5MB→6kB/page (255x) at >95% nDCG@10
 - [[concepts/token-to-outcome-attribution]] — Token-to-Outcome Attribution
 - [[concepts/tokenization]] — Tokenization
 - [[concepts/tokenizer-objective-vs-search]] — Tokeniser Objective vs. Search — BPE vs UnigramLM ablation: the log-likelihood objective (not the merging-vs-pruning search) dominates downstream LM quality (arXiv 2609.19145)

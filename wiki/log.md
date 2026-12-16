@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-16] skeleton-enrich-daily: 0 skeleton backlog (streak since 10-17); 4 stub concepts resolved (1 enriched, 3 redirects/aliases)
+
+`status: skeleton` whole-tree frontmatter scan: **0** (streak continues). Per the established fallback, continued the 2026-04-25 bulk-import concept-stub queue (the next 5 candidates from the 12-11 backlog note).
+
+- **Enriched (1)**: [[concepts/token-pooling]] (288B→3.5KB) — real concept, not a tag pile: cluster+mean pooling + asymmetric quantization for late-interaction indexes; reference numbers from NeoMME raw article (1.5MB→39kB→6kB/page, 39x/255x, >99%/>95% nDCG@10); graph edges to late-interaction-retrieval, colbert, neomme-release.
+- **Redirected (1)**: [[concepts/proprietary-context-ai-era-governance-diamond-chart]] → [[concepts/ai-organization/ai-org-context-as-moat]] (near-identical title/duplicate of the canonical 160-line synthesis; kept as alias point with thesis summary).
+- **Lean alias (2)**: [[concepts/javascript-runtimes-for-ai-agents]] (no raw sources yet; scope note for a future page, links to ai-cost-of-js-frameworks) and [[concepts/llm-inference-optimization-performance]] (tag-pile title; hub redirect to concepts/inference/_index; 13 inbound links preserved).
+- index.md: 4 stub descriptions replaced with real summaries; no page-count change.
+- Remaining stub queue: ~307 status:stub+TODO pages (mostly generic 2026-04-25 bulk-import; next candidates: `concepts/colin`, `concepts/brendanh0gan`, `concepts/bozavlado`, `concepts/alex-hall`, `concepts/jay-v` — person pages misplaced under concepts/).
+
 ## [2026-12-16] dreaming group | run 20261216T180014Z (10 decisions: 0 takes, 6 references, 4 skips)
 
 RSS-scan pool 2026-12-09..12-16 (46 articles, recent_raw_articles 300). Grouped into 7 clusters.

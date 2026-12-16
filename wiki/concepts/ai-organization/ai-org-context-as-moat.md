@@ -7,7 +7,7 @@ aliases:
   - agentic-org-chart
   - diamond-organization
 created: 2026-04-13
-updated: 2026-04-15
+updated: 2026-12-16
 tags:
   - concept
   - company
@@ -148,6 +148,7 @@ At Agile Leadership Day India 2026, a more concrete implementation model was pre
 
 ## Related Concepts
 
+- [[concepts/proprietary-context-ai-era-governance-diamond-chart]] — bulk-import alias point for this page
 - [[concepts/ai-organization/ai-org-from-hierarchy-to-intelligence]] — From Block hierarchy to intelligence
 - [[concepts/ai-organization/ai-org-solo-founder-and-super-ic]] — Solo Founder and Super IC
 - [[concepts/harness-engineering]] — Agent control and focusing
