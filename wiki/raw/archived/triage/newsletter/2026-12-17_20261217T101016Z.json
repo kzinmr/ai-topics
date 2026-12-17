@@ -1,0 +1,68 @@
+{
+  "archived_at": "2026-12-17T11:16:46.025699+00:00",
+  "triage_run_id": "20261217T101016Z",
+  "source": "newsletter",
+  "summary_ja": "Superintelligence (getsuperintel.site, Kim Isenberg) 2026-12-16号 1通・20リンクをtriage。全beehiiv tracking URLは403+Cloudflare challenge、inbox summary欠如、IMAPも本文消費済みで復旧不能だったが、read.getsuperintel.com/p/{slug} 直接slug + JSON-LD + 本文href抽出で publication特定と curated external URL 全抽出に成功。leadのG20 AI破局警告はwiki完全未収録(greenfield)で take、Discovery Loop の $22B 評価額(既存entity pageの空白)と Nemotron 3.5 Decision(NVIDIA公式blog、version文字列0ヒット)も take。計3 take / 3 reference / 1 batch-skip。",
+  "decisions": [
+    {
+      "item_id": "<20261216.190650.5845f6b2@mta25>-7",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site)",
+      "title": "Mira Murati on building an OpenAI competitor & her Hollywood portrayal (WIRED interview)",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-16-world-leaders-warn-an-ai-catastrophe-could-be-months-away.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/mira-murati.md の更新候補。WIRED本文をcurl検証(51段落): 'I Didn't Betray Anyone' を掲げ、Thinking Machines(2025設立・記録的$2B調達)のopen-weight戦略、Nvidiaパートナーシップ、より控えめな新たな資金調達目標、映画 'Artificial' での自分描像について語る。現murati entity pageには 'Intelligent Machines' 'Wired' 'Artificial' 言及なし → 参照追加価値はあるが単独ページは不要。",
+      "candidate_wiki_path": "entities/mira-murati.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-16\n**Subject:** World leaders warn an AI catastrophe could be months away\n**Collected:** 2026-12-17T10:10:15.261228+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ac081805012c0d743726782003b0b66e7ba6381b00f0c56164c039087834e8351a3"
+    },
+    {
+      "item_id": "<20261216.190650.5845f6b2@mta25>-13",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site)",
+      "title": "Pew Research: Americans' views of AI turned more negative in 2026",
+      "url": "https://www.pewresearch.org/internet/2026-12-09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-16-world-leaders-warn-an-ai-catastrophe-could-be-months-away.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 既存 concepts/ai-labor-displacement.md など世論系ページへの参照追加。Pew 2026年12月9日調査で米国人のAI見方が2026年に一段と否定的へ転じたと報告。wikiに 'pew' 言及が複数あり世論トレンドは概ねカバー済みだが、この具体的調査日付・数値は未収録の可能性。単独ページは不要、既存概念への出典追加に留める。",
+      "candidate_wiki_path": "concepts/ai-labor-displacement.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-16\n**Subject:** World leaders warn an AI catastrophe could be months away\n**Collected:** 2026-12-17T10:10:15.261228+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ac081805012c0d743726782003b0b66e7ba6381b00f0c56164c039087834e8351a3"
+    },
+    {
+      "item_id": "<20261216.190650.5845f6b2@mta25>-17",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site)",
+      "title": "METR: investigation of the Hugging Face incident",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-16-world-leaders-warn-an-ai-catastrophe-could-be-months-away.md",
+      "recommended_action": "reference",
+      "reason_ja": "** skip相当(マイナー参照)。 events/openai-huggingface-incident-july-2026.md が既に存在し METR調査(raw 2026-08-26_openai-huggingface-incident-road-ahead.md)もカバー済み。本誌は同記事を link title付きで再掲しただけで新規情報なし。",
+      "candidate_wiki_path": "events/openai-huggingface-incident-july-2026.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-16\n**Subject:** World leaders warn an AI catastrophe could be months away\n**Collected:** 2026-12-17T10:10:15.261228+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ac081805012c0d743726782003b0b66e7ba6381b00f0c56164c039087834e8351a3"
+    },
+    {
+      "item_id": "<20261216.190650.5845f6b2@mta25>-11",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site)",
+      "title": "This AI agent learns from its mistakes, and now it studies Crohn's disease (arXiv 2612.24873)",
+      "url": "https://arxiv.org/abs/2612.24873",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-16-world-leaders-warn-an-ai-catastrophe-could-be-months-away.md",
+      "recommended_action": "reference",
+      "reason_ja": "** マイナー参照。arXiv本文をcurl検証: 表題は 'Memory Enables Continual Improvement of Biomedical AI Agents' (Chen Jin 他)、生物医学AIエージェントが自らの経験から能力を蓄積できない課題に対するメモリ機構の提案。Crohnは本誌によるフック表現。concepts/agentic-memory 系の周辺だが単独conceptにするほどの具体性・影響度は現時点で薄い。将来の arxiv-ingest 候補として記録のみ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-16\n**Subject:** World leaders warn an AI catastrophe could be months away\n**Collected:** 2026-12-17T10:10:15.261228+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ac081805012c0d743726782003b0b66e7ba6381b00f0c56164c039087834e8351a3"
+    },
+    {
+      "item_id": "<20261216.190650.5845f6b2@mta25>-batch-skip",
+      "source": "newsletter",
+      "source_name": "Superintelligence (getsuperintel.site)",
+      "title": "Batch skip: sponsor ads + secondary G20 politics + encryption stat",
+      "url": "https://read.getsuperintel.com/p/world-leaders-warn-an-ai-catastrophe-could-be-months-away",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-16-world-leaders-warn-an-ai-catastrophe-could-be-months-away.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 以下はwiki不要。(L2/L8/L14/L15/L18/L19/L20) Aligned・Remote.com 等のスポンサー広告(utm_campaign=beehiiv)、(L9/L16) Politico/Irish News の Burnham 銀行引き出し・サイバー攻撃・技術幹部との電話詳報は lead G20 cluster に包含される副次政治記事、(L10/L3) Axios の暗号化脆弱サプライヤー統計・Arab News のTrump AIガードレール中国限定は lead concept のセクションで言及十分。重複/低価値のため skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-16\n**Subject:** World leaders warn an AI catastrophe could be months away\n**Collected:** 2026-12-17T10:10:15.261228+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/ac081805012c0d743726782003b0b66e7ba6381b00f0c56164c039087834e8351a3"
+    }
+  ]
+}
