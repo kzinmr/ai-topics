@@ -129,6 +129,7 @@
     "https://arxiv.org/abs/2609.19101",
     "https://arxiv.org/abs/2611.21311",
     "https://arxiv.org/abs/2611.21885",
+    "https://arxiv.org/abs/2612.24873",
     "https://arxiv.org/pdf/1606.04838",
     "https://atp.fm/atp-dev-mac-assed-mac-apps",
     "https://augmentcode.com/blog/auggie-cli-harness-rebuild-53-percent-cheaper",
@@ -1466,6 +1467,7 @@
     "https://maven.com/will-brown-kyle-corbitt/agents-mcp-rl",
     "https://maxrumpf.com/writing/2026-07-04-only-one-superintelligence.html",
     "https://metisreasoning.ai/whitepaper/the-age-of-reasoning-2026-10.pdf",
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
     "https://micahflee.com/agentic-coding-techniques/",
     "https://micahflee.com/mandatory-update-a-short-story/",
     "https://micahflee.com/practical-defenses-against-technofascism/",
@@ -1965,6 +1967,7 @@
     "https://read.getsuperintel.com/p/the-duel-that-never-happened",
     "https://read.getsuperintel.com/p/the-model-openai-won-t-release",
     "https://read.getsuperintel.com/p/the-only-moat-that-survives-ai",
+    "https://read.getsuperintel.com/p/world-leaders-warn-an-ai-catastrophe-could-be-months-away",
     "https://read.getsuperintel.com/p/xai-s-grok-4-6-released-frontier-intelligence-at-insane-pricing",
     "https://refactoringenglish.com",
     "https://refactoringenglish.com/blog/useful-feedback-on-design-docs/",
@@ -3517,6 +3520,7 @@
     "https://www.perplexity.ai/hub/blog/self-improving-memory-for-agents",
     "https://www.personfamiliar.com/p/ai-humanity-and-dr-manhattan-syndrome",
     "https://www.peterborgapps.com/lingon/",
+    "https://www.pewresearch.org/internet/2026-12-09/americans-views-of-ai-turned-more-negative-in-2026/",
     "https://www.pinecone.io",
     "https://www.pinecone.io/blog/agentic-rag-costs-retrieval/",
     "https://www.pinecone.io/blog/bulk-import-promo/",
@@ -3676,6 +3680,7 @@
     "https://www.wheresyoured.at/the-subprime-data-center-crisis/",
     "https://www.wired.com/",
     "https://www.wired.com/story/jeff-dean-google-discovery-loop-startup/",
+    "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
     "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
     "https://www.wsj.com/health/measles-is-back-it-will-take-years-to-eliminate-it-again-9971736e",
     "https://www.wsj.com/opinion/the-ai-future-is-for-everyone-a0c24e20?st=T6AAwM",
@@ -3811,5 +3816,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-16T18:16:37.286631+00:00"
+  "updated": "2026-12-17T11:16:46.026522+00:00"
 }
