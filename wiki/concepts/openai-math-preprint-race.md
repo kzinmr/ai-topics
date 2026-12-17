@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Math Preprint Race (November 2026)"
 created: 2026-11-25
-updated: 2026-12-13
+updated: 2026-12-17
 type: concept
 tags:
   - openai
@@ -133,6 +133,21 @@ Context that sharpens the skeptical reading: the same window saw a competing *hu
 
 Note the volume asymmetry as a data point on this ledger: the abc preprint outpolled the ERH explainer, which is itself evidence about how OpenAI-branded math titles travel relative to ordinary mathematics.
 
+
+## Beal's conjecture preprint (2026-12-17)
+
+On **2026-12-14** the `openai/math` repository gained a fourth preprint, **"Beal's conjecture and primes of order three"** (`preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf`; HN 50905945, 91p/9c — the weakest uptake of the four dumps so far). Secondary coverage: John Cook, *"Major Generalization of Fermat's Theorem"* (johndcook.com, 2026-12-15).
+
+The claimed result, per Theorem 1.1 of the paper: if `x^i + y^j = z^k` with `i, j, k >= 3`, then `x, y, z` share a common prime factor. **Fermat's Last Theorem is the special case `i = j = k`**, which is why Cook frames it as a "major generalization of Fermat's theorem." Beal's conjecture had previously been verified only computationally over bounded ranges, so unlike the abc and Schanuel dumps this one names a conjecture with an established public history rather than a formulation OpenAI introduced.
+
+Everything documented above about this race applies unchanged: **no peer review, no Lean artifact referenced in the HN thread, no independent formalisation announced**, and the community continues to treat the announcement as a priority claim pending verification.
+
+Two data points worth recording for the ledger:
+
+1. **Volume asymmetry.** 91 points against 571 for the abc preprint and 385 for Drew Person's human-written ERH explainer. A result with a well-known name and a clean FLT connection did *not* travel better than the exotic-sounding ones — the traffic appears driven by the OpenAI brand and the novelty of the repository pattern, not by the mathematical salience of the target.
+2. **The comparison set moved against the claim.** The same week saw `math.mit.edu/~drew/alpoge-anon-claude/further/` (HN 50924467, 170p) publishing **further theorems beyond the 41 "dropped" by Alpöge–Anon–Claude** — i.e. independent mathematicians extending, rather than merely checking, the earlier Claude-assisted batch. Verification pressure on this race is now coming from people doing follow-on mathematics, not only from people asking for Lean artifacts.
+
+Source: `raw/articles/2026-12-17_johndcook.com_beal-conjecture-proved.md`; HN 50905945.
 
 ## Related
 

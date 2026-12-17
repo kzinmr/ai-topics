@@ -82,3 +82,5 @@ Security firms report **wildly different threat actors running campaigns concurr
 - [[concepts/autonomous-security-agents]] — the defensive-side counterpart (Wiz Red Agent × Snowflake)
 - [[concepts/agent-security-patterns]] — agent trust boundaries the platforms abuse
 - [[concepts/ai-supply-chain-security]] — the partner/supplier-portal attack surface
+- [[concepts/allstate-ai-cyberattack-disclosure-2026]] — first large-enterprise first-person account of sustained AI-tool attack with observable operational impact (Allstate, Dec 15 2026)
+- [[concepts/redis-development-systems-breach-2026]] — same-week developer-plane breach (26 customer databases, 8.4 MB of backups)

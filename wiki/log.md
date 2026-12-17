@@ -1,5 +1,17 @@
 # Wiki Log
 
+## [2026-12-17] trending-topics | G20 Miami AI warnings / Nemotron 3.5 Decision / Allstate AI attack / Redis breach | 4 new pages, 6 appends, 7 raws, 2 SCHEMA tags
+
+- New: `concepts/g20-miami-ai-catastrophe-warnings-2026.md` (G20 Miami: Stubb six-month and Burnham weeks-to-months catastrophe warnings, three named fears, Doral Declaration with no binding rules and the Super Intelligence footnote, UK Manchester-2027 target, US/China refusal of pre-release evaluation, Pew 42%/72%/62% polling)
+- New: `concepts/nvidia-nemotron-3-5-decision.md` (NVIDIA's first decision model: open customizable 8B, per-option probabilities with no text generation, fast/accurate modes, ~18 ms on a single professional GPU, fastest 5-10B on the HF Decision Index, SAP 98.7% on 4,062 invoice decisions, vendor-reported caveat, local-execution differentiation from Gemini Decision 2)
+- New: `concepts/redis-development-systems-breach-2026.md` (development-systems compromise, 8.4 MB of backups from 26 customer databases; severity-by-tenant-not-bytes argument; on-prem-is-not-safer rebuttal; HN 50923985)
+- New: `concepts/allstate-ai-cyberattack-disclosure-2026.md` (CEO-signed notice, weeks of continuous AI-tool attacks, rolling OS outages, over-inclusive customer remediation, unconfirmed exfiltration, pledge to advocate AI regulation; HN category objection that these are security issues not AI issues; HN 50921788)
+- Appended: `concepts/decision-model-playbook.md` (Nemotron 3.5 Decision as the open-weight 8B entrant; OpenRouter 20% decision-traffic statistic; local vs hosted axis), `concepts/openai-math-preprint-race.md` (Beal's conjecture preprint Dec 14, Theorem 1.1 and the FLT special case, 91-pt volume asymmetry, independent follow-on theorems as verification pressure), `entities/ed-zitron.md` (SkyVault AI LLC retraction demand; SoftBank acquisition registry trail via Shanghai Longrui, Alice Huang, Tenkyu AI, NeXPower Japan, Shanghai Kezhan), `entities/discovery-loop.md` (Business Insider ~$22B valuation walk-down from a $50B September target and a $10B seed round; $1.2B seed participants including Alphabet; pre-product bear case), `concepts/ai-regulation-2026.md` (G20 Miami failure of the pre-release evaluation ask), `concepts/ai-skepticism-movement.md` ("I don't want your goddamn Claude output", HN 1604p/725c, delegated-effort grievance)
+- Raws (7): supersuperintel G20 lead, NVIDIA Nemotron 3.5 Decision blog, Redis security incident, Allstate service update, johndcook Beal's conjecture, Zitron SkyVault investigation, Business Insider Discovery Loop $22B
+- SCHEMA: minted `redis`, `security-incident` on the Meta line
+- Sources: 4/9 primary fetches used for new pages, reuters 403 (used HN thread 50921426 for context only), HN comment trees 8/8; not ingested this run (covered by siblings or below threshold): Gemini Titanium, Perplexity Browser-in-Agent, fast.ai problem-finding, ilogs LLM compression, Anthropic Economic Index Undercurrents (HN 47p), Muse Ember 1.1, Google FTC $1B school opt-out (Reuters 403), DeepSeek Flash coding benchmarks, OpenAI Skydive OSS alternatives
+
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-17] active-crawl | 4 topics (Gemini Titanium / Perplexity Browser-in-Agent / ilogs LLM compression / problem finding)

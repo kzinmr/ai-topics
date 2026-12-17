@@ -2,7 +2,7 @@
 title: "Decision Model Playbook (PostHog)"
 type: concept
 created: 2026-11-18
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [decision-model, model-routing, ai-agents, developer-tooling, token-economics]
 sources:
   - raw/articles/2026-11-09_posthog_not-everything-needs-an-llm.md
@@ -42,6 +42,18 @@ Jev's long-context mode is limited (64k tokens/request, 32k/question; raised to 
 **Gemini Decision 2** (Dec 15, 2026) ties for the top of the Artificial Analysis Decision Index at **79** (+13 over Decision 1) at **120-170 ms** end-to-end, holding the Decision 1 price of $0.10/1M input tokens with zero output fees, and extending native multimodality to video and 256K-token context. The four production patterns in this playbook are unchanged, but the practical bar for the *verification* pattern moved: Google's own pitch for the model is **agentic routing and tool selection** plus **screen-state verification before clicking**, i.e. the decision model as the cheap gate in front of an expensive actor. The reported **30 billion decisions in one month** is the first adoption datum for the category. See [[concepts/gemini/gemini-decision-2]].
 
 Source: `raw/articles/2026-12-16_blog_google_gemini-decision-2.md`
+
+## NVIDIA Nemotron 3.5 Decision — the open-weight 8B entrant (2026-12-17)
+
+Announced **Dec 15, 2026**, NVIDIA's first decision model: an **open, customizable 8B** that generates no text and returns a probability per caller-supplied option (state / question / options interface). Two modes — **fast** (read the state once, answer all questions in one pass) and **accurate** (read state per question, better on long inputs). Reported **~18 ms** per decision on a single professional GPU; fastest 5-10B model on the Hugging Face Decision Index and on EXO Labs' local.ai benchmark on DGX Spark; SAP reported **98.7% correct on 4,062 invoice decisions**.
+
+What it changes for this playbook:
+
+- **The category is now big enough to cite as a traffic share, not a curiosity.** NVIDIA's headline statistic: decision models exceeded **20% of all OpenRouter requests** from mid-September to late October 2026 — second only to text models by late October. This is the adoption datum that turns the four production patterns above from an optimisation into a default routing decision.
+- **Open-weight + local execution is the axis of competition, not price.** Gemini Decision 2 holds the hosted price floor at $0.10/1M input; Nemotron 3.5 Decision competes by running on the developer's own hardware (DGX Spark), which is what makes the *security-check-before-action* gate affordable at every step rather than only the expensive ones.
+- **All numbers are vendor-reported** and there is no independent Nemotron-3.5-Decision vs Gemini-Decision-2 head-to-head in the source. Treat the 98.7% SAP figure as one customer's invoice distribution, not a general accuracy claim.
+
+See [[concepts/nvidia-nemotron-3-5-decision]]. Source: `raw/articles/2026-12-17_developer.nvidia.com_nemotron-3-5-decision.md`
 
 ## See Also
 

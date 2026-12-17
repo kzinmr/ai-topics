@@ -997,7 +997,8 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2532 pages)
+## Concepts (2536 pages)
+- [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
 - [[concepts/ai-content-fatigue]] — AI Content Fatigue — consumer-side AI-slop backlash; Luminate: Gen Alpha/Z aversion to AI-made film/TV deepening (May-Nov 2025); SID: LLMs out-produced all human digital text ~1.7x (an "indexed web" of output every 15 days in 2026, 1-2 days by 2028); HN 577p/447p
@@ -3533,6 +3534,9 @@
 - [[concepts/sre-deskilling]] — SigNoz applies Bainbridge's 1983 Ironies of Automation to AI incident response; 95%/5% competence-erosion hypothesis (HN 605)
 - [[concepts/openai-oct31-policy-bundle]] — OpenAI's Oct 30-31 governance bundle: misalignment-monitoring disclosure, fair-use position, crawler opt-out, teen safety report — read as coordinated legal positioning
 - [[concepts/pcast-ai-advisory-council]] — PCAST (President's Council of Advisors on Science and Technology) reconstituted under OSTP; AI-policy advisory role, US–China AI race framing, Andreessen/Nvidia ties
+- [[concepts/g20-miami-ai-catastrophe-warnings-2026]] — G20 Miami AI Catastrophe Warnings (Dec 2026) — Stubb predicts AI catastrophe within 6 months, Burnham says weeks-to-months from a dangerous incident; cyberattacks / rogue agents / self-improvement as the three fears; Doral Declaration sets no binding rules, adopts Trump's term Super Intelligence; UK targets a global deal by Manchester G20 Nov 2027; US and China refuse pre-release evaluation; Pew 42% see major harm very/extremely likely
+- [[concepts/nvidia-nemotron-3-5-decision]] — NVIDIA Nemotron 3.5 Decision — NVIDIA's first decision model: open customizable 8B, returns per-option probabilities without generating text (state/question/options), fast vs accurate modes, ~18 ms on one professional GPU, fastest 5-10B on the HF Decision Index; claims decision models passed 20% of OpenRouter requests Sep-Oct 2026; local execution is the differentiator vs Gemini Decision 2's $0.10/MTok hosted price
+- [[concepts/redis-development-systems-breach-2026]] — Redis Development Systems Breach (Dec 2026) — Redis confirms compromise of development systems and theft of 8.4 MB of backups from 26 customer databases; byte count is the wrong severity metric because blast radius is defined by who the 26 tenants are; HN rebuttal to the migrate-off-cloud reading: most orgs going on-prem are not more secure
 ## Comparisons (35 pages)
 
 - [[comparisons/agent-harnesses]] — AI Agent Harness Comparison — 9 Major Harnesses

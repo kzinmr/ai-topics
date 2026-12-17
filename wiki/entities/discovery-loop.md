@@ -1,7 +1,7 @@
 ---
 title: Discovery Loop
 created: 2026-08-06
-updated: 2026-08-09
+updated: 2026-12-17
 type: entity
 tags:
   - company
@@ -77,6 +77,29 @@ A Wired profile (August 2026) detailed Discovery Loop's fundraising and Google e
 - **Autoresearch thesis**: Discovery Loop is the highest-profile explicit bet on [[autoresearch]] / [[concepts/agentic-research]] — using LLM agents to automate the research loop itself, not just code generation.
 - **Google relationship**: Unlike a clean break, Google is a **founding investor and Cloud partner** — retaining strategic access while allowing founders to pursue the autonomous-research agenda outside Alphabet.
 - **Founding-team concentration**: Four co-founders with combined Google tenures of ~100 years give Discovery Loop unusual credibility for an unproven research-automation thesis.
+
+## Valuation walk-down to ~$22B (2026-12-17)
+
+Business Insider (Ben Bergman, Dec 2026) reports Discovery Loop is **closing in on a ~$22 billion valuation**. The trajectory matters more than the number:
+
+| Date | Reported valuation target |
+|---|---|
+| Sep 2026 | ~**$50B** (Business Insider) |
+| later, for the seed round | ~**$10B** in talks (Business Insider) |
+| Dec 2026 | ~**$22B** (Business Insider, "closing in on") |
+| earlier this month | **$1.2B seed round closed at an undisclosed valuation** |
+
+**Round participants (disclosed)**: Radical Ventures, Khosla Ventures, 224 Ventures, Lightspeed Venture Partners, Kleiner Perkins, Doerr Capital, and **Alphabet**. The company **declined to comment** on the current valuation figure.
+
+**The company's own framing**: *"Collectively, we represent three of the most-cited researchers in artificial intelligence and two of the most-cited researchers in distributed systems."* Dean circulated a pitch deck in August that one former Google product leader called *"one of the most stacked pitch decks ever made."*
+
+**Founders' credentials, as BI summarises them** — Sanjay Ghemawat (joined Google 1999; foundational distributed-computing technologies), Quoc Le (founding member of Google Brain; large-scale neural nets and foundation models), Oriol Vinyals (leading Google DeepMind researcher; sequence modelling and RL).
+
+**The bear case in the reporting**: Discovery Loop **has no product and no revenue**, and its stated goal — AI systems running thousands of experiments in parallel to accelerate ML, science and engineering — is a research programme, not a shippable line. BI explicitly ties the walk-down to the market backdrop: scrutiny of how the industry finances its buildout, and when that spending pays off, has weighed on AI stocks. A $22B valuation for an unlaunched, pre-revenue AI lab is the question the article is asking, not answering.
+
+This is the concrete follow-up to the "funding details undisclosed" line above. The September $50B target and the December $22B number bracket a **~56% mark-down over roughly a quarter** for a company whose founding-team quality has not changed — the variable that moved is investor appetite for pre-product frontier labs.
+
+Source: `raw/articles/2026-12-17_businessinsider.com_discovery-loop-22b-valuation.md`
 
 ## Related
 

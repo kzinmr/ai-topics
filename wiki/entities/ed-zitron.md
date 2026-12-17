@@ -4,7 +4,7 @@ description: Tech columnist and AI industry critic. Author of Where's Your Ed At
 url: https://www.wheresyoured.at/
 type: entity
 created: 2026-05-09
-updated: 2026-12-05
+updated: 2026-12-17
 aliases: [edward-zitron, "Where's Your Ed At"]
 tags:
   - person
@@ -969,6 +969,21 @@ Source: [[raw/articles/wheresyoured.at--premium-the-applied-digital-files--4cde8
 - [[entities/coreweave]], [[entities/nebius]], [[entities/nscale]] — Neoclouds dependent on OpenAI/Anthropic demand
 - [[concepts/coding-agents/ai-coding-agent-criticism]] — Zitron's reporting on code quality crisis and Cursor vulnerabilities
 - [[concepts/agentic-engineering]] — Zitron's critique of "agentic" terminology as deceptive
+
+## SkyVault investigation and legal threat from SkyVault AI LLC (2026-12-17)
+
+Zitron published **"SkyVault Doesn't Want You Reading This Article"** (wheresyoured.at, Dec 2026, 20,000+ words), opening with the disclosure that **SkyVault AI LLC sent him a legal demand to retract the reporting**. The article reconstructs the SoftBank acquisition of SkyVault from public registries plus WSJ / The Information / Bloomberg / Caixin coverage.
+
+Key claims he documents:
+
+- Per WSJ reporting, **Masayoshi Son decided to acquire SkyVault after hearing Jensen Huang praise it.**
+- CTO **Dustin Cho** came from **Shanghai Longrui**, a company founded by the **Alice Huang** couple.
+- The directors of SkyVault's Japanese entity, **Tenkyu AI**, include a **Yori Umatani** who is also a director of **NeXPower Japan**, a company funded by Alice Huang — the same name in both registries.
+- A further linked entity, **Shanghai Kezhan**, appears in the same ownership chain.
+
+The methodological point of the piece is that the acquisition was reported in financial press without anyone checking the **registry trail** connecting the acquired company's executives to the Chinese entities above — and that the response to doing that check was a retraction demand rather than a factual rebuttal. This sits in the same line as his concentration-risk and circular-financing work: the deals are covered, the counterparties are not.
+
+Source: `raw/articles/2026-12-17_wheresyoured.at_skyvault-doesnt-want-you-reading-this-article.md`
 
 ## References
 

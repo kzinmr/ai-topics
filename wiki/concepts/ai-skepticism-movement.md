@@ -1,7 +1,7 @@
 ---
 title: "AI Skepticism Movement in Developer Culture (2026)"
 created: 2026-08-31
-updated: 2026-09-02
+updated: 2026-12-17
 type: concept
 confidence: medium
 tags: [ai-society, open-source, ai-governance, coding-agents, developer-tools]
@@ -67,6 +67,22 @@ The Anthropic copy-paste vs conceptual-ask split reframes the whole debate: **th
 
 - Does structured AI abstinence (one day/week) actually mitigate skill atrophy, or is it a cultural gesture? The cited studies are contested — treat causal claims as low confidence.
 - Will the movement produce durable policy (like Debian's GR) or remain a meme? No AI Fridays has no industry-body backing; Debian's vote shows formal governance is where binding outcomes happen.
+
+## "I don't want your goddamn Claude output" (2026-12-17)
+
+A Tell HN thread of that title reached **1,604 points / 725 comments** on 2026-12-16 — the largest single expression of AI-output resentment in developer culture recorded in this wiki's coverage.
+
+The complaint is not about model capability. It is about **delegated effort being returned to the asker**. The top comments are all the same shape: asking someone for their *opinion* ("what should we call this button — A, B, or C?") and being told "ask Claude"; a vendor account manager responding to "we're struggling with your technology" with "just ask an LLM". One commenter forwarded that reply to the vendor's boss: *"if I wanted to ask an LLM, I would have, and I did, and it failed, and I contacted you."*
+
+Three things make it a movement data point rather than a rant:
+
+1. **It targets the intermediary, not the tool.** The grievance is that a human who was paid or asked to exercise judgement used the model as a substitute for having any. *"What's the point of an account manager that just tells me to go f— myself? That's the entire point. Even better if he can sell you something more along the way."*
+2. **The "meat proxy" framing.** Commenters note that most people have always offloaded niche lookup to someone else — customer support and technical support are that function commodified. What changed is that the offload now routes through an LLM *before* reaching a human, so the human is bypassed rather than assisted.
+3. **The meta-observation**: *"everyone imagines using it on other people and pats themselves"* on the back for it — i.e. the tool is adopted in imagination as something to impose on others, which is why the resentment lands socially rather than technically.
+
+Read against the developer-governance responses above (No AI Fridays, LWN/Rust contribution policies), this thread is the demand-side counterpart: governance rules regulate AI-*authored* artifacts, whereas this thread objects to AI-*substituted* judgement from people who were supposed to supply their own.
+
+Source: HN 50927814.
 
 ## Related
 

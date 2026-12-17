@@ -2,7 +2,7 @@
 title: "AI Regulation (2026)"
 type: concept
 created: 2026-04-30
-updated: 2026-12-10
+updated: 2026-12-17
 tags:
   - concept
   - regulation
@@ -280,6 +280,18 @@ Related pressure point: China's own MOFCOM/MOST Announcement No. 48 export contr
 ## Safe AI Act — federal oversight of frontier AI (Dec 2026)
 
 On 2026-12-10 Rep. **Sara Jacobs (D-CA)** introduced the **Safe AI Act**, a ~108-page bill to provide *federal oversight of frontier AI*. The bill's AI definition tracks the broad NIST-style wording ("a machine-based system that … makes predictions, recommendations, or decisions influencing real or virtual environments") — which HN commenters flagged as so wide it would sweep in ordinary software such as game-matchmaking. Commenters read it as another push toward **liability for open-weight model developers** above a compute/funding threshold, with a "reachy" Section 4(d) covering foreign persons, and accused proprietary labs (naming Anthropic) of lobbying for it. Skeptics invoked *Bernstein v. United States* / *Junger v. Daley* (code-as-speech) as the First-Amendment check on any open-weight ban. Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf (HN 50833479, 356 pts). See [[concepts/open-weight-ai-regulation]] and [[concepts/open-weight-vs-closed-llm-gap]].
+
+## G20 Miami: no binding rules despite catastrophe warnings (2026-12-17)
+
+At the G20 summit in Miami (Dec 14-15, 2026) Finland's president Alexander Stubb predicted an AI catastrophe **"within the next six months"**, and Britain's PM Andy Burnham said the world is **"potentially months, possibly weeks, away from quite a dangerous incident"**. Their named mechanisms were cyberattacks, agents that ignore their limits (Stubb: the catastrophe *"will certainly be about rogue AI agents"*), and self-improving systems.
+
+The **Doral Declaration** (White House, 2026-12-15) delivered almost none of that: it praises AI's "enormous potential", names only cybersecurity as a concrete risk, and sets **no binding safety rules** — while adopting Trump's preferred term "Super Intelligence" in a footnote added "out of respect for the Presidency". Trump's stated condition for any limits is Chinese reciprocity; his dinner with Xi Jinping produced a Chinese summary mentioning chips but no AI rules.
+
+The regulatory ask that failed in Miami is the one this page tracks: **independent expert verification of the most powerful models, before release**. Finland and the UK want it; the two jurisdictions hosting the leading models (US, China) did not sign. Burnham's target date is a global agreement by the **Manchester G20 in November 2027**, while conceding "we have to produce some guardrails pretty much now."
+
+Polling backdrop (Pew, 2026-12-09): 42% of US adults call major AI harm within 20 years very/extremely likely (35% in 2024); 72% say AI is moving too fast; 62% fear too little regulation more than too much — including 52% of Republicans.
+
+See [[concepts/g20-miami-ai-catastrophe-warnings-2026]].
 
 ## Related Pages
 - [[concepts/security-and-governance/agent-governance]] — Enterprise AI agent governance frameworks
