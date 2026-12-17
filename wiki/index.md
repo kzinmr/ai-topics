@@ -337,7 +337,7 @@
 - [[entities/finbarr-timbers]] — Finbarr Timbers
 - [[entities/fintool]] — Fintool
 - [[entities/fiona-fung]] — Fiona Fung
-- [[entities/fireworks-ai]] — Fireworks AI; added Frontier Training Infrastructure (zero-KLD train/serve alignment, batch invariance for MoEs, DeepGEMM, GLM 5.2 managed service) + Hybrid Harness GLM 5.2 + Opus 4.8 benchmarks (SWE-bench Pro +7pp, Terminal-Bench +4pp, Legal Agent +4pp) (June 25); MLA/QK-Clip technical explainer (July 2025); sitemap batch (Oct 23) surfaced stale Series C ($250M @ $4B) doc — page already current at Series D $1.505B @ $17.5B
+- [[entities/fireworks-ai]] — Fireworks AI; added Frontier Training Infrastructure (zero-KLD train/serve alignment, batch invariance for MoEs, DeepGEMM, GLM 5.2 managed service) + Hybrid Harness GLM 5.2 + Opus 4.8 benchmarks (SWE-bench Pro +7pp, Terminal-Bench +4pp, Legal Agent +4pp) (June 25); MLA/QK-Clip technical explainer (July 2025); sitemap batch (Oct 23) surfaced stale Series C ($250M @ $4B) doc — page already current at Series D $1.505B @ $17.5B; IP Allowlists + Workload Identity Federation GA for all customers (Dec 17: 5-min OIDC tokens, GitGuardian 1.27M leaked AI secrets +81% YoY) + MiniMax M4 day-0 SII #1 open-weight
 - [[entities/florian-brand]] — Florian Brand
 - [[entities/flue]] — Flue
 - [[entities/folk-app]] — folk
@@ -551,7 +551,7 @@
 - [[entities/mark-chen]] — Mark Chen
 - [[entities/mark-mcquade]] — Mark McQuade
 - [[entities/mark-saroufim]] — Mark Saroufim
-- [[entities/martin-alderson]] — Martin Alderson; ML Research + Open-Weight Margin Collapse section (July 7); Cache Read Costs (Aug 11: cache reads dominate agentic workload costs, quadratic turn growth, ~$0.5/GB-h profit centre); How I Think About Reducing AI Costs (Aug 17: 4-layer cost audit framework, MCP token waste, quarterly review cadence); The Summer of Open Weights (Aug 24: open-weight tipping point, OpenAI Luna -80%/Sol -20% cuts, Meta Muse Spark 1.2 $0.10/$0.20 + $0.002 cache reads, Anthropic compute-starved & least able to respond price-wise, commodity vs frontier-leap scenarios); Gavin Baker GPU contract-repricing wildcard (Aug 25: expiring $2/GPU-hr commitments repricing toward $4 — 2x cost shock on open-weight inference, token efficiency as decisive axis); "The agent tax has arrived" (Nov 27 2026: coins the term, Google Workspace MCP pricing $0.20/1k vs 10M/day REST free tier, $2/user/month hit on frontier-lab margins, enforcement-by-profiling and agent-driven-exit objections) → [[concepts/google-workspace-mcp-mandate]]
+- [[entities/martin-alderson]] — Martin Alderson; ML Research + Open-Weight Margin Collapse section (July 7); Cache Read Costs (Aug 11: cache reads dominate agentic workload costs, quadratic turn growth, ~$0.5/GB-h profit centre); How I Think About Reducing AI Costs (Aug 17: 4-layer cost audit framework, MCP token waste, quarterly review cadence); The Summer of Open Weights (Aug 24: open-weight tipping point, OpenAI Luna -80%/Sol -20% cuts, Meta Muse Spark 1.2 $0.10/$0.20 + $0.002 cache reads, Anthropic compute-starved & least able to respond price-wise, commodity vs frontier-leap scenarios); Gavin Baker GPU contract-repricing wildcard (Aug 25: expiring $2/GPU-hr commitments repricing toward $4 — 2x cost shock on open-weight inference, token efficiency as decisive axis); "The agent tax has arrived" (Nov 27 2026: coins the term, Google Workspace MCP pricing $0.20/1k vs 10M/day REST free tier, $2/user/month hit on frontier-lab margins, enforcement-by-profiling and agent-driven-exit objections) → [[concepts/google-workspace-mcp-mandate]]; "Anthropic has a new remote browser in Claude" (Dec 17: hosted Linux Chrome beta, browser_form_request credential tool, anti-bot-vs-real-customer conflict) → [[concepts/openai/skydive]]
 - [[entities/martin-fowler]] — Martin Fowler (redirect)
 - [[entities/martin-kleppmann]] — Martin Kleppmann
 - [[entities/martinfowler]] — Martin Fowler — Chief Scientist at Thoughtworks; PRINCE case study (Agentic RAG + Text-to-SQL for Bayer AG) published on martinfowler.com bliki (June 23)
@@ -909,7 +909,7 @@
 - [[entities/tim-sh]] — Tim Sherratt — historian, hacker, GLAM Workbench creator
 - [[entities/tim-sherratt]] — Tim Sherratt (redirect → [[entities/tim-sh]])
 - [[entities/tobi-lutke]] — Tobi Lütke
-- [[entities/together-ai]] — Together AI; Together Post-Training launch (Oct 2026); Polymorphic Inference research agenda + Together Compiler/TKCC agentic continual compilation with claimed InferenceX SOTA (Nov 2026); Qwen4 Max day-0 serving + one-shot 652k-token Tornado repo fix ($0.69, 72s) (Nov 22); security event: AI coding agent committed credential leaking June–July prompt samples, ZDR now default for new accounts (Nov 21)
+- [[entities/together-ai]] — Together AI; Together Post-Training launch (Oct 2026); Polymorphic Inference research agenda + Together Compiler/TKCC agentic continual compilation with claimed InferenceX SOTA (Nov 2026); Qwen4 Max day-0 serving + one-shot 652k-token Tornado repo fix ($0.69, 72s) (Nov 22); security event: AI coding agent committed credential leaking June–July prompt samples, ZDR now default for new accounts (Nov 21); full MOPD recipe on Post-Training — Qwen3.8-27B within 1.5pts of 3 GRPO experts, 50 steps, $122, inherited teacher reward hack (Dec 17)
 - [[entities/tom-aarsen]] — Tom Aarsen — Sentence Transformers/NLTK maintainer @Hugging Face; amplified MinishLab **blink** static CPU embeddings (8M/64M, MIT, MTEB-eng 55.35, model2vec NumPy path, Nov 18 2026)
 - [[entities/tom-renner]] — Tom Renner
 - [[entities/tomasz-tunguz]] — Tomasz Tunguz
@@ -1737,13 +1737,13 @@
 - [[concepts/boring-technology]] — Boring Technology
 - [[concepts/botnet]] — Botnet
 - [[concepts/bottom-up-note-taking]] — bottom-up-note-taking
-- [[concepts/bozavlado]] — bozavlado — pseudonymous nanogpt-speedrun contributor (credited in alexjc README)
+- [[concepts/bozavlado]] — Vlado Boza (@bozavlado) — Bratislava; nanoGPT speedrun record #4 (Muon improvements) + PMcardio cardiac-AI
 - [[concepts/brain2qwerty]] — Brain2Qwerty v2 — Meta's non-invasive EEG-based brain-to-text decoder; ~61% accuracy; Auto Research coding-agent workflow improved word error rate (June 30)
 - [[concepts/brainchop]] — BrainChop — portable tinygrad-based brain-MRI segmentation by Spike (Mike Doan); MIT, PyPI 0.2.5, WebGPU export
 - [[concepts/branch-aware-search]] — Branch-Aware Search
 - [[concepts/breach-disclosure]] — Breach Disclosure
 - [[concepts/brooks-law-ai-agents]] — Brooks's Law in the Age of AI Agents — law mutated not vanished: Baby Problem (critical path) survives, overhead shifts to defining "done"/reviewing/catching hallucinations; 2026 restatement "adding agents to a project with unclear requirements gets you the wrong answer faster" (j11g, Oct 27)
-- [[concepts/brendanh0gan]] — brendanh0gan — nanoGPT speedrun record #11 (U-net skip connections + double LR, 7.2 min) and first sub-3-min team; likely "Brendan Rappazzo" per project citation
+- [[concepts/brendanh0gan]] — Brendan Hogan (@brendanh0gan) — Prime Intellect applied researcher; nanoGPT speedrun record #11 (U-net skip + double LR, 7.2 min), sub-3-min team
 - [[concepts/browser-integrated-ai]] — Browser-Integrated AI — Trend of embedding AI models directly in browsers; Chrome's silent 4GB Gemini Nano installation raising consent and AI distribution questions (July 2026)
 - [[concepts/browser-agent/death-of-browser]] — Death of Browser — Dehumanization of the Browser
 - [[concepts/browser-agent/deep-research]] — Deep Research — Agentic Browsing for Autonomous Research
@@ -3650,6 +3650,7 @@
 - [[queries/2026-11-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-18: 8 search/security/OSS stubs enriched (elasticsearch, threat-modeling, compiler-explorer, searcharray, cohereio, open-source-sustainability, mastodon, fuzzing)
 - [[queries/2026-11-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-19: 5 AI-core concept stubs enriched (how-coding-agents-work, just-large-models, prompt-driven-development, agent-security-patterns, retrieval-augmented-generation)
 - [[queries/2026-11-22-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-22: nanoGPT speedrun contributor cluster — jxbz (Jeremy Bernstein, Muon) + brendanh0gan enriched; leloykun & you-jiacheng entities created
+- [[queries/2026-12-17-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-17: speedrun identity resolutions via xurl+GitHub API — brendanh0gan = Brendan Hogan (Prime Intellect), bozavlado = Vlado Boza (PMcardio, Bratislava)
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist
 - [[queries/2026-10-05-authority-converges-on-tool-call]] — PACE/OverAct/Retire convergence: enforceable agent authority lives at the tool call + versioned runtime state, not admission-time gates

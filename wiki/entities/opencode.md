@@ -15,6 +15,7 @@ sources:
   - https://opencode.ai/
   - https://github.com/anomalyco/opencode/releases
   - https://deepwiki.com/anomalyco/opencode
+  - https://github.com/sst
 related:
   - "[[entities/ramp]]"
   - "[[entities/inspect]]"
@@ -127,6 +128,16 @@ Ramp selected OpenCode for their **Inspect** background coding agent due to:
 - **SDK**: JavaScript SDK for custom integrations
 - **MCP support**: Model Context Protocol for external resource access
 - **Desktop apps**: macOS (ARM/x64), Linux (deb/rpm/AppImage), Windows
+- **Company**: Anomaly — GitHub org `sst` ("We've moved to github.com/anomalyco",
+  verified via GitHub API 2026-12-17); org bio "For whatever you build.", site
+  anoma.ly, X @anomalyco. Public org members include Dax Raad (`thdxr`), Adam
+  Devin (`adamdotdevin`), Aiden Cline (`rekram1-node`, bio "Building OpenCode"),
+  Simon Klee, Filip Hejmowski, Dan Smolsky.
+
+## Related
+
+- [[concepts/jay-v]] — co-founder (identity still unverified)
+- [[entities/dax-raad]] — co-founder and public face
 
 ## Comparison Highlights
 

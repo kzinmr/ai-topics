@@ -2,6 +2,14 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-17] skeleton-enrich-daily — speedrun identity resolutions (bozavlado, brendanh0gan)
+
+- **No `status: skeleton` pages remain** (streak since 2026-10-17). Continued the entity-shaped stub queue from the 2026-12-16 backlog note.
+- **`concepts/brendanh0gan` enriched 66→91 lines, stub flag removed.** Identity resolved via X API v2 + GitHub API: @brendanh0gan = **Brendan Hogan**, applied research @ Prime Intellect (prev Morgan Stanley, Cornell PhD), GitHub `brendanhogan`, NYC. "Brendan Rappazzo" in the modded-nanogpt BibTeX flagged as likely citation-entry error. Record #11 tweet (1856053121103093922) fetched verbatim confirming "This record is by @brendanh0gan".
+- **`concepts/bozavlado` enriched 65→104 lines, stub flag removed.** Identity resolved: @bozavlado = **Vlado Boza**, Bratislava; X bio "Destroyer of ML hype / Making neural networks smaller / Saving heart muscle using AI at @PMcardioApp". New finding from current README: credited on **record #4 (Muon improvements, 22.3 min)** with @kellerjordan0 — previously unitemized.
+- **Cross-refs updated**: index.md (2 descriptions), entities/grad.md related lines, entities/opencode.md (Anomaly/SST org migration note from GitHub API + Related section).
+- Other flagged stubs (colin, alex-hall, jay-v) remain stubs — no primary-source material found this run (Grokipedia has no Jay_V article; GitHub org member search did not identify a "Jay V"; web search tools unavailable in this session).
+
 
 ## [2026-12-17] watchdog | Auto-fix run: clean tree, blog chain recovered
 

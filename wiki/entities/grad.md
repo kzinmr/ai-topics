@@ -181,8 +181,8 @@ From the GoldFinch abstract:
 - [[concepts/keller-jordan]] — Speedrun organizer and frequent collaborator
 - [[concepts/zhanchao-zhou]] — Value Residual Learning co-author
 - [[concepts/jxbz]] — Jeremy Bernstein, speedrun contributor (Newton-Schulz iteration)
-- [[concepts/bozavlado]] — Speedrun contributor
-- [[concepts/brendanh0gan]] — Speedrun contributor (U-net, 2x lr record)
+- [[concepts/bozavlado]] — Vlado Boza, speedrun contributor (record #4 Muon improvements)
+- [[concepts/brendanh0gan]] — Brendan Hogan, speedrun contributor (U-net, 2x lr record); Prime Intellect colleague
 
 ## Sources
 
