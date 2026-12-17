@@ -1,5 +1,23 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-17] watchdog | Auto-fix run: clean tree, blog chain recovered
+
+### Checks
+- index.md: 0 pipe/line-number/triple-bracket corruption; validate_index.py clean (3729 lines)
+- L2 pipe-prefix: 0; empty wikilinks: 0; no-frontmatter pages: 0
+- pipeline watchdog alert `blog ingest_ok_but_triage_failed`: transient (see below)
+
+### Actions
+- Committed stray archive_index.json checkpoint (6 new triage URLs) from today's triage runs
+
+### Notes
+- blog-triage failed 10:54 UTC with `RuntimeError: Connection error.`; blog-wiki-ingest cascade-failed (unparseable triage output + truncation). Self-recovered: triage_latest.json rebuilt by the 12:00 run (run_id 20261217T120105Z, triage_timestamp 2026-12-17T12:06). Report-only per self-recovery FP recipe.
+
+---
+
 ## [2026-12-17] trending-topics | G20 Miami AI warnings / Nemotron 3.5 Decision / Allstate AI attack / Redis breach | 4 new pages, 6 appends, 7 raws, 2 SCHEMA tags
 
 - New: `concepts/g20-miami-ai-catastrophe-warnings-2026.md` (G20 Miami: Stubb six-month and Burnham weeks-to-months catastrophe warnings, three named fears, Doral Declaration with no binding rules and the Super Intelligence footnote, UK Manchester-2027 target, US/China refusal of pre-release evaluation, Pew 42%/72%/62% polling)
@@ -12,7 +30,6 @@
 - Sources: 4/9 primary fetches used for new pages, reuters 403 (used HN thread 50921426 for context only), HN comment trees 8/8; not ingested this run (covered by siblings or below threshold): Gemini Titanium, Perplexity Browser-in-Agent, fast.ai problem-finding, ilogs LLM compression, Anthropic Economic Index Undercurrents (HN 47p), Muse Ember 1.1, Google FTC $1B school opt-out (Reuters 403), DeepSeek Flash coding benchmarks, OpenAI Skydive OSS alternatives
 
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-17] active-crawl | 4 topics (Gemini Titanium / Perplexity Browser-in-Agent / ilogs LLM compression / problem finding)
 
