@@ -15,7 +15,7 @@ fetch external content → checkpoint → triage → wiki-ingest (create/update 
 ```
 
 > X-scan: `references/x-accounts-scan-cron.md`. Parse-fail: `blog-wiki-ingest-checkpoint-recovery-2026-10-19.md`, `newsletter-wiki-ingest-2026-11-08/10/26/30-patterns.md`, `newsletter-wiki-ingest-2026-12-14-patterns.md`.
-> 📖 Blog-ingest notes: `references/blog-ingest-session-notes-2026-10-28.md` `references/blog-ingest-supplement-2026-11-14.md` (+11-17;+11-18 `blog-wiki-ingest-2026-11-18-patterns.md`;+11-22 `blog-ingest-session-notes-2026-11-22.md`, `blog-ingest-session-notes-2026-11-25.md`;+11-27,28) (read when editing pages), `references/pre-commit-wikilink-verification.md` (run before `git add wiki/` — hooks don't verify `[[wikilinks]]`), `references/log-prepend-dynamic-scan-2026-11-10.md` (patch-anchored prepend; execute_code blocked in cron). Merged: `newsletter-wiki-ingest`.
+> 📖 Blog-ingest notes: `references/blog-ingest-session-notes-2026-10-28.md` `references/blog-ingest-supplement-2026-11-14.md` (+11-17;+11-18 `blog-wiki-ingest-2026-11-18-patterns.md`;+11-22 `blog-ingest-session-notes-2026-11-22.md`, `blog-ingest-session-notes-2026-11-25.md`;+11-27,28;+12-16 `blog-ingest-cron-2026-12-16.md`), `references/pre-commit-wikilink-verification.md` (run before `git add wiki/` — hooks don't verify `[[wikilinks]]`), `references/log-prepend-dynamic-scan-2026-11-10.md` (patch-anchored prepend; execute_code blocked in cron). Merged: `newsletter-wiki-ingest`.
 
 ---
 
@@ -145,7 +145,7 @@ See `references/newsletter-wiki-ingest.md` for full Substack URL resolution patt
 - Subagents need explicit absolute paths (`/opt/data/ai-topics/wiki/...`)
 - Japanese output is mandatory for cron reports; see `references/cron-terminal-gotchas.md`
 - Commit early for large batches to prevent data loss from tool call limits
-- **blog-triage JSON is from yesterday at newsletter-triage time**: newsletter-triage 07:20 UTC precedes blog-triage 07:30 UTC, so `blog_ingest/triage_latest.json` is stale then. Same-day dedup: `raw/articles/` (sitemap 06:00) + `log.md`. See `semantic-article-grouping`. Mode B 503 rebuild ref: `newsletter-wiki-ingest-2026-12-01-triage-503-rebuild.md`; 12-08: `newsletter-wiki-ingest-2026-12-08-mode-b-rebuild-and-deferred-lead-upgrade.md`.
+- **blog-triage JSON is from yesterday at newsletter-triage time**: newsletter-triage 07:20 UTC precedes blog-triage 07:30 UTC, so `blog_ingest/triage_latest.json` is stale then. Same-day dedup: `raw/articles/` (sitemap 06:00) + `log.md`. See `semantic-article-grouping`. Mode B 503 rebuild ref: `newsletter-wiki-ingest-2026-12-15-patterns.md`.; 12-08: `newsletter-wiki-ingest-2026-12-08-mode-b-rebuild-and-deferred-lead-upgrade.md`.
 
 See `references/newsletter-wiki-ingest-2026-11-03-recovery-patterns.md`.
 

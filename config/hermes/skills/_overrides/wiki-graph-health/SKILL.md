@@ -16,7 +16,7 @@ This umbrella skill covers all wiki health, maintenance, and remediation operati
 
 ## Core: Graph Health Detection Patterns
 
-Uses `scripts/wiki_graph.py` output to detect wiki data quality issues. **Weekly cron: see `references/weekly-graph-analysis.md` + latest `references/weekly-graph-analysis-run-notes-*.md`.** However, `--format json` outputs only **person similarity scores** (`person_similarity` array), NOT orphan pages, broken links, or duplicate groups — those come from stdout or `--html`; use `--format json` only for person-pair dedup.
+Uses `scripts/wiki_graph.py` output to detect wiki data quality issues. **Weekly cron: see `references/weekly-graph-analysis.md` + latest `references/weekly-graph-analysis-run-notes-*.md`.** Generator `wiki_graph_analysis_weekly.py` FIXED 2026-12-15 (f952dfeca) — A/B-verify changes + report-overcount/`[[[[` traps: `references/graph-generator-fix-and-report-overcount-2026-12-15.md`. However, `--format json` outputs only **person similarity scores** (`person_similarity` array), NOT orphan pages, broken links, or duplicate groups — those come from stdout or `--html`; use `--format json` only for person-pair dedup.
 
 ### Related References
 - [`references/full-graph-remediation-workflow.md`](references/full-graph-remediation-workflow.md) — **START HERE**: complete fix sequence (wikilinks → ghost pages → duplicates → stale → oversized → tag → index)
@@ -87,8 +87,6 @@ Three distinct sub-patterns:
 **Pattern C: Missing entity stubs** (frequently referenced but no page exists)
 - **Example**: `[[entities/sourcegraph]]`, `[[entities/notion]]`
 - **Pattern D (2026-10-28)**: Missing high-ref concepts (e.g.`rag`) → alias to canonical page or dir hub slug, not stub: `references/missing-target-hub-aliasing.md`
-
-Two distinct sub-patterns:
 
 **Pattern A: `[[link]]` references pointing to non-existent files** (genuine)
 - **Categories**: wrong_path, raw_article_refs, wrong_case, unknown
@@ -164,7 +162,7 @@ See `watchdog-session-2026-09-12.md` (jobs.json failure source; report-only fail
 - Digest orphan list (≤5) = redirect stubs w/ indexed canonical + 0 inbound links ⇒ DELETE, don't register (`references/digest-orphan-redirect-stub-deletion-2026-11-01.md`)
 - `x_accounts stale(Nh)`/`*_but_triage_failed`/`triage_ok_but_wiki_ingest_failed` + **blog 503 + stale triage ⇒ APPLY takes (Class 2c)**: `references/watchdog-session-2026-11-13-pipeline-alert-triage.md` (`*/2`→daily, jobs.json edit; chronic 503 = NEEDS-HUMAN; **one-off terminal 503 = report-only**) + STALE-FP (ingest rebuilds `triage_latest.json`, `recovered_by` → report): `references/watchdog-session-2026-12-02-newsletter-self-recovery-false-positive.md`.
 
-**Observation from the 2026-05-11 session**: The watchdog context showed 2,248 pipe-prefixed lines in `index.md`, but live verification (`grep -c '^|- \\[\\[' ~/wiki/index.md`) returned **0**. The wiki-health-fix step had already applied the regex fix between health report generation and watchdog invocation.
+**Observation from the 2026-05-11 session**: watchdog showed 2,248 pipe-prefixed index lines but live `grep -c '^|- \\[\\['` returned **0** — the wiki-health-fix step repaired it between report generation and watchdog. Always verify live (below).
 
 **Procedure — always verify before acting**:
 
@@ -974,8 +972,8 @@ The `tag_audit.py` script's `load_valid_tags()` function (as of 2026-05-08 fix) 
 
 - **Pre-commit tag validation blocks ENTIRE commits** — If ANY staged wiki page uses a tag not in SCHEMA.md taxonomy, `git commit` fails. This includes pages you didn't modify but that are staged alongside your changes. Resolution: add missing tags to SCHEMA.md before committing. See Section A3b for full procedure.
 - **SCHEMA.md category format: ALL categories MUST use bold (`**Category**:`)** — The pre-commit tag validator only parses lines matching `- **Category**: tag1, tag2`. If a category line uses non-bold format (`- Category: tag1, tag2`), the validator silently skips ALL tags on that line. When adding new categories to SCHEMA.md, always wrap the name in double asterisks. Discovered when `- Meta:` was fixed to `- **Meta**:` after validator falsely reported `blogger`, `x-account`, `educator`, `content-creator` as unknown despite being present on the Meta line.
-- **Process tasks in priority/score-descending order** — user prefers systematic sequential execution by severity score, not arbitrary ordering
-- **BULK WIKILINK REWRITES must exclude `log.md`, `log.md.bak`, `raw/`, `queries/`** — log entries quote the exact broken slugs, so `str.replace()` turns `- FIX [[a]] → [[b]]` into a self-reference and erases the audit trail. Skip them in the walk; verify `git diff -U0 -- wiki/ | grep -E '^-'` gives each removed line a slug-substituted twin (insertions ≈ deletions). Residual hits in log/raw/queries are EXPECTED, only entities/concepts/comparisons/events hits are real. Recipe + 5 mappings: `references/missing-page-escalation-queue-aliasing-and-log-rewrite-trap-2026-11-30.md`.
+- **Process tasks in priority/score-descending order** — user prefers systematic sequential execution by severity score.
+- **BULK WIKILINK REWRITES must exclude `log.md`, `log.md.bak`, `raw/`, `queries/`** — log entries quote the exact broken slugs, so `str.replace()` turns `- FIX [[a]] → [[b]]` into a self-reference and erases the audit trail. Skip them in the walk; verify `git diff -U0 -- wiki/ | grep -E '^-'` gives each removed line a slug-substituted twin. Residual hits in log/raw/queries are EXPECTED. Recipe: `references/missing-page-escalation-queue-aliasing-and-log-rewrite-trap-2026-11-30.md`.
 - **REGEX-ARTIFACT FALSE POSITIVES in broken link scans**: When scanning for bare wikilinks, certain patterns look like wikilinks but are actually code artifacts. `[[:alnum:]]` and `[[:space:]]` are POSIX regex character classes from code blocks. `[[gnu::packed]]` and `[[fallthrough]]` are C++ attribute syntax. `[[wikilinks]]` is a generic documentation term. These typically have 3-17 references each (same code block copied across pages). Detection: they look "technical" rather than topical. Skip them — do NOT try to "fix" them.
 - **BARE WIKILINK BATCH FIX (preferred over per-page patch)**: See Section D — scan→map→regex-replace in ~30-slug batches; fixes hundreds of links across 500+ files in under a minute. **Mechanical namespace-fixes touching 30+ files are still safe auto-fixes** (the "10+ files → stop" rule guards *judgment* edits, not pure renames whose target page already exists/rich) — verify symmetric `git diff` + pre-commit tag pass. **Stage only files you touched** (`git diff --name-only -- wiki/` → `xargs git add --`; never `git add -A`). Recipe: `references/batch-namespace-fix-and-scoped-staging.md`.
 - **CRITICAL — multi-line patch across section boundaries drops content**: When a `patch` `old_string` spans section boundaries (last entry + blank + next `## ` header + first entry), the `new_string` MUST include EVERY surviving line, not just the changed ones. A 2026-05-16 patch that spanned `concept-entry\n\n## Events (N pages)\n\nevent-entry\n\n## Comparisons` dropped the first event entry because `new_string` covered the insertion + Events header but omitted the existing event entry. **Recovery**: `grep -n 'expected-slug'` to find the missing entry, then a targeted `patch` to restore. **Prevention**: after every multi-line patch, `grep -n` the affected section to confirm existing entries survived. Every line in `old_string` that should keep living must also appear in `new_string` — even for pure insertions.

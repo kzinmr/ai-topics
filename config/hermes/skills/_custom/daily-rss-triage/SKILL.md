@@ -27,6 +27,8 @@ End-to-end pipeline for processing daily RSS scans, triaging articles, and inges
 ### Phase 1b: Low-Article Day Fallback (web_search supplementation)
 
 **Clean-run references (open each for its per-run class catalog)**:
+- `references/trending-batch-run-2026-12-15.md` — NEW: SHORT common-noun tag passes BOTH `-cw`+substring gates yet BLOCKS (`media` cw=1→rejected, real token `media-consumption`). For tags ≤6 chars / generic nouns (`media/content/consumer/product/model`), SKIP `-cw`, go to `grep -o '[a-z0-9-]*<tag>[a-z0-9-]*'|sort -u` + sibling frontmatter. 3 pages, 8/8 fetch+mine, 1 hook fix, parity 2517/991.
+- `references/trending-batch-run-2026-12-16.md` — NEW: raw frontmatter SILENTLY DESTROYED when stripped body opens with `---` (`split("---\n",2)` eats the close fence; writer still reports OK — gate `len(parts)==3`+hash re-check, strip leading `---` BEFORE hashing). Blanket date-prefix sha256 rehash clobbered 2 committed sibling raws (scope to own filenames; `git checkout --`). Log-prepend must NOT assert input top-line==`# Wiki Log`. `%`-format w/ literal `%`→TypeError→f-string. 7 pages, hooks green round 1, parity 2527/991.
 - `references/trending-batch-run-2026-12-12.md` — `grep -cw`=1 NOT a green light (`encryption` cw=1→BLOCKED, only `homomorphic-encryption` real); on cw 0/1 `grep -o '*<tag>*'` verbatim, MAP to sibling. points-only+keyword both needed; grafana 404→comment tree; contested-motive confidence-split. 3 pages, 1 hook fix, parity 2497/991.
 - `references/trending-batch-run-2026-12-13.md` — NEW: language hook fires on **CYRILLIC** (first non-CJK trip); `sed -i` fix BLOCKED by `tirith:confusable_text` → `patch` tool; ASCII gate add `\x{0400}-\x{04FF}`. page-name≠tag 9th `cryptography-patterns` via Related→ sibling `grep -A3 '^tags:'`, map `cryptography`/`cybersecurity`, no mint. `%`-format log entry w/ literal %→`ValueError`→`.replace`. parity 2504/991.
 - `references/trending-batch-run-2026-12-09.md` — NEW: `grep -cw` FALSE-PASSED a SHORT tag with no hyphen (`eu`→ only hit is substring of `eu-ai-act`; `programming`→ inside `*-programming`; `sovereignty`→ `digital-sovereignty`) yet validator BLOCKED despite `-cw`=1 — `-w` treats hyphen as word char. `-cw`=1 NOT safe. Cheapest gate = sibling frontmatter (`grep -A6 tags: <sibling>.md`). Region singletons + tech common nouns highest-risk. 7 pages+6 appends, hooks green 1 round, 7/8 fetch, parity 2478/991.
@@ -41,13 +43,9 @@ End-to-end pipeline for processing daily RSS scans, triaging articles, and inges
 - `references/trending-batch-run-2026-11-27.md` — `grep -cw` FALSE PASS from body-prose leak (gate on category LINE); missing append targets (`google-deepmind`→`deepmind` etc.); transposed-slug ghost; stale `newsletter-triage/latest.json`.
 - `references/trending-batch-run-2026-12-03.md` + `-12-04.md` — `-cw` necessary-not-sufficient (map to compound token on fire, mint only as first carrier); sibling-exclusion grep; openai.com THIN sub-class.
 
-**Reference (verified 2026-11-24)**: `references/trending-batch-run-2026-11-24.md` — weekday-noon clean run (~35 calls, 1 commit 13 files, BOTH hooks green FIRST try, 8/10 fetch + 10/10 comment-mine): two NEW classes — a NEW English-body wiki page quoting a Japanese-language HN thread trips the language hook on the CJK inside the quoted comments (latinize in the page, verbatim only in raw/), and `tirith:confusable_text` blocks a typo-fix Python heredoc whose replace() args mix ASCII with full-width `（）：。`/`「」` (route typo batches through `patch` on the SOURCE write_report.py, re-run). Reconfirms grep -cw per-tag pre-check as the one-shot-green enabler; count-reconciliation is a NO-OP when post-commit parity holds.
-
 - `references/trending-batch-run-2026-11-12.md` — weekday-noon clean run (~40 calls, 1 commit 19 files, hooks green after ONE fix, 8/8 fetch + 10/10 comment-mine): SEVENTH page-name≠tag instance (`agentic-commerce`); the two silent nav bugs (`^updated:` rewriting first log header; index sorted-insert needs section-bounds + `_index`-skip); JP-report mis-closed 「」/（） self-check.
 
-**Reference (verified 2026-11-24)**:
-
-1. **Web search** for recent AI headlines: `AI ML trending news May 2026` or specific domains (model releases, security incidents, robotics, geopolitical AI chip news)
+**Reference (verified 2026-11-24)** — `references/trending-batch-run-2026-11-24.md` — weekday-noon clean run
 2. **Cross-reference newsletter triage** — may have processed substantive content that RSS missed
 3. **Score discovered topics** with Newsjacking filter — top 5-7 become the report's lead stories
 4. **Save raw articles** from official sources (NIST reports, Reuters exclusives, company blogs)

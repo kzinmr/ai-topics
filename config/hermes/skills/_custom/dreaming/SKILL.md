@@ -29,6 +29,7 @@ Based on the "context substrate" philosophy (Camp 2, per @witcheer 2026-04-16): 
 - Commits changes to git
 
 ## Step 0: Duplicate Check (MANDATORY — runs first every time)
+> 📖 Group-run cheap gate: batch `grep -rl "<slug>" wiki/raw/archived/triage/` — ≥1 hit = prior cycle decided it, skip. `references/dreaming-group-mode-lean-run-2026-12-16.md`.
 Before processing, review what adjacent scheduled jobs have already completed:
 1. **Daily Inbox Update (23:00 JST)** — RSS scan + Newsletter triage + Wiki ingest
 2. **Daily Wiki Update Report (20:00 JST)** — Wiki update summary
