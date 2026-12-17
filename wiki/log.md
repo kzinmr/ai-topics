@@ -2,6 +2,17 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-17] active-crawl | 4 topics (Gemini Titanium / Perplexity Browser-in-Agent / ilogs LLM compression / problem finding)
+
+Scheduled proactive crawl via HN search_by_date (window 2026-12-11+). Dedup: evolution-strategies (arXiv:2509.24372), grad, openpilot, muse, GPT-6.3 Astra, open-weight bills, nexus-okf already covered. 4 new pages, all primary-source grounded (Perplexity = HN-thread fallback, 403 Cloudflare).
+
+- **NEW** [[concepts/gemini/gemini-titanium]] — Google frontier cyber-defense model, gated behind Fairwind Beacon tier. 7 capabilities, SEC-bench Pro 92.2%, ExploitBench PLUS 63.5%, prompt-injection 0.3% ASR@15. Registered in [[concepts/gemini/index]]. Raw: `raw/articles/2026-12-17_gemini-titanium.md`. confidence: medium (partner-reported).
+- **NEW** [[concepts/perplexity-browser-in-the-agent-api]] — hosted browser-as-a-tool in Perplexity Agent API. Partial raw (HN-thread reconstruction; primary 403). Raw: `raw/articles/2026-12-17_perplexity-browser-in-the-agent.md`. confidence: low.
+- **NEW** [[concepts/llm-lossless-compression-ilogs]] — Voyage AI ilogs: pruned Qwen3-0.6B + arithmetic coding, 26x faster / 1.4x better than paq8px; agent-logging storage economics. Raw: `raw/articles/2026-12-17_voyage-llm-lossless-compression.md`. confidence: medium.
+- **NEW** [[concepts/problem-finding-vs-problem-solving]] — Rachel Thomas fast.ai NeurIPS 2026 keynote essay: automation vs collaboration agents, problem finding > problem solving. Raw: `raw/articles/2026-12-17_fastai-problem-finding.md`. confidence: high.
+
+index.md Concepts counter 2528→2532. All tags validated via SCHEMA parser; all wikilinks existence-checked.
+
 ## [2026-12-16] x-accounts-scan | run 20261216T223015Z (11/84 accounts, budget 12; 8 new posts, 4 processed / 3 skipped)
 
 Tracked-account scan. 8 substantive new posts across 5 accounts; 3 were book-promo replies (burkov) skipped, 4 processed.

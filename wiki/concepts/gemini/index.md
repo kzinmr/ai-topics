@@ -317,8 +317,13 @@ Google DeepMind released **Gemini 4 Neon**, the fast price-efficient Gemini 4 ti
 
 Real-time audio generation: 0.39 s time-to-first-audio (>3x faster than Gemini 3.8 Live), Tau Voice v2 79.6% (from 65.1%), adjustable thinking levels, 2,000+ preset voices, custom voice replication (Tier 3, consent-verified), proactive video (speaks up on scene changes; OmniInteract/ProactiveVideoQA leads claimed), and <2 s live-translation start across 70+ languages. Rolling out in Gemini app, Search Live, Translate, Meet, Antigravity voice mode, AI Studio/Live API, and Dec-10 intelligent eyewear. See [[concepts/gemini/gemini-4-live]].
 
+## Gemini Titanium (December 16, 2026)
+
+Google's **frontier cybersecurity model** for cyber defense, gated behind the new **Fairwind Beacon** tier (vetted critical-infrastructure operators, allied governments, authorized red-team/security researchers). Seven foundational capabilities: vulnerability discovery (SEC-bench Pro 92.2% pass@1), exploitation (ExploitBench PLUS 63.5% Chrome ACEs / 100% V8), pentesting (+14.6pp over Neon), patching (CWE-Bench v2 SOTA), reverse engineering (SRE-Bench 99.2%), enterprise SecOps (PostExploitBench leader, 40% fewer tool calls than Neon), and AI red teaming (65.3% prompt-injection ASR / 58.4% cyber jailbreak ASR). Prompt-injection resistance: 0.0% ASR on Gray Swan v1.0, 0.3% ASR@15 on v2.0 (7x better than Neon). Partner evals (Chrome/CodeMender, Wiz Red Agent, Mandiant, Google SecOps) + a 48h researcher program yielding >100 zero-days — all lab/partner-reported (medium confidence). See [[concepts/gemini/gemini-titanium]].
+
 ## Related
 
+- [[concepts/gemini/gemini-titanium]] — frontier cyber-defense model (Fairwind Beacon tier)
 - [[concepts/gemini/gemini-3-5-flash]] — Gemini 3.5 Flash detailed model page
 - [[concepts/gemini/gemini-spark]] — Gemini Spark (24/7 AI agent)
 - [[concepts/gemini/gemini-enterprise-agent-platform]] — Gemini Enterprise Agent Platform
