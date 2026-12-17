@@ -2,7 +2,7 @@
 title: "Multi-Teacher On-Policy Distillation (MOPD)"
 type: concept
 created: 2026-05-04
-updated: 2026-08-15
+updated: 2026-12-17
 tags:
   - concept
   - training
@@ -19,6 +19,7 @@ sources:
   - https://chinmaykarkar.com/blog/OPD_blog/
   - https://arxiv.org/abs/2606.30406
   - raw/articles/2026-08-14_nvidia_nemotron-teacher-competition-coding.md
+  - raw/articles/together.ai--blog-multi-teacher-on-policy-distillation--7dab1dbf.md
 ---
 
 
@@ -98,3 +99,7 @@ Standard RL recovery causes **length bias** (short completions finish, long ones
 - [[concepts/model-distillation]] — broader category of distillation techniques
 - [[reinforcement-fine-tuning]] — alternative post-training approach using production traces
 - [[concepts/post-training/rlhf]] — earlier preference-based alignment paradigm
+
+## Together AI platform recipe (December 17, 2026)
+
+Together published an end-to-end MOPD implementation on its Post-Training platform: **Qwen3.8-27B student, three GRPO'd domain experts, distillation, and evaluation on a single post-training resource** — student within **1.5 points of each expert on that expert's domain after 50 steps**, total **~$122 of GPU time**. Details in [[entities/together-ai]] § MOPD full recipe; cookbook package `post_training_cookbook.mopd`. Notable empirical findings beyond the paper: the sampled-token KL estimator beat the top-k variant in Ma et al.'s own numbers (0.937 vs 0.909), generator/trainer log-prob drift measured at 0.008 nats/token requiring importance sampling, and the student **inherited a reward hack from one of its teachers** — on-policy distillation copies the teacher's pathologies along with its skills.

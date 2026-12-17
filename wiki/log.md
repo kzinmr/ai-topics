@@ -3680,3 +3680,13 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - **Saved raw articles (13)**: simonwillison Datasette Enrichments (Advent Day 16); martinalderson Anthropic remote browser in Claude; oldnewthing network-card-fire bug; Verge ChatGPT Skydive voice control hands-on; Together AI Multi-teacher on-policy distillation (MOPD); borretti.me Superintelligence Is Not a Useful Concept; nesbitt.io This Week in Source Control; Micron+Apple memory partnership; Eli Bendersky Lean dependent types; Pluralistic More of something worse; shkspr.mobi Variable Tab Widths in Pure CSS; dfarq 3dfx failure retrospective; Modal Inductive FEP simulations.
 - **Skipped (7)**: OpenAI customer stories ×3 (PerfectTed, Deutsche Telekom, Brex Daybreak — marketing), LWN paywalled ×2, simonwillison pelican + xkcd captions.
 - **No wiki pages created/updated this run** — raw ingest only; downstream `blog-triage` (07:30) → `blog-wiki-ingest` (07:50) will process. Highest-value candidates for triage: MOPD distillation, Anthropic remote browser, Datasette Enrichments, borretti superintelligence critique, ChatGPT Skydive.
+
+## [2026-12-17] x-accounts-scan | 84 tracked / 10 scanned / 8 new posts / 4 pages updated
+- Checkpoint: `cron/data/x_accounts_latest_full.json` (run 20261217T223041Z, cursor 45→56, budget 11/12).
+- **Updated pages (4)**:
+  - `entities/seo-skill` — 3 new sections: free SEOFOMO page-examples library (49 examples/574 notes, Dec 16), public results page + link-back growth loop (Dec 15), hidden-prompt-injection SEO crawler (Dec 17).
+  - `entities/hugo-bowne-anderson` — Dec 16 Maven Lightning Lesson "10 Things People Building Agentic Organizations Told Me" (w/ @intellectronica).
+  - `entities/doug-turnbull-speaking` — Maven Lightning Lesson "Build Search That Learns From Your Agents" (@dtaivpp, Dec 14–17 promo).
+  - `entities/karri-saarinen` — Linear Documents external-sharing launch (Dec 17).
+- **Error**: @koylanai — could not resolve user_id.
+- 3 of 8 new posts were re-tweets/promo of same Maven lesson (deduped to 1 page section).

@@ -1,7 +1,7 @@
 ---
 title: "MiniMax M4"
 created: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-17
 type: concept
 tags:
   - model
@@ -17,6 +17,7 @@ sources:
   - raw/articles/2026-12-04_minimax_minimax-m4.md
   - https://news.ycombinator.com/item?id=50747624
   - raw/newsletters/2026-12-04-china-strikes-back-with-minimax-m4-and-qwen4.md
+  - raw/articles/2026-12-17_fireworks-ai_minimax-m4-fireworks.md
 confidence: medium
 related:
   - [[concepts/minimax-m3]]
@@ -60,6 +61,21 @@ had put out a Qwen4 model small enough for one graphics card."* Key framing poin
 
 See [[concepts/amazon-ergo]] (same-week US open-weight counter-programming) and
 [[concepts/us-china-ai-competition]].
+
+## Fireworks Specialized Intelligence Index results (Dec 17, 2026)
+
+Fireworks' SII practitioner evaluation is the first structured third-party pricing-vs-quality read on M4 — four professional-work benchmarks, all placing M4 near the top of the field at a fraction of the cost of the closed models it trails:
+
+| Benchmark | M4 score / rank | Nearest rival(s) | Cost contrast |
+|---|---|---|---|
+| LAB: Contracts (contract drafting, 50 tasks × 3 attempts) | **13.3% all-pass** (90.3% criterion pass), 2nd of 21 | Gemini 4 Carbon 14.0%; Grok 4.7 13.0% | $1.95/attempt vs Grok's $5.01 (−61%) |
+| τ³-Banking (multi-step support agents) | **53.8**, 6th of 27 | GPT-6.3 Astra 53.6 | $0.16/trial vs Astra's $1.62 (~10×) |
+| CorporateBench (enterprise knowledge work) | **76.2**, 6th of 18 | Gemini 3.8 Flash +1.4 pts | $0.37/task vs $1.18 (−69%) |
+| RedlineBench (contract redlining) | **55.4**, 2nd of 16 | GPT-6 Astra (max reasoning) 62.8 | $0.82/task vs $9.26 (>11×) |
+
+- Fireworks ranks M4 **first among open-weight models** on its Specialized Intelligence Index (SII, see [[entities/fireworks-ai]]), and was one of the first inference platforms to serve it.
+- **Serverless pricing**: $0.80 / $0.05 cached / $3.10 per MTok (Standard); $1.20 / $0.075 / $4.65 (Priority). Full 1M-token window, image input, and tool use available on both tiers.
+- The pattern — within-a-couple-points of the closed leader at one-tenth to one-eleventh the price on domain-specific practitioner tasks — is the strongest price-performance datapoint for M4 to date and reinforces the SII thesis "price/token ≠ task cost" ([[concepts/open-weight-vs-closed-llm-gap]]).
 
 ## Caveats
 

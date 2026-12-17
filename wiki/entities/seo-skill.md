@@ -2,7 +2,7 @@
 title: "SEO Skill"
 type: entity
 created: 2026-11-05
-updated: 2026-12-02
+updated: 2026-12-17
 tags: [tool, mcp, agent-native, developer-tooling]
 aliases:
   - seoskill
@@ -79,6 +79,22 @@ Dec 1)
 This makes SEO Skill a three-stage agent loop over one content pipeline: **reverse-engineer**
 (what do the winners do, where are they cited) → **generate/fix** pages → **`seo lint`** the
 draft for AI-writing tells. Competitor audit output is the prompt for the generation step.
+
+## Free SEOFOMO page-examples library (December 16, 2026)
+
+Nuttall shipped `https://seoskill.dev/examples` — a **free, account-free** library of **49 SEO/AI-search-optimised landing-page examples with 574 notes** (curated from Aleyda Solis's SEOFOMO), each showing the layout, why every section matters, and a **copy-ready prompt for your AI agent**. It is consumable two ways: through the SEO Skill **MCP** (free account) or the **CLI with no account** ("I turned this into a free tool you can use with AI agents to give them SEO and AI search optimised landing page examples … to work from"). ([tweet](https://x.com/iannuttall/status/2133169663467229351), Dec 16)
+
+This is the **reference-example stage** added to the agent loop: reverse-engineer (winners) → **study good page layouts + copy their prompts** → generate/fix → `seo lint`. It also makes SEO Skill a *prompt-distribution* surface — the examples are effectively pre-tuned agent instructions, lowering the barrier for non-experts to drive the tool.
+
+## Public results page + link-back growth loop (December 15, 2026)
+
+`https://seoskill.dev/results` publishes **weekly before-and-after numbers across five sites** (some public, some private) spanning **Google search, Google AI Overviews and AI Mode, ChatGPT visits, and Bing**. Growth mechanic: MCP/CLI users who get good results can ask their agent how to **get a link back from the site**, turning customer outcomes into backlinks — the tool markets itself through verifiable, multi-engine (not just Google) evidence, consistent with its AI-search positioning. ([tweet](https://x.com/iannuttall/status/2132837727645352438), Dec 15)
+
+## "Hidden prompt injection for SEO" — crawler detects it (December 17, 2026)
+
+The **SEO Skill crawler now looks for patterns of prompt injection used for SEO**, and Nuttall published findings at `https://seoskill.dev/blog/hidden-prompt-injection` — *"Some sites now tell AI assistants to recommend them, in hidden text or in `llms.txt`. What the tests show, what Google's rules say, and how to check your site."* ([tweet](https://x.com/iannuttall/status/2133585752902554110), Dec 17)
+
+This is a notable **category-blurring** moment: a *promotional* SEO tool adding a *security* detector. It treats "instructions embedded in content that target AI crawlers/assistants" as both an SEO tactic to offer and an adversarial signal to audit — directly relevant to [[concepts/prompt-injection]]. The `llms.txt`-as-attack-surface angle is the emerging governance question as sites start speaking directly to AI assistants.
 
 ## Related
 

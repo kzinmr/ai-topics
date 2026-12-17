@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-10
+updated: 2026-12-17
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -345,6 +345,8 @@ This case study directly validates Hugo's broader philosophy: evaluation-driven 
 Source: raw/newsletters/2026-11-25-what-happens-to-the-org-chart-when-agents-do-the-work.md; article body in raw/articles/hugobowne.substack.com--p-what-the-amish-can-teach-us-about--5afbb1b68f99df90.md (Vanishing Gradients, pub_id 2632531, post_id 226449334, free access).
 
 An expansion of Hugo's O'Reilly **Foo Camp** lightning talk ("building agentic organizations") plus a ~10-person off-the-record session he ran afterward. See the YouTube lightning talk and his free Maven Lightning Lesson, *10 Things People Building Agentic Organizations Told Me*.
+
+> **Update (Dec 16, 2026)**: Hugo and [[entities/intellectronica|Ria D'Elfange]] (@intellectronica) co-delivered the **free Maven Lightning Lesson** *"10 Things People Building Agentic Organizations Told Me"* (announced on X, Dec 16). Hugo's framing: rather than the usual vendor essays about "the agentic organization," he interviewed people **living** in one — founders whose companies are run largely by agents, people inside large companies cutting management layers, and research teams that share every agent session — and distilled **the ten things that stuck with him, including what it costs the people involved**. Registering gives live access or the recording. ([Maven page](https://maven.com/p/c4d671/10-things-people-building-agentic-organizations-told-me))
 
 ### "AI psychosis" (nonclinical coinage)
 Hugo's provocation: the industrial revolution cost workers limbs to machines; when the machine is "a bicycle for the mind, we're all losing our minds." He uses **AI psychosis** in a deliberately nonclinical, evocative sense — the mental toll of directing 6–8 agents on a typical day. He compares running agents to doom-scrolling Instagram ("every run looks like productive work… by 3 a.m. you've got twelve terminals open and you're building your eleventh Kanban board. Doom-scrolling plus up and to the right!").

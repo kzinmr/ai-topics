@@ -2,7 +2,7 @@
 title: Karri Saarinen
 type: entity
 created: 2026-04-10
-updated: 2026-11-03
+updated: 2026-12-17
 tags:
   - person
   - company
@@ -181,3 +181,7 @@ Karri (@karrisaarinen) shares on X/Twitter:
 - **Linear Coding Sessions promotion** (Nov 3, 2026): replied to a user report that Linear-launched Codex agents broke after OpenAI's "new Codex Cloud experience" change, recommending the new [[events/linear-coding-sessions-launch|Coding Sessions]] product — "you can use it with codex. Linear sets up environments and works lot faster" ([link](https://linear.app/coding-sessions)). Frames the sandboxed, Linear-managed-environment approach as more reliable than the vendor-cloud integration path.
 
 His posting style is **measured, thoughtful, and design-literate** — he rarely posts hype or takes, preferring to share substantive reflections on craft, product strategy, and the intersection of design and technology.
+
+## X Activity Log
+
+- **Linear Documents — external sharing launch** (Dec 17, 2026): "External sharing for @Linear Documents is here, see it live." Demonstrated with his own public document *"Pino: building an email client with stacks over a weekend"* ([link](https://linear.app/kmsaa/document/pino-building-an-email-client-with-stacks-over-a-weekend-a94561433997)). This extends Linear from issue tracking into a **publishable knowledge/doc surface** — the "see it live" framing and use of a personal build-writeup as the demo both signal Linear is positioning Documents as a writing/publishing tool, not just internal notes. Consistent with his "Your Product Needs a Soul" craft thesis and the Nov 3 Coding Sessions push ([events/linear-coding-sessions-launch](../events/linear-coding-sessions-launch.md)).

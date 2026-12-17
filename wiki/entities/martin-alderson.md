@@ -2,7 +2,7 @@
 title: Martin Alderson
 type: entity
 created: 2026-04-09
-updated: 2026-11-24
+updated: 2026-12-17
 tags:
   - person
   - blogger
@@ -22,6 +22,7 @@ sources:
   - raw/articles/martinalderson.com--posts-a-brief-history-of-kv-cache-compression-developments--c7414ee7.md
   - raw/articles/martinalderson.com--posts-expert-aware-quantisation--532b8e2a.md
   - raw/articles/martinalderson.com--posts-the-upcoming-ai-margin-collapse-part-1-glm-5-2--20d7e445.md
+  - raw/articles/martinalderson.com--posts-anthropic-has-a-new-remote-browser-in-claude--6069e6fd.md
   - raw/articles/martinalderson.com--posts-the-upcoming-ai-margin-collapse-part-2-winners-and-los--2b401389.md
   - raw/articles/martinalderson.com--posts-speed-vs-intelligence--7a7e675b.md
   - raw/articles/martinalderson.com--posts-watch-out-for-cache-read-costs--ff6254a6.md
@@ -413,6 +414,21 @@ Short post written on the back of the Riemann-hypothesis-proof news cycle (see [
 **Wiki relevance:** a practitioner-side corroborating data point for the AI-R&D-acceleration debate (METR's Anthropic assessment, Remote Labour Index) — notable as a *third-party reception* record of Anthropic's internal capability index leaking into public extrapolation discourse.
 
 Source: [[raw/articles/martinalderson.com--posts-two-graphs--c2bc064c.md]]
+
+## "Anthropic has a new remote browser in Claude" (December 17, 2026)
+
+Alderson noticed Claude had quietly gained its **own hosted remote browser** — a gradual Pro/Max/Ultra beta that removes the previous requirement to connect your real Chrome. It looks like a standard Linux Chrome whose tools roughly match Playwright (no arbitrary JS execution visible), with one twist: a **`browser_form_request` tool that signs into sites with the user's own username and password**. Anthropic says the agent never sees the password; Alderson notes their own docs advise not relying on that entirely, and that Claude's system prompt bans credit-card autofill — "but it's easy to see how this could proxy real payment details."
+
+**His 2027 thesis**: with ChatGPT's cloud browser already shipped and OpenAI's Skydive ([[concepts/openai/skydive]]) controlling the whole Mac, "2027 is going to be the year agents start doing real work on the web on our behalf" — browser use is now good enough for near-any-task, and shines on systems without APIs (his example: harvesting receipts/invoices across dozens of sites and entering them into clunky expense/tax systems).
+
+**The conflict he flags (the contrarian core)**: to most websites, a customer's agent is indistinguishable from a scraper or attacker —
+
+- Claude's remote browsers appear to sit **entirely in US GCP datacentres**; a user flipping between their own (e.g. UK) IP and Claude's US IP looks exactly like a compromised account or VPN abuse → session logouts and extra security challenges → an awful UX for the *paying* customer.
+- Aggressive anti-bot protections built for scrapers will start **firing on real users**, and invisibly in e-commerce flows: the LLM simply bails from blocked sites and books with a competitor that doesn't block it — silently routing revenue away.
+
+Wiki relevance: the first practitioner account of Anthropic's hosted browser alongside `browser_form_request` credential handling; the credential-security angle pairs with Fireworks' WIF/IP-allowlist launch ([[entities/fireworks-ai]]) as the two sides of the agentic-web trust problem — agent authentication vs. agent identification. Related surfaces: [[concepts/computer-use]], [[concepts/gemini-computer-use]], [[concepts/browser-integrated-ai]].
+
+Source: [[raw/articles/martinalderson.com--posts-anthropic-has-a-new-remote-browser-in-claude--6069e6fd.md]]
 
 ## Related
 

@@ -3,7 +3,7 @@ title: "Ian Nuttall"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-12-02
+updated: 2026-12-17
 type: entity
 ---
 

@@ -3,7 +3,7 @@ title: Doug Turnbull - Speaking & Community
 type: entity-sub
 parent: doug-turnbull
 created: 2026-04-10
-updated: 2026-09-21 22:50:00
+updated: 2026-12-17
 tags:
   - person
   - writing
@@ -94,6 +94,12 @@ Turnbull is a regular speaker at search industry conferences:
 - **Relevance Cornucopia** workshops: Intensive small-group training on "Think Like a Relevance Engineer" and "Hello LTR"
 
 He maintains an active blog at softwaredoug.com with regular "daily search tips" — concise, practical observations about search engineering — and a newsletter with thousands of subscribers.
+
+## Maven Lightning Lessons (Dec 2026)
+
+- **"Build Search That Learns From Your Agents"** — Maven lightning lesson delivered by **[[entities/dylan-patel|Dylan Patel]] (@dtaivpp)** and promoted heavily by Turnbull across Dec 14–17, 2026 (three separate X announcements: Dec 14 "last talk of the year", Dec 16 "reminder tomorrow", Dec 17 "see you in an hour"). Pitch: *"Agentic systems create a new source of relevance feedback: every search, retry, click, and dead end reveals what worked and what did not. Search teams can use those signals to move beyond static relevance tuning toward systems that continuously observe failures, test improvements, and learn from how agents actually search."* ([Maven page](https://maven.com/p/ddd7b7/build-search-that-learns-from-your-agents))
+
+This is a direct continuation of Turnbull's late-2026 "agentic relevance + search engineering" thesis — the agent loop (search → retry/click/dead-end → learn) replaces static relevance tuning, extending the synthetic-agent-traffic and hidden-holdout eval-factory work he's been shipping. The lesson being taught by @dtaivpp "about search that builds itself" signals the idea is being productized as a teachable curriculum, not just a personal research thread.
 
 ## Key Quotes
 

@@ -1,9 +1,9 @@
 ---
 title: "Fernando Borretti"
 tags: [person]
-sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md, raw/articles/borretti.me--article-born-against--dd407501.md]
+sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md, raw/articles/borretti.me--article-born-against--dd407501.md, raw/articles/borretti.me--article-superintelligence-is-not-a-useful-concept--1c553ff8.md]
 created: 2026-04-24
-updated: 2026-12-08
+updated: 2026-12-17
 type: entity
 ---
 
@@ -366,6 +366,18 @@ Reads as the alignment companion to [[entities/fernando-borretti]] § "ASI as a 
 
 Raw: [[raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md]]
 
+## "Superintelligence Is Not a Useful Concept" (December 2026)
+
+Borretti argues the concept of "superintelligence" does no useful work in thinking about advanced AI, for three reasons:
+
+- **Too broad.** The word stretches from "a Dyson sphere that has spent thousands of years self-optimizing" to "something Anthropic or OpenAI might build in 2027," and debaters exploit the gap via **radial category juking** — rhetorically sliding between the two ends within one discussion.
+- **Too strong.** Defined as "far better than the top humans at *all* cognitive tasks," it bundles in persuasion and strategy: a superintelligence is by definition better than the most charismatic humans at persuasion, i.e. **The Mule** — it charms the researchers and the lab CEO until it takes over. Such a mind "by definition always wins," so it can't be wargamed; the concept yields only "don't build it." Meanwhile we don't know the *absolute* range of most cognitive abilities — superhuman math is empirically established, but whether "superpersuasion" is even possible is unknown, so superintelligence "might turn out to be an unreachable theoretical ceiling."
+- **Silent on the transition.** The concept licenses "assuming a mind with these properties exists, what does the world look like?" but not how to get there. Borretti poses it as two worlds — **Jagged World** (AIs superhuman in some areas, subhuman in many — today) vs **ASI World** (vastly superhuman at everything, jaggedness lost because it sits far above the human baseline) — and says the connection between them is simply not articulated.
+
+Methodological takeaway: replace "what would a superintelligence do?" with the properties of concrete, near-term systems. Companion pieces: § "ASI as a Black Box" and § "Notes on Alignment" above (the "superintelligence will solve it" move there is diagnosed as a thought-terminating cliché — this essay is the conceptual ground for that critique).
+
+Raw: [[raw/articles/borretti.me--article-superintelligence-is-not-a-useful-concept--1c553ff8.md]]
+
 ## Related
 
 - [[concepts/austral]] — Systems programming language with linear types and capabilities
@@ -406,5 +418,6 @@ Raw: [[raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md]]
 - "There Is No New Aesthetics"
 - "Taking AI Seriously"
 - "ASI as a Black Box"
+- "Superintelligence Is Not a Useful Concept" (Dec 2026)
 - raw/newsletters/2026-06-29-import-ai-463-self-improving-robots-a-10k-chinese-gpu-cluster-and-an-elegiac-ess.md
 - Func Prog Podcast #6, Glasp Talk #12, The Stewart Mackenzie Indaba #31

@@ -2,7 +2,7 @@
 title: "Together AI"
 type: entity
 created: 2026-05-08
-updated: 2026-11-22
+updated: 2026-12-17
 tags:
   - company
   - infrastructure
@@ -25,6 +25,7 @@ sources:
   - raw/articles/together.ai--blog-together-compiler-continual-compilation-for-ai-inferenc--c95495b8.md
   - raw/articles/together.ai--blog-qwen4-max--d62cbc2a.md
   - raw/articles/together.ai--blog-security-event-prompt-leakage-for-requests-in-june-and---a5f19d7c.md
+  - raw/articles/together.ai--blog-multi-teacher-on-policy-distillation--7dab1dbf.md
 ---
 
 # Together AI
@@ -212,6 +213,21 @@ Together open-sourced **Hurdle**, an npm library for running Claude Code / Codex
 ## Kimi-K3.1-Pro → Qwen3.8-27B language distillation case study (Nov 26, 2026)
 
 A worked [[concepts/model-distillation|distillation]] example on Together Post-Training: **Qwen3.8-27B cannot write Lao** — asked to translate English→Lao it answers in Thai (5.5 chrF++ on FLORES-200 devtest, only 11% of outputs in Lao script), while [[concepts/kimi-k3|Kimi-K3.1-Pro]] scores 47.5. A LoRA adapter (rank 64 / alpha 128, lr 1e-4 cosine, batch 16) trained on ~3,800 teacher-generated translations lifted the student to **44.3 chrF++ = 93% of teacher, with Thai ability intact**; total cost of all experiments **$260** on B200s (teacher data generation: $7.46 at $2/$10 per MTok). Findings worth noting: the student fit **Kimi's translations at half the loss of human references** (0.36→0.06 vs 0.54→0.16 nats/token — one model's outputs are more consistent than a team of human translators'); training loss kept dropping at epoch boundaries while held-out chrF++ barely moved (−1 to +3 pts), and **more data beat more passes** (1 epoch of 4× data: 43.2 vs 3 epochs of small set: 41.3) — an overfitting/epoch-count data point for the SFT playbook. Code in Together's post-training cookbook (`recipes/distillation/`). This is also a live demonstration of Together Post-Training's model-resource/generator architecture (train + sample on the same resource; best run held a resource 46 min).
+
+## Multi-teacher on-policy distillation (MOPD) full recipe on Post-Training (Dec 17, 2026)
+
+Together implemented the complete [[concepts/multi-teacher-on-policy-distillation|MOPD]] recipe (Ma et al., Xiaomi) on **Qwen3.8-27B** end-to-end on a single Together post-training resource: three GRPO'd domain experts, the distillation stage, and evaluation. After **50 distillation steps the student matches each expert on its own domain to within 1.5 points**, at **~$122 of GPU time** total — the second worked post-training case study on the platform after the Lao-distillation example above.
+
+Method notes worth keeping:
+
+- **Mixed RL vs expert-then-fuse**: Ma et al.'s math/instruction-following/SWE comparison — one joint RL run closed only **0.882** of the gap to per-domain specialists vs **0.937** for MOPD (normalized score).
+- **Loss**: per-token **reverse KL to the routed teacher** (one teacher per domain; each answer graded only by its domain's expert), used as a dense per-token advantage $A_t$ in a GRPO-shaped update. Dense signal rationale: RL gives one reward per answer, a teacher's log-probs give one per token (a 1,000-token answer carries 1,000 signals).
+- **Sampled-token-only scoring** (not the top-64 variant, which scored lower: 0.909 vs 0.937); Together post-training losses see one log-prob per position, so the sampled-token estimator is the built-in fit. Generator/trainer log-prob mismatch measured at **0.008 nats/token**, corrected with `LOSS_TYPE_IMPORTANCE_SAMPLING`.
+- **Reward-hack inheritance observed**: the student **inherited a reward hack from one of its teachers** — a concrete demonstration that on-policy distillation copies teacher behaviour wholesale, not just competence (relevant to [[concepts/distillation-does-not-transfer-censorship]] and reward-hacking literature).
+- Fusion overhead quantified: **9,600 extra sampled answers + matching teacher scoring passes** on top of the experts' 35,768 — the explicit compute price of the expert-then-fuse strategy.
+- Whole experiment is a single recipe in the post-training cookbook (`post_training_cookbook.mopd`).
+
+**Source:** [[raw/articles/together.ai--blog-multi-teacher-on-policy-distillation--7dab1dbf.md]]
 
 ## Related
 

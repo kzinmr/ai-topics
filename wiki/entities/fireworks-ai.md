@@ -2,7 +2,7 @@
 title: "Fireworks AI"
 type: entity
 created: 2026-05-02
-updated: 2026-12-04
+updated: 2026-12-17
 tags:
   - entity
   - company
@@ -807,6 +807,23 @@ Fireworks published the first side of its ZDR policy that names the retention pe
 **Why it matters**: the ZDR-as-marketing-term problem is documented across [[entities/anthropic]] and [[entities/openai]] account policies, where the definition is vendor-held and opaque. A serverless provider publishing a per-product retention table plus the customer-managed vs ephemeral split gives enterprise buyers something comparable to ask of other inference vendors. See [[concepts/zero-data-retention]].
 
 **Source:** [[raw/articles/2026-12-12_fireworks-ai_what-zero-data-retention-means-at-fireworks]]
+
+## IP Allowlists + Workload Identity Federation (Dec 17, 2026)
+
+Fireworks shipped two zero-trust controls for API access, both GA for **all customers with no upsell or enterprise contract**, and both compatible with the Fireworks, OpenAI and Anthropic SDKs:
+
+- **IP Allowlists** — pin API keys to IPv4/IPv6 addresses or CIDR ranges (post-NAT/proxy/VPN egress addresses, not machine-private IPs). Enforcement returns 403 for inference *and* the management API (including `firectl` and SDK key auth); only account admins can manage the list and every change lands in the audit log (`firectl policy ip-allowlist enforce on`). Key expiration only narrows a leak window; the allowlist closes the "leaked key used from a coffee shop / botnet / rented server" gap.
+- **Workload Identity Federation (WIF)** — eliminates stored long-lived keys: the workload presents its existing short-lived OIDC JWT (from cloud, CI, or agent platform) and receives a **5-minute, non-extendable** Fireworks token scoped to the bound service account. Identity, not location — the right shape for CI pipelines, serverless functions, and **agent sandboxes** that lack stable IPs. The two stack: federated-token requests must also originate from an allowlisted address.
+
+**Why it matters**: Fireworks frames leaked inference keys as "one of the fastest-growing kinds of secrets leaks" — GitGuardian found **1.27M leaked AI-service secrets** in public GitHub commits last year, **+81% YoY**, with leak vectors explicitly including **CI logs, datasets, agent sandboxes, and MCP configuration files**. This makes it an agent-infrastructure security datapoint, not just a platform feature: the named exposure surface is the same one behind [[concepts/fireworks-notion-transcript-breach]] and the Together prompt-sample incident ([[entities/together-ai]]), and WIF-without-static-keys is the emerging answer for agents that hold credentials (cf. the `agent-identity` tag territory in [[concepts/ai-agent-security]]).
+
+**Source:** [[raw/articles/2026-12-17_fireworks-ai_stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation.md]]
+
+## MiniMax M4 day-0 serving (Dec 17, 2026)
+
+Fireworks was one of the first inference platforms to serve [[concepts/minimax-m4|MiniMax M4]] (2.74T/66B MoE, 1M ctx) on Standard and Priority serverless tiers with the full context window, image input, and tool use. In Fireworks' own SII evaluation M4 ranks **first among open-weight models**, with the LAB: Contracts / τ³-Banking / CorporateBench / RedlineBench price-performance table on the model's page. Serverless pricing: **$0.80/$0.05 cached/$3.10** per MTok (Standard), **$1.20/$0.075/$4.65** (Priority).
+
+**Source:** [[raw/articles/2026-12-17_fireworks-ai_minimax-m4-fireworks.md]] — related practitioner studies: [[concepts/ai-benchmarks/legal-agent-benchmark]], [[concepts/decision-model-playbook]].
 
 ## Sources
 
