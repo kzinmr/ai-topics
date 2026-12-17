@@ -105,3 +105,14 @@ Also: check for an existing concept page before linking. `[[concepts/tech-debt]]
 plausibility and had to be removed — no such page exists (the tag `tech-debt` exists in SCHEMA, the
 page does not; `concepts/lean-software` is the real neighbour). This is the same lesson as
 `pre-commit-wikilink-verification.md`, restated: link targets come from a listing you just read.
+
+## 7. 2026-12-17 clean-run baseline (raw-only ingest)
+
+2026-12-17 run: 25 scanned / 20 triaged / 13 saved / **0 pages** — checkpoint `total_new: 25`
+but `saved_articles` listed only 13 (script's scrape filter dropped thin/duplicate captures).
+When `saved_articles` matches the on-disk untracked set, this job is a raw-ingest-only pass:
+append a log entry, `git add wiki/raw/articles/ wiki/log.md`, commit, push. Do NOT start reading
+every article to synthesize pages — that is `blog-triage` (07:30) / `blog-wiki-ingest` (07:50)'s
+job. Note the top triage candidates in the log entry. Also opportunistically commit any
+sibling-job leftovers sitting in `git status` (skills/, scripts/) in a separate commit so the
+next job starts clean.
