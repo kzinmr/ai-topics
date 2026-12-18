@@ -1,5 +1,14 @@
 # Wiki Log
 
+## [2026-12-18] health-fix | wiki-health-fix cron: clean run + Queries header recount
+
+### Changes
+- Live verification of 2026-12-18 health digest: index corruption 0 (pipe/line-number/triple-bracket/space-prefix all clean), validate_index.py exit 0, ghosts 0, L2 pipe prefixes 0, empty wikilinks 0, no-frontmatter pages 0, orphans 0, skeleton entities 0.
+- Fixed header count decay: `## Queries (78 pages)` -> `## Queries (82 pages)` (actual indexed lines = 82; Entities 991 / Concepts 2538 / Comparisons 35 / Events 61 all matched).
+- No auto-fix actions required otherwise. Residual (manual): 2 page-name-policy warns, 7972 unprocessed raw articles, 3027 stale pages.
+
+---
+
 ## [2026-12-18] watchdog | auto-fix: 19 broken wikilinks repointed (3 classes)
 
 ### Pipeline alert adjudication
