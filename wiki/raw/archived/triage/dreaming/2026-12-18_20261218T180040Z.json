@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-18T18:17:57.602974+00:00",
+  "triage_run_id": "20261218T180040Z",
+  "source": "dreaming",
+  "summary_ja": "2026-12-11/13 の RSS スキャン28本（295 raw 中）をグループ化。隣接パイプライン（blog-ingest 17件保存済み・newsletter-ingest Hugo Bowne-Anderson 1 take・active-crawl 12-17 4トピック・trending-topics 12-18 Claude Conjectures/Mathocalypse・x-accounts-scan 12-17）が本日分をほぼ処理済みで、チェックプールの大半は 12-11/12/14/16 の dreaming サイクルでアーカイブ済み。新規ギャップは4件（reference）に留まった：OpenAI 分子構造再構築（entities/openai.md に molecular 0件）、Anyscale の Claude Code→自己ホストGLM-5.3 移行（entities 側は sources 登録済みだが概念3ページに具体数値ゼロ）、Ibrahim Diallo の「オープンソースAIは原理不可能」論（著者エンティティに未収録）、Sean Goedecke の低出力ソフトウェア工場論（概念側は回収済み・著者エンティティに未収録）。takes は0。Character.AI データ売却、Cancer Capital、Formal Methods Theater はいずれも概念／著者ページで既カバーを本文Readで確認済み。",
+  "decisions": [
+    {
+      "item_id": "dreaming-idiallo-open-source-ai",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "Are we ever gonna have open source AI? (Ibrahim Diallo)",
+      "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
+      "raw_path": "raw/articles/idiallo.com--byte-size-where-is-open-source-ai--63fac3d3.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Diallo の構造的反論（学習データが法的にradioactiveでcomputeが桁外れなため source の open は原理不可能、open weight は呼称の言い換えにすぎない）。entities/ibrahim-diallo.md（243行）に Byte Size の open source AI 論が未収録、concepts/open-source-ai-must-win.md の Counter-Arguments にも Diallo 引用なし。raw 側には既に Dec 2026 の TRACE Act / open-weight bill 続報との相互参照ノートがあり、open-weight 立法闘争と構造論を橋渡しする一人の論客の立場として追記価値あり。",
+      "candidate_wiki_path": "entities/ibrahim-diallo.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-sqlite-utils-4-3",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* リリースノート型の超短ポスト。同じ Advent 連投（sqlite-utils migrations / re2-pyodide / datasette enrichments）と同じカテゴリで、リリースノートのスケルトンは著者エンティティページ（entities/simon-willison.md, 1167行）で既にカバー。新規ページ不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-skip-sqlite-utils-migrations",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "sqlite-utils migrations (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* left unsaved（本文抽出失敗）。tooling チュートリアルで AI/LLM 価値は低、unsaved_articles 相当のため position 決定のみで skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-skip-character-ai",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "Character.AI to sell user data for $10M",
+      "url": "https://techcrunch.com/2026-12-01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "raw_path": "raw/articles/techcrunch.com--2026-12-01-once-worth-over-1b-bankrupt-character-ai-is-poise--4dc1d652.md",
+      "recommended_action": "skip",
+      "reason_ja": "* concepts/consumer-ai-data-liquidation-in-bankruptcy.md（108行）が 'Sale specifics (TechCrunch, Dec 1 2026)' セクションで Character.AI を7回引用し売却条件・カテゴリ論争・スレッド着地点まで回収済み。概念ページで完全カバー。",
+      "candidate_wiki_path": "concepts/consumer-ai-data-liquidation-in-bankruptcy.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-iphone-duo",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "iPhone Duo widely available (TechCrunch)",
+      "url": "https://techcrunch.com/2026-12-09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 消費者ハードウェア供給ニュース。AI/LLM/エージェントと無関係のため non-AI スキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-skip-raymond-chen",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "Flyrail pre-release font (Simplebits)",
+      "url": "https://simplebits.com/n/flyrail-pre-release/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* タイポグラフィ/フォント配布の個人ニュースレター。AI 関連なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-batch-podcast-and-legacy",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "The Talk Show Ep.459 / Backblaze tracking pixel / undefined opcode fault (Raymond Chen) / Video Toaster 1990",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* _batch: The Talk Show は映画・文化中心のポッドキャスト（純ポッドキャスト・パターンで skip、AI ゲスト回なし）。Backblaze の LinkedIn 追跡ピクセルはプライバシー/追跡記事で AI 主題外（12-11サイクル以前に blog パイプラインで archive 済み履歴）。Old New Thing の opcode fault / trap は Windows NT 内部設計の歴史記事、Video Toaster は1990年紹介の歴史記事 — いずれも non-AI（concepts/computing-history.md 系の歴史メモ対象）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-batch-supplemental-covered",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "We're staying independent (Anyscale full-stack) / Any Image, Any GPU (Modal) / Ship the experience, not the org chart (Sierra) / Investing in San Francisco (OpenAI)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* _batch: 4本とも 12-11サイクルで dreaming archive 済みで、かつ本文Readで既存カバー確認。Modal の Any Image Any GPU は entities/modal-labs.md に Any Image/Any GPU 記述あり。Sierra の org chart 論は entities/sierra.md に org chart 4ヒット＋Ship the experience 2ヒットで回収済み。Anyscale full-stack 独立宣言は entities/anyscale.md の full-stack/independence 記述でカバー。OpenAI の SF ハウジング投資は corporate philanthropy で AI 技術的価値なし（queries/openai-sf-housing.md の既存メモあり）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    },
+    {
+      "item_id": "dreaming-skip-youtube-talks",
+      "source": "dreaming",
+      "source_name": "dreaming checkpoint 20261218T180040Z",
+      "title": "Agent Swarms talks: Karan Vaidya (Composio) / Luke Alvoeiro (Factory)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* _batch: AI Engineer YouTube チャンネルの講演動画2本。文字起こしなしでは wiki 化不可（YouTube talk は youtube-content skill 経由で文字起こし取得時にのみ処理）。title/description のみでの take は作らない。entities/composio.md / entities/factory.md は既存で講演テーマ（agent swarms, workstreams）も概念側（concepts/multi-agents/agent-swarms.md）に十分カバーあり。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(skip: 本文Readまたはarchive_index/既存ページ確認に基づく判定)"
+    }
+  ]
+}

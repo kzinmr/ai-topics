@@ -1,5 +1,25 @@
 # Wiki Log
 
+## [2026-12-18] dreaming group | run 20261218T180040Z (16 decisions: 0 takes, 4 references, 12 skips)
+
+- Pool: 28 RSS-scan articles (Dec 11 + Dec 13 batches) out of 295 recent raw articles. Adjacent pipelines already consumed today's window (blog-ingest 17 raws, newsletter-wiki-ingest Hugo Bowne-Anderson, active-crawl 12-17 4 topics, trending-topics Claude Conjectures + Mathocalypse Tracker, x-accounts-scan 12-17).
+- Duplicate check: 7 of 16 decisions already present in `archive_index.json` (12-11/12/14/16 dreaming cycles). Archive run: 16 candidates, 9 newly archived, 7 deduped, total_archive_urls 3819 -> 3825.
+- **Reference gaps verified by body read** (not keyword grep):
+  - OpenAI "Reconstructing molecular structures with AI" — `entities/openai.md` has **0** hits for "molecular"; AI-for-science track lacks this official announcement. Target: `entities/openai.md` (or `concepts/ai-scientist-role.md`).
+  - Anyscale "Migrating Claude Code traffic from Opus to self-hosted GLM" — `entities/anyscale.md` already sources the post, but `concepts/coding-agents/ai-coding-cost-optimization.md`, `concepts/model-routing.md`, `concepts/oracle-model-routing.md` all have **0** hits for Anyscale / GLM-5.3 / LiteLLM / 3.4x. Reference architecture (Ray Serve + vLLM + LiteLLM gateway, Opus 5.5 fallback, no fine-tuning) unclaimed on the concept side.
+  - Ibrahim Diallo "Are we ever gonna have open source AI?" — `entities/ibrahim-diallo.md` (243 lines) has no Byte Size open-source-AI section; `concepts/open-source-ai-must-win.md` Counter-Arguments has no Diallo cite. Raw already cross-refs TRACE Act / open-weight-bill sequel notes.
+  - Sean Goedecke "Software factories should have a low output volume" — concept side `concepts/dark-factory-software-factory.md` already has the counter-thesis section; `entities/seangoedecke-com.md` (752 lines) lacks it. Author-page-only gap.
+- **Already-covered verification table** (Takes=0 gate):
+  | Candidate | Status | Details |
+  |---|---|---|
+  | Character.AI $10M user-data sale | Covered | `concepts/consumer-ai-data-liquidation-in-bankruptcy.md` (108 lines) — "Sale specifics (TechCrunch, Dec 1 2026)" section, 7 Character.AI mentions incl. category argument + thread landing |
+  | Cancer Capital trilogy (Anil Dash) | Covered | `concepts/cancer-capital.md` (58 lines, The Argument / Why It Matters / Open Questions) + `entities/anildash.md` (5 mentions) |
+  | Formal Methods Theater (Hillel Wayne) | Covered | `entities/hillel-wayne.md` section present; `concepts/formal-methods.md`, `concepts/formal-verification-llm-agents.md` exist |
+  | Modal Any Image Any GPU | Covered | `entities/modal-labs.md` records Any Image / Any GPU |
+  | Sierra "Ship the experience, not the org chart" | Covered | `entities/sierra.md` — "org chart" x4, "Ship the experience" x2 |
+  | OpenAI Investing in San Francisco | Skip | Corporate housing philanthropy, no AI technical content (existing note: `queries/openai-sf-housing.md`) |
+- Non-AI batch skips: The Talk Show Ep.459 (film/culture podcast), Backblaze LinkedIn tracking pixel, Old New Thing opcode fault/trap, Video Toaster 1990, iPhone Duo, Flyrail font.
+- YouTube talks (Composio agent swarms / Factory workstreams) left for the `youtube-content` transcript path; no take from title-only metadata.
 ## [2026-12-18] health-fix | wiki-health-fix cron: clean run + Queries header recount
 
 ### Changes
