@@ -3704,3 +3704,12 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
   - `entities/karri-saarinen` — Linear Documents external-sharing launch (Dec 17).
 - **Error**: @koylanai — could not resolve user_id.
 - 3 of 8 new posts were re-tweets/promo of same Maven lesson (deduped to 1 page section).
+
+## 2026-12-18 15:15 UTC — wiki-graph-analysis (weekly cron)
+
+- Generated report `queries/wiki-graph-analysis-weekly-2026-12-18.md` via `scripts/_weekly_graph_report.py` (3,697 pages).
+- Independent recursive resolver adjudication (`/tmp/wga_20261218.py`, `/tmp/wga_strict.py`): **0 genuine orphans** (raw 497 = basename-collision artifacts + 95 redirect stubs); 2,377 real broken refs (1,705 unique, 2,401 strict-unresolvable); **0 genuine duplicate forks** in 19 flagged groups; stale index entries 29→7 real (all rotated weekly reports); not-indexed 18→1 real (skeleton-enrich WIP, deferred).
+- Wrote `queries/wiki-graph-analysis-weekly-2026-12-18-annotations.md` (verdict table, action queue, WoW trend).
+- Health fixes this run: backlinks added on canonical pages `concepts/dspy-rlm`, `concepts/openclaw-ecosystem`, `comparisons/llm-integration-patterns` (redirect stubs had 0 inbound). deliberate-coder/deliberatecoder re-confirmed as different people — DO NOT MERGE.
+- Index: added 12-18 report + annotations entries.
+- WoW: pages 3,656→3,697 (+41); stale 2,540→2,521 (flat); tag violations 0.

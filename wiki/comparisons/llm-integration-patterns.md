@@ -271,3 +271,5 @@ The common thread across DSPy, RLMs, and GEPA is that they do **not depend on sp
 - [[concepts/gepa]] — Genetic prompt optimization
 - [[entities/omar-khattab]] — Creator of DSPy/GEPA/RLMs
 - [[entities/alex-zhang]] — First author of RLMs
+
+Canonical target of the redirect stub `concepts/llm-integration-patterns` (this page absorbs both the concept overview and the comparative taxonomy).

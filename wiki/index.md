@@ -3726,6 +3726,8 @@
 - [[queries/wiki-graph-analysis-weekly-2026-11-27]] — Weekly Wiki Graph Analysis (2026-11-27) — 3,541 pages; 493 orphans (+33, tracks creation), 3,574 raw broken links (inflated by generator counting), 17 dup groups (0 merges), 335 oversized, 2,566 stale, 0 tag violations
 - [[queries/wiki-graph-analysis-weekly-2026-12-15]] — Weekly Wiki Graph Analysis (2026-12-15) — 3,685 pages; 471 orphans (468 content-rich), 3,407 broken links, 20 dup groups, 4 index gaps
 - [[queries/wiki-graph-analysis-weekly-2026-11-27-annotations]] — Adjudicated verdicts: all 17 dup groups = already-redirected/false-positive/legit-split; real index gaps = 2 dir-hubs missing index.md (browser-agent, training); empty-`[[]]` backlog drained 278→1; 5-item missing-page queue escalated (cursor, claude-opus-4-7, intelligence-explosion, huggingface, ben-clavie)
+- [[queries/wiki-graph-analysis-weekly-2026-12-18]] — Weekly Wiki Graph Analysis (2026-12-18, adjudicated) — 3,697 pages; **0 genuine orphans** (raw 497 = redirect stubs + basename-collision false positives); 2,377 real broken refs (1,705 unique); 19 dup groups = 0 genuine forks (all redirect stubs / intentional splits); 0 real index gaps; 2,521 stale (flat baseline); empty-`[[]]` regressed 1→82
+- [[queries/wiki-graph-analysis-weekly-2026-12-18-annotations]] — Adjudicated verdicts for the 2026-12-18 graph report: full dup verdict table, alias-redirect queue (~120 refs), 16-item missing-page queue, WoW trend table
 
 ## RSS Scans
 

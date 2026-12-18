@@ -128,6 +128,7 @@ OpenClaw's autonomous agent capabilities are drawing attention particularly in:
 - [[concepts/multi-agents/agent-swarms]] — Multi-agent emergent behavior
 - [[entities/telegram-managed-bots]] — Telegram bot ecosystem
 - [[concepts/monty-sandbox]] — Code execution sandbox
+- [[concepts/open-claw-ecosystem]] — redirect stub → this page (hyphenated alias)
 
 ## Sources
 
