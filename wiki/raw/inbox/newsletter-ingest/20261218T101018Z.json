@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "stage": "newsletter-triage",
+  "run_id": "20261218T101018Z",
+  "triaged_at": "2026-12-18T10:12:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 5,
+  "items": [
+    {
+      "message_id": "<20261217150516.3.89590093810e4ca3@mg-d0.substack.com>",
+      "subject": "Ingot We Trust: Musk's Moves Towards U.S. Solar Supremacy",
+      "date": "2026-12-17",
+      "source": "SemiAnalysis (Dylan Patel / Chaitanya Sodalvala et al.)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-ingot-we-trust-musk-s-moves-towards-u-s-solar-supremacy.md",
+      "canonical_url": "https://semianalysis.com/2026-12-17/ingot-we-trust-musks-moves-towards/",
+      "relevance": true,
+      "importance": "low",
+      "topic": "US solar manufacturing / Tesla-Musk vertical integration / semiconductor-adjacent energy supply chain",
+      "rationale": "SemiAnalysis is a tracked AI-infrastructure source, but this piece is about solar ingots and US energy manufacturing policy rather than LLMs, agents, or AI compute. Only marginally relevant as background on energy-for-compute supply chains. No wiki page warranted; log only.",
+      "suggested_pages": [],
+      "downstream": "skip"
+    },
+    {
+      "message_id": "<20261217.191020.2225a6f0@mta17>",
+      "subject": "Meta finally delivers the AI video Sora promised",
+      "date": "2026-12-17",
+      "source": "beehiiv-hosted AI newsletter (links fully wrapped by link.mail.beehiiv.com)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-meta-finally-delivers-the-ai-video-sora-promised.md",
+      "canonical_url": null,
+      "relevance": true,
+      "importance": "high",
+      "topic": "Meta AI video generation model — release/launch coverage framed against OpenAI Sora",
+      "rationale": "Frontier video-generation model launch from Meta is directly in scope (generative models, competitive landscape vs Sora/Veo). Note: all 20 links are opaque beehiiv click-wrappers; the newsletter-wiki-ingest stage must either resolve a wrapper or identify the underlying article before scraping. Do NOT fabricate content from the subject line alone.",
+      "suggested_pages": [
+        "wiki/events/ (new event page for the Meta video-model release)",
+        "wiki/entities/meta-ai.md (update)",
+        "wiki/entities/openai-sora.md or comparison page for video-generation models (update)"
+      ],
+      "downstream": "process",
+      "notes": "Unresolved URL. Wrapper decoding or web search on the headline is required before ingest. If wrapper cannot be decoded, treat as low-confidence and verify the release actually exists before writing any wiki claim."
+    },
+    {
+      "message_id": "<20261217192701.3.8169aa9a3d87ea11@mg2.substack.com>",
+      "subject": "On Gemini Neon after 2 weeks of using it instead of Codex and Claude",
+      "date": "2026-12-17",
+      "source": "AI Weekly (Substack, publication_id=61455)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-on-gemini-neon-after-2-weeks-of-using-it-instead-of-codex-and-claude.md",
+      "canonical_url": "https://aiweekly.substack.com/p/on-gemini-neon-after-2-weeks-of-using",
+      "relevance": true,
+      "importance": "critical",
+      "topic": "Gemini Neon (Google frontier model) hands-on review vs OpenAI Codex and Anthropic Claude — coding-agent comparison",
+      "rationale": "First-person two-week usage comparison across the three leading coding-agent stacks (Gemini Neon / Codex / Claude) is core-scope: coding agents, frontier model evaluation in practice, developer tooling. Paywalled (link 11 carries a paywall coupon redirect) — ingest stage may only get a partial scrape.",
+      "suggested_pages": [
+        "wiki/entities/gemini-neon.md (create or update)",
+        "wiki/comparisons/ coding-agent comparison page (update; check index.md for existing coding-agent comparison before creating)",
+        "wiki/entities/openai-codex.md, wiki/entities/claude*.md (update if new capability claims appear)"
+      ],
+      "downstream": "process",
+      "notes": "Paywalled — if full text is inaccessible, record only what is publicly visible and mark the page with source limitations. Verify 'Gemini Neon' naming against existing Gemini entity pages to avoid duplicate/split entities."
+    },
+    {
+      "message_id": "<20261217214433.3.27fa7f6f079bff1b@mg-d1.substack.com>",
+      "subject": "True Positive Weekly #189",
+      "date": "2026-12-17",
+      "source": "AI Weekly (Substack, publication_id=61455)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-true-positive-weekly-189.md",
+      "canonical_url": "https://aiweekly.substack.com/p/true-positive-weekly-189",
+      "relevance": true,
+      "importance": "low",
+      "topic": "Weekly AI digest/link round-up",
+      "rationale": "Aggregator-style weekly digest. Underlying linked stories are typically covered elsewhere or surfaced by other pipelines (blog-ingest, x-bookmarks). Individual redirect URLs are opaque; not worth per-item scraping this cycle.",
+      "suggested_pages": [],
+      "downstream": "skip",
+      "notes": "If a standout story is later identified via other channels, revisit."
+    },
+    {
+      "message_id": "<20261218064734.3.00da4cc642c4f1e0@mg-d1.substack.com>",
+      "subject": "We Gave 27 People and 23 AI Agents an Organisation to Run",
+      "date": "2026-12-18",
+      "source": "Hugo Bowne-Anderson (Substack, publication_id=2632531)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run.md",
+      "canonical_url": "https://hugobowne.substack.com/p/we-gave-27-people-and-23-ai-agents",
+      "relevance": true,
+      "importance": "high",
+      "topic": "Field experiment: humans vs AI agents running an organisation — agentic autonomy, multi-agent coordination, org-level agent evaluation",
+      "rationale": "Directly on-mission: empirical study of AI agents operating an organization, comparing human and agent performance. Rich material for agent-evaluation, multi-agent coordination, and agentic-workflow concepts. Hugo Bowne-Anderson is a known figure (formerly O'Reilly, DeepLearning.AI) — check for existing entity page.",
+      "suggested_pages": [
+        "wiki/concepts/ multi-agent coordination / agent-evaluation related page (update or create per index.md)",
+        "wiki/entities/hugo-bowne-anderson.md (create if absent)",
+        "wiki/events/ or wiki/queries/ entry for the experiment if methodology is detailed"
+      ],
+      "downstream": "process"
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "relevant": 5,
+    "critical": 1,
+    "high": 2,
+    "low": 2,
+    "to_process": ["<20261217.191020.2225a6f0@mta17>", "<20261217192701.3.8169aa9a3d87ea11@mg2.substack.com>", "<20261218064734.3.00da4cc642c4f1e0@mg-d1.substack.com>"],
+    "to_skip": ["<20261217150516.3.89590093810e4ca3@mg-d0.substack.com>", "<20261217214433.3.27fa7f6f079bff1b@mg-d1.substack.com>"]
+  },
+  "caveats": [
+    "All link URLs in the checkpoint are truncated/obfuscated (substack redirect tokens, beehiiv click-wrappers, UUID redirects). Canonical post URLs above were inferred from app-link/open.substack publication+post ids and public slugs; downstream ingest must verify each URL actually resolves before scraping.",
+    "The Meta/Sora item has no decodable destination URL; treat its headline claim as unverified until the article is fetched.",
+    "Classification is based on subject lines + raw digests only; full-text titles may shift importance up or down."
+  ]
+}
