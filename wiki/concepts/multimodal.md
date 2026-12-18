@@ -44,8 +44,8 @@ Multimodal AI refers to artificial intelligence systems capable of processing, u
 ## Related Concepts
 
 - [[concepts/gemini]]
-- [[gpt-models]]
-- [[concepts/claude/design]]
+- [[concepts/gpt/index]]
+- [[concepts/claude-design]]
 - [[concepts/speech]]
 - [[chatgpt-images-2.0]]
 

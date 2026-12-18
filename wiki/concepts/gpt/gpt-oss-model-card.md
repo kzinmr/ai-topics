@@ -104,7 +104,7 @@ OpenAI reaffirmed commitment to advancing beneficial AI and raising safety stand
 ## See Also
 
 - [[concepts/gpt/gpt-deployment-safety-hub]]
-- [[concepts/gpt/openai-preparedness-framework]]
+- [[concepts/gpt/gpt-deployment-safety-hub]]
 - [[concepts/gpt/gpt-5-2-system-card]]
 - [[concepts/ai-benchmarks/cyber-range]]
 - [[concepts/open-source-llms]]

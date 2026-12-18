@@ -24,7 +24,7 @@ GPT-5.3-Codex is OpenAI's most capable agentic coding model, combining the front
 
 ## Key Safety Findings
 
-This system card is historically significant as the **first launch treated as High capability in the Cybersecurity domain** under OpenAI's [[concepts/gpt/openai-preparedness-framework|Preparedness Framework]].
+This system card is historically significant as the **first launch treated as High capability in the Cybersecurity domain** under OpenAI's [[concepts/gpt/gpt-deployment-safety-hub|Preparedness Framework]].
 
 | Domain | Capability Level | Notes |
 |---|---|---|
@@ -92,5 +92,5 @@ Below High threshold. Evaluated on:
 - [[concepts/gpt/gpt-deployment-safety-hub]]
 - [[concepts/gpt/gpt-5-2-system-card]]
 - [[concepts/gpt/gpt-5-2-codex-system-card]]
-- [[concepts/gpt/openai-preparedness-framework]]
+- [[concepts/gpt/gpt-deployment-safety-hub]]
 - [[concepts/gpt/openai-safety-approach]]

@@ -157,4 +157,4 @@ Independent third-party evaluation was conducted by:
 - [[concepts/gpt/gpt-o3-o4-mini-system-card]] — Predecessor system card (o3 / o4-mini)
 - [[concepts/gpt/gpt-o-series-gpt5-unification]] — How the o-series merged into GPT-5
 - [[concepts/gpt/chatgpt-agent]] — ChatGPT Agent (also Bio/Chem High)
-- [[concepts/gpt/openai-preparedness-framework]] — The Preparedness Framework itself
+- [[concepts/gpt/gpt-deployment-safety-hub]] — The Preparedness Framework itself

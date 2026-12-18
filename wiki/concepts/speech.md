@@ -47,7 +47,7 @@ Speech AI encompasses the technologies for synthesizing human-like speech from t
 
 - [[concepts/multimodal]]
 - [[concepts/gemini]]
-- [[gpt-models]]
+- [[concepts/gpt/index]]
 - [[entities/mistral-voxtral-tts]]
 - [[entities/vibevoice]]
 - [[decoder-only-gpt]]

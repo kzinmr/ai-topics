@@ -87,4 +87,4 @@ External evaluation by Apollo Research for deceptive behaviors:
 - [[concepts/gpt/gpt-5-1-system-card]]
 - [[concepts/gpt/gpt-5-3-codex-system-card]]
 - [[concepts/gpt/gpt-deployment-safety-hub]]
-- [[concepts/gpt/openai-preparedness-framework]]
+- [[concepts/gpt/gpt-deployment-safety-hub]]

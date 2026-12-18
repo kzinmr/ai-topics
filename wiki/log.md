@@ -1,11 +1,31 @@
+# Wiki Log
+
+## [2026-12-18] watchdog | auto-fix: 19 broken wikilinks repointed (3 classes)
+
+### Pipeline alert adjudication
+- `blog chain broken: ingest_ok_but_triage_failed` (5.6h old): blog-triage failed 10:27 UTC with `HTTP 503: Local LLM server is busy` (one-off terminal error); `triage_latest.json` still on 2026-12-16 batch. Same class as 12-09 sibling-recovery. **No action** — tomorrow's 07:30 blog-triage self-heals against the still-current run_id 20261218T100028Z checkpoint. 17 raw articles already committed (`952465956`), triage takes safe.
+- `dreaming-wiki-ingest` error 12-17 18:36: one-off, dreaming-collect/group ok. Watch next cycle.
+
+### Auto-fixes (9 files, 19 link refs; per weekly report recs #1/#3)
+- `[[concepts/claude/design]]` -> `[[concepts/claude-design]]` (5 refs, 3 files: multimodal.md, claude/model-family.md x3, claude-design.md). Canonical flat page already indexed at index.md:1815 with 5 inbound refs; `concepts/claude/design-entity.md` is a separate page.
+- `[[concepts/gpt/openai-preparedness-framework]]` -> `[[concepts/gpt/gpt-deployment-safety-hub]]` (6 refs, 5 gpt system-card pages). Target page does not exist and has no twin; hub is the in-repo safety-docs anchor.
+- Bare `[[gpt-models]]` -> `[[concepts/gpt/index]]` (2 refs: multimodal.md, speech.md). Resolves to indexed GPT cluster hub (index.md:1182).
+- Residual hits only in `queries/wiki-graph-analysis-weekly-2026-12-18-annotations.md` (audit trail, intentionally untouched).
+
+### Verified clean (live, independent of reports)
+- index.md: validate_index.py exit 0 (3734 lines); pipe/double-pipe/triple-bracket/line-number/bare-[[ counts all 0.
+- L2 pipe-prefix scan (entities+concepts): 0. Empty wikilinks: 0. Tag violations: 0 (weekly tag_audit confirmed).
+- hooksPath = `.githooks`. Weekly graph report (today 15:09) adjudicated: 0 genuine orphans, 0 dup forks.
+
+### Header-burial note
+- `# Wiki Log` was buried at line 8 BEFORE this run (pre-existing; sibling preps re-bury). Repositioned to line 1 by this script's final step.
+
 ## [2026-12-18] trending-topics — Claude Conjectures + Mathocalypse Tracker (2 new, 5 appends, 9 raws)
 
 - New: [[concepts/claude-conjectures-anthropic]] (HN 611 pts), [[concepts/mathocalypse-tracker]] (HN 171 pts)
 - Appended: entities/anthropic, entities/mistral-ai (Mistral 5 NemoChonks), entities/opencode (v2.6.0 Rune), concepts/openai/skydive (OSS clones), concepts/ai-mathematics-theorem-proving, concepts/recursive-decision-models (Ramp)
 - Raw (9): anthropic-conjectures, mathocalypse, pangram-bounty, 1password-leak (terra.security), bill-c22 (OpenMedia), christianity-alignment (Asterisk/Tim Hwang), divemakeup, hamel-benchmarks, opencode-rune
 - Report: inbox/rss-scans/daily-scan-2026-12-18-trending.md
-
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 

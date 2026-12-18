@@ -104,4 +104,4 @@ Research category update on strategic deception evaluation included.
 - [[concepts/gpt/gpt-5-system-card]]
 - [[concepts/gpt/gpt-5-1-system-card]]
 - [[concepts/gpt/gpt-5-3-codex-system-card]]
-- [[concepts/gpt/openai-preparedness-framework]]
+- [[concepts/gpt/gpt-deployment-safety-hub]]
