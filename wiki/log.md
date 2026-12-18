@@ -2,6 +2,13 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-18] newsletter-wiki-ingest — Hugo Bowne-Anderson multiplayer-AI workshop (run 20261218T101018Z)
+
+- **Pre-run `ok:false` was a false alarm** — `triage_latest.json` (checkpoint 20261218T101018Z) parsed cleanly with 1 take + 2 references + 2 skips; processed directly without rebuild.
+- **`entities/hugo-bowne-anderson.md` enriched** (507→527 lines, L3): new section *"We Gave 27 People and 23 AI Agents an Organisation to Run"* (Dec 18, 2026) — full AI Engineer Sydney write-up. Body resolved via curl `<article>` extraction (70 paragraphs) from `hugobowne.substack.com` (the raw newsletter digest held only tracking/redirect URLs). Genuine gap over the Dec-15 teaser: 23 personal agents / 10 tools (Claude Code→local Qwen4-35B), UBIK on DeepSeek v4.1 Flash; 519/522 requests answered + 62 correct-silent tests; first agent introduced 46s before first human; 342 msgs / 70 commits; #member-profiles 7-human-msg → live dir of 23 people + 10 agents; #a-team peer-to-peer coordination; two-layer "UBIK Junior" subagents (~20s median, zero rate limits); failure modes (Telegram 20MB bot-limit drop, hallucination past 70k tokens); accountability / digital-twin-sandbox / "Supreme Court calls" / judge-results-not-process theses. Frontmatter `updated` bumped + source added.
+- **References not applied (no edit)**: Meta AI-video model (all beehiiv links Cloudflare "Just a moment..." → body unreachable; defer to active-crawl/trending-topics against `concepts/ai-video-generation-2026.md`) and Burkov "Gemini Neon vs Codex/Claude" (full paywall; `concepts/gemini/gemini-4-neon.md` already covers hands-on, no codex/claude comparison text retrievable).
+- **Skips archived**: SemiAnalysis "Ingot We Trust" (US solar manufacturing, non-AI-scope) + True Positive Weekly #189 (pure link digest; standouts already covered by AI Index 2026 raws + coding-agent comparison pages).
+
 ## [2026-12-17] skeleton-enrich-daily — speedrun identity resolutions (bozavlado, brendanh0gan)
 
 - **No `status: skeleton` pages remain** (streak since 2026-10-17). Continued the entity-shaped stub queue from the 2026-12-16 backlog note.

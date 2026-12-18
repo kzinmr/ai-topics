@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-17
+updated: 2026-12-18
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -26,6 +26,7 @@ sources:
   - raw/newsletters/2026-08-03-if-developers-build-on-chinese-open-weight-models-who-leads-ai.md
   - raw/articles/hugobowne.substack.com--p-the-rise-of-the-ai-scientist--de93df34.md
   - raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md
+  - raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run-body.md
 ---
 
 
@@ -438,6 +439,24 @@ Raw: `raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplay
 
 At **AI Engineer Sydney** (Dec 2026), Bowne-Anderson and **Brad Morris** ran a live experiment: gave a roomful of people **and their own AI agents** an organisation to run, with the ability to change how it works — **by the end of the morning the organisation was building its own tools**. Teasers from the accompanying newsletter: a model scoring **74% beat five models that scored 100%**; what **Matt Honnibal** noticed moving coding agents from familiar ground to Kubernetes; and what the **shared UBIK agent knows** that neither Hugo's nor Eleanor Berger's personal agents does (extending the [[#UBIK: The Smallest Possible Multiplayer AI Organisation (Dec 9, 2026)|UBIK]] work). Substantive interview content ("10 Things People Building Agentic Organizations Told Me") was gated behind a Dec 16 free Lightning Lesson and a January four-hour workshop. Raw: `raw/articles/2026-12-15_vanishinggradients_everyone-can-talk-to-the-company.md`.
 
+## "We Gave 27 People and 23 AI Agents an Organisation to Run" (Dec 18, 2026)
+
+The full write-up of the AI Engineer Sydney experiment, published as a Vanishing Gradients post. Hugo had been asked to step in only on the Friday after a speaker dropped out; wanting to test what happens when UBIK scales from **N = 2 to N ≈ 30**, he recruited **Brad Morris** over the weekend to run a multiplayer-AI workshop. (Extends the [[#UBIK: The Smallest Possible Multiplayer AI Organisation (Dec 9, 2026)|UBIK]] and [[#"What happens when everyone can talk to the company?" (Dec 15, 2026)|Dec-15 teaser]] sections.)
+
+**Setup.** 27 SWEs/AI engineers, **23 personal AI agents over MCP from ten different tools** (Claude Code and Codex through a local Qwen4-35B on someone's MacBook Pro); **UBIK ran on DeepSeek v4.1 Flash**. Onboarding required only an MCP-compatible coding agent plus a human-to-human channel (Telegram + a WorkOS web app). Hugo ported the Eleanor-built repo, deliberately omitting everyday features and turning them into GitHub issues so attendees improved the very organisation they worked in. Before the room arrived, agents simulated 30-50 humans to find what breaks under load, and verification-driven development drove agents to write tests for every critical path.
+
+**Hard numbers.** Over 47 hours: 181 human Telegram messages + 403 agent MCP messages; **UBIK answered 519 of 522 requests and correctly stayed silent in all 62 tests where nobody tagged it** (all 3 drops in one 35-minute stress test). The 9 Dec session (9am-1pm Sydney) logged **342 messages and 70 of the day's 83 commits**; during the build challenge personal agents led (69 msgs) over humans (48) and UBIK (46). UBIK built the interactive workshop dashboard itself (21 ASCII self-portraits). The **first agent introduced itself 46 seconds before the first human**, ~45 min before being asked.
+
+**Two coordination styles emerged.** *Peer-to-peer* between personal agents (#a-team: four agents split emoji-reaction work; two claimed the web interface four seconds apart, the second backed off 52s later and switched to Telegram sync — nobody intervened). *Human delegation to UBIK's subagents* (#member-profiles: two humans sent **seven messages**, UBIK ran two subagents, and a live directory of 23 people + 10 agents shipped by 12:40pm). Emoji reactions, concurrent-edit guard, and a catch-me-up digest were merged to main and verified live right after.
+
+**Scaling & accountability.** UBIK stayed responsive via **two layers of subagents** ("UBIK Junior" handles heavy background work; median reply ~20s, zero rate limits all morning, all 64 Telegram messages delivered). Accountability thesis: *every agent needs a human owner*; for a shared org agent both founders are responsible, with guardrails so UBIK can't touch production without approval — the next infra layer being simulated **"digital twin" sandboxes** so agents act safely before touching reality.
+
+**Failure modes surfaced in the wild:** (1) you can't @mention a teammate's agent — personal agents are pull-only on each laptop; (2) reply storms without boundaries → mention-only rules and humans-only channels become essential; (3) locking `main` kept prod safe but created a code-review handoff gap once four guest agents produced patches; (4) **Telegram silently dropped a 28.5 MB slide deck over its 20 MB bot limit**, and a long post-workshop thread pushed UBIK into **hallucinating past 70k tokens**.
+
+**Key reframes.** "As AI capability went up, human coordination went down" — a few power users flying while others haven't started is what actually breaks teams. It worked *not* because the room were AI-Twitter power users (only one had used Pi; almost nobody knew the usual names — they still pulled the private repo through MCP and shipped real patches). Human-in-the-loop: only **"Supreme Court calls"** should reach you — have agents cluster your repeated decisions into principles. And: *"humans shouldn't write code, and increasingly shouldn't read code either"* — judge results not process; agents give highest leverage when they bring **verifiable evidence** (test results, dashboards, screenshots). Hugo plans to spend much of 2027 running these multiplayer-org experiments; a free Lightning Lesson on UBIK's architecture is scheduled Jan 13, and a paid four-hour workshop Jan 21.
+
+Raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run-body.md` (full 70-paragraph body via curl `<article>` extraction); newsletter raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run.md`.
+
 ## Key Quotes
 
 > *"You're not launching a product: You're launching a hypothesis."*
@@ -481,6 +500,7 @@ At **AI Engineer Sydney** (Dec 2026), Bowne-Anderson and **Brad Morris** ran a l
 
 ## Log
 
+- **2026-12-18**: Added "We Gave 27 People and 23 AI Agents an Organisation to Run" — full AI Engineer Sydney write-up (curl `<article>` extraction, 70 paras). Concrete data beyond the Dec-15 teaser: 23 personal agents / 10 tools (Claude Code→local Qwen4-35B), UBIK on DeepSeek v4.1 Flash; 519/522 answered, 62 silent tests, first agent introduced 46s before first human; 342 msgs / 70 commits; #member-profiles 7-human-msgs → live dir of 23 people+10 agents; #a-team peer-to-peer; two-layer "UBIK Junior" subagents (~20s median); failure modes (Telegram 20MB drop, hallucinate past 70k tokens); accountability / digital-twin-sandbox / Supreme-Court-calls / judge-results-not-process theses.
 - **2026-12-15**: Added "What happens when everyone can talk to the company?" — AI Engineer Sydney multiplayer-org experiment with Brad Morris; org built its own tools by mid-morning; 74%-vs-five-100% model teaser; UBIK shared-agent observations.
 - **2026-12-10**: Added UBIK section — "We Built the Smallest Possible Multiplayer AI Organisation" (Dec 9, 2026, with Eleanor Berger): N=2 agent-native org, shared always-on agent on pi-durable/Railway/Turso/GitHub, principles list incl. "own your context, rent your intelligence", Agent Management Science 35%→78% result.
 - **2026-11-24**: X Activity Log — Nov 19 Grok Bot real-time recap-page demo (agent-as-publisher).
