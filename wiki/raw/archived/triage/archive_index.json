@@ -63,11 +63,13 @@
     "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
     "https://aiweekly.co/p/the-hundred-page-deep-reinforcement",
     "https://aiweekly.substack.com/p/exclusive-early-access-chapters-1",
+    "https://aiweekly.substack.com/p/on-gemini-neon-after-2-weeks-of-using",
     "https://aiweekly.substack.com/p/on-glm-52",
     "https://aiweekly.substack.com/p/true-positive-weekly-165",
     "https://aiweekly.substack.com/p/true-positive-weekly-171",
     "https://aiweekly.substack.com/p/true-positive-weekly-173",
     "https://aiweekly.substack.com/p/true-positive-weekly-187-d39",
+    "https://aiweekly.substack.com/p/true-positive-weekly-189",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
     "https://aka.ms/ProjectLobster-Blog",
     "https://aleph-alpha.com/en/blog/model-training-as-code/",
@@ -1350,6 +1352,7 @@
     "https://link.mail.beehiiv.com/v2/c/b0203c51097285a0970542b7980a39950756f5b42f9622ff9836e01d2f3dc671da0acbb93a519ca9e52c6f9c8cb474de590a069a9215c1b3cbc200d8a85fcaf4c862923137d87a12f18da6be68a971e03315683d3f100686b9aba1f2e2e382a58451b6741390d7b7a1a00c1490a5d260c12b74daa5df5e0315f70964d8f857da0aab345c09e07d5cd22957f93679ec38345bd95ffd201336917da9c6bce97e04/91b854cbe62cabc2",
     "https://link.mail.beehiiv.com/v2/c/b1b7daf95c9a94b09e5d1a85cf16904c0429d67fbd35d1e2e673606ff0614acd237ddd62cb89ad9455ffb9ea6882148de847378b0140c698cc1b79f3ae992e61226d6df7454513a740f83f54b68d7ee58f83bf2809c5bf2be9a76ea7996ee01017fe2d45214b421ef862853c340d14a304054940ff048c793fd5abdd9f47778d2970bf76284d12f2f75eee157e0f0bd4336b9b390543342bda28155bea0a6d28/c7399ca6de579887",
     "https://link.mail.beehiiv.com/v2/c/b58e6b593ffa8042fd8e8d5101219693b35185e6ef7a682c7c1660bc53a20e340b75a05fdd74de667c0176d8b87120d316c0e6d0423a31891b95568be5fdbff13b76d97a38f261c1233d4f52462f75d00245a3747c7ca886fdcfb0fc72c5b6e1b3c515e10ff2e95f86a22e130c5858692931482eb98b81ddd7ad081d36e31d6d2b1fcf3ee3a6283a36b70a9409ebc0fe15af1fa3d01f6e6efd7aac5e7092cc28/e730dab47e862e77",
+    "https://link.mail.beehiiv.com/v2/c/bd23c29a88303bdb772d.../0210021348adab2d",
     "https://link.mail.beehiiv.com/v2/c/c2fd500f81e6d29663f2b1fa94048b84aa06196136ba62d8a51b4e3f17724914506442747be1389dd1eadb83c7a954be3050ee867a6159409fa0c604b8434bf5f16c7a42d51d2bc32e3f513846e43e8668648378221143e0467c21527cab699000255b8a4c5552a4528b1f8b876c546b02f90968e4fa01926f0290e3752cbf3a20ff2451da88d6e1962d25a5af33a441700827ec6f09e9d66c46156986c1e49b/7c50dbf755f47350",
     "https://link.mail.beehiiv.com/v2/c/c5ce674bb4c520ae7d911ed1d1763c5d...",
     "https://link.mail.beehiiv.com/v2/c/cb1ca6b29b2e7aec9642bd42acb4c389...7ae23be6d435cadd",
@@ -2040,6 +2043,7 @@
     "https://seangoedecke.com/you-should-never-be-angry-at-work/",
     "https://semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos",
     "https://semi-rad.com/2026/08/do-it-14000-times-slower-with-this-one-trick/",
+    "https://semianalysis.com/2026-12-17/ingot-we-trust-musks-moves-towards/",
     "https://senior-swe-bench.snorkel.ai/",
     "https://sentinelone.com/fast16",
     "https://serpapi.com/blog/google-v-serpapi-the-court-granted-our-motion-to-dismiss/",
@@ -3816,5 +3820,5 @@
     "substack.com/ui-wrapper (Link 8)",
     "substack.com/ui-wrapper (Link 9)"
   ],
-  "updated": "2026-12-17T11:16:46.026522+00:00"
+  "updated": "2026-12-18T10:36:47.285087+00:00"
 }

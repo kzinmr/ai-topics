@@ -1,0 +1,66 @@
+---
+title: "On Gemini Neon after 2 weeks of using it instead of Codex and Claude"
+date: 2026-12-17
+processed_at: 2026-12-18T10:10:13.581141+00:00
+source_label: "uid=1013"
+tags: [newsletter, raw]
+---
+
+# Newsletter Digest - 2026-12-17
+
+**Subject:** On Gemini Neon after 2 weeks of using it instead of Codex and Claude
+**Collected:** 2026-12-18T10:10:13.581149+00:00
+**Articles linked:** 13
+
+## 1. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXN1YnNjcmliZSZyPTJmbHg2Jm5leHQ9aHR0cHMlM0ElMkYlMkZhaXdlZWtseS5zdWJzdGFjay5jb20lMkZwJTJGb24tZ2VtaW5pLW5lb24tYWZ0ZXItMi13ZWVrcy1vZi11c2luZyIsInAiOjIyOTc4OTIxMywicyI6NjE0NTUsImYiOnRydWUsInUiOjQwODc0ODIsImlhdCI6MTc5NzUzNTYzNSwiZXhwIjoyMTEzMTExNjM1LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.7Vw9OlAK02tlEVn6Zsaoh8ZqmUrFZfu7T2YrRhWgJ7Y?
+
+## 2. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRmFpd2Vla2x5LnN1YnN0YWNrLmNvbSUyRnAlMkZvbi1nZW1pbmktbmVvbi1hZnRlci0yLXdlZWtzLW9mLXVzaW5nJnI9MmZseDYmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1EZzNORGd5TENKcFlYUWlPakUzT1RjMU16VTJNelVzSW1WNGNDSTZNVGd3TURFeU56WXpOU3dpYVhOeklqb2ljSFZpTFRZeE5EVTFJaXdpYzNWaUlqb2lZMmhsWTJ0dmRYUWlmUS5NWGFwTlFUU1V6SEcyUmxnYU9vdDg3OGVlQkVnZ1cwSFZZaHJELWJqVFNnIiwicCI6MjI5Nzg5MjEzLCJzIjo2MTQ1NSwiZiI6dHJ1ZSwidSI6NDA4NzQ4MiwiaWF0IjoxNzk3NTM1NjM1LCJleHAiOjIxMTMxMTE2MzUsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.-M5ys0tVj3Ie4qDk43Q3Vk0JG1WZMaokh0txu08pxr8?&gift=true&utm_content=holiday-gifting-header
+
+## 3. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vcC9vbi1nZW1pbmktbmVvbi1hZnRlci0yLXdlZWtzLW9mLXVzaW5nP3V0bV9jYW1wYWlnbj1lbWFpbC1oYWxmLXBvc3Qmcj0yZmx4NiZ0b2tlbj1leUoxYzJWeVgybGtJam8wTURnM05EZ3lMQ0p3YjNOMFgybGtJam95TWprM09Ea3lNVE1zSW1saGRDSTZNVGM1TnpVek5UWXpOU3dpWlhod0lqb3hPREF3TVRJM05qTTFMQ0pwYzNNaU9pSndkV0l0TmpFME5UVWlMQ0p6ZFdJaU9pSndiM04wTFhKbFlXTjBhVzl1SW4wLjZMYlJSZDdZNjloa0g2RnU0WmZIN0RiaHpONlpTN0toRXB1b3ZJWThRVDQiLCJwIjoyMjk3ODkyMTMsInMiOjYxNDU1LCJmIjp0cnVlLCJ1Ijo0MDg3NDgyLCJpYXQiOjE3OTc1MzU2MzUsImV4cCI6MjExMzExMTYzNSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.8MU-EARqBwbe5VIoYZrrdYFszjF_1WutqIF4aAXYh9c?
+
+## 4. Link
+
+- **URL:** https://substack.com/app-link/post?publication_id=61455&post_id=229789213&utm_source=post-email-title&utm_campaign=email-post-title&isFreemail=true&r=2flx6&token=eyJ1c2VyX2lkIjo0MDg3NDgyLCJwb3N0X2lkIjoyMjk3ODkyMTMsImlhdCI6MTc5NzUzNTYzNSwiZXhwIjoxODAwMTI3NjM1LCJpc3MiOiJwdWItNjE0NTUiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.6LbRRd7Y69hkH6Fu4ZfH7DbhzN6ZS7KhEpuovIY8QT4
+
+## 5. Link
+
+- **URL:** https://substack.com/@aiweekly
+
+## 6. Link
+
+- **URL:** https://substack.com/app-link/post?publication_id=61455&post_id=229789213&utm_source=substack&isFreemail=true&submitLike=true&token=eyJ1c2VyX2lkIjo0MDg3NDgyLCJwb3N0X2lkIjoyMjk3ODkyMTMsInJlYWN0aW9uIjoi4p2kIiwiaWF0IjoxNzk3NTM1NjM1LCJleHAiOjE4MDAxMjc2MzUsImlzcyI6InB1Yi02MTQ1NSIsInN1YiI6InJlYWN0aW9uIn0.Av8aHFOv3IN5nv7_tsfeG8Z4BDbUZWUpEcAVbmWGBRs&utm_medium=email&utm_campaign=email-reaction&r=2flx6
+
+## 7. Link
+
+- **URL:** https://substack.com/app-link/post?publication_id=61455&post_id=229789213&utm_source=substack&utm_medium=email&isFreemail=true&comments=true&token=eyJ1c2VyX2lkIjo0MDg3NDgyLCJwb3N0X2lkIjoyMjk3ODkyMTMsImlhdCI6MTc5NzUzNTYzNSwiZXhwIjoxODAwMTI3NjM1LCJpc3MiOiJwdWItNjE0NTUiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.6LbRRd7Y69hkH6Fu4ZfH7DbhzN6ZS7KhEpuovIY8QT4&r=2flx6&utm_campaign=email-half-magic-comments&action=post-comment&utm_source=substack&utm_medium=email
+
+## 8. Link
+
+- **URL:** https://substack.com/app-link/post?publication_id=61455&post_id=229789213&utm_source=substack&utm_medium=email&utm_content=share&utm_campaign=email-share&action=share&triggerShare=true&isFreemail=true&r=2flx6&token=eyJ1c2VyX2lkIjo0MDg3NDgyLCJwb3N0X2lkIjoyMjk3ODkyMTMsImlhdCI6MTc5NzUzNTYzNSwiZXhwIjoxODAwMTI3NjM1LCJpc3MiOiJwdWItNjE0NTUiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.6LbRRd7Y69hkH6Fu4ZfH7DbhzN6ZS7KhEpuovIY8QT4
+
+## 9. Link
+
+- **URL:** https://open.substack.com/pub/aiweekly/p/on-gemini-neon-after-2-weeks-of-using?utm_source=substack&utm_medium=email&utm_campaign=email-restack-comment&action=restack-comment&r=2flx6&token=eyJ1c2VyX2lkIjo0MDg3NDgyLCJwb3N0X2lkIjoyMjk3ODkyMTMsImlhdCI6MTc5NzUzNTYzNSwiZXhwIjoxODAwMTI3NjM1LCJpc3MiOiJwdWItNjE0NTUiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.6LbRRd7Y69hkH6Fu4ZfH7DbhzN6ZS7KhEpuovIY8QT4&utm_source=substack&utm_medium=email
+
+## 10. Link
+
+- **URL:** https://open.substack.com/pub/aiweekly/p/on-gemini-neon-after-2-weeks-of-using?utm_source=email&redirect=app-store-no-desktop&inbox=true&utm_campaign=email-read-in-app
+
+## 11. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRmFpd2Vla2x5LnN1YnN0YWNrLmNvbSUyRnAlMkZvbi1nZW1pbmktbmVvbi1hZnRlci0yLXdlZWtzLW9mLXVzaW5nJnI9MmZseDYmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1EZzNORGd5TENKcFlYUWlPakUzT1RjMU16VTJNelVzSW1WNGNDSTZNVGd3TURFeU56WXpOU3dpYVhOeklqb2ljSFZpTFRZeE5EVTFJaXdpYzNWaUlqb2lZMmhsWTJ0dmRYUWlmUS5NWGFwTlFUU1V6SEcyUmxnYU9vdDg3OGVlQkVnZ1cwSFZZaHJELWJqVFNnIiwicCI6MjI5Nzg5MjEzLCJzIjo2MTQ1NSwiZiI6dHJ1ZSwidSI6NDA4NzQ4MiwiaWF0IjoxNzk3NTM1NjM1LCJleHAiOjIxMTMxMTE2MzUsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.-M5ys0tVj3Ie4qDk43Q3Vk0JG1WZMaokh0txu08pxr8?simple=true&utm_source=paywall&utm_medium=email&utm_content=229789213&next=https://aiweekly.substack.com/p/on-gemini-neon-after-2-weeks-of-using&coupon=9e0aa1c2
+
+## 12. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpvME1EZzNORGd5TENKd2IzTjBYMmxrSWpveU1qazNPRGt5TVRNc0ltbGhkQ0k2TVRjNU56VXpOVFl6TlN3aVpYaHdJam94T0RJNU1EY3hOak0xTENKcGMzTWlPaUp3ZFdJdE5qRTBOVFVpTENKemRXSWlPaUprYVhOaFlteGxYMlZ0WVdsc0luMC5ncTVYRlNiMUZkUlp5UWtTeDBQTFF3eWk1bm9kRS1WU2NsX1lzNGlmZ3hvIiwicCI6MjI5Nzg5MjEzLCJzIjo2MTQ1NSwiZiI6dHJ1ZSwidSI6NDA4NzQ4MiwiaWF0IjoxNzk3NTM1NjM1LCJleHAiOjIxMTMxMTE2MzUsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.gxgfd-_qt6d0lGvwAMktpXGMXXtYD3_sGQL6myMuF1Q?
+
+## 13. Link
+
+- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1remlubXIxMDlAZ21haWwuY29tJnI9MmZseDYiLCJwIjoyMjk3ODkyMTMsInMiOjYxNDU1LCJmIjp0cnVlLCJ1Ijo0MDg3NDgyLCJpYXQiOjE3OTc1MzU2MzUsImV4cCI6MjExMzExMTYzNSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.j9ehnfC1al7dcbMHmNcMefzVL3RebGTr9oK15KJ7tQI?
+

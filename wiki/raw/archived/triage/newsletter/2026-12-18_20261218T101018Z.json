@@ -1,0 +1,56 @@
+{
+  "archived_at": "2026-12-18T10:36:47.284231+00:00",
+  "triage_run_id": "20261218T101018Z",
+  "source": "newsletter",
+  "summary_ja": "5ニュースレター（120リンク、大半が substack redirect / beehiiv wrapper のノイズ）を triage。実コンテンツは5件。take 1件: Hugo Bowne-Anderson の「27人+23 AIエージェントで組織を運営」実験（本文全文解決、UBIK アークの具体 follow-up で entities/hugo-bowne-anderson.md を patch 更新）。reference 2件: Meta 動画生成モデル（全 beehiiv リンク Cloudflare ブロック・未検証）、Gemini Neon codex/claude 比較（完全 paywall・既存 concept 網羅済み）。skip 2件: SemiAnalysis 太陽光（AI スコープ外）、TPW #189（link digest・standout は既存 raw/既存ページでカバー）。",
+  "decisions": [
+    {
+      "item_id": "<20261217.191020.2225a6f0@mta17>-1",
+      "source": "newsletter",
+      "source_name": "beehiiv AI newsletter (uid=1012, links fully wrapped)",
+      "title": "Meta finally delivers the AI video Sora promised",
+      "url": "https://link.mail.beehiiv.com/v2/c/bd23c29a88303bdb772d.../0210021348adab2d",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-meta-finally-delivers-the-ai-video-sora-promised.md",
+      "recommended_action": "reference",
+      "reason_ja": "[**] 全20リンクが link.mail.beehiiv.com click-wrapper で、L1/L2/L5/L8/L12 を解決試行したが全て Cloudflare 「Just a moment...」チャレンジ（HTTP 200・本文ゼロ）に。per-link kill switch により本文は到達不能。inbox は importance high（Meta の動画生成モデルが Sora に匹敵するリリース）と推定するが、本文未読のため claim を書けない。concepts/ai-video-generation-2026.md と concepts/gpt/gpt-sora-2-system-card.md が既存なので、下流 active-crawl/trending-topics で一次ソースが拾えたら同 concept を更新する前提の reference とする。件名からの捏造はしない。",
+      "candidate_wiki_path": "concepts/ai-video-generation-2026.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-17\n**Subject:** Meta finally delivers the AI video Sora promised\n**Collected:** 2026-12-18T10:10:12.108276+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/bd23c29a88303bdb772dcab415cc52679a4ebf99bf1b7e3d4dd85c4c22df76a9d3d4e8e018bd"
+    },
+    {
+      "item_id": "<20261217192701.3.8169aa9a3d87ea11@mg2.substack.com>-4",
+      "source": "newsletter",
+      "source_name": "AI Weekly / Andriy Burkov (pub 61455)",
+      "title": "On Gemini Neon after 2 weeks of using it instead of Codex and Claude",
+      "url": "https://aiweekly.substack.com/p/on-gemini-neon-after-2-weeks-of-using",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-on-gemini-neon-after-2-weeks-of-using-it-instead-of-codex-and-claude.md",
+      "recommended_action": "reference",
+      "reason_ja": "[***] aiweekly.substack.com を直接 fetch したが完全 paywall（isAccessibleForFree: false、本文は冒頭2段落のみ: Hey Cool Supporter / Here is what you should know about Gemini Neon for coding）。inbox は critical だが、Gemini Neon の codex/claude との2週間 hands-on 比較という具体的な主張は本文が読めず検証不能。既存 concepts/gemini/gemini-4-neon.md（92行、ベンチマーク＋ vendor-affiliated hands-on case study あり）がテーマを詳細カバー済み。paywall 解除できた場合のみ gemini-4-neon.md の hands-on 節を codex/claude 比較で拡張する余地がある reference。",
+      "candidate_wiki_path": "concepts/gemini/gemini-4-neon.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-17\n**Subject:** On Gemini Neon after 2 weeks of using it instead of Codex and Claude\n**Collected:** 2026-12-18T10:10:13.581149+00:00\n**Articles linked:** 13\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJ"
+    },
+    {
+      "item_id": "<20261217150516.3.89590093810e4ca3@mg-d0.substack.com>-4",
+      "source": "newsletter",
+      "source_name": "SemiAnalysis (Dylan Patel / Chaitanya Sodalvala, pub 6349492)",
+      "title": "Ingot We Trust: Musk's Moves Towards U.S. Solar Supremacy",
+      "url": "https://semianalysis.com/2026-12-17/ingot-we-trust-musks-moves-towards/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-ingot-we-trust-musk-s-moves-towards-u-s-solar-supremacy.md",
+      "recommended_action": "skip",
+      "reason_ja": "[**] SemiAnalysis は追跡 AI インフラ情報源だが、本文は米国太陽光インゴット製造・Tesla/SpaceX の垂直統合・エネルギー製造政策が主題で、LLM / agent / AI コンピュートとは直接無関係（energy-for-compute supply chain の背景程度の関連性）。wiki/SCHEMA の優先スコープ外。entities/microsoft-mai 等の既存 AI 供給鎖ページとも重ならない。skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-17\n**Subject:** Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy\n**Collected:** 2026-12-18T10:10:10.517465+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9uZXdzbGV0dGVyLnNlbWlhbmFseXNpcy5jb20vc3Vic2NyaWJlP3"
+    },
+    {
+      "item_id": "<20261217214433.3.27fa7f6f079bff1b@mg-d1.substack.com>-3",
+      "source": "newsletter",
+      "source_name": "AI Weekly / Andriy Burkov (True Positive Weekly #189, pub 61455)",
+      "title": "True Positive Weekly #189",
+      "url": "https://aiweekly.substack.com/p/true-positive-weekly-189",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-17-true-positive-weekly-189.md",
+      "recommended_action": "skip",
+      "reason_ja": "[**] TPW は pure link digest（skill の pure-podcast/link-digest pattern）。解決して curate リンク一覧を取得: Stanford AI100 2026 Report / Hugging Face harness leaderboard / Databricks Enterprise AI Index / Ars Technica open models / WSJ 難解数学クラス + AI / Netflix Engineering AI Discover / Knowledge Graphs 2026 書籍 / Cornell 超伝導 custom AI / Mitra-v2 tabular foundation model。個別 URL は uuid リダイレクトで session-auth 必須・到達不能。standout を wiki gap-check したが AI100 は Stanford AI Index 2026 raw 群（2026-04-13/14）が既存、HF harness leaderboard と coding-agent 比較ページも既存。Mitra-v2 / Cornell 超伝導は一次ソース未確認の1言紹介のみで page 化基準（SCHEMA Page Thresholds）未満。skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-17\n**Subject:** True Positive Weekly #189\n**Collected:** 2026-12-18T10:10:15.193865+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPW"
+    }
+  ]
+}
