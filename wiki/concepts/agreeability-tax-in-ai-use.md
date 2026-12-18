@@ -5,7 +5,7 @@ aliases:
   - disagreeability-tax
   - palantir-analogy
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-18
 tags:
   - human-agent-collaboration
   - sycophancy
@@ -46,3 +46,7 @@ The observation (Sean Goedecke, Dec 2026) that effective LLM use requires **acti
 - [[concepts/ai-sycophancy]] — the model-side failure the tax protects against
 - [[entities/seangoedecke-com]] — author
 - [[entities/simon-willison]] — "More than just code review" verification ethic
+
+## Reception & adjacent work
+
+- **Dec 17, 2026 — Meincke et al., "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning" (SSRN 7829959).** Amplified by Ethan Mollick ([tweet](https://x.com/emollick/status/2133641926641668201)), whose own lab (Wharton Generative AI Labs) hosts the paper's PI. Empirical companion to this page's qualitative claim: *the kinds of ideas AIs generate cluster, GPT-family and Gemini-family occupy distinct regions, open-weight models cluster near Claude — combining models of different clusters helps.* Where Goedecke prescribes disagreeable *users*, Meincke et al. prescribe model-family *diversity* as the structural fix — same diagnosis (homogeneity suppresses exceptional ideas), different lever. Raw: `raw/articles/ssrn.com--7829959-great-minds-shouldnt-think-alike--2026-12-17.md`. See [[entities/ethan-mollick]].

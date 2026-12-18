@@ -3,7 +3,7 @@ title: Tom Aarsen
 type: entity
 handle: "@tomaarsen"
 created: 2026-04-10
-updated: 2026-12-10
+updated: 2026-12-18
 tags:
   - person
   - model
@@ -242,6 +242,14 @@ The detail he led the thread with was not a benchmark but a **packing trick**:
 That is an 8× byte reduction with ranking by **Hamming-distance bit counting** instead of a float dot product — no ANN index required at small-to-mid corpus scale. Same efficiency territory Aarsen has been charting all quarter from the sparse side ([[events/2026-11-24-sparseup-v2-release]], [[concepts/gte-moderncolbert]]), reached here from the dense side. No BEIR/MTEB numbers were in the captured portion of the thread, so SPECTER3 cannot yet be placed on the small-encoder SOTA table recorded there.
 
 Raw: `raw/articles/huggingface.co--collections-allenai-specter3--2026-12-10.md` · [collection](https://huggingface.co/collections/allenai/specter3)
+
+## google/embeddinggemma-biomed — biomedical 0.7B embedding (December 17, 2026)
+
+Aarsen amplified Google's first domain-specialised entry in the EmbeddingGemma line in a reply to @sundarpichai: *"Awesome! The model: [...]"* ([tweet](https://x.com/tomaarsen/status/2133621958474596789)).
+
+> *Feature Extraction model with 0.7B parameters.* — HF page description
+
+The model is **google/embeddinggemma-biomed** — a ~0.7B parameter biomedical text-embedding release on the Gemma / [[concepts/gemma-family]] lineage, sitting next to Aarsen's own area of work as MTEB maintainer. Notable as a signal that the embedding-tier competition is now moving into **domain-specialised small models** rather than another general-purpose frontier embedder — same territory Aarsen has been charting all quarter from the sparse side ([[events/2026-11-24-sparseup-v2-release]], [[concepts/omnideberta]], [[concepts/gte-moderncolbert]]). The HF page itself was scraped in partial form (raw model-card README is auth-gated), so benchmark numbers / license / intended-use notes are not yet on file; see `raw/articles/huggingface.co--google-embeddinggemma-biomed--2026-12-17.md`.
 
 ## X Activity Themes
 

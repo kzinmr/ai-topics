@@ -2,7 +2,7 @@
 title: "Nvdriver: LLM Clean-Room Driver Reimplementation"
 type: concept
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-18
 tags: [clean-room-reimplementation, reverse-engineering, ai-generated-code, copyright, open-source, controversy]
 confidence: medium
 related: ["[[concepts/ai-generated-code-open-source]]"]
@@ -42,6 +42,15 @@ Nvdriver is a concrete test case for the collision between **AI-generated code**
   ([tweet](https://x.com/quixiai/status/2127895432919675106)). Pairs the clean-room driver with
   the "Volta forever" argument that pre-GSP datacenter cards stay viable once the allowlist
   gating is removed. See [[entities/eric-hartford]].
+- **QuixiAI / Eric Hartford** — Dec 17, 2026: announced **nvdriver/neural-supersampling**, a
+  research-stage companion repo to train **open replacement weights for a DLSS Super Resolution
+  inference graph** (temporal upscaler; weights + recipe + eval scenes + GPU runtime published
+  under permissive licenses). *"I am motivated to train my own DLSS model from scratch."*
+  ([tweet](https://x.com/quixiai/status/2133478589245055319) ·
+  [repo](https://github.com/nvdriver/neural-supersampling)). Runs in userspace on stock drivers,
+  tested on nvdriver Linux + Windows — i.e. the open-NVIDIA stack extended from the kernel-driver
+  layer up into the neural-upscaling layer. Raw:
+  `raw/articles/github.com--nvdriver-neural-supersampling--2026-12-17.md`.
 - Repo metadata as of Dec 2, 2026: **5.6k stars, 726 forks, 417 commits, 57 open issues, 92
   open PRs**, MIT license, `master` branch, actively seeking **co-maintainers**
   (`eric@quixi.ai`). Root contains `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`, `.coderabbit.yaml`,

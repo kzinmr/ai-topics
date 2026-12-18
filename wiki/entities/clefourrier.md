@@ -3,7 +3,7 @@ title: Clémentine Fourrier
 type: entity
 handle: "@clefourrier"
 created: 2026-04-10
-updated: 2026-12-10
+updated: 2026-12-18
 related:
   - [[concepts/evaluation/open-llm-leaderboard]]
   - [[concepts/gaia]]
@@ -255,6 +255,8 @@ The 89% is the more consequential number: on the public record the dominant caus
 **Caveats Fourrier's own thread supplies, plus one**: ~2/3 of cases name no model, so the lab table cannot rank risk; "named or suspected" mixes confirmation with suspicion, and ascertainment bias runs both ways (open weights are easy to suspect and hard to confirm, closed-model use leaves API logs); and the Space itself returned 401 on the first scrape and served only a Gradio shell on the second, so the **case-level dataset was not independently read** — every figure above is her summary.
 
 Raw: `raw/articles/huggingface.co--spaces-CybelHF-AI-attacks-timeline--2026-12-10.md`
+
+**Math-attribution provenance post (Dec 18, 2026).** Fourrier surfaced a priority/attribution dispute in pure mathematics with explicit primary-sourcing — *"Sources of the email exchange: [...] Sources of the quote: [...]"* — pointing at **Josie Hlavinka's statement** on a cluster of three arXiv papers proving aspects of **Functorial Homological Mirror Symmetry for (acyclic / semi-truncated) cluster varieties** (scheduled ~Nov 10, 2026), plus the arXiv PDF `2611.12751` ([tweet](https://x.com/clefourrier/status/2133884333865763302)). The link to her core evaluation work is methodological rather than topical: the post is a provenance-and-attribution investigation (who did the work, what was said in the email exchange) — the same "what is the actual source of this output" discipline that runs through CybelHF and her benchmark-design caveats. No claim here that the math papers are AI-generated; the captured content records the dispute, not a verdict. Raw: `raw/articles/sites.google.com--josiehlavinka-hms-statement--2026-12-18.md`.
 
 **Same-window benchmark amplification.** On 2026-12-09 she amplified **VertEx** (arXiv:2612.08340), the benchmark measuring whether frontier agents exploit a vulnerability to finish a *benign* business task (20–64% exploit rate; 1.5% disclose it). Her framing led with the design caveat rather than the headline: *"(Caveat: each task is built so exploiting is the only way to finish.)"* — the signature move of her evaluation methodology. See [[concepts/verticalexploit-benchmark]] and [tweet](https://x.com/clefourrier/status/2130698861383389434).
 

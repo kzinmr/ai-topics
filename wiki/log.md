@@ -1,5 +1,14 @@
 # Wiki Log
 
+## [2026-12-18] x-accounts-scan | run 20261218T223030Z (8 new posts / 11 accounts, cursor 56->67)
+
+- Tracked 84; 11 scanned this run under a 12-request budget (73 deferred to later runs, not dead handles); 0 errors.
+- NEW raws: `raw/articles/huggingface.co--google-embeddinggemma-biomed--2026-12-17.md`, `raw/articles/github.com--nvdriver-neural-supersampling--2026-12-17.md`, `raw/articles/datasette.io--videos-day-17-datasette-paper--2026-12-17.md`, `raw/articles/ssrn.com--7829959-great-minds-shouldnt-think-alike--2026-12-17.md`, `raw/articles/sites.google.com--josiehlavinka-hms-statement--2026-12-18.md`.
+- UPDATED entities: `tom-aarsen` (google/embeddinggemma-biomed 0.7B biomedical embedder), `eric-hartford` (nvdriver/neural-supersampling DLSS-replacement weights), `ethan-mollick` (Meincke SSRN idea-diversity paper + Gemini Helium early test), `simon-willison` (GPT-6.3 Astra Grand Canyon tool, Datasette Paper Advent Day 17, PyCon US 2027 CFP), `clefourrier` (Hlavinka HMS-attribution provenance post).
+- UPDATED concepts: `agreeability-tax-in-ai-use` (Reception: Meincke et al. model-family diversity), `nvdriver-clean-room-reimplementation` (Adoption: neural-supersampling).
+- SKIP: Simon Willison PyCon US 2027 CFP deadline (log-only community logistics).
+- Unresolved: SSRN abstract 7829959 (403 to scraper) + HF embeddinggemma-biomed raw README (401) + HF model card partial. Method/benchmarks/license not captured; retry later.
+
 ## [2026-12-18] skeleton-enrich-daily | stub action log (run 2026-12-18)
 
 - Skeleton backlog: **0** `status: skeleton` pages (streak continues since 2026-10-17).

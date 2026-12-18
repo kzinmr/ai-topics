@@ -3,7 +3,7 @@ title: Eric Hartford
 type: entity
 handle: "@QuixiAI"
 created: 2026-04-10
-updated: 2026-12-02
+updated: 2026-12-18
 tags:
   - person
   - model
@@ -179,6 +179,22 @@ contributor — the tweet says "my programming language" but the GitHub org is
   contributor) is separate and unchanged.
   See [[concepts/nvdriver-clean-room-reimplementation]] and
   [[raw/articles/github.com--quixiai-nvdriver--b7e21f4a]].
+
+- **Dec 17, 2026 — neural-supersampling: open DLSS replacement weights.** Hartford announced a new
+  research-stage repo under the `nvdriver` org: *"I am motivated to train my own DLSS model from
+  scratch. Watch here for progress."* [tweet](https://x.com/quixiai/status/2133478589245055319) ·
+  https://github.com/nvdriver/neural-supersampling
+  The README states the goal plainly: a **real-time temporal upscaler** game devs can *"ship,
+  inspect, retrain, and redistribute under permissive licenses"*, with weights, training recipe,
+  evaluation scenes and GPU runtime published together. The ambitious target is to **train
+  replacement weights for a specific DLSS Super Resolution inference graph**, tested as four
+  independent claims (game can use it / weights fit the graph / target runtime executes them /
+  quality targets met) — with a careful epistemics note that *"Two models can have identical tensor
+  shapes and still interpret a frame differently"*, so runtime execution must be verified before a
+  large training run. Runs in userspace on stock drivers, tested on [[concepts/nvdriver-clean-room-reimplementation|nvdriver]]
+  Linux + Windows; frame generation/ray reconstruction/neural rendering out of first release.
+  Strategically this extends Hartford's open-NVIDIA-stack thesis from the **kernel driver** layer up
+  into the **neural-upscaling** layer. Raw: `raw/articles/github.com--nvdriver-neural-supersampling--2026-12-17.md`.
 
 ## X Activity Themes
 
