@@ -140,6 +140,16 @@ Counts are dominated by bulk-import `updated` dates (e.g. 2026-04-09/10), so >10
 
 Cron jobs referencing skill `llm-wiki` get "not found and skipped" — it's NOT missing, it's ambiguous: `~/.hermes/skills/research/llm-wiki/SKILL.md` and `~/ai-topics/config/hermes/skills/_overrides/llm-wiki/SKILL.md` both match, so `skill_view('llm-wiki')` refuses to guess. Workaround: `read_file('/opt/data/.hermes/skills/research/llm-wiki/SKILL.md')` directly. When reporting the skip to the user, note it's a collision not an absence. (Fix would be renaming or removing one copy — outside a weekly-analysis cron's mandate.) **Update 2026-11-06: confirmed this skill is NOT needed for the weekly run at all** — the canonical procedure is fully covered by weekly-graph-analysis.md + weekly-graph-analysis-pitfalls.md + `_weekly_graph_report.py` + `deep_link_audit.py`. Safe to ignore the skip notice.
 
+## Addendum — 2026-12-18 run
+
+1. **⚠️ /tmp script collision:** a sibling subagent silently overwrote `/tmp/wiki_graph_analysis.py` mid-run (write_file warns but content is replaced). Always name the resolver `/tmp/wga_YYYYMMDD.py` (date-stamped unique) and re-`head` it before running if output looks impossible (e.g. `PAGES: 0`).
+2. **Resolver bug to avoid:** `os.path.relpath(path, '.')` does NOT prefix `./` — slicing `[3:-3]` eats 3 leading chars of the real slug. Use `.removesuffix('.md')` only.
+3. **Orphan adjudication can legitimately reach 0.** 2026-12-18: raw 497 → 0 genuine after basename-fallback resolution (bare `[[context-engineering]]`-style refs give nested pages inbound edges) + stripping 95 `redirect:` stubs. Only true zero-inbound pages: log rotations, SCHEMA.md, today's own report.
+4. **Empty-`[[]]` "regression" is often a counting artifact:** generator implied 82, strict `\[\[\s*\]\]` scan found 10 refs / 4 pages (log.md churn + `[[:space:]]` template text). Recount with a dedicated regex before calling it a regression.
+5. **Post-run cleanup:** report rotation / sibling churn can leave prior weekly reports showing as `D` in `git status` — restore with `git checkout -- wiki/queries/` before finishing (they're index-linked historical artifacts).
+6. **Stub-orphan remedy applied 2026-12-18:** gave 0-inbound redirect stubs backlinks from their canonical pages' See-Also sections (`concepts/dspy-rlm`, `concepts/openclaw-ecosystem`, `comparisons/llm-integration-patterns`) — standard remedy for this class.
+7. **Alias-redirect queue (HIGH, ~120 refs):** `[[concepts/diffusion]]`→diffusion-language-models, `[[concepts/reasoning]]`/`[[reasoning]]`→reasoning-models, `[[entities/google-deepmind]]`→entities/deepmind, `[[entities/modal]]`→modal-labs, `[[concepts/quantization]]`→model-quantization, `[[concepts/agent-security]]`→ai-agent-security, `[[concepts/memory-systems]]`→ai-memory-systems, `[[concepts/agent-harness-comparison]]`→comparisons/agent-harnesses. Route via watchdog alias flow (cf. 8e031853e).
+
 ## Addendum — 2026-12-11 run
 
 Full details in `references/weekly-graph-analysis-run-notes-2026-12-11.md` (WoW row, verified false positives, action queue, resolver recipe). Key lessons:
