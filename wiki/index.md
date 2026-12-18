@@ -997,7 +997,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2536 pages)
+## Concepts (2538 pages)
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
@@ -1031,6 +1031,8 @@
 - [[concepts/cloudflare-post-quantum-2027]] — Cloudflare Project Quantum Leap: fully post-quantum by 2027, 2 years early, citing AI-accelerated cryptanalysis + NSA/CISA/ONCD joint statement; completes the Dec-2026 PQC news cluster
 - [[concepts/cohere-transcribe-2]] — Cohere Transcribe 2 + Nano 450M — Apache-2.0 open-weight ASR topping the Open ASR Leaderboard (4.39% English WER, FLEURS 2.99% across 14 langs, vLLM 8,120x RT), beating Whisper large-v3 and commercial APIs; HN skepticism on benchmaxxing and vendor context (Dec 7, 2026)
 - [[concepts/complexity-theory-ai-breakthrough-2026-11]] — AI-generated complexity-theory wave (Nov 2026): omega = 9/4 with matching lower bound, VP != VNP, N(log N)^1/2 Fourier gates; Aaronson's "beginning of an AI singularity" post and the unverifiable "labs are sitting on a crypto break" rumor
+- [[concepts/claude-conjectures-anthropic]] — Claude Conjectures (Anthropic, Dec 17 2026) — open catalog of several hundred AI-generated biology conjectures from thousands of Claude agents mining public genomics data; up to $100M grants ($120K cash + $100K credits/project); mgdb connector + open-source VIA-align released; 4 conjectures with preliminary internal wet-lab support (HN 50938868, 611 pts)
+- [[concepts/mathocalypse-tracker]] — Mathocalypse Tracker (Dec 2026) — live scoreboard of how many of the 100 most-studied open math problems (zbMATH-ranked) were solved in 2026; AI vs Human+AI vs Human attribution, formal vs written proofs, no-public-proof announcements excluded (HN 50945279, 171 pts)
 - [[concepts/consumer-ai-data-liquidation-in-bankruptcy]] — Character.ai estate auctioning 21M users' private conversations (Nov 2026): why an authorized corpus liquidation differs from a breach, ex-post co-authorship rights, and the retention/engagement incentive bankruptcy pricing creates
 - [[concepts/copilot-fusion]] - GitHub per-turn model orchestration, #1 on Artificial Analysis at ~1/3 cost
 - [[concepts/cross-assistant-persona-gossip-leak]] - Cross-Assistant Persona Gossip Leak - one-line prompt makes an assistant fabricate a WhatsApp group where AI models gossip about the user from accumulated history; persona role-play vs silent derived-profile surfacing (326p, Nov 2026)

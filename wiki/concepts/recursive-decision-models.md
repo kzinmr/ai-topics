@@ -1,7 +1,7 @@
 ---
 title: "Recursive Decision Models (RDMs)"
 created: 2026-10-28
-updated: 2026-11-11
+updated: 2026-12-18
 type: concept
 tags:
   - rlm
@@ -98,6 +98,10 @@ Weitekamp deliberately picks "decision models" over Diogo Almeida's preferred "S
 ```
 
 > Authored by [[entities/raw-works|Raymond Weitekamp]]; generalizes [[concepts/rlm-recursive-language-models]] from generative models to [[concepts/system-one-models|decision models]]; enabled by DSPy's TypeSafe System One support ([[concepts/dspy]], [[entities/typesafe-ai]]).
+
+## Ramp: decision models for reporting (Dec 2026)
+
+Ramp Engineering published a production writeup of **decision-model-first reporting pipelines** — cheap classifiers/rule layers decide which queries need an LLM, mirroring the gate-then-reason pattern on [[concepts/decision-model-playbook]]. Source: Ramp Engineering Blog, "Saving Time and Money with Decision Models" (builders.ramp.com, discovered 2026-12-18 via blog_ingest fetch-cap overflow).
 
 ## Related Concepts
 

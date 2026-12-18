@@ -2,7 +2,7 @@
 title: Mistral AI
 type: entity
 created: 2026-05-04
-updated: 2026-12-06
+updated: 2026-12-18
 tags:
   - company
   - model
@@ -184,6 +184,13 @@ The product page is structured as a security-incident walkthrough: a pasted red-
 The demo signals Mistral's competitive framing against Claude Code/Codex: security-incident competence, cite-your-sources answers (AWS/OWASP/MITRE ATT&CK), and end-to-end "diagnose → confirm → patch → PR" autonomy rather than code completion.
 
 **Raw**: `raw/articles/2026-12-05_mistral_vibe-coding-agent.md` (product page; marketing copy — capability claims `confidence: low`). Prior coverage: `raw/articles/2026-05-10_mistral-ai_mistral-vibe-2-0.md`.
+
+## Mistral 5 Nano & Flash — the "NemoChonks" (Dec 17, 2026)
+
+Mistral previewed the **Mistral 5 family ("NemoChonks")**, two open-weight models co-developed with NVIDIA / the Nemotron Coalition (pretrained jointly, post-trained by Mistral) on the DSX AI Factory platform:
+- **Mistral 5 Nano** — 95B total / 7B active MoE; "frontier-class intelligence at ~1/10th the size of the average frontier model"; runs on a single Hopper GPU; strong agentic cyber-defense/vuln-patching scores with, per Mistral, the industry's highest refusal rates for malicious tasks; $0.105/M input, $0.0125/M cached, $0.30/M output.
+- **Mistral 5 Flash** — 422B total / 24B active; **40.4 on the Artificial Analysis Intelligence Index**, claimed best open-weight balance of intelligence/speed/cost/trust, matching DeepSeek/GLM/Qwen at smaller size; $0.21/M input, $0.025/M cached, $0.60/M output.
+Both are previews under a flexible open-weight license, on Hugging Face, OpenRouter, and the Mistral platform. Positioning claim: Europe+US "toe-to-toe with China at the open frontier". HN 50940325 (1437 pts). Benchmark/refusal claims are vendor-reported (`confidence: low` until independent evals). Raw: `raw/articles/2026-12-17_mistral.ai_news_mistral-5.md`.
 
 ## Related
 

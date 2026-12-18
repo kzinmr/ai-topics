@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-12
+updated: 2026-12-18
 sources:
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
@@ -963,6 +963,10 @@ Ben Tossell's Christmas-dinner Q&A format digest doubles as a December 2026 reco
 ## TRACE Act capture-play allegation (Dec 2026)
 
 Anthropic is the alleged beneficiary (not sponsor) of the [[concepts/trace-act]] (H.R.11301), the Dec 11 registration bill targeting foreign-origin open-weight models — the day's #1 HN story (~2002 pts). The viral framing assembles a conflict-of-interest record (sponsor PAC donations, a $40M-funded advocacy group, Jack Clark's June 2025 weight-export-restriction testimony) and notes the commercial upside of friction on Qwen/DeepSeek/Kimi derivatives pushing users to hosted proprietary services. The intent claim is **contested**: Anthropic has publicly denied seeking an open-weights ban, domestic open-weight backers (Nvidia/Meta) oppose TRACE, and commenters flagged the same-week CIA-shares-China-AI-intel-with-labs report as complicating the story. See [[concepts/trace-act]].
+
+## Claude Conjectures — open biology conjecture catalog + $100M grants (Dec 17, 2026)
+
+Anthropic's molecular biology team published **Claude Conjectures** (anthropic.com/conjectures, HN 50938868, 611 pts): teams of thousands of Claude agents mined public genomics/protein data for two months, producing tens of thousands of candidate discoveries, curated into an **open catalog of several hundred unverified-but-evidence-backed conjectures**, plus up to **$100M in grants** ($120K cash + $100K Claude credits per accepted project, no deadline, one per conjecture, review from early January). Released alongside: the `mgdb` protein/DNA database as a Claude connector and **VIA-align**, an open-source protein-shape alignment algorithm co-developed by Claude. Four conjectures have preliminary internal wet-lab support (FRIDGE RNA-guided DNA-cutting enzymes, a coral DNA-cutting enzyme, a 50-year-old bacterial enzyme, possible animal self-splicing proteins). All catalog entries are pre-experimental by design; external validation awaits grantee labs. Full page: [[concepts/claude-conjectures-anthropic]].
 
 ## Related Pages
 - [[Claude models]] — Model family details

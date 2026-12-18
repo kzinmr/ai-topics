@@ -1,7 +1,7 @@
 ---
 title: OpenAI Skydive
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-18
 type: concept
 tags:
   - openai
@@ -44,6 +44,13 @@ The thread splits between awe at the speed and skepticism about the demo's artif
 ## Limitations & availability
 
 OpenAI flags limitations and geo-restrictions; at launch it is macOS-only for eligible Pro/Business Premium tiers. The EEA/UK/Switzerland exclusion mirrors prior OpenAI rollout patterns (OpenAI Dot took months to arrive in the EU).
+
+## Open-source alternatives (Dec 2026)
+
+Two independent OSS clones of Skydive surfaced within 48 hours, both framed around lightweight/BYOK privacy:
+- **OpenSky** (github.com/saadkamal/opensky) — HN 50920909, 599 pts (Dec 16).
+- **divemakeup** (github.com/web-casa/divemakeup) — ~30 MB Go binary for macOS 14+/Windows/Linux; real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) and MCP. HN 50947359 (143 pts, Dec 18). Raw: `raw/articles/2026-12-18_github.com_web-casa_divemakeup--2a26ba02.md`.
+The pattern: Skydive's screen-annotation + voice agent UX is being commoditized almost immediately, with local-model routing as the differentiator.
 
 ## Related
 

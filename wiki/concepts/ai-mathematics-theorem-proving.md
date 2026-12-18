@@ -1,7 +1,7 @@
 ---
 title: "AI for Mathematical Theorem Proving and Theoretical Computer Science"
 created: 2026-08-01
-updated: 2026-12-09
+updated: 2026-12-18
 type: concept
 tags:
   - model
@@ -120,6 +120,10 @@ client-rendered SPA behind an auth-gated API and could not be captured at ingest
 the HN thread (raw: `2026-12-07_hn-discussion_tencent-hymath.md`) — confidence low-to-medium pending the
 full paper. If the five open-problem claims survive Lean formalization, this becomes the first
 open-weight-led open-problem milestone; watch for a formalization announcement or arXiv preprint.
+
+## Mathocalypse Tracker (Dec 18, 2026)
+
+A live tracker now counts how many of the **100 most-studied open math problems** (zbMATH-ranked, 1996–2025 weighted) have been solved during 2026, with an AI/Human+AI/Human attribution taxonomy and written-vs-formal proof typing; announcements without public proofs are excluded. See [[concepts/mathocalypse-tracker]] — it is the empirical scoreboard the Alpöge–Claude and Anthropic conjectures debates keep referencing.
 
 ## Related Pages
 

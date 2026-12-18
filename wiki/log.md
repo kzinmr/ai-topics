@@ -1,3 +1,10 @@
+## [2026-12-18] trending-topics — Claude Conjectures + Mathocalypse Tracker (2 new, 5 appends, 9 raws)
+
+- New: [[concepts/claude-conjectures-anthropic]] (HN 611 pts), [[concepts/mathocalypse-tracker]] (HN 171 pts)
+- Appended: entities/anthropic, entities/mistral-ai (Mistral 5 NemoChonks), entities/opencode (v2.6.0 Rune), concepts/openai/skydive (OSS clones), concepts/ai-mathematics-theorem-proving, concepts/recursive-decision-models (Ramp)
+- Raw (9): anthropic-conjectures, mathocalypse, pangram-bounty, 1password-leak (terra.security), bill-c22 (OpenMedia), christianity-alignment (Asterisk/Tim Hwang), divemakeup, hamel-benchmarks, opencode-rune
+- Report: inbox/rss-scans/daily-scan-2026-12-18-trending.md
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._

@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-04-30
-updated: 2026-11-17
+updated: 2026-12-18
 type: entity
 tags:
   - product
@@ -133,6 +133,10 @@ Ramp selected OpenCode for their **Inspect** background coding agent due to:
   anoma.ly, X @anomalyco. Public org members include Dax Raad (`thdxr`), Adam
   Devin (`adamdotdevin`), Aiden Cline (`rekram1-node`, bio "Building OpenCode"),
   Simon Klee, Filip Hejmowski, Dan Smolsky.
+
+## v2.6.0 — Electron replaced by native Rust ("Rune") (Dec 17, 2026)
+
+OpenCode v2.6.0 dropped Electron for a native Rust stack ("Rune"): **up to 100x faster startup, ~40 MB CPU / 90 MB GPU** in Windows Task Manager, up to **40% smaller installers**, zero Chromium at launch, automatic v2.5.1 migration, and the same app served in the browser. Experimental "Psychoscript" GUI plugins allow extending Desktop with zero-build plain JavaScript (`.js`) plugins. HN 50936753 (953 pts). Raw: `raw/articles/2026-12-18_opencode.ai_changelog_v260--a510a314.md`.
 
 ## Related
 
