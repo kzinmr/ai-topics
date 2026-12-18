@@ -1638,7 +1638,7 @@
 - [[concepts/ai-vulnerability-detection-at-scale]] — AI Vulnerability Detection at Scale
 - [[concepts/ai-vulnerability-discovery]] — AI Vulnerability Discovery
 - [[concepts/alignment-relativity]] — Alignment Relativity (Aligned to Whom?) — Hyperbo: model priors aligned to non-experts who rewarded them in training; permissible shortcuts are person-indexed, making alignment irreducibly complex (Sep 2026)
-- [[concepts/alex-hall]] — Alex Hall — Python developer at Pydantic (Logfire/Pydantic AI team, Samuel Colvin orbit)
+- [[concepts/alex-hall]] — Alex Hall (alexmojaki) — Python metaprogrammer at Pydantic; author of snoop/birdseye/heartrate/futurecoder; Logfire & jiter contributor
 - [[concepts/alex-krizhevsky]] — Alex Krizhevsky
 - [[concepts/allen-institute-ai]] — allen-institute-ai
 - [[concepts/alpha-proof-nexus]] — AlphaProof Nexus — DeepMind LLM+Lean parallel proof search (arXiv:2605.22763); 9 Erdős problems, 44 OEIS proofs, EVOLVE-VALUE
@@ -3653,6 +3653,7 @@
 - [[queries/2026-11-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-19: 5 AI-core concept stubs enriched (how-coding-agents-work, just-large-models, prompt-driven-development, agent-security-patterns, retrieval-augmented-generation)
 - [[queries/2026-11-22-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-22: nanoGPT speedrun contributor cluster — jxbz (Jeremy Bernstein, Muon) + brendanh0gan enriched; leloykun & you-jiacheng entities created
 - [[queries/2026-12-17-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-17: speedrun identity resolutions via xurl+GitHub API — brendanh0gan = Brendan Hogan (Prime Intellect), bozavlado = Vlado Boza (PMcardio, Bratislava)
+- [[queries/2026-12-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-18: alex-hall = alexmojaki (Pydantic; snoop/birdseye/futurecoder author) resolved via GitHub API; colin/jay-v still blocked
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist
 - [[queries/2026-10-05-authority-converges-on-tool-call]] — PACE/OverAct/Retire convergence: enforceable agent authority lives at the tool call + versioned runtime state, not admission-time gates

@@ -1,5 +1,12 @@
 # Wiki Log
 
+## [2026-12-18] skeleton-enrich-daily | stub action log (run 2026-12-18)
+
+- Skeleton backlog: **0** `status: skeleton` pages (streak continues since 2026-10-17).
+- Picked the 3 blocked concept stubs from the 2026-12-17 backlog. Resolved **1/3**:
+  1. **`concepts/alex-hall` → enriched, `status: stub` removed.** Identity resolved via GitHub REST API: `alexmojaki` — "Alex Hall", bio "Python metaprogrammer", company `@pydantic`, South Africa, ~960 followers, GitHub since 2013. Full project portfolio added: futurecoder (1.6k), birdseye (1.8k), heartrate (1.8k), snoop (1.5k), executing, pure_eval/stack_data, sorcery, funcfinder, instant_api; confirmed Logfire + jiter contributor. X handle still unverified (`@f_hall` checked via xurl X API — rejected, unrelated). index.md description updated.
+  2. **`concepts/colin`, `concepts/jay-v` remain stubs.** No new primary sources reachable without `web_search` (unavailable this session; same blockers as 12-17: no Grokipedia entry, GitHub org `anomalyco` members list has no matching identity).
+- Entity stub grep (15 hits in `entities/`) reviewed: all benign (redirect pages, hallucination-quarantine page, "stub" in technical prose) — no actionable skeleton work.
 ## [2026-12-18] dreaming group | run 20261218T180040Z (16 decisions: 0 takes, 4 references, 12 skips)
 
 - Pool: 28 RSS-scan articles (Dec 11 + Dec 13 batches) out of 295 recent raw articles. Adjacent pipelines already consumed today's window (blog-ingest 17 raws, newsletter-wiki-ingest Hugo Bowne-Anderson, active-crawl 12-17 4 topics, trending-topics Claude Conjectures + Mathocalypse Tracker, x-accounts-scan 12-17).
