@@ -140,7 +140,7 @@ OpenCode v2.6.0 dropped Electron for a native Rust stack ("Rune"): **up to 100x 
 
 ## Related
 
-- [[concepts/jay-v]] — co-founder (identity still unverified)
+- [[concepts/jay-v]] — co-founder and CEO of parent company Anomaly (identity resolved 2026-12-19: Jayanth Velayudhan, @jayair)
 - [[entities/dax-raad]] — co-founder and public face
 
 ## Comparison Highlights

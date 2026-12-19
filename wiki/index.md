@@ -2539,7 +2539,7 @@
 - [[concepts/jagged-frontier]] — Jagged Frontier — Mollick/BCG concept: AI capability is unevenly distributed across tasks (758-consultant study, centaurs/cyborgs)
 - [[concepts/jane-jensen]] — jane-jensen
 - [[concepts/javascript-runtimes-for-ai-agents]] — JS runtimes for agents (lean alias; see [[concepts/ai-cost-of-js-frameworks]])
-- [[concepts/jay-v]] — Jay V — OpenCode co-founder (June 2025, with Dax Raad, Frank Wang, Adam Elmore)
+- [[concepts/jay-v]] — Jay V (Jayanth Velayudhan, @jayair) — CEO of Anomaly, OpenCode co-founder (June 2025, with Dax Raad, Frank Wang, Adam Elmore)
 - [[concepts/jeremy-howard]] — jeremy-howard
 - [[concepts/jinja2]] — Jinja2
 - [[concepts/j-lens]] — J-Lens (Jacobian Lens) — Anthropic interpretability probe reading a model's hidden state before it writes the next token; Fireworks reproduced "silent signals" on open models (Aug 2026)
@@ -3661,6 +3661,7 @@
 - [[queries/2026-11-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-19: 5 AI-core concept stubs enriched (how-coding-agents-work, just-large-models, prompt-driven-development, agent-security-patterns, retrieval-augmented-generation)
 - [[queries/2026-11-22-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-22: nanoGPT speedrun contributor cluster — jxbz (Jeremy Bernstein, Muon) + brendanh0gan enriched; leloykun & you-jiacheng entities created
 - [[queries/2026-12-17-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-17: speedrun identity resolutions via xurl+GitHub API — brendanh0gan = Brendan Hogan (Prime Intellect), bozavlado = Vlado Boza (PMcardio, Bratislava)
+- [[queries/2026-12-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-19: jay-v = Jayanth Velayudhan (@jayair, CEO Anomaly/OpenCode) resolved via Grokipedia+GitHub+xurl; colin stub flag cleared (pseudonymous by design)
 - [[queries/2026-12-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-18: alex-hall = alexmojaki (Pydantic; snoop/birdseye/futurecoder author) resolved via GitHub API; colin/jay-v still blocked
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist

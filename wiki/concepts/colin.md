@@ -5,14 +5,13 @@ aliases:
   - colin
   - colinrand
 created: 2026-04-25
-updated: 2026-11-21
+updated: 2026-12-19
 tags:
   - person
   - pseudonymous
   - community
 sources:
   - wiki/raw/articles/2026-11-15_aie-no-ai-slop-manifesto.md
-status: stub
 ---
 
 # colin (colinrand)

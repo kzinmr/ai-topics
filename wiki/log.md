@@ -2,6 +2,13 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-19] skeleton-enrich-daily: jay-v identity resolved, colin stub cleared
+
+- [[concepts/jay-v]] fully enriched, `status: stub` removed. Identity: **Jay V = Jayanth "Jay" Velayudhan** (@jayair on X/GitHub), Waterloo BASc CompEng 2008; co-founder of Anomaly Innovations with Frank Wang (early: Cadmus/Dapt/Melt, $500K seed 2011 from Simmons/Levchin/Chen/Hoffman et al.; SST, YC W21, $1M Greylock seed 2021); CEO of Anomaly, co-founder of OpenCode (2025-06-19). Sources: Grokipedia Anomaly_Innovations + OpenCode pages (Jina Reader), GitHub API (jayair), xurl @jayair. Registry-vs-press title conflict (Fanjie Wang vs Jay V as CEO) documented as caveat.
+- [[concepts/colin]] `status: stub` cleared — complete-by-design pseudonymous quote record; no reachable primary identity after exhausting X/GitHub lookups.
+- Cross-refs updated: index.md (jay-v description + run entry), [[entities/opencode]] ("identity still unverified" → resolved).
+- Run snapshot: [[queries/2026-12-19-skeleton-enrich-stub-action]].
+
 
 ## [2026-12-19] health-fix | Register orphan query page + Queries header recount
 
