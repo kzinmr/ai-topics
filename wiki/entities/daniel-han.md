@@ -2,7 +2,7 @@
 title: Daniel Han
 type: entity
 created: 2026-04-10
-updated: 2026-12-11
+updated: 2026-12-19
 source: "x-account"
 tags:
   - person
@@ -203,3 +203,7 @@ Replying to a user (@allozdemir) asking the Unsloth team for *"a quantized versi
 This is a support-style reply, but it is the canonical pointer for "where is the Qwen4-35B-A3B MLX 4-bit build and does Unsloth Desktop use it" — worth logging as a one-line product fact rather than a page. Context: Qwen4-35B-A3B is the open MoE tier of the [[entities/qwen|Qwen4]] line (35B total / 3B active); the 24 GB M5 constraint is exactly the consumer-hardware niche Unsloth targets.
 
 His posting style is **technical, data-driven, and education-focused** — he shares actual benchmarks, mathematical derivations, and implementation details rather than marketing speak.
+
+### Support routing (Dec 19, 2026)
+
+A support-style reply in which Han directed a user to file a bug as a GitHub issue at `github.com/unslothai/unsloth/issues` ([tweet](https://x.com/danielhanchen/status/2134246232461893934)). Logged as a recurring support-handling pattern (route bug reports to the public issue tracker), not a new product fact.

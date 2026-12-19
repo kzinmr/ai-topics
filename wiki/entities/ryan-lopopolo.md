@@ -3,7 +3,7 @@ title: Ryan Lopopolo
 type: entity
 handle: "@_lopopolo"
 created: 2026-04-13
-updated: 2026-08-27
+updated: 2026-12-19
 depth: 22000
 tags:
   - person
@@ -265,6 +265,10 @@ Ryan's work at OpenAI Frontier points to safe, observable, governable agent depl
 - **Developer tooling** — MCP, tool discovery, agent legibility
 - **Open source contributions** — Artichoke Ruby, Rust systems programming
 - **Conference talks** — AI Engineer Summit keynotes, podcast appearances
+
+### X Activity Log (Dec 2026)
+
+- **Dec 16, 2026** — Quip reaffirming his underspecification thesis: *"constantly reaffirmed in my belief that software is vastly underspecified. You have tests for this across all of your code, right? 'placeholder email strings always use [example.com]'"* ([tweet](https://x.com/_lopopolo/status/2133052830206611535)). An aphorism (the linked URL is `example.com`, no payload) that restates the "software is vastly underspecified" theme already captured in [[#Core Ideas|Core Ideas]]; logged only, no new page.
 
 ## Key Quotes
 

@@ -1,7 +1,7 @@
 ---
 title: "Topology by Example (DRMacIver)"
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-19
 type: concept
 tags:
   - mathematics
@@ -70,6 +70,8 @@ TBE is built for LLM/agent contribution, not just consumption:
 - A **leaderboard** and resolved log gamify contributions; MacIver is unabashed: *"I unironically think these leaderboards are a great innovation in mathematical research, even if they're a bit obnoxious. Very much remind me of the SETI at home days."*
 - Guards against agent gaming: solvers must not edit or weaken a target statement — a genuine formalization bug or vacuity goes to an issue/PR. On 2026-12-09 issue #46 caught exactly this class of bug on TBE-OP-0169 (the empty space vacuously witnessed the existence claim).
 - "Open" is honest about provenance: *"A fair percentage of solves turn out to be from literature that I or my agents had missed. These are recorded with appropriate citations and get full points."*
+
+**Leaderboard recruiting (Dec 18, 2026)**: MacIver shared the live leaderboard with tongue-in-cheek self-deprecation — *"[He takes] great personal pride in being at the absolute bottom of [his] leaderboard … It probably won't remain the case forever. [He] prove[s] slightly too many theorems by accident. Anyone want to unseat me by contributing one (1) theorem?"* ([tweet](https://x.com/drmaciver/status/2133870614926762307), [leaderboard](https://topologybyexample.com/problems/leaderboard.html)). This is a recruiting call for exactly the agent-contribution mechanism described above — a tracked person's own post nudging others to land a Lean-4-accepted theorem and climb the board, consistent with the SETI@home framing already quoted. Logged as reinforcement of the gamified-contribution design rather than a new fact.
 
 ## Multi-agent authorship in practice
 

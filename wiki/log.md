@@ -2,6 +2,14 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-19] ingest | x-accounts-scan: 3 candidates, all low-substance (fold/log-only)
+
+- Cursor 67->78; 11 accounts scanned of 84 (73 budget-skipped, not errors); 3 new posts from 3 handles, 0 substantive enough to page.
+- [[concepts/topology-by-example]]: added "Leaderboard recruiting (Dec 18, 2026)" paragraph capturing MacIver's own leaderboard-recruiting tweet ("bottom of my leaderboard … prove slightly too many theorems by accident … contribute one (1) theorem"). Reinforces the existing gamified-agent-contribution section; no new page.
+- [[entities/daniel-han]]: "Support routing (Dec 19, 2026)" — reply directing a user to file an issue at github.com/unslothai/unsloth/issues. Recurring support-handling pattern; logged, not a product fact.
+- [[entities/ryan-lopopolo]]: X Activity Log (Dec 2026) — "software is vastly underspecified" quip linking example.com. Aphorism restating the existing underspecification theme; logged only, no page.
+- config/feeds/x-accounts.yaml: commented out dead handle '@realmcore_' (Akira / Random Labs, Slate creator) — confirmed deleted/renamed via /2/users/by/username ("Could not find user"); no verifiable successor, so commented rather than dropped. Active tracked count now 83.
+
 ## [2026-12-19] skeleton-enrich-daily: jay-v identity resolved, colin stub cleared
 
 - [[concepts/jay-v]] fully enriched, `status: stub` removed. Identity: **Jay V = Jayanth "Jay" Velayudhan** (@jayair on X/GitHub), Waterloo BASc CompEng 2008; co-founder of Anomaly Innovations with Frank Wang (early: Cadmus/Dapt/Melt, $500K seed 2011 from Simmons/Levchin/Chen/Hoffman et al.; SST, YC W21, $1M Greylock seed 2021); CEO of Anomaly, co-founder of OpenCode (2025-06-19). Sources: Grokipedia Anomaly_Innovations + OpenCode pages (Jina Reader), GitHub API (jayair), xurl @jayair. Registry-vs-press title conflict (Fanjie Wang vs Jay V as CEO) documented as caveat.

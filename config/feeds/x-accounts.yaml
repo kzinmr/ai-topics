@@ -602,15 +602,16 @@ accounts:
   - open-source
   notes: Creator of OpenCode (open source AI coding agent for terminal), SST founder. Focus on TUI-first developer experience, multi-agent parallel sessions.
   github: thdxr
-- handle: '@realmcore_'
-  name: Akira (Random Labs)
-  topics:
-  - ai
-  - coding-agents
-  - swarm-intelligence
-  - rlm
-  notes: Creator of Slate — first swarm-native coding agent using Thread Weaving architecture for persistent context in long-horizon engineering. Random Labs co-founder, YC S24. Advocate of RLM for coding.
-  github: random-labs
+# - handle: '@realmcore_'
+#   name: Akira (Random Labs)
+#   topics:
+#   - ai
+#   - coding-agents
+#   - swarm-intelligence
+#   - rlm
+#   notes: Creator of Slate — first swarm-native coding agent using Thread Weaving architecture for persistent context in long-horizon engineering. Random Labs co-founder, YC S24. Advocate of RLM for coding.
+#   github: random-labs
+#   status: DEAD HANDLE — confirmed 2026-12-19 via /2/users/by/username (Could not find user). Account deleted or renamed; no verifiable successor found. Commented out (not deleted) pending a replacement handle.
 - handle: '@a1zhang'
   name: Alex Zhang
   blog: https://alexzhang13.github.io/
