@@ -4,7 +4,7 @@ description: Tech columnist and AI industry critic. Author of Where's Your Ed At
 url: https://www.wheresyoured.at/
 type: entity
 created: 2026-05-09
-updated: 2026-12-17
+updated: 2026-12-19
 aliases: [edward-zitron, "Where's Your Ed At"]
 tags:
   - person
@@ -984,6 +984,39 @@ Key claims he documents:
 The methodological point of the piece is that the acquisition was reported in financial press without anyone checking the **registry trail** connecting the acquired company's executives to the Chinese entities above — and that the response to doing that check was a retraction demand rather than a factual rebuttal. This sits in the same line as his concentration-risk and circular-financing work: the deals are covered, the counterparties are not.
 
 Source: `raw/articles/2026-12-17_wheresyoured.at_skyvault-doesnt-want-you-reading-this-article.md`
+
+## Premium: The Hater's Guide to Supermicro (December 2026)
+
+Zitron's premium deep-dive on **Supermicro (SMCI)** — "one of the largest AI server manufacturers (and one of NVIDIA's largest GPU customers by proxy)" — argues it is "quietly one of the most consequential companies in the AI bubble … and my gut tells me that it'll be a big part of how this era ends."
+
+### The company in numbers (Bloomberg segment/supply-chain data)
+
+- Accounts for **~9.5% ($25.9B) of NVIDIA's revenue** as of Q4 2026.
+- AI servers = **71–74% of latest-quarterly revenue** (~$14.2B); a **single customer = 44% of total net sales**.
+- Pulled in **$95.9B between FY2024 and Q1 FY2027** — nearly 3× its entire pre-2007-IPO-to-now revenue ($32.8B), i.e. existentially tied to the AI boom.
+- Growth **fueled by debt** (~$9B including lease obligations); Bloomberg Intelligence's Won Jin Ho expects margins to fall to a historic low of **6.5–6.8%**; a $1.8B undrawn **receivables facility** plus **$9.69B receivables** flagged as future balance-sheet risk.
+
+### The criminal-indictment thread
+
+Three-plus people — **Ting-Wei "Willy" Sun, Shuwei "Sam" Shao, Ruei-Tsang "Steven" Chang, and co-founder/board member Yih-Shyan "Wally" Liaw** — were indicted by the DOJ for conspiring to divert **~$2.5B of NVIDIA-GPU-integrated Supermicro servers to China (Megaspeed)** without a license. The scheme used **thousands of non-working physical server replicas** to fool customs (Sun allegedly used a **hair dryer** to lift serial numbers from real servers onto fakes); they were caught because they **left security cameras on**. A superseding indictment quoted Liaw texting Shao "I want a picture of the beautiful boss!" and "This is the home of the beautiful Megaspeed boss?"
+
+- **Wally Liaw** had **previously been forced to resign in January 2018** during an accounting scandal (per Hindenburg).
+- Supermicro was **delisted from NASDAQ in 2019** and nearly again in 2024; delinquent on **13 separate SEC filings** over ~7.5 years; auditor **Ernst & Young resigned**.
+- Supermicro's defense: it **blocked Megaspeed sales in Feb 2025**, remains **unnamed in the DOJ indictment**, and CEO **Charles Liang** claims "no one" beyond the indicted was involved. Zitron calls this "laughable," citing short-seller **Morpheus Research**'s former-employee quote that Liang is "an insane micromanager" who personally reviews deals down to $150K.
+
+### The Cenly Chen / Ajay Puri connection
+
+Former Supermicro **Chief Growth Officer Cenly Chen** (now CEO of neocloud **ChronoScale**) is named in a class action alleging "no way she lacked knowledge of [Supermicro's] illicit sales." Her relationship with now-husband **Ajay Puri — former NVIDIA #3 executive (worldwide sales)** — is being investigated by **NVIDIA's board** for potential export-control violations, alongside Jensen Huang's affair with Alice Huang. (This extends the Cenly Chen chain documented in the [[#Premium: The Applied Digital Files (December 5, 2026)|Applied Digital section]].)
+
+### Third-party framing
+
+Zitron quotes **Rohan Goswami (Semafor)**: people "in and around Super Micro … are disgusted to be working for this company," one advisor calling it "borderline treasonous," and asks why they "enjoy privileged access to Nvidia's supposedly cutting-edge chips" while "the US government refrains from exercising the full weight of its regulatory and law enforcement powers over them."
+
+### Why it matters for the wiki
+
+Supermicro is the **server-manufacturing chokepoint** linking NVIDIA revenue concentration, the Megaspeed GPU-smuggling ring, and the neocloud supply chain (supplier to SpaceX, Lambda, CoreWeave, Applied Digital). It gives Zitron's circular-economy thesis a concrete hardware-tier case study beyond the lab/neocloud layer. Relevant to [[concepts/gpu-smuggling]], [[concepts/neocloud]], [[concepts/ai-bubble-economics]], and [[events/nvidia-ceo-transition-2026]].
+
+Source: [[raw/articles/wheresyoured.at--premium-the-haters-guide-to-supermicro--f53aaa55.md]]
 
 ## References
 

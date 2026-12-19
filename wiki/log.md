@@ -1,3 +1,14 @@
+## [2026-12-19] blog-wiki-ingest | batch 20261219T100007Z
+
+Applied blog triage (1 take, 1 reference; 12 skips archived by triage step).
+
+- **take** entities/ed-zitron.md: new "Premium: The Hater's Guide to Supermicro" section — SMCI 9.5%/$25.9B of NVIDIA revenue, 71-74% AI-server revenue, 44% single-customer concentration, $95.9B FY2024-Q1FY2027, ~$9B debt, 6.5-6.8% margins; DOJ $2.5B Megaspeed server-diversion indictment of co-founder Wally Liaw (hair-dryer serial-number swap, cameras left on); 2019 NASDAQ delisting, 13 SEC filing delinquencies, E&Y resignation; Cenly Chen / Ajay Puri export-control probe; Morpheus Research + Semafor (Rohan Goswami) quotes. Closes the gap where Supermicro was only mentioned inside the Applied Digital / Cenly Chen section.
+  Source: raw/articles/wheresyoured.at--premium-the-haters-guide-to-supermicro--f53aaa55.md
+- **reference** concepts/siri-ai.md: new "News-publisher partnerships (November 2026)" section — Apple commercial deals with AP, Atlantic, ABC, Axios, BBC, CNN, Guardian, WaPo, USA TODAY Co. et al. integrating news into Siri AI answers with tap-through source links; framed as referral (not zero-click) AI-search licensing.
+  Source: raw/articles/apple.com--newsroom-2026-11-apple-partnerships-expand-access-to-news-co--467d18b5.md
+
+Both pages: frontmatter `updated` -> 2026-12-19; index.md descriptions extended.
+
 ## [2026-12-19] blog-ingest | unsaved-article recovery
 
 Recovered 3 Simon Willison Datasette Advent Day 18 posts from `unsaved_articles` (readability empty-body fallback → hand-written bodies):

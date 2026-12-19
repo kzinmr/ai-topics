@@ -1,7 +1,7 @@
 ---
 title: Siri AI
 created: 2026-06-10
-updated: 2026-12-15
+updated: 2026-12-19
 type: concept
 tags: [apple, on-device, model, multimodal, privacy, voice-ai, platform, edge-ai]
 sources:
@@ -11,6 +11,7 @@ sources:
   - raw/articles/apple.com--newsroom-2026-12-apple-expands-siri-ai-to-be-even-more-helpf--9107fa53.md
   - raw/articles/sixcolors.com--post-2026-12-apple-releases-27-3-updates-with-a-new-health-a--e40a8e2c.md
   - raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
+  - raw/articles/apple.com--newsroom-2026-11-apple-partnerships-expand-access-to-news-co--467d18b5.md
 ---
 
 # Siri AI
@@ -168,6 +169,16 @@ This is the most significant item in the release for assistant-policy purposes: 
 Redesigned Health app with an Insights tab, a Longevity tab and a **"Health Age"** metric (which Six Colors' Jason Snell attacks as "phony-baloney nonsense… an almost tabloid-like approach to health"); Safari vertical tabs and Adaptive Dark Mode; iPhone Duo Face Unlock on the outer camera plus Close-to-Lock; StandBy for all supported iPhones; Fitness+ Gym Strength (four-week progressive plans, plus a GLP-1 user program); video podcasts in the Apple TV app.
 
 Sources: raw/articles/apple.com--newsroom-2026-12-apple-expands-siri-ai-to-be-even-more-helpf--9107fa53.md · raw/articles/sixcolors.com--post-2026-12-apple-releases-27-3-updates-with-a-new-health-a--e40a8e2c.md · raw/articles/daringfireball.net--linked-2026-12-14-siri-ai-273-updates--08046a75.md
+
+## News-publisher partnerships (November 2026)
+
+Apple announced **commercial partnerships with a broad range of news publishers** to deliver news content within Siri AI responses — past and real-time reporting is integrated into Siri AI's "broad world knowledge" answers, with each response surfacing **links to the referenced sources that tap through to the publisher's own platform**. Framed by Apple as continuing "its long-standing support of the journalism industry."
+
+Participating publishers at launch: **Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, USA TODAY Co.** (incl. USA TODAY and local titles like The Arizona Republic, The Detroit News, The Indianapolis Star, The Tennessean), with more to come — including regional publishers as Siri AI rolls out globally.
+
+**Why it matters:** This is the licensing-attribution bargain that distinguishes Apple's approach from pure-rag retrieval assistants — it makes Siri AI a *referral* surface (traffic back to publishers) rather than a zero-click answer engine, a central AI-search-visibility / publisher-licensing issue. See also [[concepts/ai-search-visibility]] and [[concepts/google-ai-overviews-liability]] for the contrast with licensing-free AI answer surfaces.
+
+Source: `raw/articles/apple.com--newsroom-2026-11-apple-partnerships-expand-access-to-news-co--467d18b5.md`
 
 ## Related
 
