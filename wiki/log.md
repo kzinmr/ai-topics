@@ -1,5 +1,17 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-19] health-fix | Register orphan query page + Queries header recount
+
+### Changes
+- Registered `queries/2026-12-16-skeleton-enrich-stub-action` in index.md (only top-level unindexed page found; inserted after 2026-12-15 entry in the skeleton-enrich run block).
+- Recomputed Queries section header count 82 -> 84 from actual `- [[queries/` line count.
+- Verified clean: pipe_prefix=0, triple_bracket=0, line_number_prefix=0, double_pipe=0; validate_index.py passes (3744 lines). No index corruption to auto-fix this run.
+
+---
+
 ## [2026-12-19] watchdog | alias-redirect batch (50 files) + newsletter chain triage
 - Repointed 8 dead alias wikilink targets to canonical twins across 49 wiki files (~55 refs): concepts/reasoning→reasoning-models, concepts/diffusion→diffusion-language-models, concepts/agent-harness-comparison→comparisons/agent-harnesses, entities/google-deepmind→deepmind, entities/modal→modal-labs, concepts/quantization→model-quantization, concepts/agent-security→ai-agent-security, concepts/memory-systems→ai-memory-systems (weekly graph report rec #1, partial)
 - Excluded from rewrite: log.md, raw/, weekly graph-analysis reports (audit trail preserved via git checkout revert)
@@ -123,7 +135,6 @@ Skipped (off-domain / paywalled, left to blog-triage archival): NYT "Jensen Huan
 - Raw (9): anthropic-conjectures, mathocalypse, pangram-bounty, 1password-leak (terra.security), bill-c22 (OpenMedia), christianity-alignment (Asterisk/Tim Hwang), divemakeup, hamel-benchmarks, opencode-rune
 - Report: inbox/rss-scans/daily-scan-2026-12-18-trending.md
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-18] newsletter-wiki-ingest — Hugo Bowne-Anderson multiplayer-AI workshop (run 20261218T101018Z)
 

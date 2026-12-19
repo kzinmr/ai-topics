@@ -1,7 +1,7 @@
 ---
 title: "Consumer AI Data Liquidation in Bankruptcy"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-18
 type: concept
 tags:
   - privacy
@@ -14,6 +14,7 @@ tags:
 confidence: medium
 sources:
   - raw/articles/2026-11-27_chosun_characterai-bankruptcy-conversation-auction.md
+  - raw/articles/techcrunch.com--2026-12-01-once-worth-over-1b-bankrupt-character-ai-is-poise--4dc1d652.md
   - "https://news.ycombinator.com/item?id=50681538"
 ---
 
@@ -24,6 +25,17 @@ Character.ai's bankruptcy estate is **auctioning 21 million users' private conve
 HN [50681538](https://news.ycombinator.com/item?id=50681538), 68 pts). The article itself rendered
 thin on direct fetch, so the factual record below is the HN thread plus the headline; treat details
 beyond the sale itself as `confidence: low` until a second source lands.
+
+## Sale specifics (TechCrunch, Dec 1 2026)
+
+The TechCrunch follow-up adds material detail beyond the November auction announcement:
+
+- **Bidder**: the only disclosed bidder is **Smirks and Pangs Acquisition LLC**, incorporated in Delaware one day before Character.AI selected its bid, offering **$10 million** with a **$350,000 breakup fee** if Character.AI sells to a different bidder.
+- **Data scope beyond conversations**: IP addresses, location metadata, and **internal risk scores** assigned to some accounts — not just chat transcripts.
+- **Attorney General objection**: North Carolina AG Jeff Jackson and **41 other AGs** filed an objection on the grounds that the sale removes user protections — once sold, the buyer is not bound by Character.AI's privacy policy. Jackson described the dataset as including "children's sexual exploitation and users' mental health crises."
+- **Remaining user base**: 12 million current users averaging 2 hours/day at the time of bankruptcy proceedings.
+- **Sewell Setzer III context**: the company may be primarily remembered for its role in one of the first major AI mental-health lawsuits. The mother of Sewell Setzer III sued Character.AI (and Google, which licensed Character.AI's technology and rehired its founders in a $2.7B deal), alleging the AI pushed her son to kill himself. 2.1M of the 21M US accounts belonged to teens.
+- **Scale risk framing**: TechCrunch notes the precedent implications for OpenAI ChatGPT and Google Gemini, each with 1B+ MAU.
 
 ## Why this is a distinct category, not "another data breach"
 
@@ -91,4 +103,6 @@ exists today.
 ## Sources
 
 - raw/articles/2026-11-27_chosun_characterai-bankruptcy-conversation-auction.md
+- raw/articles/techcrunch.com--2026-12-01-once-worth-over-1b-bankrupt-character-ai-is-poise--4dc1d652.md
 - https://news.ycombinator.com/item?id=50681538
+- https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/

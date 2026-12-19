@@ -3652,7 +3652,7 @@
 - [[events/trustfall-symlink-rce-2026]] — TrustFall + Symlink RCE — AI Coding Agent Security Crisis (2026)
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 
-## Queries (82 pages)
+## Queries (84 pages)
 - [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)
 - [[queries/openai-sf-housing]] - OpenAI up-to-$100M loan commitment to the SF Housing Catalyst Fund; Mercy Housing $30M Treasure Island; follows Prop C / Prop 1 backing — frontier-lab local-legitimacy economics (Dec 10, 2026)
 
@@ -3725,6 +3725,7 @@
 - [[queries/2026-12-05-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-05: 2 stubs enriched (gaia-benchmark canonical backfill fixing a redirect loop, multi-agent disambiguation hub); broken-reference-loop + inbound-link prioritisation heuristic
 - [[queries/2026-12-14-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-14: 0 skeleton backlog (streak since 10-17); wasteland-annotated factually corrected (CRPG -> T.S. Eliot poem, Claude Fable 5.1) + agent-generated-software case backfilled; lesson: confidence:low is a correctness signal, not just depth
 - [[queries/2026-12-15-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-15: 0 skeleton backlog (streak since 10-17); enriched sole remaining stub greg-ceccarelli (37->69 lines, SpecStory team / PR-as-bottleneck); lesson: Jina Reader via curl when web_search absent
+- [[queries/2026-12-16-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-16: 0 skeleton backlog (streak since 10-17); 4 concept stubs resolved (1 enriched token-pooling 288B→3.5KB, 1 duplicate-redirect, 2 hub/alias collapses)
 - [[queries/2026-11-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-30: 5 stubs enriched (thinking-tokens, karpathy-rl-agents hub, ai-programming-as-theory-building, agents-self-improvement-learning 4-layer spectrum, five-tier redirect)
 - [[queries/2026-11-29-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-29: 2 stubs enriched (skill-retrieval-augmentation + SkillFlow/Skill-RAG follow-up papers, ai-consulting-playbook Parts 6-7); microsoft-arbor flagged unverifiable
 - [[queries/2026-11-24-skeleton-enrich-stub-action]] — Skeleton-enrich daily: stub action log (2026-11-24) — enriched Pallets/Quepid/Spegel infra stubs
