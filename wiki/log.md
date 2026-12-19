@@ -1,3 +1,12 @@
+# Wiki Log
+
+## [2026-12-19] trending-topics 12:00 UTC
+- 12 raw articles saved (Gemini Helium, Anthropic AI-R&D safeguards, GPT-Live-1.2, CockroachDB closure, Relic-Y2K, Neel Nanda resignation, Project Maven intercept, chonk.cpp, Ask HN open models, Ask HN licence, Padhye peer review, GCP suspension)
+- 4 new concept pages: gemini/gemini-helium, anthropic-ai-rd-safeguards-pretraining-blocks, relic-y2k-point-in-time-models, cockroachdb-source-closure
+- 4 appends: entities/neel-nanda (DeepMind departure), concepts/gpt-live (1.2 full-duplex video), entities/mistral-ai (chonk.cpp 108 tok/s RTX 3090), entities/anthropic (safeguards)
+- SCHEMA minted 5 Model tags (gemini-helium, relic-y2k, point-in-time-model, cockroachdb, subagent-swarm)
+- Report: inbox/rss-scans/daily-scan-2026-12-19-trending.md
+
 ## [2026-12-19] active-crawl | 4 topics (Muse Glimmer 1.5 / Muse Video 2 / Rattle verified-parser bugs / trajectory distillation)
 
 Discovered via HN Algolia (last 4 days, points>15) + wiki gap analysis; blogwatcher DB was a stale Merge Blog spam batch (unreliable timestamps, ignored). 2 new concept pages + 2 new pages in entity/concept form + 2 enrichments, all server-rendered primary sources (no JS block).
@@ -35,7 +44,6 @@ Entity update: `entities/simon-willison.md` Recent Notes (December 2026) Day 18 
 
 Skipped (off-domain / paywalled, left to blog-triage archival): NYT "Jensen Huang Admitted to Affairs With More Foreign Women" (403, gossip, no AI/LLM relevance); 2× YouTube iPhone Duo camera reviews (dxF1r2BMqjU, FKPw0JcmFrE — consumer hardware).
 
-# Wiki Log
 
 ## [2026-12-18] x-accounts-scan | run 20261218T223030Z (8 new posts / 11 accounts, cursor 56->67)
 

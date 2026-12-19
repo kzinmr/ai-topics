@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-18
+updated: 2026-12-19
 sources:
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
@@ -968,6 +968,9 @@ Anthropic is the alleged beneficiary (not sponsor) of the [[concepts/trace-act]]
 
 Anthropic's molecular biology team published **Claude Conjectures** (anthropic.com/conjectures, HN 50938868, 611 pts): teams of thousands of Claude agents mined public genomics/protein data for two months, producing tens of thousands of candidate discoveries, curated into an **open catalog of several hundred unverified-but-evidence-backed conjectures**, plus up to **$100M in grants** ($120K cash + $100K Claude credits per accepted project, no deadline, one per conjecture, review from early January). Released alongside: the `mgdb` protein/DNA database as a Claude connector and **VIA-align**, an open-source protein-shape alignment algorithm co-developed by Claude. Four conjectures have preliminary internal wet-lab support (FRIDGE RNA-guided DNA-cutting enzymes, a coral DNA-cutting enzyme, a 50-year-old bacterial enzyme, possible animal self-splicing proteins). All catalog entries are pre-experimental by design; external validation awaits grantee labs. Full page: [[concepts/claude-conjectures-anthropic]].
 
+## Expanding AI-research safeguards (Dec 18, 2026)
+
+Anthropic announced that starting with the next Opus model, Claude blocks LLM pretraining data, tokenizer, architecture, optimizer, and scaling research at all model sizes, with visible fallback to an earlier model in apps and opt-in for API; RL/kernel work mostly unblocked for now but expected to tighten. Capability itself is limited via training changes (not request triggers) — first disclosed with Fable 5.2 in November. Internal research models are exempt. Full analysis: [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]. HN reaction centered on the internal-exemption hypocrisy charge and renewed "the June weakening safeguard WAS sabotage" testimony.
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate

@@ -1,7 +1,7 @@
 ---
 title: "GPT-Live"
 created: 2026-07-08
-updated: 2026-07-09
+updated: 2026-12-19
 type: concept
 tags:
   - realtime
@@ -72,6 +72,11 @@ The HN launch thread garnered **717 points and 109 comments**, becoming the #1 s
 
 [[entities/simon-willison|Simon Willison]] covered the launch on his blog (simonwillison.net, July 8, 2026), providing independent analysis and broader AI community context.
 
+## GPT-Live-1.2: full-duplex video (Dec 2026)
+
+On December 18, 2026 OpenAI shipped **GPT-Live-1.2**, extending full-duplex voice to **full-duplex video** — the model consumes live camera/screen video while speaking and listening (HN 445 pts, 201 comments). Vendor benchmark table includes streaming-audio adaptations of AV-SpeakerBench and τ-Entity pass^3; 50.6% on one composite.
+
+HN observations: (a) relationship to Skydive — Skydive runs on GPT-6.1 Terra for computer control; commenters expect a switch to Live-1.2 (nanomader); (b) long-standing complaints that ChatGPT voice mode ran on a GPT-4-era stack and could not parse non-speech audio ("tried to have it listen to a sound effect... couldn't"; guitar-tutor wishlist, sp1nnningaway); (c) reports of transcription-error blindness suggesting text-only piping — "something shady going on" (RomanKornev).
 ## Related Pages
 
 - [[entities/openai]] — OpenAI organization page

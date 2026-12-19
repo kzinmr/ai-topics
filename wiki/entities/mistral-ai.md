@@ -2,7 +2,7 @@
 title: Mistral AI
 type: entity
 created: 2026-05-04
-updated: 2026-12-18
+updated: 2026-12-19
 tags:
   - company
   - model
@@ -192,6 +192,11 @@ Mistral previewed the **Mistral 5 family ("NemoChonks")**, two open-weight model
 - **Mistral 5 Flash** — 422B total / 24B active; **40.4 on the Artificial Analysis Intelligence Index**, claimed best open-weight balance of intelligence/speed/cost/trust, matching DeepSeek/GLM/Qwen at smaller size; $0.21/M input, $0.025/M cached, $0.60/M output.
 Both are previews under a flexible open-weight license, on Hugging Face, OpenRouter, and the Mistral platform. Positioning claim: Europe+US "toe-to-toe with China at the open frontier". HN 50940325 (1437 pts). Benchmark/refusal claims are vendor-reported (`confidence: low` until independent evals). Raw: `raw/articles/2026-12-17_mistral.ai_news_mistral-5.md`.
 
+## chonk.cpp: 95B MoE at 108 tok/s on a single RTX 3090 (Dec 2026)
+
+Three days after the Mistral 5 / NemoChonks open-weight release, **chonk.cpp** (github.com/V3sr/chonk.cpp, HN 319 pts) demonstrated decoding NemoChonk-Nano-95B-A7B (49.7 GiB on disk) at **108.2 tok/s** on diverse 4,096-token prose and 119.3 tok/s on warm short-code prompts on a single 24 GB RTX 3090 — 2x the VRAM of the weights' fit.
+
+Technique: llama.cpp CUDA extensions that cache frequently-used MoE experts in VRAM, overlap PCIe expert fills with computation, and use speculative decoding (MTP-2) with compact recurrent-state representation. MIT licensed, 165 stars within a day. Practical significance: MoE activation sparsity (A7B active of 95B total) plus expert-caching inference makes frontier-adjacent open weights viable on consumer GPUs — reinforcing the [[concepts/open-weights-local-llm]] trajectory. See raw file for README + HN thread.
 ## Related
 
 - [[entities/anthropic]] — US competitor (frontier models, safety focus)

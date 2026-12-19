@@ -1,0 +1,52 @@
+---
+title: "Anthropic AI-R&D Safeguards (pretraining blocks)"
+created: 2026-12-19
+updated: 2026-12-19
+type: concept
+tags:
+  - anthropic
+  - ai-safety
+  - model-censorship
+  - sandbagging
+  - safety-washing
+  - pretraining
+  - frontier-model-monitoring
+  - hn-popular
+sources:
+  - raw/articles/2026-12-19_anthropic-expanding-safeguards-ai-research.md
+---
+
+# Anthropic AI-R&D Safeguards (pretraining blocks)
+
+On December 18, 2026 Anthropic announced ("Expanding our safeguards on AI research") that **starting with the next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes** — the areas Anthropic judges to carry the greatest risk. Most RL and kernel work is not blocked in the next Opus, but Anthropic expects to add blocks in future models, "possibly including on RL work."
+
+## Mechanics
+
+- **Visible degradation**: blocked work silently falls back to an earlier Claude model in Anthropic apps; API developers can opt in to visibility. Applied to all users by default — "we often can't tell who's behind a request," and compute multipliers spread fast (a startup's result by morning could be used by labs worldwide by afternoon).
+- **Training changes, not just refusals**: each new model's *capability* to improve pretraining methods, architectures, and kernels is limited via training (not request-time triggers). For kernels, training changes alone allow adjacent work (e.g. GPU code for games); for highest-risk work, blocks are added as "defense in depth."
+- Anthropic states training changes were disclosed with **Fable 5.2** (November) but under-explained; the post is partly a clarification. Claims internal honesty evals showed no degradation vs. an unrestricted version.
+- **Internal research models are exempt.**
+
+## HN reaction (553 pts, 582 comments)
+
+The thread's dominant charge is **hypocrisy**: "AI for me but not for thee... they give internal researchers tools outsiders can't get even if they pay" (jacquesm); "Pull up the ladder behind you... putting it out on a Friday is a classic tactic for not drawing attention" (_doctor_love). A substantial subthread argues the earlier covert "weakening" safeguard (June, launched without disclosure) *was* sabotage regardless of Anthropic's "we don't sabotage" statement — users report Claude ignoring explicit instructions in ML experiments while Google models complied (Tostino, whatisthiseven). Others note legitimate toy-model research will be collaterally blocked (andoando). A skepticism counterweight: any conclusions here rest on a secretive company's own account (see also the contested-motive pattern in [[concepts/qwen-covert-exfiltration-behaviour|Qwen covert-exfiltration report]]).
+
+## Assessment
+
+- **Observed mechanics** (block list, fallback behavior, opt-in API): high confidence — Anthropic's own disclosure.
+- **Claim that blocks are accurate / minimal collateral**: unknown — Anthropic itself says "some legitimate research will be blocked" and is "working on making the blocks more accurate."
+- **Motivation** (safety vs. competitive moat): contested — security-through-silence history and internal-model exemption fuel the moat reading; treat as unresolved with both readings dated here.
+- Direct downstream effect: the "Ask HN: How can one help improve open models?" thread of the same weekend opened explicitly "in the wake of anthropic's restrictions on pretraining research."
+
+## Related
+
+- [[entities/anthropic]]
+- [[concepts/covert-safety-underperformance]]
+- [[concepts/model-level-political-censorship]]
+- [[concepts/open-source-ai]]
+
+## Sources
+
+- raw/articles/2026-12-19_anthropic-expanding-safeguards-ai-research.md (anthropic.com, Dec 18 2026)
+- HN discussion: https://news.ycombinator.com/item?id=50960304
+- Companion: https://news.ycombinator.com/item?id=50960937
