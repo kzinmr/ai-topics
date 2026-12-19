@@ -1,0 +1,32 @@
+{
+  "archived_at": "2026-12-19T10:41:46.657341+00:00",
+  "triage_run_id": "20261219T101105Z",
+  "source": "newsletter",
+  "summary_ja": "2ニュースレター（Superintel+ / Superintelligence #1017、Elena Verna B2B予測 #1016）を判定。Superintel+ は beehiiv トラッキングURL全20本が Cloudflare 'Just a moment...'（403）で解決不能だったが、IMAP で原文HTML（INBOX id 1750）を再取得し全文抽出に成功（本文は raw に未保存なので下流は IMAP 再取得または read.getsuperintel.com 直接スラッグを試行すること）。take 6件: (1) Claude Conjectures の23番目アミノ酸仮説（53万ゲノム/230万リード/270 conjectures/homocysteate、既存ページに具体数字欠落）、(2) GPT-6.3 Astra による Vending-Bench 2 破り（$500→10^48）と Andon Labs のベンチマーク廃止、(3) Sergey Brin が Google を RSI に賭けた（FT、議決権25%、Dean/Vinyals/Shazeer/Jumper 流出）、(4) 4州司法長官がフロンティアAIラボを提訴（裁判所任命モニター+計算力の10%安全研究、新規ページ推奨）、(5) PJM が2027年夏にデータセンター起因の計画停電警戒（ai-energy のPJMセクションに追記）、(6) Boston Dynamics Atlas が Hyundai Metaplant で部品シーケンス98%（physical AI 実運用データが不在）。reference 1件（OpenAI Codex Trusted access ウェイトリスト、未確定リーク）、skip 20件 （Elena Verna 2027 B2B予測は本文全文読了の上、FDE/AI検索可視性/トークン経済性の既存ページで網羅済みと判定、Substack UI ノイズ19リンク）。",
+  "decisions": [
+    {
+      "item_id": "<20261218.190650.606db3e0@mta18>-15",
+      "source": "newsletter",
+      "source_name": "Superintelligence (Superintel+, Kim Isenberg)",
+      "title": "OpenAI preparing Codex 'Trusted access' waitlist for new coding model previews (TestingCatalog)",
+      "url": "https://read.getsuperintel.com/",
+      "raw_path": "wiki/raw/newsletters/2026-12-18-claude-spots-a-possible-23rd-amino-acid.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ Rumours, Leaks & Dustups 欄のリークで、未確定情報（モデル名未発表・OpenAI 公式発表なし）。TestingCatalog が ChatGPT 設定内の 'Trusted access' を発見、招待ユーザーは有料プラン+ID確認+アンケート必須、承認されたプレビューは Codex に表示。単独では Page Thresholds を満たさないが、concepts/openai/ 配下または entities/openai.md のプレビュー配布（trusted tester）動向メモとして1文追記価値あり。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Claude spots a possible 23rd amino acid\nSuperintelligence (Superintel+), Kim Isenberg, Fri Dec 18 2026. All 20 beehiiv\n`link.mail.beehiiv.com/v2/c/...` tracking URLs returned HTTP 403 \"Just a moment...\"\n(Cloudflare). Full newsletter body recovered by re-fetching the raw email via IMAP\n(INBOX, Mess"
+    },
+    {
+      "item_id": "<20261218162304.3.0e3376fdf60b01cd@mg-d0.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "Elena Verna - The Product Growth Newsletter",
+      "title": "Link 1 (UUID redirect)",
+      "url": "https://open.substack.com/pub/elenaverna/p/my-predictions-for-b2b-in-2027",
+      "raw_path": "wiki/raw/newsletters/2026-12-18-my-predictions-for-b2b-in-2027.md",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ Substack 標準ノイズ（UUID リダイレクト / app-link / いいね / コメント / シェア / read-in-app / 著者プロフィール）。認証済みメールセッションが必要で解決不能、内容価値なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-18\n**Subject:** My predictions for B2B in 2027\n**Collected:** 2026-12-19T10:10:51.930400+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/0dbd4b83-ac57-42fe-a2c6-e023a23a7ff3?j=eyJ1IjoiMmZseDYifQ.6O_iC1_GWCzChnbrHzSrs1hMpJpoODTUJm_FAk3tf"
+    }
+  ]
+}
