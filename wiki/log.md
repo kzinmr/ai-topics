@@ -1,3 +1,13 @@
+## [2026-12-19] blog-ingest | unsaved-article recovery
+
+Recovered 3 Simon Willison Datasette Advent Day 18 posts from `unsaved_articles` (readability empty-body fallback → hand-written bodies):
+- datasette-import-from-url 0.1a1 — `raw/articles/simonwillison.net--2026-dec-18-datasette-import-from-url--0e49bc50.md`
+- datasette-open-data-search 0.1a0 — `raw/articles/simonwillison.net--2026-dec-18-datasette-open-data-search--6c72da9f.md`
+- Search open data portals (Advent Day 18) — `raw/articles/simonwillison.net--2026-dec-18-search-open-data-portals--4a189c12.md`
+Entity update: `entities/simon-willison.md` Recent Notes (December 2026) Day 18 entry + `updated:` bump.
+
+Skipped (off-domain / paywalled, left to blog-triage archival): NYT "Jensen Huang Admitted to Affairs With More Foreign Women" (403, gossip, no AI/LLM relevance); 2× YouTube iPhone Duo camera reviews (dxF1r2BMqjU, FKPw0JcmFrE — consumer hardware).
+
 # Wiki Log
 
 ## [2026-12-18] x-accounts-scan | run 20261218T223030Z (8 new posts / 11 accounts, cursor 56->67)
