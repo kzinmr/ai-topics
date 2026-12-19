@@ -1,5 +1,11 @@
 # Wiki Log
 
+## [2026-12-19] watchdog | alias-redirect batch (50 files) + newsletter chain triage
+- Repointed 8 dead alias wikilink targets to canonical twins across 49 wiki files (~55 refs): concepts/reasoning→reasoning-models, concepts/diffusion→diffusion-language-models, concepts/agent-harness-comparison→comparisons/agent-harnesses, entities/google-deepmind→deepmind, entities/modal→modal-labs, concepts/quantization→model-quantization, concepts/agent-security→ai-agent-security, concepts/memory-systems→ai-memory-systems (weekly graph report rec #1, partial)
+- Excluded from rewrite: log.md, raw/, weekly graph-analysis reports (audit trail preserved via git checkout revert)
+- Newsletter chain alert adjudicated: triage_ok_but_wiki_ingest_failed = REAL failure (HTTP 503, no fallback). Triage run 20261219T101105Z produced 6 takes; all 6 wiki actions undone. Report-only (NO ACTION) — deferred to tomorrow's newsletter-wiki-ingest scheduled replay; no force-rerun per 2026-12-18 precedent
+- Index/log structural checks all clean: 0 corruption classes, validate_index exit 0, log H1 at line 1, 0 empty wikilinks, 0 L2 pipe prefixes, tags clean
+
 ## [2026-12-19] trending-topics 12:00 UTC
 - 12 raw articles saved (Gemini Helium, Anthropic AI-R&D safeguards, GPT-Live-1.2, CockroachDB closure, Relic-Y2K, Neel Nanda resignation, Project Maven intercept, chonk.cpp, Ask HN open models, Ask HN licence, Padhye peer review, GCP suspension)
 - 4 new concept pages: gemini/gemini-helium, anthropic-ai-rd-safeguards-pretraining-blocks, relic-y2k-point-in-time-models, cockroachdb-source-closure
