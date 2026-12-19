@@ -48,7 +48,7 @@ sources:
 - **Matej Sirovatka** — Collaborator at [[entities/prime-intellect|Prime Intellect]], co-author on RL systems analysis.
 - **Ameen Patel** — Collaborator at Prime Intellect, co-author on RL systems analysis.
 - **Sami Jaghouar** — Collaborator at Prime Intellect, co-author on RL systems analysis.
-- **Peyton Walters** — Collaborator at [[entities/modal|Modal]], co-author on RL systems sandbox analysis.
+- **Peyton Walters** — Collaborator at [[entities/modal-labs|Modal]], co-author on RL systems sandbox analysis.
 - **Nan Jiang** — Collaborator at Modal, co-author on RL systems sandbox analysis.
 - **Erik Dunteman** — Collaborator at Modal, co-author on RL systems sandbox analysis.
 
@@ -138,7 +138,7 @@ Tracks datacenter capacity, deployments, and commitments for CoreWeave, Nebius, 
 - Group size analysis: N=8 for easy tasks, N=16 for medium, N=64 for hard reasoning
 - Sandbox challenges: startup latency (Modal optimizations), concurrency scaling, robustness against model misbehavior
 - Throughput optimizations: early pruning, adaptive sampling, concurrency tuning
-- Collaborators: [[entities/prime-intellect|Prime Intellect]] (Matej Sirovatka, Ameen Patel, Sami Jaghouar), [[entities/modal|Modal]] (Peyton Walters, Nan Jiang, Erik Dunteman)
+- Collaborators: [[entities/prime-intellect|Prime Intellect]] (Matej Sirovatka, Ameen Patel, Sami Jaghouar), [[entities/modal-labs|Modal]] (Peyton Walters, Nan Jiang, Erik Dunteman)
 - See [[concepts/post-training/grpo-infrastructure]] and [[concepts/post-training/asynchronous-rl]] for detailed frameworks
 
 ### Scaling RL: Environments, Reward Hacking, Agents, Scaling Data (June 2026)

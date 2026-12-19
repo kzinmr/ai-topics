@@ -99,7 +99,7 @@ Nearly all major open-weight labs use async RL:
 
 ## SemiAnalysis PipelineRL & Throughput Matching
 
-The SemiAnalysis "RL Systems: Mind the Gap" article (June 2026, with [[entities/prime-intellect|Prime Intellect]] and [[entities/modal|Modal]]) analyzes asynchronous RL systems through a **throughput matching** lens, framing the async training pipeline around three actors — generator, sandbox, trainer — connected by a queue.
+The SemiAnalysis "RL Systems: Mind the Gap" article (June 2026, with [[entities/prime-intellect|Prime Intellect]] and [[entities/modal-labs|Modal]]) analyzes asynchronous RL systems through a **throughput matching** lens, framing the async training pipeline around three actors — generator, sandbox, trainer — connected by a queue.
 
 ### PipelineRL: In-Flight Weight Syncing
 

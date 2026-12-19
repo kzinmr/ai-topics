@@ -93,4 +93,4 @@ NVIDIA's involvement signals that non-autoregressive text generation is now a pr
 - [[entities/nemotron-cascade-2]] — NVIDIA's reasoning-focused 30B MoE
 - [[concepts/speculative-decoding]] — Speculative decoding techniques
 - [[entities/nvidia]] — NVIDIA's AI model and hardware ecosystem
-- [[concepts/diffusion]] — Diffusion models beyond image generation
+- [[concepts/diffusion-language-models]] — Diffusion models beyond image generation

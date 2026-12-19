@@ -35,7 +35,7 @@ Focus on empirically-driven improvements to architecture and data scaling.
 
 ## Relation to Microsoft
 
-The Microsoft AI Team operates as an internal research division of [[entities/microsoft]], distinct from Microsoft's OpenAI partnership. While Microsoft retains strategic ties to OpenAI (with IP license through 2032), MAI represents Microsoft's bet on proprietary in-house model development — paralleling investments by [[entities/google-deepmind]] and [[entities/meta-ai]].
+The Microsoft AI Team operates as an internal research division of [[entities/microsoft]], distinct from Microsoft's OpenAI partnership. While Microsoft retains strategic ties to OpenAI (with IP license through 2032), MAI represents Microsoft's bet on proprietary in-house model development — paralleling investments by [[entities/deepmind]] and [[entities/meta-ai]].
 
 ## Related Concepts
 - [[entities/mai-thinking-1]] — MAI flagship reasoning model

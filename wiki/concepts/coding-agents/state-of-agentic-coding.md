@@ -314,7 +314,7 @@ The series tracks the evolution from interchangeable API endpoints to differenti
 - [[concepts/harness-engineering]] — Meta-agentic programming, AMP model selection, harness architecture
 - [[concepts/context-engineering/context-management|Context Management]] — Manual compaction, context degradation thresholds
 - [[concepts/slop-fork]] — Phenomenon first coined/documented in episodes #4–#5
-- [[concepts/agent-security]] — AI security harnesses finding real vulnerabilities (ep #5–#6)
+- [[concepts/ai-agent-security]] — AI security harnesses finding real vulnerabilities (ep #5–#6)
 - [[concepts/subscription]] — End of subsidies, pricing model collapse (ep #6)
 - [[entities/armin-ronacher]] — Host, Flask creator, Pi coding agent author
 - [[entities/ben-vinegar]] — Co-host, Modem co-founder

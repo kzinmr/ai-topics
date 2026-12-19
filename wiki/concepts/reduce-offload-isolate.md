@@ -144,7 +144,7 @@ See [[entities/jeff-huber]] for Huber's full framework and background.
 ## Related Concepts
 
 - [[concepts/context-engineering/context-rot|Context Rot]] — The degradation of LLM instruction-following as context grows
-- [[concepts/agent-harness-comparison]] — Comparative analysis of major agent harnesses
+- [[comparisons/agent-harnesses]] — Comparative analysis of major agent harnesses
 - [[concepts/harness-commoditization]] — Thorsten Ball's thesis: harness differentiation is dying as models absorb features
 - [[concepts/unharnessed-agents]] — John Berryman's anti-harness thesis
 - [[concepts/harness-effect]] — Same model, different harness = 5-40pp performance difference

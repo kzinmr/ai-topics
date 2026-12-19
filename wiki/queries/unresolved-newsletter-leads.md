@@ -145,7 +145,7 @@ unavailable, so even the *topic* of the newsletter is not confirmed.
    (`<publication>.beehiiv.com/archive`) to identify the publication behind uid=861.
 2. Check arXiv cs.CC for an ETH-refutation submission dated after 2026-10-31 from an
    author set not matching the OpenAI preprint.
-3. Check [[entities/google-deepmind]] and the official DeepMind blog for an
+3. Check [[entities/deepmind]] and the official DeepMind blog for an
    ETH/complexity-theory post.
 4. If a primary source appears, update
    [[concepts/openai-eth-refutation-verification-crisis]] with a dated, contested-framed

@@ -67,5 +67,5 @@ From a broader perspective, GRAM connects to [[concepts/test-time-scaling|test-t
 - [[concepts/attractor-models]] — Attractor Models for language and reasoning
 - [[concepts/recursive-self-improvement]] — Recursive self-improvement in AI
 - [[concepts/test-time-scaling]] — Test-time compute scaling
-- [[concepts/reasoning]] — Reasoning in language models
+- [[concepts/reasoning-models]] — Reasoning in language models
 - [[concepts/agent-foundations]] — Agent foundations

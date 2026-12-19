@@ -71,7 +71,7 @@ The framework is complementary to other RL training approaches: the adversarial 
 ## Related Pages
 
 - [[concepts/post-training/grpo-rl-training]] — GRPO and reinforcement learning for LLMs
-- [[concepts/reasoning]] — Reasoning in LLMs
+- [[concepts/reasoning-models]] — Reasoning in LLMs
 - [[concepts/adversarial]] — Adversarial approaches in AI
 - [[concepts/post-training/rlhf]] — RLHF and related RL training methods
 - [[concepts/robustness]] — Robustness in AI systems

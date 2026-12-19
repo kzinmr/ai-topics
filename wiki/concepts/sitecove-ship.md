@@ -51,5 +51,5 @@ SHIP enters a landscape where GPU demand continues to outpace supply. Inference 
 - [[concepts/inference]] — Model inference fundamentals
 - [[concepts/gpu]] — GPU compute for AI
 - [[concepts/optimization]] — Model optimization techniques
-- [[concepts/quantization]] — Quantization methods
+- [[concepts/model-quantization]] — Quantization methods
 - [[concepts/kv-cache]] — KV-cache optimization

@@ -93,4 +93,4 @@ Vercel Sandbox runs on the same microVM infrastructure that has powered Vercel's
 - [[entities/anthropic|Anthropic]] — Platform partner
 - [[concepts/security-and-governance/agent-sandboxing|Agent Sandboxing]] — Broader sandboxing patterns
 - [[entities/vercel-labs|Vercel Labs]] — Vercel's experimental projects
-- [[concepts/agent-security|AI Agent Security]] — Security patterns for agent infrastructure
+- [[concepts/ai-agent-security|AI Agent Security]] — Security patterns for agent infrastructure

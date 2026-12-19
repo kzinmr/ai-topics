@@ -99,7 +99,7 @@ In July 2026, a coordinated wave of industry leaders declared the Singularity ha
 
 The 2026 declarations represent the latest iteration of a recurring pattern: each generation of AI progress triggers premature singularity claims, which are then debunked by critics. The event is significant for documenting that even the CEOs of frontier AI labs now publicly invoke the Singularity concept, signaling a shift from the concept being discussed by philosophers (Yudkowsky, Vinge) to being used as a marketing and positioning tool by industry leaders.
 
-Cross-wikilinks: [[entities/gary-marcus]], [[entities/openai]], [[entities/xai]], [[entities/google-deepmind]], [[entities/elon-musk]], [[concepts/techno-optimism]]
+Cross-wikilinks: [[entities/gary-marcus]], [[entities/openai]], [[entities/xai]], [[entities/deepmind]], [[entities/elon-musk]], [[concepts/techno-optimism]]
 
 ## Related Pages
 - [[entities/eliezer-yudkowsky]] — The thinker who articulated this vision

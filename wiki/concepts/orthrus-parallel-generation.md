@@ -66,5 +66,5 @@ Unlike [[concepts/speculative-decoding|speculative decoding]] which requires a s
 - [[concepts/speculative-decoding|Speculative Decoding]]
 - [[concepts/kv-cache|KV Cache Optimization]]
 - [[concepts/inference|LLM Inference]]
-- [[concepts/diffusion|Diffusion Models]]
-- [[concepts/quantization|Quantization]] — complementary inference optimization
+- [[concepts/diffusion-language-models|Diffusion Models]]
+- [[concepts/model-quantization|Quantization]] — complementary inference optimization

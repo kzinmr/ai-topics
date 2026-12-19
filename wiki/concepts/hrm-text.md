@@ -56,7 +56,7 @@ HRM-Text demonstrates that **the scaling hypothesis is not the only path to reas
 ## Related
 
 - [[entities/sapient-intelligence]] — Company behind HRM-Text
-- [[concepts/reasoning]] — Broader reasoning in LLMs
+- [[concepts/reasoning-models]] — Broader reasoning in LLMs
 - [[concepts/neurosymbolic]] — Neurosymbolic approaches
 - [[concepts/training-efficiency]] — Efficient training methods
 - [[concepts/scaling]] — Scaling laws and their limitations

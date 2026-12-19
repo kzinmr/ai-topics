@@ -30,7 +30,7 @@ This gives users **explicit control over the compute-vs-quality tradeoff**, a ca
 
 Effort Control operationalizes the concept of **test-time compute scaling** — the idea that models can produce better outputs by spending more computation during inference (thinking longer, generating more intermediate reasoning steps). This is related to:
 
-- [[concepts/reasoning|Reasoning models]] (o1, o3, etc.) which use extended chain-of-thought
+- [[concepts/reasoning-models|Reasoning models]] (o1, o3, etc.) which use extended chain-of-thought
 - **Test-time scaling** research showing that more inference compute improves performance on hard tasks
 
 Unlike reasoning models where the amount of "thinking" is fixed by the model architecture, Effort Control lets the **user decide** how much compute to spend per request.
@@ -44,6 +44,6 @@ Unlike reasoning models where the amount of "thinking" is fixed by the model arc
 ## Related
 
 - [[concepts/claude/opus-4-8]] — model that introduced this feature
-- [[concepts/reasoning]] — reasoning models with fixed test-time scaling
+- [[concepts/reasoning-models]] — reasoning models with fixed test-time scaling
 - [[concepts/test-time-scaling]] — broader research area
 - [[concepts/token-economics]] — cost implications of effort scaling

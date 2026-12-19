@@ -43,6 +43,6 @@ As AI agents move from generating text to managing money and shipping code, the 
 
 ## Related
 
-- [[concepts/agent-security]]
+- [[concepts/ai-agent-security]]
 - [[entities/ramp]]
 - [[concepts/security-and-governance/agent-governance]]

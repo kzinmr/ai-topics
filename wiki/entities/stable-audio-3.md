@@ -43,7 +43,7 @@ New in 3.0: mask-based regeneration for single-segment edits, multi-segment edit
 ## Related Pages
 
 - [[entities/stability-ai]] — Stability AI company
-- [[concepts/diffusion]] — diffusion models
+- [[concepts/diffusion-language-models]] — diffusion models
 - [[concepts/audio-generation]] — audio generation category
 - [[entities/suno]] — Suno (competitor)
 - [[concepts/voice-ai]] — voice AI ecosystem

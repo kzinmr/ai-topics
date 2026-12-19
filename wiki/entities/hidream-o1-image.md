@@ -49,7 +49,7 @@ HiDream-O1-Image demonstrates that a **unified pixel-space Transformer at 8B** c
 ## Related
 
 - [[concepts/image-generation|Image Generation]]
-- [[concepts/diffusion|Diffusion Models]]
+- [[concepts/diffusion-language-models|Diffusion Models]]
 - [[entities/flux|FLUX]]
 - [[entities/stable-diffusion|Stable Diffusion]]
 - [[entities/gpt-image|GPT Image 2]]

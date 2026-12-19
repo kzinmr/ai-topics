@@ -66,7 +66,7 @@ A 27M-parameter Attractor Model achieves 91.4% on Sudoku-Extreme and 93.1% on Ma
 ## Related
 
 - [[concepts/transformer-architecture|Transformer Architecture]]
-- [[concepts/reasoning|Reasoning]]
+- [[concepts/reasoning-models|Reasoning]]
 - [[concepts/training|LLM Training]]
 - [[concepts/chain-of-thought|Chain of Thought]]
 - [[concepts/mechanistic-interpretability|Mechanistic Interpretability]]

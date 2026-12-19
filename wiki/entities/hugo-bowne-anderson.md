@@ -518,7 +518,7 @@ Raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisat
 - [[concepts/its-hard-to-eval-is-a-product-smell]] — Vanishing Gradients episode theme (Dec 2026)
 - [[concepts/show-us-your-agent-skills]]
 - [[entities/_index]]
-- [[concepts/agent-harness-comparison]]
+- [[comparisons/agent-harnesses]]
 - [[concepts/harness-commoditization]]
 - [[entities/katharine-jarmul]]
 - [[entities/doug-turnbull]]

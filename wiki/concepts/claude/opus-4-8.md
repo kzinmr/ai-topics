@@ -72,7 +72,7 @@ A new UI control alongside the model selector that lets users choose **how much 
 
 This gives users direct control over the **compute-vs-quality tradeoff**, available on all plans.
 
-**Significance**: Effort control operationalizes the concept of **test-time compute scaling** (related to [[concepts/reasoning|reasoning models]] and test-time scaling). Users can now explicitly dial up or down the amount of "thinking" the model does, rather than this being a fixed property of the model.
+**Significance**: Effort control operationalizes the concept of **test-time compute scaling** (related to [[concepts/reasoning-models|reasoning models]] and test-time scaling). Users can now explicitly dial up or down the amount of "thinking" the model does, rather than this being a fixed property of the model.
 
 ### 3. Mid-conversation System Messages (Messages API)
 

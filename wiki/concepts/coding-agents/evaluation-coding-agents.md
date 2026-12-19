@@ -34,5 +34,5 @@ The benchmark tests agents' ability to maintain and utilize long-term memory acr
 
 - [[entities/openai]] — GPT-5.5 / Codex evaluation data
 - [[entities/anthropic]] — Claude evaluation benchmarks
-- [[concepts/memory-systems]] — Agent memory architectures
+- [[concepts/ai-memory-systems]] — Agent memory architectures
 - [[concepts/long-context]] — Extended context handling

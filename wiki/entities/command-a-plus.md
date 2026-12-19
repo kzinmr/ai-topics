@@ -58,6 +58,6 @@ Command A+ embodies Cohere's "sovereign AI" strategy: enterprises and nations ca
 
 - [[entities/cohere]] — Cohere company
 - [[concepts/mixture-of-experts]] — MoE architecture
-- [[concepts/quantization]] — W4A4 quantization techniques
+- [[concepts/model-quantization]] — W4A4 quantization techniques
 - [[entities/command-a]] — predecessor Command A family
 - [[concepts/sovereign-ai]] — sovereign AI concept

@@ -135,6 +135,6 @@ Lee's X/Twitter presence ([@HanchungLee](https://x.com/HanchungLee)) centers on:
 - [[concepts/harness-engineering/agent-harness]] — The harness layer that runs inside the runtime
 - [[entities/cognition]] — Devin's VM-level isolation (cited in Lee's article)
 - [[entities/manus]] — Agent runtime snapshotting for replay (cited)
-- [[entities/modal]] — Sandbox infrastructure with gVisor isolation (Ramp Inspect case study cited)
+- [[entities/modal-labs]] — Sandbox infrastructure with gVisor isolation (Ramp Inspect case study cited)
 - [[concepts/reduce-offload-isolate]] — Anthropic's context engineering framework, complementary to runtime isolation
 - [[concepts/rl-environments-for-llm-agents]] — The formal $E = \{T, H, V, S, C\}$ taxonomy foundational to the Hidden Technical Debt series

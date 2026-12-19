@@ -126,5 +126,5 @@ Chroma positions itself as the database layer for AI applications, handling the 
 ## See Also
 
 - [[concepts/reduce-offload-isolate]] — Lance Martin's complementary 3-principle framework
-- [[concepts/agent-harness-comparison]] — Comparative analysis of major agent harnesses
+- [[comparisons/agent-harnesses]] — Comparative analysis of major agent harnesses
 - [[entities/chroma]] — Chroma vector database

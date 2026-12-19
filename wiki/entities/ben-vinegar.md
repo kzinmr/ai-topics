@@ -119,7 +119,7 @@ Modem targets the gap between agent-generated code and engineering team workflow
 - [[concepts/harness-engineering]] — Model selection debate (manual vs. automatic)
 - [[entities/ryan-lopopolo]] — Fellow agentic engineering commentator; shared harness-engineering interests
 - [[concepts/slop-fork]] — Legal implications recognized early
-- [[concepts/agent-security]] — Agents finding vulnerabilities
+- [[concepts/ai-agent-security]] — Agents finding vulnerabilities
 
 ## References
 

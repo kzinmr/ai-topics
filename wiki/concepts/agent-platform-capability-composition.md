@@ -128,7 +128,7 @@ The closing sentence states what the whole mechanism is for: "Every interface th
 - [[concepts/recursive-self-improvement]] — composable harness primitives are the substrate for self-improvement loops
 - [[concepts/ai-agent-safety-incidents]] — what happens when the policy boundary is owned by the wrong party
 - [[concepts/security-and-governance/agent-iam]] / [[concepts/security-and-governance/agent-identity-verification]] — the identity/IAM capabilities as first-class rows
-- [[entities/ryan-lopopolo]] — author; [[entities/openai]], [[entities/anthropic]], [[entities/google-deepmind]] — harness authors named in the critique
+- [[entities/ryan-lopopolo]] — author; [[entities/openai]], [[entities/anthropic]], [[entities/deepmind]] — harness authors named in the critique
 
 ## Source
 

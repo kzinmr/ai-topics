@@ -96,5 +96,5 @@ His 2026 article series **"Hidden Technical Debt of AI Systems"** — grounded i
 - [[concepts/reduce-offload-isolate]] — Anthropic's context engineering approach complements runtime isolation
 - [[entities/cognition]] — Devin's cloud agent infrastructure (cited in Lee's article)
 - [[entities/manus]] — Agent runtime snapshotting (cited)
-- [[entities/modal]] — Sandbox infrastructure (Ramp Inspect case study cited)
+- [[entities/modal-labs]] — Sandbox infrastructure (Ramp Inspect case study cited)
 - [[entities/letta]] — Letta Code's memory investment as third-party harness advantage (Agent Harness article)

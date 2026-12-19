@@ -86,4 +86,4 @@ Distilled AR variant + NVFP4 quantization: **34 seconds per 60s clip on single R
 - [[entities/nvidia]] — Developer
 - [[concepts/starchild-1]] — Odyssey's multimodal world model
 - [[concepts/world-models-for-agents]] — World models in agent contexts
-- [[concepts/diffusion]] — Diffusion model foundations
+- [[concepts/diffusion-language-models]] — Diffusion model foundations

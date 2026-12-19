@@ -66,4 +66,4 @@ Unlike cloud-hosted coding agents like [[entities/claude-code]], [[entities/code
 - [[entities/codex]] — OpenAI's coding agent
 - [[entities/cursor-ai]] — AI code editor
 - [[concepts/coding-agents/coding-agents]] — General coding agent concept
-- [[concepts/agent-security]] — Agent security and governance
+- [[concepts/ai-agent-security]] — Agent security and governance

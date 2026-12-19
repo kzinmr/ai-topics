@@ -161,7 +161,7 @@ Larger groups provide better advantage estimates but increase sampling cost. The
 
 The sandbox layer (where rollouts execute — e.g., code sandboxes, math verifiers) introduces several bottlenecks:
 
-- **Startup latency**: Cold-starting sandboxes adds significant overhead. [[entities/modal|Modal]] optimizes this through fast container initialization.
+- **Startup latency**: Cold-starting sandboxes adds significant overhead. [[entities/modal-labs|Modal]] optimizes this through fast container initialization.
 - **Concurrency scaling**: Sandboxes must scale to handle many concurrent rollouts without becoming the bottleneck.
 - **Robustness**: Models can generate adversarial behavior (writing a million files, OOM abuse). Sandboxes must contain such behavior gracefully.
 - **Interaction latency**: The communication overhead between generator and sandbox can dominate at high throughput.

@@ -111,7 +111,7 @@ Argued that effective context engineering requires "AI empathy" — thinking lik
 - [[entities/hugo-bowne-anderson]] — Podcast collaborator, Vanishing Gradients Ep. 68
 - [[concepts/unharnessed-agents]] — Concept page for the anti-harness thesis
 - [[concepts/harness-commoditization]] — Complementary thesis from Amp/Thorsten Ball
-- [[concepts/agent-harness-comparison]] — Broader harness comparison landscape
+- [[comparisons/agent-harnesses]] — Broader harness comparison landscape
 
 ## References
 

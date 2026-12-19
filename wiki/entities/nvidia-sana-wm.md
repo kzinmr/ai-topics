@@ -80,7 +80,7 @@ SANA-WM achieves visual quality comparable to models 5× larger (LingBot-World, 
 
 - [[entities/nvidia]] — NVIDIA's AI ecosystem
 - [[concepts/world-model-taxonomy]] — World models in AI
-- [[concepts/diffusion]] — Diffusion model techniques
+- [[concepts/diffusion-language-models]] — Diffusion model techniques
 - [[concepts/video-generation]] — AI video generation
 - [[entities/nvidia-nemotron-labs-diffusion]] — NVIDIA's tri-mode language model
 
@@ -132,6 +132,6 @@ SANA-WM achieves visual quality comparable to models 5× larger (LingBot-World, 
 - [[concepts/gemini]] — Google's Gemini Omni (competing world model)
 - [[concepts/world-model]] — World models concept
 - [[concepts/video-generation]] — Video generation overview
-- [[concepts/diffusion]] — Diffusion model foundations
+- [[concepts/diffusion-language-models]] — Diffusion model foundations
 - [[concepts/mixture-of-experts]] — MoE architecture (related efficiency pattern)
 

@@ -167,4 +167,4 @@ Claude Code wraps every memory file read with an age warning in `<system-reminde
 - [[concepts/harness-engineering]]
 - [[concepts/model-harness-fit]]
 - [[concepts/claude-code/claude-md-rules]]
-- [[concepts/memory-systems]]
+- [[concepts/ai-memory-systems]]

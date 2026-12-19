@@ -22,7 +22,7 @@ sources:
 
 # Alex Imas
 
-**Alex Imas** is a behavioral economist and researcher specializing in the economic implications of Artificial General Intelligence (AGI). He serves as Director of AGI Economics at [[entities/google-deepmind|Google DeepMind]] and is a Professor of Economics at the University of Chicago Booth School of Business.
+**Alex Imas** is a behavioral economist and researcher specializing in the economic implications of Artificial General Intelligence (AGI). He serves as Director of AGI Economics at [[entities/deepmind|Google DeepMind]] and is a Professor of Economics at the University of Chicago Booth School of Business.
 
 ## Background
 

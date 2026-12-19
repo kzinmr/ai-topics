@@ -120,4 +120,4 @@ This query itself is a practical example: this Q&A cross-references the investme
 - [[concepts/cognition-ai-data-analyst]] — Design for turning Devin into a data analysis agent
 - [[comparisons/open-harness-vs-agent-framework]] — The essential difference between Open Harness and Agent Framework
 - [[concepts/harness-engineering/agent-harness]] — Agent Harness concept definition
-- [[concepts/agent-harness-comparison]] — 9-harness comparison portal
+- [[comparisons/agent-harnesses]] — 9-harness comparison portal

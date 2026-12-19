@@ -52,7 +52,7 @@ Generation quality remains comparable to a standard MoE model of the same size.
 
 ## Significance
 
-FoE represents a practical advance in distributed LLM inference. Its approach is complementary to existing techniques like [[concepts/speculative-decoding]], [[concepts/kv-cache]] optimization, and [[concepts/quantization]]. The architecture is particularly relevant for large-scale deployments of MoE models such as [[entities/deepseek]] V3/R1 and [[entities/mixtral]].
+FoE represents a practical advance in distributed LLM inference. Its approach is complementary to existing techniques like [[concepts/speculative-decoding]], [[concepts/kv-cache]] optimization, and [[concepts/model-quantization]]. The architecture is particularly relevant for large-scale deployments of MoE models such as [[entities/deepseek]] V3/R1 and [[entities/mixtral]].
 
 ## Related
 

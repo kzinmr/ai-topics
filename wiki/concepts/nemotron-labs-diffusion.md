@@ -61,9 +61,9 @@ This is one of the most significant inference architecture innovations in 2026. 
 
 ## Related Pages
 
-- [[concepts/diffusion]] — diffusion models in AI
+- [[concepts/diffusion-language-models]] — diffusion models in AI
 - [[entities/nvidia]] — NVIDIA company
 - [[concepts/inference]] — LLM inference optimization
 - [[concepts/transformer-architecture]] — transformer architecture
-- [[concepts/quantization]] — model quantization
+- [[concepts/model-quantization]] — model quantization
 - [[concepts/speculative-decoding]] — alternative inference speedup technique

@@ -81,6 +81,6 @@ Berryman also appeared on Vanishing Gradients Ep. 68 with Doug Turnbull, contrib
 
 - [[entities/john-berryman]] — Author entity page
 - [[concepts/harness-commoditization]] — Complementary thesis from Amp
-- [[concepts/agent-harness-comparison]] — Broader harness landscape
+- [[comparisons/agent-harnesses]] — Broader harness landscape
 - [[entities/hugo-bowne-anderson]] — Curated the reading list
 - [[entities/amp]] — The Coding Agent Is Dead author

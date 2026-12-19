@@ -76,6 +76,6 @@ The result demonstrates a specific AI advantage in mathematics: **bias-free expl
 ## Related
 
 - [[entities/openai|OpenAI]] — the company behind the model
-- [[concepts/reasoning|Reasoning]] — the capability demonstrated
+- [[concepts/reasoning-models|Reasoning]] — the capability demonstrated
 - [[concepts/mathematical-ai|AI in Mathematics]]
 - [[concepts/security-and-governance/ai-safety|AI Safety]] — implications for autonomous capability

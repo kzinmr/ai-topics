@@ -108,4 +108,4 @@ The product emphasizes "it lives in your texts" as the key UX insight — meetin
 - [[concepts/personal-ai]] — Personal AI assistants
 - [[concepts/context-engineering]] — Persistent memory in AI agents
 - [[concepts/ai-agents]] — AI agent systems
-- [[concepts/memory-systems]] — Memory architectures for AI
+- [[concepts/ai-memory-systems]] — Memory architectures for AI

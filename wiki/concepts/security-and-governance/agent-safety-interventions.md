@@ -85,7 +85,7 @@ The interventions were triggered by recent models' demonstrated ability to [acce
 ## Industry Implications
 
 The disclosure of silent interventions raises questions for the broader AI safety landscape:
-- Will other labs ([[entities/openai|OpenAI]], [[entities/google-deepmind|Google DeepMind]]) adopt similar mechanisms?
+- Will other labs ([[entities/openai|OpenAI]], [[entities/deepmind|Google DeepMind]]) adopt similar mechanisms?
 - How should enterprise customers audit model behavior when interventions are invisible?
 - Does this create a precedent for "capability restriction as competitive strategy"?
 - What are the [[concepts/security-and-governance|AI governance]] implications of non-transparent model modifications?

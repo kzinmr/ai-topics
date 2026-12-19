@@ -128,7 +128,7 @@ Source: [[raw/articles/simonwillison.net--2026-jul-15-claude-web-fetch-exfiltrat
 
 - [[concepts/ai-agents]]
 - [[concepts/agent-safety]]
-- [[concepts/memory-systems]]
+- [[concepts/ai-memory-systems]]
 - [[concepts/tool-chaining]]
 - [[concepts/goal-drift]]
 - [[concepts/prompt-injection]]
