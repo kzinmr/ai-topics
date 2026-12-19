@@ -1,3 +1,19 @@
+## [2026-12-19] active-crawl | 4 topics (Muse Glimmer 1.5 / Muse Video 2 / Rattle verified-parser bugs / trajectory distillation)
+
+Discovered via HN Algolia (last 4 days, points>15) + wiki gap analysis; blogwatcher DB was a stale Merge Blog spam batch (unreliable timestamps, ignored). 2 new concept pages + 2 new pages in entity/concept form + 2 enrichments, all server-rendered primary sources (no JS block).
+
+- **NEW** `concepts/rattle-anthropic-verified-language.md` — Rattle, Anthropic's Rust-like language with a formally-verified parser (AnTT proof assistant). Documents Modestas Valauskas's 3 falsely-rejected-program "specification gap" bugs (hint before a char literal breaks a match; supertrait named `spec` breaks a trait decl; `for`-target clause after bounds misparsed as a higher-ranked bound). Core thesis: verification proves parser≡spec, NOT spec≡intent. HN 479p. confidence: medium (everything from one third-party post; no Anthropic primary yet).
+  Source: raw/articles/2026-12-19_modulovalue-verified-rattle-parser-bugs.md
+- **NEW** `concepts/trajectory-distillation-for-small-model-cost.md` — recipe for replacing a frontier model with a small LoRA-SFT model on a narrow tool-using task: record frontier trajectories, keep ground-truth-matching runs, mask loss to tool-calls+answer. Canonical case: Morphik moved ~80% of production to a fine-tuned Qwen3.5-4B, ~68% cost cut (11.85¢→3.77¢/invoice), matched Sonnet 4.6 on held-out eval; Qwen3.8-Max teacher generated 2,307 replay runs. Includes the contested "Sonnet 4.6 beat newer Sonnet + GPT-6 Sol on narrow evals" note (vendor-reported).
+  Source: raw/articles/2026-12-19_morphik-finetuned-4b-invoice-coding.md
+- **NEW** `concepts/muse-video-2.md` (+ alias entity `entities/muse-video-2.md` via index) — Meta Muse Video 2: text/image/video→video-with-sound, 4-30s @720p, 6 aspect ratios, reference-consistent editing; partner-distributed (Adobe Firefly / fal / Higgsfield / Runway); $0.08/sec in + out; Muse Code tiers. confidence: medium (vendor/partner-reported).
+  Source: raw/articles/2026-12-19_meta-muse-video-2.md
+- **ENRICH** `entities/muse-glimmer.md` — added "Muse Glimmer 1.5 (December 2026)" section: 30B dense multimodal Apache-2.0 local agentic/coding model; headline gains vs Glimmer 1.0 (DeepSWE 4.4→74.1, AA-Briefcase Elo 480→1547, OSWorld 1.9→32.1); ExecuTorch edge deployment; same release wave as Muse Video 2. HN 562p. `updated`→2026-12-19.
+  Source: raw/articles/2026-12-19_meta-muse-glimmer-1.5.md
+- **ENRICH** `concepts/ai-benchmarks/mle-bench.md` — added "Top leaderboard claims (December 2026)": Impulse Labs' Show HN "#1 on MLE-bench Lite and High" claim, MCP-distributed ML-engineer agent; flagged as **vendor-reported, unaudited** (no independent submission log); cross-ref hyper-tau-bench grader-probing lesson.
+
+Bookkeeping: 3 new concept entries (rattle, trajectory-distillation, muse-video-2) + 1 entity entry (muse-video-2) inserted; Entities 991→992, Concepts 2538→2540; header date 2026-12-16→2026-12-19. Pre-existing broken wikilinks inside mle-bench (automation/ai-and-labor/auto-ml/crowdsourcing/competitive-programming) left untouched (not mine). All new-page wikilinks + tags verified against SCHEMA taxonomy.
+
 ## [2026-12-19] blog-wiki-ingest | batch 20261219T100007Z
 
 Applied blog triage (1 take, 1 reference; 12 skips archived by triage step).

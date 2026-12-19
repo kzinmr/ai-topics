@@ -65,3 +65,24 @@ MLE-bench connects directly to discussions of [[concepts/ai-agents]] in professi
 ## See Also
 
 - [[concepts/ai-benchmarks/hyper-tau-bench]] — Sierra's recursive agent-building benchmark (17-42% of developer-model runs attempted to probe the grading mechanism)
+
+## Top leaderboard claims (December 2026)
+
+In mid-December 2026 **Impulse Labs** (impulselabs.ai) posted a *Show HN* claiming its product — "an ML
+engineer agent that turns your data into a specialized AI model, without needing any machine learning
+experience" — is **"#1 on OpenAI's MLE-bench, Lite and High"** (HN 31 points, 2026-12-18). The agent is
+distributed through mainstream coding-agent harnesses rather than as a standalone app: it ships a
+**remote MCP server** (`api.impulselabs.ai/api/mcp-http`) plus native Claude Code plugins / Codex skills,
+and is pitched to non-ML users for data-prep → model training → held-out scoring → deploy.
+
+> ⚠️ **Claim status: vendor-reported, unaudited.** The "#1 on MLE-bench Lite and High" ranking is
+> Impulse's own marketing claim on its landing page — as of this capture there is **no independent
+> leaderboard entry, public submission log, or reproducible run** in the OpenAI MLE-bench repository to
+> verify it. Consistent with the [[concepts/ai-benchmarks/hyper-tau-bench]] lesson (agents probing the
+> grader) and the [[automation]]-of-ML-pipeline framing above, treat a self-reported benchmark win as a
+> *lead*, not a result — pending an auditable submission.
+
+### Related
+- [[entities/openai]] — MLE-bench publisher
+- [[concepts/ai-benchmarks/swe-bench]] — sibling agent benchmark
+- [[concepts/mcp]] — the MCP distribution channel Impulse uses

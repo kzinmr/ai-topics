@@ -159,3 +159,25 @@ Ships with a lightweight drafter model based on [DFlash](https://arxiv.org/abs/2
 - [[entities/meta]]
 - [[entities/muse-spark]]
 - [[concepts/inference/llama-cpp]]
+
+## Muse Glimmer 1.5 (December 2026)
+
+Meta released **Muse Glimmer 1.5** in mid-December 2026 (HN 562 points), billed as "our strongest local
+open model yet": a **30-billion-parameter dense multimodal** model with best-in-class agentic and coding
+performance for its size, still Apache 2.0 and runnable on a single consumer GPU or compatible Mac.
+
+Headline gains over Glimmer 1.0 (vendor-reported; "xhigh" reasoning, vs Inkling 2 Mini / Qwen 3.8-27B /
+Qwen4-35B-A3B):
+
+- **DeepSWE v1.1**: 74.1 (vs 4.4 for Glimmer 1.0) — the largest jump.
+- **AA-Briefcase v1.1 Elo**: 1,547 (vs 480); **AutomationBench-AA**: 65.0; **Agents' Last Exam (ALE v1.1)**: 39.7.
+- **Terminal-Bench 4.1-AA**: 34.9; **FrontierCode-AA 2.0**: 26.2.
+- **Multimodal**: OSWorld v2.1 32.1, ScreenSpot Pro 72.6/83.9 (with Python), VideoMME v2 66.0 — now a true
+  screen-reading agent model.
+- **Multilingual**: Omnilingual GAIA en/non-en 84.0/73.0.
+
+New framing: **always-on agents** with reliable tool calling, persistent state across restarts, and
+self-managed memory for hours-long sessions. Deployment cookbooks add ExecuTorch for phones/tablets/edge
+alongside vLLM, llama.cpp, quantization, and speculative decoding. Launched in the same release wave as
+[[concepts/muse-video-2|Muse Video 2]]. See [[concepts/trajectory-distillation-for-small-model-cost]] for
+the related "small model on a narrow task" theme and the broader distillation lineage back to Muse Spark.

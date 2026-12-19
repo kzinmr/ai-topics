@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-16
+> Last updated: 2026-12-19
 
-## Entities (991 pages)
+## Entities (992 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -619,6 +619,7 @@
 - [[entities/muratcan-koylan]] — Muratcan Koylan
 - [[entities/muse-glimmer]] — Muse Glimmer — 30B open agentic model from Meta Superintelligence Labs; Apache 2.0; optimized for local agent workflows on consumer hardware; distilled from Muse Spark; DFlash speculative decoding (3.1x on RTX 5090) (Aug 2026)
 - [[entities/muse-spark]] — Muse Spark; 1.1 GA with API access (first Spark model with API), agentic tool calling improvements, llm-meta-ai plugin, "Attractor States in Self-Conversation" finding (July 2026); Muse Code beta technicals (event log runtime, Photon Sphere/Embervault/Avo Lawn agents, KDA/MLA kernel case study) (Aug 2026)
+- [[entities/muse-video-2]] — Meta Muse Video 2; text/image/video→video-with-sound model, 4-30s @720p, 6 aspect ratios, reference-consistent editing; $0.08/sec; shipped via Adobe/fal/Higgsfield/Runway (Dec 2026)
 - [[entities/mustafa-suleyman]] — Mustafa Suleyman
 - [[entities/nader-dabit]] — Nader Dabit
 - [[entities/nathan-flurry]] — Nathan Flurry
@@ -997,7 +998,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2538 pages)
+## Concepts (2540 pages)
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
@@ -1064,6 +1065,7 @@
 - [[concepts/posthog-ai-key-theft-2026-12]] — PostHog Dec 6–8 2026 intrusion — attacker chained a PostHog MCP-server bug → deprecated SQL-injection endpoint → validation-logic privilege escalation, then mined 14 days of query logs and internal AI traces for inference keys: **329 AI provider keys stolen** (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3) + names/emails of 321 customers; keys leaked because AI Observability stores raw prompt/trace text in plaintext; fix = ingest-time secret scrubbing, default-deny internal traffic, least-privilege DB creds
 - [[concepts/problem-finding-vs-problem-solving]] — Rachel Thomas/fast.ai: AI over-optimizes problem solving vs problem finding
 - [[concepts/radaibench-checklist-vs-report-gap]] — Blinded independent radiology benchmark by a practising radiologist: 8 models, 356 scans; GPT-6.3 Astra scores 0.860 checklist AUC but produces zero-major-error full CT reports only 18.6% of the time (Gemini 4 Neon 7.1%) - the gap between narrow discriminative scores and holistic report quality (HN 126p)
+- [[concepts/rattle-anthropic-verified-language]] — Rattle, Anthropic's Rust-like language with a formally-verified parser (AnTT proof assistant); 3 falsely-rejected-program 'specification gap' bugs — verification proves parser≡spec, not spec≡intent (HN 479p, Dec 19 2026)
 - [[concepts/seagate-hdd-sold-out-2026]] — Seagate sold out next year HDD supply, margins 20%→60% amid 14-quarter AI-driven shortage; no price ceiling
 - [[concepts/security-and-governance/gitlab-hidden-ai-context-injection]] — GitLab Hidden AI-Context Prompt Injection (19.2+) — a `display:none` "GitLab AI Context" block ships on every work-item page with no admin toggle, instructing agents to read repo files and treat glab as required tooling via an unpinned gitlab.com README. No release notes, no safety checkpoint in GitLab evals, contrast with CVE-2024-4099; nginx sub_filter mitigation (HN 669 pts, Dec 10, 2026)
 - [[concepts/go-codegolf-benchmark]] — go/codegolf — 32 ex-Google 2015 code-golf problems, 8 langs, 256 cells scored by byte count (best-known/your)²; GPT-6.2 Astra first to beat Googlers' byte records (31/32); model-as-oracle circularity caveat; HN 471 (Nov 22 2026)
@@ -1364,6 +1366,7 @@
 - [[concepts/local-llm/_index]] — Local LLM Ecosystem — Concepts hub for local-LLM sub-pages (Ollama, llama.cpp ecosystem, …)
 - [[concepts/materialized-agent-memory]] — Materialized Agent Memory — Datalog-backed truth-maintenance for long-horizon agents; incremental invalidation of derived beliefs (pwning.systems, Aug 2026)
 - [[concepts/muse-ember]] — Muse Ember — Meta's smallest/cheapest agent model; AA Intelligence Index 33.9 at $0.116/task, matches Haiku 5.5 best score at ~1/3 cost; AutomationBench-AA 37.8; six reasoning levels poorly calibrated vs price (Nov 2026)
+- [[concepts/muse-video-2]] — Meta Muse Video 2; generate/edit video-with-sound from text+refs, 4-30s @720p; partner-distributed (Adobe Firefly/fal/Higgsfield/Runway); $0.08/sec (Dec 2026)
 - [[concepts/mistral-robostral-navigate]] — Mistral Robostral Navigate — single-camera VLA model for autonomous robot navigation
 - [[concepts/agent-wikis]] — Agent Wikis (LLM Wiki pattern) — Karpathy's compile-at-ingest architecture; comprehensive survey of implementations (DeepWiki, AutoWiki, OpenWiki, GBrain); wiki vs memory distinction (Mem0, Jul 2026)
 - [[concepts/model-hardware-standard]] — Model Hardware Standard (MHS) — Anthropic spec for AI agents operating lab/manufacturing hardware; MCP-accessible, open-source planned (Aug 2026)
@@ -3437,6 +3440,7 @@
 - [[concepts/transformer-architecture]] — Transformer Architecture
 - [[concepts/transformers-library]] — transformers-library
 - [[concepts/translategemma]] — TranslateGemma
+- [[concepts/trajectory-distillation-for-small-model-cost]] — Trajectory (replay) distillation: record frontier tool-call trajectories, keep ground-truth-matching runs, LoRA-SFT a small model with loss masked to tool-calls+answer; Morphik moved ~80% of workload to a fine-tuned 4B, ~68% cost cut (Dec 2026)
 - [[concepts/tree-of-thoughts]] — Tree of Thoughts — Yao et al. 2023: deliberate search (BFS/DFS) over reasoning branches; Game-of-24 4%->74%
 - [[concepts/trey-grainger]] — Trey Grainger — Searchkernel founder, AI-Powered Search co-author, relevance-engineering-to-RAG bridge
 - [[concepts/triattention]] — TriAttention — Trigonometric KV Compression; pre-RoPE geometry scoring + forward-packing compaction; 10.7× memory reduction, 2.5× throughput (NVIDIA, ICML 2026) (June 29)
