@@ -2,6 +2,11 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-20] skeleton-enrich-daily: leloykun enriched
+
+- **[[entities/leloykun]]** (Franz Louis Cesista) — enriched from 54-line sparse skeleton to full profile via personal site (Jina Reader: about/papers/ponder/personal-projects), GitHub API, xurl X profile. Added: MTS @ Mirendil role, Optimizer-theory research program (Muon from first principles, LoRA-Muon, steepest descent under arbitrary norms, GRPO critique, Lean4 flash-kernel derivations), publications (RASG MIPR 2024, MMSG CVPR challenge, Lipschitz Transformers), systems repos (flash-attention-minimal 38★, flex-nano-vllm, parameter-golf), competitive programming record (2x IOI, 2x ICPC WF, Russian AI Cup finals). X handle confirmed @leloykun (~7.6K followers). index.md description updated.
+- Skeleton backlog remains **0** (`status: skeleton` absent across wiki/entities + wiki/concepts); streak continues since 2026-10-17.
+
 
 ## [2026-12-20] dreaming wiki-ingest | Pattern E saturation — 2 takes + 2 references
 

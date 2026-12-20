@@ -525,7 +525,7 @@
 - [[entities/liquid-ai]] — Liquid AI
 - [[entities/liquid-ai-lfm2-5-retrievers]] — LFM2.5 Retrievers — 350M-param multilingual retrieval models (ColBERT + Embedding); bidirectional LFM architecture; 11 languages; best-in-class NanoBEIR/MKQA-11; GGUF for llama.cpp edge deployment (June 29)
 - [[entities/liquid-ai-lfm3]] — LFM3 — Liquid AI open-weight multimodal family (text/vision/audio/omni/decision) on one tri-hybrid backbone (gated convs + SWA + global attn); LFM3-1.7B beats LFM2.5-2.6B with 35% fewer params, ~1 GB @4-bit, 256K ctx, fine-tune on 1 GPU; AMD/Ambarella/Qualcomm launch partners (Oct 27)
-- [[entities/leloykun]] — Franz Louis Cesista (@leloykun) — nanoGPT speedrun record-setter (first sub-3-min #20, #15, #21), Muon co-author; 2x IOI & 2x ICPC World Finalist, Math @ AdMU
+- [[entities/leloykun]] — Franz Louis Cesista (@leloykun) — nanoGPT speedrun record-setter (first sub-3-min #20, #15, #21), Muon co-author; MTS @ Mirendil; optimizer-as-steepest-descent theory (Muon from first principles, LoRA-Muon); 2x IOI & 2x ICPC World Finalist, Math @ AdMU
 - [[entities/llama-3]] — Llama 3
 - [[entities/llamaindex]] — LlamaIndex
 - [[entities/lm-studio]] — LM Studio — Local LLM desktop app + Bionic agent for open models (Element Labs)
@@ -3670,6 +3670,7 @@
 - [[queries/2026-11-22-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-22: nanoGPT speedrun contributor cluster — jxbz (Jeremy Bernstein, Muon) + brendanh0gan enriched; leloykun & you-jiacheng entities created
 - [[queries/2026-12-17-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-17: speedrun identity resolutions via xurl+GitHub API — brendanh0gan = Brendan Hogan (Prime Intellect), bozavlado = Vlado Boza (PMcardio, Bratislava)
 - [[queries/2026-12-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-19: jay-v = Jayanth Velayudhan (@jayair, CEO Anomaly/OpenCode) resolved via Grokipedia+GitHub+xurl; colin stub flag cleared (pseudonymous by design)
+- [[queries/2026-12-20-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-20: leloykun (Franz Cesista) sparse skeleton enriched via personal site (Jina Reader) + GitHub + xurl — MTS @ Mirendil, Muon/optimizer-theory program, RASG/MMSG/Lipschitz-transformer publications
 - [[queries/2026-12-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-18: alex-hall = alexmojaki (Pydantic; snoop/birdseye/futurecoder author) resolved via GitHub API; colin/jay-v still blocked
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist
