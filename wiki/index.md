@@ -1799,7 +1799,7 @@
 - [[concepts/chicago]] — Chicago
 - [[concepts/chief-of-staff-agent-patterns]] — Analyze the budget impact of a proposed action
 - [[concepts/china-agentic-coding-sprint]] — China Agentic Coding Sprint
-- [[concepts/china-datacenter-buildout]] — China Datacenter Buildout — SemiAnalysis Sept 2026 site visit: Envision's 800MW "China's Stargate" Galaxy campus (Ulanqab), 120MW in <1yr at 1/5 US cost, SGLS self-supplied wind power, live 5MW SST 800V DC pilot, chiller-less cooling; $0.055/kWh, 25GW announced in Inner Mongolia (Nov 2026)
+- [[concepts/china-datacenter-buildout]] — China Datacenter Buildout — SemiAnalysis Inner Mongolia reports (Nov 2026 site visit + Dec 2026 part two): Envision's 800MW "China's Stargate" Galaxy campus, SGLS/SST 800V DC pilot, chiller-less cooling; $0.055/kWh; **~34GW committed in Inner Mongolia** (Ulanqab 25GW / Horinger 9GW), live capacity to triple 2026→2028, power connections the 2027 constraint (Dec 2026)
 - [[concepts/china-openclaw-agentic-boom]] — China OpenClaw Agentic AI Boom (2026)
 - [[concepts/chip-huyen-chipro]] — Chip Huyen (@chipro) — concept hub for her ideas: AI Engineering discipline, evals-first LLM apps, RLHF explainers, data-centric ML (bio on [[entities/chip-huyen]])
 - [[concepts/chokepoint-capitalism]] — chokepoint-capitalism

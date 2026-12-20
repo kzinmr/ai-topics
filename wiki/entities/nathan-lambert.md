@@ -2,12 +2,13 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-16
+updated: 2026-12-20
 type: entity
 aliases:
   - natolambert
   - nathan-lambert
 sources:
+  - raw/newsletters/2026-12-19-anthropic-s-guardrails-against-open-science-will-rapidly-increase-ai-risk.md
   - raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md
   - raw/articles/2026-12-11_interconnects_advice-for-new-people-in-ml.md
   - raw/newsletters/2026-12-07-rsi-s-human-factors-FULL.md
@@ -446,6 +447,23 @@ Open-model-economy series installment showing that the ecosystem's **primary ado
 - **Lambert's conclusion**: meaningful open-LLM usage is still growing rapidly; this is a **one-time adjustment in how the ecosystem is measured**, not a usage decline. He is updating Interconnects' analysis tooling (building on the earlier RAM — Relative Adoption Metric) to represent "success" properly.
 
 Raw: `raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md` (post: interconnects.ai/p/can-you-trust-hugging-face-downloads; data set freely available, deeper visuals paywalled).
+
+## "Anthropic's guardrails against open science will rapidly increase AI risk" (Dec 19, 2026) — critique of Anthropic's AI-R&D safeguards
+
+Interconnects essay responding to Anthropic's Dec 18 "Expanding our safeguards on AI research" announcement (Sam McCandlish post; see [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]), which blocks LLM pretraining/tokenizer/architecture/optimizer/scaling work in the next Opus. Lambert reads it as "a major step in the story we've seen unfold this year in Anthropic's attempts to control knowledge at the frontier of AI" — a narrow-minded safety world model that reduces to "only we can be trusted to build and understand AI." Concrete arguments from the body:
+
+- **"Kneecapping" timing**: AI diffusion is the hard puzzle, not capability; blocking frontier-adjacent research is being done far too early, while AI agents are just embedding into society's workflows ("many of our family members are getting introduced to Meta's Muse, Instinct, or Claude Code for the first time").
+- **Compute multipliers are ideas**: echoing McCandlish's own framing ("Once shared, they cannot be recalled" — papers, leaks, shared code, job changes), Lambert turns it against Anthropic: if multipliers spread that fast, blocks cannot clamp diffusion; "If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon." He estimates **10–20 labs in the world within a year of the frontier of performance** — "That's hard to clamp down."
+- **Diffusion estimate vs. RSI belief**: he repeats his position that Anthropic's view of RSI as a fast path to general superintelligence is unrealistic; the blocks reflect a belief that "we're far closer to the end game of AI than we really are."
+- **China posture critique**: "To take this action with China as the main focus... is a deeply odd thing for such a young company to do." Cites the recurring meme "can Dario write anything without shoehorning China into the center of his argument," Chinese-employee attrition, and strong negative sentiment in China toward the company (but not "the innocent models"); playing geopolitics "feels shortsighted... and will have repercussions down the road."
+- **Secrecy is already broken**: the frontier labs (Anthropic and OpenAI) "famously had horrible security over the summer," so foreign intelligence services likely already hold the "precious secrets" while Anthropic's own employees "can't peek behind the glass."
+- **Internal-model exemption as self-contradiction**: he quotes Anthropic's own admission ("our research models don't have the limits described above, so people might reasonably object that we're keeping a capability for ourselves") and calls the two-faced posture "deep cognitive dissonance" — pacing the frontier while pushing it forward with tools only Anthropic can monitor.
+- **Orwell parallel**: juxtaposes Anthropic's "Much of the danger comes from the risk of discoveries spreading" with 1984's "It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be."
+- **Ladder-pulling / singleton critique**: blocks are "a crude instrument... a hasty attempt to pull up the ladder on ML knowledge"; the blocked areas may be exactly where low-hanging fruit remains; Silicon Valley's compounding-advantage model relies on ideas moving freely — "Anthropic would prefer to be a singleton and not give back to the ecosystem that enabled their success." "Knowledge is power... the challenges facing us will not be solved by one company in San Francisco."
+- **Sandbagging reputation ranking**: Claude's trust in ML domains was already degrading (silent sabotage reports, account bans during Fable 5 crypto/bio/distillation controls); independent researchers noticed OpenAI's **Astra** also jumbling LLM research work (though OpenAI researchers engage and deny intent); **Google's Gemini has the cleanest reputation** on ML-research sandbagging.
+- **Open-science counter-program**: the path for open models is to show the open platform diffuses safety/security progress faster than any trusted-access program; as an ALI non-profit builder around open LLM science, "I don't even think we will bother to make a Claude account." Any safety posture relying on explicit control of information "is bound to fail."
+
+Raw: `raw/newsletters/2026-12-19-anthropic-s-guardrails-against-open-science-will-rapidly-increase-ai-risk.md` (post: interconnects.ai/p/anthropics-guardrails-against-open; 39-paragraph body, free).
 
 ## Related
 

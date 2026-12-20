@@ -3,7 +3,7 @@ title: Andriy Burkov
 type: entity
 handle: "@andriy-burkov"
 created: 2026-04-10
-updated: 2026-12-04
+updated: 2026-12-20
 tags:
   - person
   - model
@@ -129,6 +129,12 @@ Burkov's Substack archives contain 140+ weekly issues covering ML education, AI 
 Curated issue whose standout curation was the **Vercel AI Gateway Production Index (November 2026)** — decision models at 26% of gateway requests for 0.53% of spend, TypeSafe AI's Jev dominating decision traffic, Anthropic winning new teams 2:1 — which the wiki ingested as a dedicated page: [[concepts/ai-gateway-production-index]]. Other items: uncertainty in ML (chrhenning), AI-changing data science interviews, "Don't let Claude Code design your LLM judges" (Decoding AI), Epoch's Inference Performance Index, AWS's four-layer context engineering for production agents (Deep Insight), Google open agent infrastructure, and a Bottou (2016) optimization retrospective.
 
 Source: https://aiweekly.substack.com/p/true-positive-weekly-187-d39 · raw: raw/newsletters/2026-12-03-true-positive-weekly-187.md
+
+### ChapterPal classic-book restoration side project (Dec 2026)
+
+Beyond the newsletter, Burkov is restoring classic computer-science texts for his **ChapterPal** collection. First release: a 2026 edition of **"A Byte of Python" by Swaroop C H**, now on Amazon as paperback/Kindle (announced in AI Weekly, Dec 19, 2026; 3-paragraph post, non-AI content — recorded here as curator activity only, not a wiki article). He has stated he will continue restoring more classics.
+
+Source: raw/newsletters/2026-12-19-my-first-restored-book-a-byte-of-python-by-swaroop-c-h.md
 
 ## Related People
 

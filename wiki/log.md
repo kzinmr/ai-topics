@@ -1,3 +1,13 @@
+## [2026-12-20] newsletter-wiki-ingest | run 20261220T101033Z (2 takes, 1 reference)
+
+Pre-run reported a triage-output parse failure; checkpoint `triage_latest.json` (run_id 20261220T101033Z) was valid — proceeded from it (known false-alarm pattern). Both take bodies re-fetched via Substack HTML article extraction (raw digests were link-lists only); full bodies saved as `raw/newsletters/2026-12-19-interconnects-lambert-anthropic-guardrails-full.md` (39 paras) and `raw/newsletters/2026-12-20-semianalysis-china-west-texas-inner-mongolia-34gw-full.md` (55 paras).
+
+- **take 1**: `entities/nathan-lambert.md` — new Dec 19, 2026 section on his Interconnects critique of Anthropic's AI-R&D safeguards (compute-multiplier-is-ideas, 10-20 labs within a year of frontier, China-posture critique, summer security breaches, internal-model exemption contradiction, Orwell parallel, sandbagging ranking Claude worst / Gemini cleanest). `concepts/anthropic-ai-rd-safeguards-pretraining-blocks.md` gained a "Nathan Lambert's critique" section + cross-links (note: one patch clobbered the HN reaction paragraph mid-edit; restored same session).
+- **take 2**: `concepts/china-datacenter-buildout.md` — major Dec 2026 update from SemiAnalysis part-two report: 34GW committed Inner Mongolia (Ulanqab 25GW commit/2GW built, Horinger 9GW/76% util), delivery breakdown, live capacity x3 by 2028, $0.055/kWh economics, Mengxi grid, 2.1ms fiber to Beijing, 228m Jinshan cooling tower, Zhenwu M890 supernode, world-first 10k Ascend 950DT cluster, SGLS/DDG power buildout, 2027 tight year.
+- **reference**: `entities/andriy-burkov.md` — ChapterPal "A Byte of Python" restoration recorded as curator activity.
+
+Skips (76) were archived by the triage stage (commit 782c11f53). index.md china-datacenter-buildout blurb refreshed.
+
 ## [2026-12-20] blog-ingest | unsaved recovery — 6 AI-relevant articles
 
 Recovered 6 articles that failed the main blog-ingest batch scrape (blog-ingest run 20261220T100035Z):
