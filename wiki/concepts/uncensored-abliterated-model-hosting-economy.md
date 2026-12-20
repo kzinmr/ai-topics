@@ -41,6 +41,10 @@ This is the **market/commercial manifestation of abliteration**, complementing t
 - **Provenance & integrity**: who verifies that an "abliterated" endpoint is actually the claimed base model minus refusals, and not a weaker/safed model marketed as uncensored? (Connects to the exposed-inference-plane concerns in [[concepts/llm-honeypot-network-findings]].)
 - **Quality vs. refusal tradeoff**: abliteration degrades capability to varying degrees; are these cheap endpoints worth it, or are the guardrails load-bearing for many tasks?
 
+## Dec 20 update: backlash tailwind + provider trust caveats
+
+The DeepSeek V4.1 Flash 1214 listing re-hit the HN front page on Dec 20 (450 pts) two days after its first spike, riding the Anthropic backlash wave ([[concepts/dumpclaude-cancel-claude-campaign]]) — refusal fatigue and API-price resentment are both visible demand drivers in the thread. Two trust caveats surfaced in comments: (1) compute.cheap **does not run inference itself** — it routes to sub-processor partners whose retention behavior it does not guarantee ("zero data retention at the gateway" only), per reissbaker reading the privacy fine print; (2) commenters warn cheap uncensored providers are a known vector for data trawling and leaked API-key harvesting. Privacy-maximalist alternatives mentioned: nano-gpt.com (Monero, .onion endpoint, passkey signup). The market's growth is therefore coupled to an unresolved trust problem the tier itself has not solved. Source: raw/articles/2026-12-20_computecheap-deepseek-v41-flash-uncensored-market.md; HN https://news.ycombinator.com/item?id=50972876.
+
 ## Sources
 
 - Raw: [[raw/articles/2026-12-20_compute-cheap-deepseek-v4-1-flash-uncensored]]

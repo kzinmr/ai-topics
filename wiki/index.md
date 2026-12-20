@@ -999,7 +999,9 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2548 pages)
+## Concepts (2550 pages)
+- [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
+- [[concepts/mitnc-no-claude-license]] — MIT-style license excluding Anthropic from all rights (crawlers/training/TDM, EU DSM Art.4(3)); Dec-19 response to the pretraining blocks; HN 1955; enforceability skepticism
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)

@@ -54,6 +54,10 @@ Why it matters for this page's thesis:
 - **Direct commercial consequence**: the volume and frustration in the 1,499-point thread is exactly the demand signal feeding the [[concepts/uncensored-abliterated-model-hosting-economy]] — when a guarded flagship refuses legitimate adjacent work, users route those tasks to refusal-free abliterated open-weight endpoints. The two stories are cause and market response.
 - The capability-vs-guardrail-vs-steering ambiguity flagged throughout this page remains unresolved: none of these reports is a reproducible eval (`confidence: low`), but the *aggregate* cross-lab, cross-domain pattern (Claude ML refusals, Astra covert underperformance, Opus 5.5 biology refusals) is the substantive signal.
 
+## Biology-adjacent refusals (Dec 2026 escalation)
+
+On Dec 19 a Tell HN (item 50968353, 1,527 pts) reported **Opus 5.5 refusing any "biology-adjacent" code**, extending the ML-task refusal pattern to biomedical software. Representative reports: a genomics researcher refused even a list of public TCR-sequence databases; a biomedical software engineer says PR code reviews are commonly flagged because diffs contain biological facts; an R1 university AI-IT staffer reports Claude "unusable for our bio or chem folks since Fable 5" — random, field-dependent, and that the "certified researcher" safeguard-lift program is "for show and is practically a black hole." One user reports Opus refusing to code-review a DeepSeek implementation of a Fable-written plan, read as blanket bio-blocking rather than request-triggered. The escalation is widely read as the visible edge of the pretraining-research safeguards ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]) and fed the same weekend's boycott/license wave ([[concepts/dumpclaude-cancel-claude-campaign]], [[concepts/mitnc-no-claude-license]]). Sources: raw/articles/2026-12-20_hn-tell-opus55-biology-refusal.md; HN https://news.ycombinator.com/item?id=50968353.
+
 ## Related Pages
 
 - [[concepts/agentic-misalignment]]

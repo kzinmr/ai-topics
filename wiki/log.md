@@ -1,3 +1,13 @@
+# Wiki Log
+
+## [2026-12-20] trending-topics run
+
+- New concepts: mitnc-no-claude-license (MITNC-1.0 anti-Anthropic license, HN 1955), dumpclaude-cancel-claude-campaign (boycott ledger + Dec 19-20 backlash cluster incl. Mark K 2522p, Declaude, Fuck Dario)
+- Appends: anthropic-ai-rd-safeguards-pretraining-blocks (weekend backlash escalation incl. NPR former-employee filings + Opus 5.5 bio refusals), claude-ml-task-refusal-reports (biology-adjacent refusal escalation, HN 1527), uncensored-abliterated-model-hosting-economy (Dec-20 resurfacing + sub-processor trust caveats), entities/yann-lecun (It's Time to Declaude)
+- Raw: 7 files (mitnc README+HN, lukasschwab dont-pay-claude, NPR winning-over-safety, Tell HN bio refusals, dumpclaude, mark-K thread, compute.cheap uncensored market)
+- SCHEMA: minted scientific-freedom (Domain Concepts)
+- Index: Concepts 2548 -> 2550
+
 ## [2026-12-20] active-crawl | 4 topics (3 new + 1 enrich) — inference economics, code-graph token cost, agent SSH policy, abliteration market
 
 HN Algolia `search_by_date` was the primary discovery source (blogwatcher `is_read=0` recency window was again flooded by ~60 Merge Blog SEO junk posts with bad `published_date` — ignored per standing rule). All 4 topics confirmed FULL gaps via `ls`+index+log dedup. 4 raws saved to `wiki/raw/articles/` (compute.cheap JS-gated → HN-thread reconstruction added, confidence low).
@@ -28,7 +38,6 @@ Recovered 6 articles that failed the main blog-ingest batch scrape (blog-ingest 
 
 All saved to `wiki/raw/articles/` with standard frontmatter + `md5(url)[:8]` filenames. LWN "Stable kernels for Saturday" left as paywall/errata leave-it. Checkpoints (latest.json + archive) moved these from `unsaved_articles` (7→1) to `saved_articles` (13→19) with `supplemental.recovered` recorded. Daily scan report at `inbox/rss-scans/daily-scan-2026-12-20.md`.
 
-# Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
 

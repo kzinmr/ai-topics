@@ -3,7 +3,7 @@ title: "Yann LeCun"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-11-25
+updated: 2026-12-20
 type: entity
 ---
 
@@ -126,6 +126,10 @@ Caveat: the linked primary is an X post; the HN thread is the durable record of 
 reception, and the quoted sentence is LeCun's characterization of Amodei's incentives, not a
 finding. Source:
 raw/articles/2026-11-25_gpt62-astra-sol_launch-coverage.md (HN 50615308).
+
+## "It's Time to Declaude" (Dec 19, 2026)
+
+LeCun posted **"It's Time to Declaude"** on X (Dec 19, HN 50968602, 181 pts), joining the weekend's coordinated backlash to Anthropic's pretraining-research safeguards ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]). It extends his Nov 23 "Dario is hyping the dangers so OSS models are illegal" argument into an explicit call to leave Claude, landing alongside the Dump Claude campaign ([[concepts/dumpclaude-cancel-claude-campaign]]) and the MITNC license ([[concepts/mitnc-no-claude-license]]). Source: raw/articles/2026-12-20_hn-markk-anthropic-threat-scientific-freedom.md (HN cluster); HN https://news.ycombinator.com/item?id=50968602.
 
 ## See Also
 
