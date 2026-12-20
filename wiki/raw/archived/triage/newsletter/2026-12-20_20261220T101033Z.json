@@ -1,0 +1,32 @@
+{
+  "archived_at": "2026-12-20T10:37:29.417832+00:00",
+  "triage_run_id": "20261220T101033Z",
+  "source": "newsletter",
+  "summary_ja": "4通のニュースレターを判定。take 2件：(1) Nathan Lambert/Interconnects によるAnthropic 12/18「AI研究セーフガード」への原典的批評（本文39段落、compute-multiplier・10-20 labs・対中国批判・security事故の反論は既存wiki未収録→entities/nathan-lambert.md追記）、(2) SemiAnalysis「China's West Texas」34GW内モンゴルレポート（34GW/25GW commit・納品内訳・$0.055/kWh・Zhenwu M890等、既存 concepts/china-datacenter-buildout.md の11月版数値を大幅更新）。reference 1件：AI WeeklyのA Byte of Python復刻告知（非AI）。skip 1件：Amazon Ergo「open」beehiiv digest（全CFブロック・inbox不在、Ergoは concepts/amazon-ergo.md で既カバー）。加えてSubstack/beehiiv UI系リンクを一括skip。",
+  "decisions": [
+    {
+      "item_id": "<20261219162638.3.ec50aff33fea1e29@mg-d1.substack.com>-3",
+      "source": "newsletter",
+      "source_name": "My first restored book: A Byte of Python by Swaroop C H",
+      "title": "My first restored book: A Byte of Python by Swaroop C H (AI Weekly / Andriy Burkov)",
+      "url": "https://open.substack.com/pub/aiweekly/p/my-first-restored-book-a-byte-of",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-19-my-first-restored-book-a-byte-of-python-by-swaroop-c-h.md",
+      "recommended_action": "reference",
+      "reason_ja": "[*] AI Weekly（@aiweekly = Andriy BurkovのTrue Positive Weekly、pub 61455）は週次リンクダイジェストで本文3段落のみ（本文実読）。内容はBurkovによるChapterPal向けクラシック計算機科学書の復刻プロジェクトの一環で、「A Byte of Python」(Swaroop C H著) の2026版 paperback/Kindle化の告知。AI/LLM/エージェント技術とは無関係の出版告知でありwiki対象外。AI Weeklyは毎週この種のlink digestを配信するため、Curator entity (entities/andriy-burkov.md) の記録のみで個別記事化は不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-19\n**Subject:** My first restored book: A Byte of Python by Swaroop C H\n**Collected:** 2026-12-20T10:10:29.351915+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9haXdlZWtseS5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3Vy"
+    },
+    {
+      "item_id": "<20261220.084704.e5d09ec2@mta10>-1",
+      "source": "newsletter",
+      "source_name": "Anyone can download Amazon's new AI model. So what does \"open\" actually mean?",
+      "title": "Anyone can download Amazon's new AI model. So what does \"open\" actually mean?",
+      "url": "https://link.mail.beehiiv.com/v2/c/7722aea32fcec8566f7ee4f587727d18471faa6c...",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-20-anyone-can-download-amazon-s-new-ai-model-so-what-does-open-actually-mean.md",
+      "recommended_action": "skip",
+      "reason_ja": "[*] beehiiv AI digest（uid=1021）。全beehiiv tracking URL（Link 1,2,3,4,6,9をサンプル）がCloudflare「Just a moment...」で本文到達不可、かつ本日のinbox pre-triage summary（~/wiki/raw/inbox/newsletter-ingest/）が不在のため本文抽出不可。件名「Amazonの新AIモデル…openとは実際どういう意味か」は Amazon Ergo（初開放重み, 2026-12-01リリース）の open-washing 論议。既に concepts/amazon-ergo.md（90行・「open-washing with a compute hook」$20M条項・HN 1539p・SemiAnalysis 1.1T MoE）が詳細カバー済みで、デgraded pathでは take を強制しない（本文到達不能）。既存ページで十分。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-20\n**Subject:** Anyone can download Amazon's new AI model. So what does \"open\" actually\tmean?\n**Collected:** 2026-12-20T10:10:32.410922+00:00\n**Articles linked:** 19\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/7722aea32fcec8566f7ee4f587727d18471faa6cfde7822"
+    }
+  ]
+}
