@@ -1,3 +1,15 @@
+## [2026-12-20] active-crawl | 4 topics (3 new + 1 enrich) — inference economics, code-graph token cost, agent SSH policy, abliteration market
+
+HN Algolia `search_by_date` was the primary discovery source (blogwatcher `is_read=0` recency window was again flooded by ~60 Merge Blog SEO junk posts with bad `published_date` — ignored per standing rule). All 4 topics confirmed FULL gaps via `ls`+index+log dedup. 4 raws saved to `wiki/raw/articles/` (compute.cheap JS-gated → HN-thread reconstruction added, confidence low).
+
+- **new** `concepts/shrinking-half-life-of-inference-advantage.md` — Wenyao Gao (edwingao.com, HN 58): agents commoditize inference optimization; DeepSeek-V4.1-Flash 2x decode in a day vs 54 hand-tuned days; first-mover premium $600k→$140k; objective function + production traffic as the durable moat. Full primary (10.7 KB).
+- **new** `concepts/spanner-code-graphs-for-coding-agent-tokens.md` — Google SpannerCG (HN 105): Spanner-backed code graph cuts coding-agent token usage; HN "already exists / Sourcegraph-SCIP / Spanner lock-in" critique recorded, confidence medium. Cross-refs code-as-graph, agentic-search, token-economics.
+- **new** `entities/sshush.md` — SSHush (sshu.sh, HN 76): policy-aware ssh-agent gating AI-agent key use per-request; Secretive comparison + client-side-vs-server-side enforcement limits. Cross-refs agent-credential-leasing, sandbox, claude-code-vsx-backdoor.
+- **new** `concepts/uncensored-abliterated-model-hosting-economy.md` — abliterated open-weight hosting market (Uncensored DeepSeek V4.1 Flash 1214, HN 428); price table + HN legal/accountability debate, confidence low. Cross-refs abliteration, distillation-does-not-transfer-censorship, cryptographic-capability-concealment.
+- **enrich** `concepts/claude-ml-task-refusal-reports.md` — added Opus 5.5 "biology-adjacent" code refusal escalation (Tell HN 1,499 pts, HN 50968353, Dec 19) as cross-domain generalization of the ML/CUDA-refusal pattern; linked the abliteration-hosting page as the market response. Bumped `updated`, added `model-censorship` tag.
+
+Wikilink existence loop + SCHEMA Python taxonomy tag-set-diff both clean (0 deadlinks, 0 bad tags) before commit.
+
 ## [2026-12-20] newsletter-wiki-ingest | run 20261220T101033Z (2 takes, 1 reference)
 
 Pre-run reported a triage-output parse failure; checkpoint `triage_latest.json` (run_id 20261220T101033Z) was valid — proceeded from it (known false-alarm pattern). Both take bodies re-fetched via Substack HTML article extraction (raw digests were link-lists only); full bodies saved as `raw/newsletters/2026-12-19-interconnects-lambert-anthropic-guardrails-full.md` (39 paras) and `raw/newsletters/2026-12-20-semianalysis-china-west-texas-inner-mongolia-34gw-full.md` (55 paras).

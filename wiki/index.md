@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-19
+> Last updated: 2026-12-20
 
-## Entities (992 pages)
+## Entities (993 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -856,6 +856,7 @@
 - [[entities/spice-ai]] — Data and AI platform combining federated SQL query, hybrid search, and LLM inference in a portable, open-source runti...
 - [[entities/spike]] — Spike (Mike Doan)
 - [[entities/sriraam-27upon2]] — Sriraam (27upon2)
+- [[entities/sshush]] — SSHush — policy-aware SSH agent (sshu.sh): mediates ssh-agent signing per-request policy so AI agents holding a shell can only use keys for declared purposes; HN 76, comparison to Secretive + client-side-vs-server-side enforcement limits (Dec 2026)
 - [[entities/stable-audio-3]] — Stable Audio 3.0
 - [[entities/stefano-marinelli]] — Stefano Marinelli
 - [[entities/stepfun-step-5]] — StepFun Step 5 — Chinese flagship agentic model: 1M-token context, $1.00/$0.10 cached/$2.70 per 1M on Together; AA Intelligence Index 29→40 vs Step 5 Preview with 45–63% fewer output tokens per task; Together-measured 52/60 cache hits ~95%, 894,064-token request = $0.8942, 19/20 tool-call success (Dec 2026)
@@ -998,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2545 pages)
+## Concepts (2548 pages)
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
 - [[concepts/ai-assisted-self-hosting-renaissance]] - AI-Assisted Self-Hosting Renaissance - Jan-Lukas Else: coding agents on Git-hosted Docker Compose/NixOS/bootc config revive hobbyist self-hosting; HN split that the AI-built attack surface raises the ops barrier (767p, Nov 2026)
@@ -3272,6 +3273,7 @@
 - [[concepts/shortformblog]] — ShortFormBlog
 - [[concepts/show-us-your-agent-skills]] — Show Us Your Agent Skills — YouTube series (Vanishing Gradients × PyMC Labs) documenting real agent workflows from 22 builders; 51 skills, 79 workflows (June 27)
 - [[concepts/showboat]] — Moved to concepts/harness-engineering/agentic-workflows/showboat.md
+- [[concepts/shrinking-half-life-of-inference-advantage]] — Shrinking Half-Life of an Inference Advantage — Wenyao Gao: agents commoditize inference optimization (DeepSeek-V4.1-Flash 2x decode in a day vs 54 hand-tuned days); first-mover premium collapses $600k→$140k; objective function + production traffic as the new moat (HN 58, Dec 2026)
 - [[concepts/sicp]] — SICP
 - [[concepts/sid-1]] — SID-1
 - [[concepts/sierra-agent-builders]] — Sierra — Agent Builders and Customer Teams
@@ -3329,6 +3331,7 @@
 - [[concepts/specification-by-example]] — Specification by Example — business goal/roles, approved examples, independent expectations and continued documentation reconciliation
 - [[concepts/speculative-decoding]] — Speculative Decoding — Accelerating LLM inference by using draft models to predict multiple tokens per forward pass
 - [[concepts/specscale-speculative-search-serving]] — SpecScale — serving system for speculative search under test-time scaling; early path pruning + dedup + deferred verification cut throughput/latency cost of TTS (arXiv:2609.39334, Sept 2026)
+- [[concepts/spanner-code-graphs-for-coding-agent-tokens]] — Spanner Code Graphs for Coding-Agent Token Reduction — Google open-source SpannerCG externalizes repo structure as a queryable Spanner-backed code graph so coding agents retrieve exact context instead of stuffing files (HN 105, Dec 2026); HN 'already exists' (Sourcegraph/SCIP) + Spanner-lock-in critique; confidence medium
 - [[concepts/speculative-decoding-mtp]] — Speculative decoding and Multi-Token Prediction (MTP) techniques that accelerate LLM inference by using a smaller dra...
 - [[concepts/speech]] → [[concepts/speech/_index]] — Speech AI
 - [[concepts/speech-audio-asr-tts-voice]] — Speech Audio Asr Tts Voice
@@ -3461,6 +3464,7 @@
 - [[concepts/uk-government-digital-service]] — UK Government Digital Service
 - [[concepts/unbundled-agents]] — Architectural pattern where specialist subagents are exposed as Tools within a harness, and the harness becomes a con...
 - [[concepts/undobench-agent-recovery-capability]] — UndoBench separates task competence from recovery capability in tool-using agents; 36 workflows/faults × 8 domains, paired trials + effect-history oracles; nominal competence 83.5% but CRSR 46.7%, naive retry duplicates effects 53.3%; recovery is phase-dependent (arXiv:2610.05622, Oct 2026)
+- [[concepts/uncensored-abliterated-model-hosting-economy]] — Uncensored (Abliterated) Model Hosting Economy — commoditized market selling abliterated open-weight models (Uncensored DeepSeek V4.1 Flash 1214, $0.0938/$0.375 per M, 812 tok/s; multi-provider price table) vs guarded closed APIs; HN 428 legal/accountability debate (Dec 2026); confidence low
 - [[concepts/ungrounded-meaning]] — Ungrounded Meaning
 - [[concepts/unharnessed-agents]] — Unharnessed Agents
 - [[concepts/unreal-agent]] — Unreal Agent — Unreal Labs' from-scratch harness; +4.7pt over Codex on Terminal-Bench 2.1 via async tool-calling + context frugality, same GPT-6 Sol model
