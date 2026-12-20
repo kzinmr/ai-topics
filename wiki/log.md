@@ -3894,3 +3894,4 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - Health fixes this run: backlinks added on canonical pages `concepts/dspy-rlm`, `concepts/openclaw-ecosystem`, `comparisons/llm-integration-patterns` (redirect stubs had 0 inbound). deliberate-coder/deliberatecoder re-confirmed as different people — DO NOT MERGE.
 - Index: added 12-18 report + annotations entries.
 - WoW: pages 3,656→3,697 (+41); stale 2,540→2,521 (flat); tag violations 0.
+- 2026-12-20 21:30 JST hot-post (night slot): archived inbox/trending-reports/hot-post-2026-12-20-2130.md — "Shrinking Half-Life of an Inference Advantage" (edwingao, HN 50938821, 58pts) contrarian read on $600k→$140k first-mover collapse.
