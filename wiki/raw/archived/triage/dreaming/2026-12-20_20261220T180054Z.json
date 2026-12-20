@@ -1,0 +1,140 @@
+{
+  "archived_at": "2026-12-20T18:36:59.746232+00:00",
+  "triage_run_id": "20261220T180054Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming-group がrender truncate(HTTP503系・Theme Clusters未レンダ)で失敗したため、archive_index不在リスト(81件)を Pattern E で独自トリアージ。2新規(Intelligent UI / OpenAI human-oversight study)+2参照(Harvey LAB2.0 / GPT-Live-1.2詳細)。Modal red-team, Together multi-cluster, Morphik, Hex, Conjectures, Rattle bugs, OpenCode等は既存ページで網羅済みとしてskip。brotli失敗2件と非AI記事群はバッチskip。",
+  "decisions": [
+    {
+      "item_id": "dr-lab20",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Harvey Legal Agent Benchmark 2.0",
+      "url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-18_harvey_introducing-legal-agent-benchmark-2-0.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★★☆ LABページはv1と10月USCL拡張のみ。2.0は100タスク(40訴訟/40取引/10社内/10規制)、GRM(生成報酬モデル)でルーブリックを置換、リーガル完成品質<25%、Fable5.2総合首位だが合意首位は43%タスクのみ。実質的ギャップ。",
+      "candidate_wiki_path": "concepts/ai-benchmarks/legal-agent-benchmark.md",
+      "body_excerpt": "# Introducing Legal Agent Benchmark 2.0\n**Source**: [https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0](https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0)\n:Harvey:\nProducts\nPlatform\nOverview\n→\nOne platform for all legal AI work\nAgents\n→\nAI agents designed for legal work"
+    },
+    {
+      "item_id": "dr-gptlive12",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "OpenAI Introducing GPT-Live-1.2",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/openai.com--index-introducing-gpt-live-1-2--e451cf92.md",
+      "recommended_action": "reference",
+      "reason_ja": "★★★☆☆ gpt-liveページに1.2セクションはあるが一次情報の詳細が欠落: Quip無料枠、speech_eagerness API、41音声/11言語、Codex/dot対応、Be My Eyes。追記で埋める。",
+      "candidate_wiki_path": "concepts/gpt-live.md",
+      "body_excerpt": "# Introducing GPT-Live-1.2 with full-duplex video\nSource: https://openai.com/index/introducing-gpt-live-1-2\nWe’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\nWith GPT‑Live‑1.2,\nChatGPT can listen, speak, and see all at "
+    },
+    {
+      "item_id": "dr-modal-rt",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Modal: Red Teaming Modal with AI Agents",
+      "url": "https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/modal.com--blog-the-best-defense-is-a-good-offense-red-teaming-modal-wi--9e29e434.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ entities/modal-labs.md の 'Modal Cyber Defense Program' セクションがopen-weights red-teamingベンチ(GLM5.4/Kimi K3.1 Pro vs proprietary拒否)とBlack October文脈を既に詳述。追加は重複。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# The Best Defense is a Good Offense: Red Teaming Modal with AI Agents\nSource: https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents\nFinding a serious vulnerability used to take a skilled researcher weeks. AI models can now read code and write a working exploit i"
+    },
+    {
+      "item_id": "dr-together-mc",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Together AI: Multi-cluster fine-tuning",
+      "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/together.ai--blog-multi-cluster-fine-tuning--07afe93f.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ InfiniBandクラスタ境界とマルチクラスタ学習の運営論。together-aiページはPolymorphic Inference/Post-Training/MOPD等を網羅済みで、これは補足的運用論。既存で十分。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Multi-cluster is where you start, not where you end up\nSource: https://www.together.ai/blog/multi-cluster-fine-tuning\nInside a data center, nodes are wired together with InfiniBand, which is what our multi-node training relies on. Between data centers there is no such link. A job that needs sixtee"
+    },
+    {
+      "item_id": "dr-morphik",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Morphik: finetuned 4B to code invoices",
+      "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-19_morphik-finetuned-4b-invoice-coding.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ 80%をフロンティアからfine-tuned小型へ、Sonnet級精度で推理コスト68%減。trajectory-distillation-for-small-model-cost等でパターンは既カバー、単社マーケガイド。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Why we finetuned a 4B model to code invoices\nSource: Morphik (morphik.ai) engineering guide. Company uses AI to automate back-office work\n(AP/AR financial workflows and compliance/auditing).\nHN: https://news.ycombinator.com/item?id=50955200 (20 points as of fetch).\n## TL;DR\nMorphik moved **~80% of"
+    },
+    {
+      "item_id": "dr-hex-agentic",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Hex: Agentic Security Attacks & Third-Party Breaches",
+      "url": "https://hex.tech/blog/agentic-security-attacks-third-party-breaches/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-18_hex-technologies_agentic-security-attacks-third-party-breaches.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ SaaSへのエージェント型脆弱性探索攻撃とHexの防御策。Hex 4.0/資金調達マーケ同梱の製品ブログで、技術的新概念は乏しい。ai-agent-security等で既カバー。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Agentic Security Attacks & Third-Party Breaches\n**Source**: [https://hex.tech/blog/agentic-security-attacks-third-party-breaches/](https://hex.tech/blog/agentic-security-attacks-third-party-breaches/)\nSkip to main content\n📈\nA new era for Hex and data:\nAnnouncing Hex 4.0 and a $100m fundraise build"
+    },
+    {
+      "item_id": "dr-conjectures",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Anthropic Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-18_anthropic.com_conjectures--699859a8.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★★☆☆ concepts/claude-conjectures-anthropic.md が12-17発表・$100M助成・HN50938868・grant条件・confidence splitまで既に包括。本rawは同一記事の再取得。",
+      "candidate_wiki_path": "concepts/claude-conjectures-anthropic.md",
+      "body_excerpt": "# Claude Conjectures — Anthropic opens an AI-generated biology conjecture catalog with $100M grants\n> Source: https://www.anthropic.com/conjectures\nIntroducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude Conjectures Our scientists ha"
+    },
+    {
+      "item_id": "dr-rattle-bugs",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-19_modulovalue-verified-rattle-parser-bugs.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★★☆☆ concepts/rattle-anthropic-verified-language.md にmodulovalue/Valauskasによるparserバグ3件が既に記載。重複。",
+      "candidate_wiki_path": "concepts/rattle-anthropic-verified-language.md",
+      "body_excerpt": "# Three bugs in Anthropic's verified Rattle parser\nAuthor: Modestas Valauskas (modulovalue.com), technical / parsing / theory. Published Dec 19, 2026.\nHN: https://news.ycombinator.com/item?id=50958822 (479 points, ~116 comments as of fetch).\n## Context\nThe author found three bugs in the syntax of **"
+    },
+    {
+      "item_id": "dr-opencode",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "OpenCode v2.6.0 changelog",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/2026-12-18_opencode.ai_changelog_v260--a510a314.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★★☆☆ entities/opencode.md の 'v2.6.0 — Electron replaced by native Rust (Rune)' セクションが100x起動・40MB・Psychoscript plugins・HN953まで記載済み。",
+      "candidate_wiki_path": "entities/opencode.md",
+      "body_excerpt": "# OpenCode v2.6.0 — Goodbye Electron: native desktop and web on Rune\n> Source: https://opencode.ai/changelog/v2.6.0\nGoodbye Electron: Native Desktop and Web on Rune | OpenCode Skip to content [ 0 ] Docs [ 0 ] Product [ 0 ] Data [ 0 ] Console [ 0 ] Models [ 0 ] Subscriptions [ 0 ] Enterprise [ ] Chan"
+    },
+    {
+      "item_id": "dr-batch-brotparse",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Parallel Web Systems ×2 (search=weights interchangeable; advanced-mode extract)",
+      "url": "https://parallel.ai/blog",
+      "raw_path": "dreaming-skip-brotparse",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ 両方brotli復号失敗で本文取得不能(600B程度)。本文なしではtake不可。将来再取得時に再評価。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dr-batch-nonai",
+      "source": "dreaming",
+      "source_name": "dreaming-fs-scan",
+      "title": "Non-AI / hardware-history / math / culture blogs ×12 (johndcook math, righto chip-weaving, oldvcr retro, dfarq retro, shkspr book/theatre review, construction-physics reading list, seangoedecke nostalgia, geohot personal, jim-nielsen, danieldelaney, eclecticlight macOS, daringfireball talkshow)",
+      "url": "various",
+      "raw_path": "dreaming-skip-nonai",
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ AI/LLM/agentと無関係な数学・レトロ computing・書評・macOS保守・雑感。wiki閾値未満。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    }
+  ]
+}

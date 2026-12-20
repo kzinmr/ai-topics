@@ -1,7 +1,7 @@
 ---
 title: "Legal Agent Benchmark (LAB)"
 created: 2026-05-27
-updated: 2026-12-10
+updated: 2026-12-20
 type: concept
 tags:
   - evaluation
@@ -18,6 +18,7 @@ related:
 sources:
   - raw/articles/2026-05-26_harvey-ai-initial-results-legal-agent-benchmark.md
   - raw/articles/2026-10-30_harvey_legal-agent-bench-us-case-law.md
+  - raw/articles/2026-12-18_harvey_introducing-legal-agent-benchmark-2-0.md
   - raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md
   - https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark
   - https://github.com/harveyai/harvey-labs
@@ -127,6 +128,29 @@ Sierra × Harvey **"Full-Stack AI: Building and Evaluating Agentic Products"** p
 Full writeup: [[entities/sierra#Full-Stack AI — joint report with Harvey (Dec 10, 2026)]].
 
 **Source:** [[raw/articles/sierra.ai--blog-full-stack-ai--2af1a1e3.md]]
+
+## LAB 2.0 — generative reward model replaces rubrics (Dec 17, 2026)
+
+Harvey released **LAB 2.0**, an entirely new task set with three structural changes over 1.0: more realistic environments, open-world tasks, and better-calibrated scoring. The stated shift, quoting Cognition's FrontierCode team, is from *"is an agent's work correct"* to *"is it good."*
+
+**Task set**: 100 tasks — 40 litigation, 40 transactional, 10 in-house, 10 regulatory — each drawn from an extended LAB taxonomy of specialty/emerging practice areas. Synthetic file systems are **~4× larger than LAB 1.0 held-out tasks and ~7× larger than public LAB 1.0 tasks**. Agents get **snapshotted web search via Parallel Lookback** since many tasks require researching case law/statutes beyond the matter file.
+
+**Environment quality**: LAB 1.0's public tasks had a long tail of defects (material factual conflicts; rubric predicates absent from source docs). Harvey built agents to find and remediate defects, creating a flywheel with expert review, dropping defects/10,000 words **below the rate in comparable human-constructed 2026 knowledge-work benchmarks** even while scaling size. A full 1.0 defect post-mortem is promised.
+
+**Grading — the biggest change**: Rubrics (LAB 1.0's unit-test analogue) check right conclusions but miss what matters to lawyers; LLM-judge inconsistency plus the difficulty of reducing judgment to rubric criteria made close rankings unstable and *all-pass* artificially hard. Empirically, LAB 1.0 rubric scores only partly predicted human preference. LAB 2.0 instead:
+- Had **100+ lawyers review outputs from a dozen models across all 100 tasks**, ranking outputs and marking each **Usable** (a helpful start) or **Complete** (usable as-is/minimal edits).
+- Built a **generative reward model (GRM)** emulating expert pairwise preference. Held-out expert votes show GRMs agree with individual lawyers **more often than lawyers agree with each other**, and reproduce the pooled lawyer ranking (Kendall τ 1.00 once non-separable models at 90% confidence are treated as tied).
+- The GRM emits attribute-level preferences, not just an overall winner: **Reasoning, Accuracy, Completeness, Instruction Following, Tone, Style**.
+
+**Headline numbers**:
+- **Leading models produce "complete" work product <25% of the time** — even where lawyers rated both outputs satisfactory, they strongly preferred the one more deeply reasoned, better-judged, or more clearly presented. "Substantial room between good and great."
+- **Lawyers agreed in >2/3 of comparisons overall**, but only **38% of the time on the best frontier model** — disagreement reflects genuine value trade-offs (comprehensive-breadth vs. concise-turnkey), sharing accuracy/judgment/writing values but weighting them differently.
+- Performance broadly tracks **Artificial Analysis Intelligence Index**; departures are on tone/style/accuracy axes other evals miss. **Fable 5.2 is best overall**, but is the consensus #1 on only **43% of tasks** — other models win where their axis strengths (avoiding misstatements, surfacing all relevant info, staying in scope) fit the task.
+- **Open-sourcing**: example LAB 2.0 environments published on Hugging Face with a conventional **rubric per environment** (grader withheld to avoid contamination); the rubric correlates Spearman 0.91–0.95 with GRM completeness/preference. LAB becomes a **continuous benchmark** (Terminal-Bench 4 inspiration), launching as **2.0.0** with semver-style increments — Harvey reversed its 1.0 stance, deciding *correctness now matters more than score continuity* given model-improvement speed.
+
+Acknowledged partners include Anthropic, Artificial Analysis, Baseten, Mercor, NVIDIA, OpenAI for Law, Reflection AI, Snorkel AI, Surge AI, Trajectory, Vals.
+
+**Source:** [[raw/articles/2026-12-18_harvey_introducing-legal-agent-benchmark-2-0.md]]
 
 ## Future Directions
 

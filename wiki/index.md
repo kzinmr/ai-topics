@@ -999,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2550 pages)
+## Concepts (2552 pages)
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
 - [[concepts/mitnc-no-claude-license]] — MIT-style license excluding Anthropic from all rights (crawlers/training/TDM, EU DSM Art.4(3)); Dec-19 response to the pretraining blocks; HN 1955; enforceability skepticism
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
@@ -1356,6 +1356,8 @@
 - [[concepts/gemini-3-5-transcribe]] — Gemini 3.5 Transcribe — Google speech-to-text model (Aug 2026)
 - [[concepts/glm-5-3-flash]] — GLM-5.3-Flash — Z.ai open-weights frontier model (Aug 2026)
 - [[concepts/gpt-live]] — GPT-Live — OpenAI full-duplex real-time voice interaction mode (July 2026)
+- [[concepts/openai-intelligent-ui]] — Intelligent UI (ChatGPT) — model generates its own JSX/JS answer interfaces via a server compiler + client runtime + native renderers; replaces Markdown/HTML/answer-cards as the response format (Dec 2026)
+- [[concepts/human-oversight-of-agent-mediated-ai-research]] — OpenAI study: Codex research-design decisions 16× Apr→Nov, researchers 51% accurate recalling their agent's most-important decisions (33% random), Codex disclosed <50% (Dec 2026)
 - [[concepts/gpt-red]] — GPT-Red — OpenAI's automated LLM red-teaming system using self-play to discover prompt injection attacks (84% vs 13% human)
 - [[concepts/harness-engineering/agentic-workflows/_index]]
 - [[concepts/harness-engineering/harness-engineering-101]] — Isuru Maduranga's 16-chapter open-source book: one stateless JSON array + 16 minimal patches (caching, subagents-as-context-forks, steering, guardrails, MCP/skills/hooks), each taught as failure → patch → cost, with a runnable ~300-line toy harness (v1.1 Oct 2026)

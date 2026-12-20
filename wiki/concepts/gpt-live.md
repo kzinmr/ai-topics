@@ -77,6 +77,17 @@ The HN launch thread garnered **717 points and 109 comments**, becoming the #1 s
 On December 18, 2026 OpenAI shipped **GPT-Live-1.2**, extending full-duplex voice to **full-duplex video** — the model consumes live camera/screen video while speaking and listening (HN 445 pts, 201 comments). Vendor benchmark table includes streaming-audio adaptations of AV-SpeakerBench and τ-Entity pass^3; 50.6% on one composite.
 
 HN observations: (a) relationship to Skydive — Skydive runs on GPT-6.1 Terra for computer control; commenters expect a switch to Live-1.2 (nanomader); (b) long-standing complaints that ChatGPT voice mode ran on a GPT-4-era stack and could not parse non-speech audio ("tried to have it listen to a sound effect... couldn't"; guitar-tutor wishlist, sp1nnningaway); (c) reports of transcription-error blindness suggesting text-only piping — "something shady going on" (RomanKornev).
+
+### Product & API surface (first-party, official post)
+
+- **Default rollout**: GPT-Live-1.2 is the default voice model for **Plus, Pro, Business, Enterprise** (live video + screen sharing on iOS/Android); **GPT-Live-1.2 Quip** is the default for **Free and Go**, adding better intelligence than Live-1.1 plus improved audio perception and instruction following. Live-1.2 also powers voice in **Codex** and calls with the **dot** device.
+- **Voices/languages**: 15 new ChatGPT voices (English UK/India/Australia/Ireland, Egyptian Arabic, Mandarin, Spanish-Spain, Turkish) → **41 voices across 11 languages** in ChatGPT; 10 new API voices (Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, Indian English) → **40 API voices**.
+- **API developer control**: full-duplex video is exposed in the OpenAI API; a new **`speech_eagerness`** parameter dials response pace up (faster back-and-forth) or down (more pause time to think). The model continuously processes speech + video frames and **delegates complex reasoning to frontier models** mid-conversation.
+- **Benchmarks (vendor-reported)**: scored higher than or tied every other evaluated model on **4 of 5 video benchmarks** and higher than every model on **4 of 5 voice benchmarks**.
+- **Accessibility**: positioned alongside [[concepts/openai/skydive]] for limited-mobility users; the **Be My Eyes** app (blind/low-vision users + sighted volunteers + AI) is testing Live-1.2 for real-time guidance on surroundings and everyday tasks.
+
+**Source:** [[raw/articles/openai.com--index-introducing-gpt-live-1-2--e451cf92.md]]
+
 ## Related Pages
 
 - [[entities/openai]] — OpenAI organization page

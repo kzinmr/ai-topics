@@ -1,5 +1,25 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-20] dreaming wiki-ingest | Pattern E saturation — 2 takes + 2 references
+
+Upstream dreaming-group (18:00 UTC) failed with `failed to parse JSON response from dreaming-group output` — its cron output (5,638 lines) ended in `RuntimeError: Response truncated due to output length limit` with **no `## Theme Clusters` rendered** (State B). Did NOT mine the output file. Checkpoint `payload` had `total_articles: 3` (2 YouTube talks + a Datasette Bluesky sign-in — effectively 0 AI-actionable) and `recent_raw_articles: 299`, so ran Pattern E over the archive-index absence list (81 never-triaged raw files).
+
+**Takes (2 new concept pages):**
+- Created [[concepts/openai-intelligent-ui]] — ChatGPT's model-authored JSX/JS answer interfaces; server compiler + client runtime + native renderers; Markdown/HTML/answer-card comparison table; Daybreak red-teaming; Codex-optimized CPU (2x+ → low single-digit %).
+- Created [[concepts/human-oversight-of-agent-mediated-ai-research]] — OpenAI internal study: Codex research-design decisions 16x Apr→Nov, 51% researcher accuracy on self-rated most-important agent decisions (33% random), Codex disclosed <50%, tenure 46.7→66.8%, self-confidence uncorrelated (p=0.59).
+
+**References (2 enrichments):**
+- Enriched [[concepts/ai-benchmarks/legal-agent-benchmark]] — added "LAB 2.0" section (100 tasks 40/40/10/10, GRM replaces rubrics, <25% complete, Fable 5.2 best overall but consensus #1 on only 43%, Parallel Lookback, semver 2.0.0 continuous benchmark).
+- Enriched [[concepts/gpt-live]] — added Product & API surface for GPT-Live-1.2 (Quip free/Go tier, `speech_eagerness` API param, 41 ChatGPT/40 API voices, Codex/dot, Be My Eyes).
+
+**Verification-gate skips (already covered):** Modal red-teaming (modal-labs Cyber Defense Program), Together multi-cluster, Morphik 4B fine-tune, Hex agentic security, Claude Conjectures (claude-conjectures-anthropic), Rattle parser bugs (rattle-anthropic-verified-language), OpenCode v2.6.0. Batch-skips: 2 brotli-failed Parallel Web Systems raws, non-AI/hardware-history/math/culture blogs, 2 YouTube talks.
+
+**Recovery note:** two one-line JP summaries authored in the new pages were rewritten to English to pass the language-policy hook (JP blocked in non-raw wiki files). Triage JSON: 14 decisions (2 take / 2 ref / 10 skip). Archive: 12 candidates, 11 newly archived, dedup_skipped 1, total_archive_urls 3853.
+
+
 ## [2026-12-20] watchdog | auto-fix: Queries header recount 84->85
 
 ### Changes
@@ -48,8 +68,6 @@ Recovered 6 articles that failed the main blog-ingest batch scrape (blog-ingest 
 
 All saved to `wiki/raw/articles/` with standard frontmatter + `md5(url)[:8]` filenames. LWN "Stable kernels for Saturday" left as paywall/errata leave-it. Checkpoints (latest.json + archive) moved these from `unsaved_articles` (7→1) to `saved_articles` (13→19) with `supplemental.recovered` recorded. Daily scan report at `inbox/rss-scans/daily-scan-2026-12-20.md`.
 
-
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-19] ingest | x-accounts-scan: 3 candidates, all low-substance (fold/log-only)
 
