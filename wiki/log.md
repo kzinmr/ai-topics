@@ -1,5 +1,15 @@
 # Wiki Log
 
+## [2026-12-20] watchdog | auto-fix: Queries header recount 84->85
+
+### Changes
+- `wiki/index.md`: `## Queries (84 pages)` -> `(85 pages)` (recount at orphans=0; 85 indexed entries, all files exist). All other section headers verified accurate.
+- Structural scan clean: 0 pipe prefixes, 0 triple brackets, 0 line-number corruption (validate_index OK), 0 L2 pipe prefixes, 0 empty wikilinks, log.md H1=1, 0 orphan ### lines.
+- Pipeline alert `blog ingest_ok_but_triage_failed` = REAL-failure-not-lost (triage 503 local-LLM-busy at 10:28, ingest truncated cascade; 12:00 batch rebuilt triage checkpoint 20261219T100007Z). Report-only per 2026-12-17 recipe; no force-rerun.
+
+---
+
+
 ## [2026-12-20] trending-topics run
 
 - New concepts: mitnc-no-claude-license (MITNC-1.0 anti-Anthropic license, HN 1955), dumpclaude-cancel-claude-campaign (boycott ledger + Dec 19-20 backlash cluster incl. Mark K 2522p, Declaude, Fuck Dario)
@@ -232,8 +242,6 @@ Skipped (off-domain / paywalled, left to blog-triage archival): NYT "Jensen Huan
 - SCHEMA: minted `redis`, `security-incident` on the Meta line
 - Sources: 4/9 primary fetches used for new pages, reuters 403 (used HN thread 50921426 for context only), HN comment trees 8/8; not ingested this run (covered by siblings or below threshold): Gemini Titanium, Perplexity Browser-in-Agent, fast.ai problem-finding, ilogs LLM compression, Anthropic Economic Index Undercurrents (HN 47p), Muse Ember 1.1, Google FTC $1B school opt-out (Reuters 403), DeepSeek Flash coding benchmarks, OpenAI Skydive OSS alternatives
 
-
-
 ## [2026-12-17] active-crawl | 4 topics (Gemini Titanium / Perplexity Browser-in-Agent / ilogs LLM compression / problem finding)
 
 Scheduled proactive crawl via HN search_by_date (window 2026-12-11+). Dedup: evolution-strategies (arXiv:2509.24372), grad, openpilot, muse, GPT-6.3 Astra, open-weight bills, nexus-okf already covered. 4 new pages, all primary-source grounded (Perplexity = HN-thread fallback, 403 Cloudflare).
@@ -290,8 +298,6 @@ Microsoft Exchange 0-day; 2 YouTube talks (Composio/Factory) -> youtube-content 
 Archive: 10 candidates, 6 newly archived, 4 dedup-skipped, total_archive_urls 3810.
 No takes — the checkpoint pool was dominated by already-archived essays and saturated coverage.
 
-
-
 ## [2026-12-16] auto-fix | wiki-health: register orphan gemini/gemini-decision-2, recount Concepts header
 
 ### Changes
@@ -300,8 +306,6 @@ No takes — the checkpoint pool was dominated by already-archived essays and sa
 - Index corruption scan clean: 0 pipe/line-number/triple-bracket/space-prefix issues; validate_index.py passes
 
 ---
-
-
 
 ## [2026-12-16] watchdog | auto-fix: commit blog-ingest run 20261216T100039Z (truncated-output recovery)
 
@@ -734,8 +738,6 @@ Dropped as sibling-covered: OpenAI abc/Schanuel/odd-zeta PDFs (openai-math-prepr
 - Index Concepts 2494 -> 2497.
 
 
-
-
 ## [2026-12-14] dreaming wiki-ingest | 503 upstream recovery — Pattern E, 2 enrichments
 
 Upstream dreaming-group (18:10 UTC) failed with `HTTP 503: Local LLM server is busy` — it echoed the prompt + checkpoint but never rendered `## Theme Clusters` (output file `c4a9e8d2f671/2026-12-14_18-22-28.md` is 5,904 lines of prompt echo + checkpoint, no decisions). triage_latest.json was stale (2026-12-13, consumed). Recovery ran Pattern E over the never-triaged pool.
@@ -808,8 +810,6 @@ Budget rotation: 11/84 accounts scanned this run (cursor 63→74), 7 substantive
 - index.md: 6 stub descriptions replaced with real summaries; no page-count change (no new pages)
 - Remaining stub queue: 320 status:stub+TODO pages, dominated by generic-tech 2026-04-25 bulk-import stubs pending the dedup/redirect pass
 
-
-
 ## [2026-12-11] dreaming-group | run 20261211T180057Z (10 decisions: 2 takes, 4 references, 4 skips)
 
 **Duplicate check**: 46 checkpoint articles (2026-12-04..12-11) grouped into 10 clusters. Prior dreaming cycles (20261209/20261210) + blog/newsletter-wiki-ingest already covered: Willison Datasette Advent cluster + release notes (10 items), Anil Dash Gacha Game (entities/anildash Core Ideas, log confirmed), Cancer Capital trilogy (concepts/cancer-capital.md exists), borretti/zitron/Mastroianni essays (author-entity accumulation), OpenAI+Anthropic crypto statement (nsa-post-quantum-migration-advisory), Earshot/Cohere Transcribe 2 Nano ONNX (cohere-transcribe-2), Sierra full-stack AI (entities/sierra+harvey Dec 10), Character.ai data sale (consumer-ai-data-liquidation-in-bankruptcy).
@@ -823,8 +823,6 @@ Budget rotation: 11/84 accounts scanned this run (cursor 63→74), 7 substantive
 **Skips (batched, 4 decisions covering ~22 items)**: OpenAI SF housing (CSR), Willison tooling release batch, author essays, non-AI misc 8.
 
 Archive: 8 newly archived URLs (total 3712), 0 dedup. Downstream dreaming-wiki-ingest consumes triage_latest.json.
-
-
 
 ## [2026-12-11] watchdog | auto-fix — no wiki mutations (all clean); blog chain FP + deferred rerun
 
@@ -1013,8 +1011,6 @@ Archive: 14 skip+reference items archived (see `raw/archived/triage/blog/`). Tri
 - `entities/simon-willison.md` — Dec 8-9 sprint: datasette 0.65.7 (canned-query POST fix #3172), 1.0a48, Earshot, dbshare.town, JSON-API coverage.
 
 Archive: 12 candidates, 9 newly archived, 3 dedup-skipped (total_archive_urls=3681). Wikilink sweep clean (bluesky ghost → retargeted to concepts/webmcp-protocol). Both pre-commit hooks pass.
-
-
 
 ## [2026-12-09] auto-fix | wiki-health-fix scan — clean, no changes
 
