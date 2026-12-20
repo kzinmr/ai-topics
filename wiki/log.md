@@ -3914,3 +3914,4 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - Index: added 12-18 report + annotations entries.
 - WoW: pages 3,656→3,697 (+41); stale 2,540→2,521 (flat); tag violations 0.
 - 2026-12-20 21:30 JST hot-post (night slot): archived inbox/trending-reports/hot-post-2026-12-20-2130.md — "Shrinking Half-Life of an Inference Advantage" (edwingao, HN 50938821, 58pts) contrarian read on $600k→$140k first-mover collapse.
+- 2026-12-20 x-accounts-scan: 1 new post (@maxrumpf) amplifying SID-1 Technical Report as test-time-compute-for-retrieval → added ## Reception to concepts/sid-1.md + Test-Time Compute Framing subsection to entities/max-rumpf.md. Raw already existed (rule 7a), reaction-layer only.

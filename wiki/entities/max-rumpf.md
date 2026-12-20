@@ -3,7 +3,7 @@ title: Max Rumpf
 type: entity
 aliases: [Maximilian-David Rumpf, maxrumpf]
 created: 2026-05-13
-updated: 2026-08-15
+updated: 2026-12-20
 status: L3
 sources: [https://maxrumpf.com/, https://www.sid.ai/, https://www.sid.ai/research/sid-1, https://www.sid.ai/research/sid-1-technical-report, https://x.com/maxrumpf, https://ycombinator.com/companies/sid, https://maxrumpf.com/writing/2026-07-04-only-one-superintelligence.html, raw/articles/2026-07-04_maxrumpf_only-one-superintelligence.md]
 tags:
@@ -121,6 +121,10 @@ In May 2026, Rumpf and SID researcher Sam Dauncey published a detailed guest pos
 - **Search backend**: SID migrated to [[entities/turbopuffer]] because search latency bottlenecked GPU utilization — its stateless query tier over object storage absorbs bursty RL traffic
 - **Emergent tool preferences**: SID-1 learned to prefer ANN over BM25, uses HyDE (hypothetical document embeddings) natively, issues parallel overdetermined/underdetermined keyword mixes, and never fully abandons BM25
 - **SID-2**: In training as of May 2026, expected to extend SID-1's speed and recall advantages beyond the current frontier LLM generation
+
+### Test-Time Compute Framing (December 2026)
+
+On 2026-12-18, replying to @hxiao, Rumpf re-amplified the SID-1 Technical Report: *"big agree! the now very old sid-1 report had this as its title"*. He frames the report (and by extension SID-1's agentic retrieval) as an early instance of **test-time compute applied to retrieval** — the model spends additional compute at inference iterating search→read→refine rather than scaling a fixed embedding→rerank pipeline. 🔗 [SID-1 Technical Report](https://www.sid.ai/research/sid-1-technical-report). See [[concepts/sid-1#Reception]].
 
 Rumpf frames the meta-lesson: "If RL makes a model prefer some tool, it is likely a better tool" — an AlphaGo-style argument that learned tool preferences can outperform expert-designed pipelines. See [[concepts/agentic-search]] for the full RL infrastructure analysis and [[entities/sid]] for the company entity.
 

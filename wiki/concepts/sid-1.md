@@ -3,7 +3,7 @@ title: SID-1
 type: concept
 aliases: [SID-1 model, sid-1-retrieval]
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-20
 status: L2
 sources: [https://www.sid.ai/research/sid-1, https://www.sid.ai/research/sid-1-technical-report, https://x.com/maxrumpf, https://ycombinator.com/companies/sid]
 tags:
@@ -100,6 +100,10 @@ Positioning SID-1 in this lineage and bringing it to market as a "step-change in
 - Specialized for closed corpus retrieval
 - Currently compute-constrained, rolling out gradually
 - Hiring research interns for Summer 2026
+
+## Reception
+
+- **2026-12-18** — [[entities/max-rumpf]] (SID.ai CEO) amplified the SID-1 Technical Report in a reply to @hxiao: *"big agree! the now very old sid-1 report had this as its title"*. The report is framed around test-time compute for retrieval — reinforcing the "search → read → refine queries" agentic-retrieval thesis as test-time scaling rather than a fixed embedding→rerank pipeline. Primary source: `https://www.sid.ai/research/sid-1-technical-report` (already captured in `sources:`).
 
 ## Related Pages
 
