@@ -1,3 +1,11 @@
+## [2026-12-20] blog-ingest | unsaved recovery — 6 AI-relevant articles
+
+Recovered 6 articles that failed the main blog-ingest batch scrape (blog-ingest run 20261220T100035Z):
+- 5x OpenAI News (human oversight of agentic AI research, Intelligent UI in ChatGPT, GPT-Live-1.2 full-duplex video, Abundance Wealth customer story, Qodo customer story) — direct browser-UA httpx fetch returned 200 full HTML, readability extracted clean bodies.
+- 1x Simon Willison link-blog "How datasette.io (Advent Day 19)" — readability empty-body false-fail, recovered via bs4 extract.
+
+All saved to `wiki/raw/articles/` with standard frontmatter + `md5(url)[:8]` filenames. LWN "Stable kernels for Saturday" left as paywall/errata leave-it. Checkpoints (latest.json + archive) moved these from `unsaved_articles` (7→1) to `saved_articles` (13→19) with `supplemental.recovered` recorded. Daily scan report at `inbox/rss-scans/daily-scan-2026-12-20.md`.
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
