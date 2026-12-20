@@ -7,6 +7,8 @@ category: wiki
 # Wiki Watchdog Auto-Fix Patterns
 
 ## Session references
+- `references/watchdog-session-2026-12-20-queries-recount-and-blog-triage-503.md` — blog triage 503 REAL-not-lost→report-only; Queries 84→85; emoji-in-python-c tirith block; H1-count FP.
+- `references/pipeline-alert-triage-recipe-2026-12-17.md` — triage `blog ingest_ok_but_triage_failed`: jobs.json statuses, error via `cron/output/<job_id>/*.md`, self-recovery check `blog_ingest/triage_latest.json` vs `latest.json` run_id → report-only. cat|python3 scanner trap; no `blog_triage/` dir.
 - `references/watchdog-session-2026-11-08.md` — **verify graph-report items against the file, not the report**: both "pending one-line fixes" and the "10 swe-bench backslash links" were already closed/absent in content (only existed as text inside the weekly report itself). Recount formula that matches reality = index-section line count (`l.lstrip().startswith('- [[entities/'))`), NOT filesystem count (7 nested subdir entries make index 965 vs disk 957); Concepts/Comparisons/Events/Queries headers were already accurate — check each, don't blanket-fix. `entities/metR` dup was a REAL duplicate (1 file on disk), vs the 2026-11-04 capital-slug regex false-flag. `hermes` binary not on cron PATH → `export PATH="/opt/hermes/bin:$PATH"`.
 - `references/watchdog-session-2026-11-04.md` — **two-cause classification of multi-job pipeline failures**: read each cron output's tail `## Error`; `503 ...should fall back to external provider` (fallback config) vs `Response truncated due to output length limit` across 3+ jobs (output-cap too low). Triage `ok` + valid checkpoint can still yield downstream `failed to parse ... output` (wrapper re-parses chat markdown). Uncommitted `??` raws from failed ingest = deferred, don't `git add`. Lowercase-only unindexed regex false-flags capital slugs (`metR`). log.md H1-burial recurred: strip H1 → prepend → re-emit one H1.
 - `references/watchdog-session-2026-11-03.md` — **healthy-baseline probe set + jobs.json `last_error` batch triage** (clean 0-fix run): `hermes cron list` silent-empty-with-exit-0 trap, three jobs sharing one 503 `last_error` = one infra event, x_accounts every-2-days false-positive reconfirmation, actual checkpoint dir names (`newsletter-triage` hyphen / `blog_ingest` holds `triage_latest.json`), prose-mention `# Wiki Log` substring-count trap.
@@ -1408,6 +1410,14 @@ or "repair" from a substring count; only `grep -c '^# Wiki Log'` is diagnostic.
 ## Cron-mode tool constraints (this job runs with no user to approve)
 - `execute_code` is BLOCKED (`approvals.cron_mode`). Draft with `write_file` →
   `terminal("python3 /tmp/x.py")`. Do not draft in `execute_code` and retry.
+- **⚠️ Naive prepend (`new_entry + content`) ALWAYS buries the `# Wiki Log` H1**
+  (confirmed 2026-12-17 — file line 1 is the H1 + preamble). After ANY cron prepend,
+  run the fixer as the **last step before commit**:
+  `cd ~/ai-topics && python3 config/hermes/skills/_overrides/wiki-graph-health/scripts/fix_log_header_burial.py wiki/log.md`
+  Verify "header restored" + `grep -c '^# Wiki Log' wiki/log.md` == 1.
+  "Fixer LAST" = after YOUR prepend, before commit — not end-of-run.
+- **⚠️ /tmp collision**: siblings share `/tmp` — if write_file warns "modified by
+  sibling", use `/tmp/watchdog_prepend_<HHMM>.py`.
 - `git push` must be **the entire command** — `git push 2>&1 | tail -5 && …` trips the
   injection scanner's "force push short flag" rule as a false positive.
 - No `git status --short --cached` (invalid flag) — use `git diff --name-only --cached`.
