@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-21T10:25:39.332431+00:00",
+  "triage_run_id": "20261221T100355Z",
+  "source": "blog",
+  "summary_ja": "14 件 (candidates 12 + unsaved 2) を判定。take 4 / reference 3 / skip 7。take はすべて既存ページの同テーマ最新セクションが本投稿より古い greenfield ケース: George Hotz の Dec 20 反 IP / cybermarxism 投稿 (entity の最新節は Dec 15 technofeudalism で終了)、Nano Banana 3 の minimaxir 実測レビュー (concepts/nano-banana-3.md は 56 行でベンチ実測ゼロ)、Borretti の '人間の知識自体が misuse risk' 論 (423 行の entity に該当論証なし)、Gary Marcus の 2026 予言実績 + 2027 予言 (予言トラックレコード未収録、ただし raw は 2027 予言本文の前に切断)。reference は Anthropic Rattle と Lean/cubical 型理論の対比、Hexagon 上の 4x4x4 テンソルランク論文への言及、AI 回答コピペ批判エッセイ。スキップは LWN カーネル 2 件、NetBSD 仮想化、冬至、レトロ PC ヒートシンク、unsaved 2 件。",
+  "decisions": [
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "chadnauseam.com",
+      "title": "lean-vs-cubical-type-theory",
+      "url": "https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/chadnauseam.com--coding-pltd-lean-vs-cubical-type-theory--fa6346c8.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 本文は Lean の型理論 (refl 一元化 + K 公理 + 証明の自動等価仮定) と cubical 型理論 (同型による第二の等号証明、証明間の多様性) の二者択一を 29 行で明快に説明する良質の解説だが、主題は形式検証言語の型理論であり AI/LLM は 'Anthropic recently published a project on their GitHub called Rattle. It's a dependently typed language' という導入文のみ。concepts/rattle-anthropic-verified-language.md は既に存在するため新規ページは不要。価値は Rattle 実体ページの '他言語との型理論上の差異' という対比セクションの欠落にあり、そこに参照リンクとして追記するに留める。",
+      "candidate_wiki_path": "concepts/rattle-anthropic-verified-language.md",
+      "body_excerpt": "# lean-vs-cubical-type-theory - Chad Nauseam Home\nSource: https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory\n# The difference between Lean's type theory and cubical type theory\nAnthropic recently published a project on their GitHub called Rattle. It's a dependently typed language. Someo"
+    },
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "johndcook.com",
+      "title": "Tensor rank",
+      "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/johndcook.com--blog-2026-12-20-tensor-rank--a062b3e3.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 本文は行列のガウシング消去に対応する操作が無く tensor rank が極端に難しいという数学解説で、n^3/(3n-2) による典型ランク推定、Lickteig の公式、可換閉体と実体での振る舞いの差異、n=3 例外などを扱う純数学記事。神経ネットのテンソル分解や low-rank 圧縮とは無関係であり、AI wiki の主題ではない。唯一 AI 関連の手がかりは末尾の 'Yesterday a paper was posted on Hexagon claiming to prove that a 4x4x4 tensor over an algebraically closed field of characteristic 0 has maximum rank 8' という Hexagont (AI 数理検証系) 上の新論文言及のみで、これ自体は主張未検証の二次情報。新規ページは作らず、既存の AI-for-math 系の注記に留める。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Tensor rank\nSource: https://www.johndcook.com/blog/2026/12/20/tensor-rank/\nGaussian elimination makes it easy to calculate the rank of a matrix. There is no analog of Gaussian elimination for tensors, and tensor rank is very hard to calculate.\nAny tensor can be decomposed into a sum of rank-1 tens"
+    },
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "idiallo.com",
+      "title": "Write What You Understood, Don't Send a Copy and Paste",
+      "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/idiallo.com--byte-size-write-what-you-understood-not-a-copy-and-paste--fd1be1f5.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 16 行のエッセイ。未編集の AI 回答をそのまま貼る / 'Claude said' と送る習慣への批判で、'We have already outsourced thinking... now it seems that many people have outsourced understanding as well' が主張の核心。思考外注化議論 (concepts/ai-engineering-dekilling.md, concepts/llm-expertise-amplification.md) と主題は重なるが、新規のデータ・事例・方法論はゼロで、既存ページに追記しても既存の論点を言い換えるだけ。独立ページを作るには短すぎ、既存の de-skilling 系ページへの 1 行の参照に留めるのが妥当。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Write What You Understood, Don't Send a Copy and Paste\nSource: https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste\nOne of the most annoying things people do right now is copy and paste an unedited AI response to answer your questions, or, worse, send a screenshot of it. Wh"
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "LWN.net",
+      "title": "The 7.4 kernel has been released / Stable kernel for Sunday with one fix",
+      "url": "https://lwn.net/Articles/1115143/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/lwn.net--articles-1115143--67f99fea.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Linux 7.4 リリース告知 (24,000 非マージ changeset、3,500 contributor) と 6.18.70 stable の ping 回帰 revert という純カーネル運用ニュース。AI 関連の要素は sched-ext の lazy preemption / proxy execution、steal-time-based governor (VM スケジューリング)、BPF loop verification などで、これらは AI 推論基盤ではなく汎用カーネル機能。AI/LLM/エージェントの主題に該当しないためスキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# The 7.4 kernel has been released\nSource: https://lwn.net/Articles/1115143/\nThe 7.4 kernel has been released\n[Posted December 20, 2026 by corbet]\nLinus has\nreleased the 7.4 kernel\n.\n\"\nOk, a pretty big final week to cap off a big release\n\".  This\nrelease was a record breaker on many fronts; it broug"
+    },
+    {
+      "item_id": "blog-5",
+      "source": "blog",
+      "source_name": "it-notes.dragas.net",
+      "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
+      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/it-notes.dragas.net--2026-12-21-the-netbsd-underneath--31d9ee08.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 169 行の NetBSD 仮想化運用記 (nvmmctl、qemu-system-x86_64 -accel nvmm、pkgsrc の xenkernel420/xentools420 で Xen 4.20.5、ZFS on dom0、自作 JailIT! ラッパー)。実務価値の高い運用メモだが、仮想化基盤は AI 推論/学習インフラではなく、LLM エージェントとの接続もない。AI wiki のスコープ外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# The NetBSD Underneath: Xen, NVMM and ZFS\nSource: https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/\nIn February 2021 a client called me. They'd changed their firewall and needed me to change something on a server I'd left there in 2010. By then I'd retired the VPN hub I'd used to reach "
+    },
+    {
+      "item_id": "blog-3",
+      "source": "blog",
+      "source_name": "johndcook.com",
+      "title": "Winter solstice",
+      "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/johndcook.com--blog-2026-12-20-winter-solstice--3d957616.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 冬至の時刻 (2026-12-21 20:50 UTC)、近日点 (2027-01-03 02:33 UTC)、近日点歳差の 22,000 年周期という天文暦の解説。AI と無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Winter solstice\nSource: https://www.johndcook.com/blog/2026/12/20/winter-solstice/\nThe winter solstice this year occurs on December 21, 2026, at 20:50 UTC. That is, if you live in the northern hemisphere. If you live in the southern hemisphere, it will be the summer solstice. I’ll take the norther"
+    },
+    {
+      "item_id": "blog-12",
+      "source": "blog",
+      "source_name": "dfarq.homeip.net",
+      "title": "The Silicon Underground: How to use heat sinks",
+      "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/dfarq.homeip.net--how-to-use-heat-sinks--e12fb444.md",
+      "recommended_action": "skip",
+      "reason_ja": "* レトロ PC (286/Commodore/40-pin DIP) へのヒートシンク装着方法、M.2 SSD 用ヒートシンク転用、サーマルテープとサーマルペーストの比較というリユース技術記。1975-2000 年マシンの保守話題で AI とは無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# The Silicon Underground\nSource: https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks\nHeat sinks didn’t really come into widespread use until the 486 era. Well, at least not where you would see them. They were in the power supplies and oth"
+    },
+    {
+      "item_id": "unsaved-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles — 本文が抽出できず body 読了不可のため take 判定不可 (BODY-READING MANDATE 準拠)。主題は Datasette Advent Calendar の Web Component 紹介で、LLM/AI エージェント技術とは直接無関係。既存の entities/simon-willison.md も Datasette 開発史は網羅済みであり、追記価値を認められない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(unsaved_articles — 抽出不可)"
+    },
+    {
+      "item_id": "unsaved-2",
+      "source": "blog",
+      "source_name": "shkspr.mobi",
+      "title": "Two Years of FIRE - what's worked, what hasn't",
+      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles — 本文抽出不可。FIRE (経済的自立早期退職) の 2 年振り返りで、個人資産形成の話題であり AI スコープ外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(unsaved_articles — 抽出不可)"
+    }
+  ]
+}
