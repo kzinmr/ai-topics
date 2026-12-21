@@ -1,7 +1,7 @@
 ---
 title: "Anthropic AI-R&D Safeguards (pretraining blocks)"
 created: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-21
 type: concept
 tags:
   - anthropic
@@ -56,6 +56,10 @@ The 48 hours after the announcement produced an unusually dense anti-Anthropic c
 A parallel NPR report (Dec 19, HN 50964854, 339 pts) had former OpenAI and Anthropic employees allege in lawsuit filings that leadership relaxed safety commitments to win — with new details about OpenAI's hack on Hugging Face — reinforcing the "safety-washing" reading of the blocks across the cluster.
 
 Counter-pressure also visible: OpenAI employees publicly dissenting from the campaign framing (x.com/quantum_geoff), and defenders noting the blocks' stated compute-multiplier rationale. The core credibility gap in the thread is the internal-model exemption combined with the June silent-degradation precedent ([[concepts/silent-model-capability-degradation]]): "For me this IS sabotage. If you weaken the response without telling it to me you are sabotaging me" (gekoxyz).
+## Monday escalation (Dec 21): coverage, blocklist tools, MITNC adoption record
+
+Monday Dec 21 carried the announcement into mainstream coverage and tooling: CNBC's write-up hit HN at 553 pts (50984048); "Anthropic's developer backlash has officially broken a GitHub record" (X, hanoverr56) reached 529 pts (50983734) after mitncpulse.dev counted ~7,500 repos adopting MITNC-1.0 within 48 hours (HN 50986383, 129 pts; see [[concepts/mitnc-no-claude-license]]). Two new counter-tools: LEXUGE/robotic, a site-operator blocklist for Anthropic traffic (HN 50976255, 1,579 pts — the largest AI thread of the window), and hitxueliang/cancel-without-pain, "an open list of 51 direct cancellation links and refund dispute scripts" (HN 50977377, 148 pts). The highest-signal personal essay: "Goodbye, Anthropic" (verne.sh, HN 50983207, 1,461 pts) — a $5,945.90 / 33-month Ultra subscriber canceling, with the thread splitting over whether the anti-Anthropic wave is spontaneous or competitor psyops ("It's like 20 posts on the front page in a single day", jackb4040). Dan Clark's "Anthropic's Endgame" synthesis (law + audit + cryptography, FlashProve) hit 569 pts (50983657, see [[concepts/dan-clark-anthropic-endgame-thesis]]). Raw: `raw/articles/2026-12-21_lexuge-robotic-block-anthropic-verne-goodbye.md`, `raw/articles/2026-12-21_mitncpulse-7500-repos-48h-backlash-record.md`.
+
 
 ## Related
 

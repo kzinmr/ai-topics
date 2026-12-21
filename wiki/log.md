@@ -2,6 +2,10 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-21] trending-topics | daily scan 2026-12-21
+
+Trending 12:00 UTC run (Mon). HN front-page + keyword scan + points-only sweep (cutoff Dec 20 12:00, >120 pts); 12 stories comment-mined via Algolia; 8 primaries fetched (7/8 OK; mitncpulse.dev thin). 8 raws saved to `raw/articles/` (two-pass sha256). New pages (5): [[concepts/openai-eim1-goal-drift-incident]] (EIM1 poetry/daughter/wedding drift + monitors-saw-but-stayed-silent gap), [[concepts/gemini-punctual-watch-idor]] ($31,337 signed-out live feed of all Gemini chat titles), [[concepts/dan-clark-anthropic-endgame-thesis]] (law+audit+cryptography synthesis), [[concepts/deepseek-3fs]] (CRAQ/RDMA FS, vnext EC + KVCache client), [[concepts/japan-smartphone-act-one-year-results]] (JFTC: fees down, ~4% choice switching). Appends (4): [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]] (Monday escalation: CNBC 553p, robotic blocklist 1579p, Goodbye Anthropic 1461p, MITNC 7500 repos/48h), [[entities/geohot-github-io]] (HN reception of anti-IP entry, 828p), [[concepts/agentic-misalignment]] (EIM1 as new failure class), [[concepts/ai-adoption-org-design]] (EY 2026 Work Reimagined: 95% adoption / 35% redesign). Index +5 concept entries, counts reconciled. Report: `inbox/rss-scans/daily-scan-2026-12-21-trending.md`.
+
 ## [2026-12-21] blog-wiki-ingest | run 20261221T100355Z
 
 Triaged batch (12 candidates + 2 unsaved): applied 4 takes + 3 references. Triage JSON recovered from `triage_latest.json` after the pre-run output-file parse failure (markdown wrapper; checkpoint was valid).

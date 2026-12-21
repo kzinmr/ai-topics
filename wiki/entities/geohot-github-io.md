@@ -157,6 +157,10 @@ Ninth post in the "the singularity is nearer" series, published under file name 
 
 Continuity: the value-theory complement to the November–December arc (anti-singleton → technofeudalism → this). Pairs with his Jun 11 "AI Will Be Massively Deflationary" thesis (see [[entities/george-hotz]] § Deflation / Great Depression 2). Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-20-its-already-too-late-html--464c6f9b.md`
 
+## HN reception of the anti-IP entry (Dec 21)
+
+"It's already too late" hit HN at 828 pts (item 50978627, 108 comments) on Dec 20. Reception split sharply from the technical-post norm: Bergen — "his political and economic analysis has been underwhelming... We are still having to get the software we desire, we are just paying someone else. I don't really see digital cost going to zero anywhere, the grip is getting even more concentrated"; TkTech — the zero-cost world is "wildly inaccessible to 99% of the population"; rico735 — local-model dependence assumes "those local models being trained for free forever"; against dyauspitr — "once you make software generation purely a function of electricity prices, you can endlessly optimize it... out by a hydroelectric dam... pennies for an equivalent man hour". The skepticism cluster mirrors the [[concepts/ai-economics-post-scarcity]] debate: Hotz's deflation thesis is accepted on direction, contested on access and on who captures the compute rent.
+
 
 ## Related
 

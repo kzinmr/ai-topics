@@ -2,7 +2,7 @@
 title: "AI Adoption as an Org Design Problem"
 type: concept
 created: 2026-12-03
-updated: 2026-12-15
+updated: 2026-12-21
 tags:
   - ai-adoption
   - ai-organization
@@ -60,6 +60,10 @@ His closing systems point engages the cliché *"this is the worst the models wil
 ## Case candidate: Metaview's 90% company-wide AI adoption (pending transcript)
 
 The Dec 14, 2026 *How I AI* episode (Lenny's Newsletter) includes **"How Metaview hit 90% AI adoption company-wide"** ([YouTube](https://youtu.be/keqwPfcIDgU)) as its second segment — a candidate case study for this page once the transcript is processed (the email body carries only the show title, sponsor links, and two chatprd.ai workflows: querying company AI-adoption data via a custom Claude connector, and a Slack agent for automated meeting prep). Metaview currently has zero wiki coverage. Track alongside Bowne-Anderson/Debo's agentic-organization work: [[entities/hugo-bowne-anderson]].
+## EY 2026 Work Reimagined: adoption is universal, redesign is not (Dec 21)
+
+EY's Aug-Sep 2026 survey of 21,500 employees in 70+ countries / 19 sectors (released Dec 21, HN 50984235, 286 pts) is the cleanest quantification of this page's thesis: 95% of employees use AI at work (75% in 2024), daily use nearly tripled 23%→68% since 2024 — yet **only 35% have seen workflows redesigned around AI**, 63% say their org still needs to redesign how work gets done, and only 46% understand their org's AI strategy. AI-confident employees (top 18% by org support) are 8x more likely to report high organizational performance. Two numbers belong in the productivity-skeptic ledger: 58% believe checking AI agents' output takes more effort than doing the work themselves, and 69% face token/cost limits. Skills confidence in 3-year relevance slipped 76%→70% YoY. Raw: `raw/articles/2026-12-21_ey-2026-work-reimagined-study.md`. HN framing was less about the survey than about verification burden and AI-slop ("many engineers just don't check", deadbabe).
+
 
 ## See also
 
