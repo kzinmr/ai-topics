@@ -228,6 +228,12 @@ The methodologically interesting parts:
 
 Source: [[raw/articles/minimaxir.com--2026-11-opus-fable--567f23b5.md]] (minimaxir.com, Nov 27 2026)
 
+## Nano Banana 3 benchmark & the "noslop" parameter (December 20–21, 2026)
+
+Full evaluation captured on [[concepts/nano-banana-3]] § "Independent evaluation". Highlights for this page: Woolf made **NB3 the default model in his `gemimg` library**, jailbroke its internal system prompt via a recursive refrigerator-magnet injection (extracted to a GitHub gist), and shipped the post's main contribution — a **`noslop=True` parameter**: a 30+ rule "AI slop smells" document (ported from the viral HN UI-design list) that Claude Opus 5.5 iteratively optimized against its own generated-and-scored image test suite, forced onto Thinking=High, effective only on autoregressive thinking models (diffusion models fail it, as does free ChatGPT Images). Market context he documents: ChatGPT Images at **4B images/week** (Nov 2026) makes de-slopping a non-incentive for OpenAI — his argument that "no AI slop" is an open product niche.
+
+Source: [[raw/articles/minimaxir.com--2026-12-nano-banana-3--7c77ddd4.md]] (minimaxir.com, Dec 2026)
+
 ## Related
 
 [[concepts/textgenrnn]] — Neural text generation library (Keras/TensorFlow), ~5,000 GitHub stars

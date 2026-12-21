@@ -1,9 +1,9 @@
 ---
 title: "Fernando Borretti"
 tags: [person]
-sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md, raw/articles/borretti.me--article-born-against--dd407501.md, raw/articles/borretti.me--article-superintelligence-is-not-a-useful-concept--1c553ff8.md]
+sources: [raw/articles/borretti.me--article-taking-ai-seriously--4126dcb1.md, raw/articles/borretti.me--article-asi-as-a-black-box--f06c0ea4.md, raw/articles/borretti.me--article-notes-on-alignment--d1dd7fb1.md, raw/articles/borretti.me--article-born-against--dd407501.md, raw/articles/borretti.me--article-superintelligence-is-not-a-useful-concept--1c553ff8.md, raw/articles/borretti.me--article-human-knowledge-and-misuse-risk--81dfc020.md]
 created: 2026-04-24
-updated: 2026-12-17
+updated: 2026-12-21
 type: entity
 ---
 
@@ -377,6 +377,19 @@ Borretti argues the concept of "superintelligence" does no useful work in thinki
 Methodological takeaway: replace "what would a superintelligence do?" with the properties of concrete, near-term systems. Companion pieces: § "ASI as a Black Box" and § "Notes on Alignment" above (the "superintelligence will solve it" move there is diagnosed as a thought-terminating cliché — this essay is the conceptual ground for that critique).
 
 Raw: [[raw/articles/borretti.me--article-superintelligence-is-not-a-useful-concept--1c553ff8.md]]
+
+## "Human Knowledge and Misuse Risk" (December 2026)
+
+Borretti's sharpest extension of AI-safety discourse: the **misuse-risk** frame used against open-weight models "can be mechanically translated to apply to humans" — and once translated, it argues for states withdrawing education itself.
+
+The argument has two linked halves:
+
+- **The Hobbesian education trap.** States need advanced technology (missiles, radars, a nuclear deterrent) to survive an anarchic international order, which requires educated people — but education is "a double-edged sword: people can put their knowledge to use against the state." After AI, if alignment works out, the state gets "scientists, engineers, and technicians who make no political demands, who are perfectly docile, and who will never refuse an order." Beyond the economic calculation ("why train someone as a biologist, when an AI can do their work better, faster, and cheaper?") there is a **security calculation**: "after AI, knowledge in human minds becomes economically useless but remains a source of risk." A human virologist has no upside but "plenty of downside (they could make an engineered pathogen)" — and the same holds for the chemist (bomb), the mathematician (cryptosystem), the software engineer (uncensored communication tools), even "a historian or philosopher can start a political movement." Conclusion: if AI workers become a viable means of state survival, "you can expect humans to lose access to knowledge and education on the grounds that, being economically superfluous, knowledge can only be dangerous." (Explicitly conditional on a Hobbesian model of the state as superorganism.)
+- **The misuse-risk mirror.** Much of the pro-open-weights side's discomfort with "misuse risk" is, he suggests, the intuition that "it naturally extends to knowledge inside human minds": humans can spread misinformation, commit cybercrime, build bombs; humans are misaligned; humans are a misuse risk. He pushes the reductio: "You could argue on the grounds of misuse risk for a ban on stimulant medication, since it makes malicious humans more industrious" — and the same class of arguments applies to human intelligence enhancement, Internet privacy, and access to knowledge. Closes by quoting **J. D. Pressman**: "There is no way you would be comfortable with 300+ IQ humans walking around with normal status drives and animal instincts if you're shivering cold at the idea of machines smarter than people" — and the accusation that the "temporarily embarrassed transhumanist" self-description is not true and "should stop being made."
+
+Position in his corpus: this is the political-sociology companion to § "Notes on Alignment" and § "Superintelligence Is Not a Useful Concept" — where those ask which safety questions are tractable, this one shows that the *dominant* safety frame (misuse risk), taken seriously, collapses the human/machine distinction in the direction opponents fear. It also extends the [[concepts/open-weight-ai-regulation]] debate from a purely model-policy question into a question about **who is allowed to be educated**.
+
+Raw: [[raw/articles/borretti.me--article-human-knowledge-and-misuse-risk--81dfc020.md]]
 
 ## Related
 

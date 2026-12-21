@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-12-02
+updated: 2026-12-21
 tags:
   - lab
   - benchmark
@@ -48,6 +48,7 @@ sources:
   - raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md
   - raw/articles/garymarcus.substack.com--p-breaking-employees-at-openai-and--d6c18566.md
   - raw/articles/garymarcus.substack.com--p-breaking-when-it-comes-to-generative--1c11973a.md
+  - raw/articles/garymarcus.substack.com--p-nine-predictions-for-2027-from-a--30b30292.md
   - raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md
 ---
 
@@ -584,6 +585,25 @@ Source: [[raw/articles/garymarcus.substack.com--p-breaking-employees-at-openai-a
 Brief market commentary following NVIDIA's reinstatement of Jensen Huang ([[events/nvidia-ceo-transition-2026]]): the Monday post-return bounce faded by Tuesday. Marcus frames the reinstatement itself as politically procured — "In the opinion of many, including both Democratic and Republican members of Congress, President Trump sacrificed the integrity of the Oval Office in order to prop up the AI industry and his own holdings" — with the Humpty-Dumpty epigraph ("Couldn't put Humpty together again") signaling his thesis that the collapse is not reversible by personnel decisions. Consistent with his standing no-moat thesis: rehiring the "ringmaster of all the insane circular financing" doesn't restore fundamentals ([[concepts/ai-bubble-economics]], [[concepts/ai-infrastructure-circular-financing]]). Ed Zitrón's parallel "Defective Accelerationism" (Nov 24) attacks the board's decision more directly (reinstatement without consulting executives, Trump's "assurance" on CNBC, the Alice Huang / Kang Wei NYT reporting).
 
 Source: [[raw/articles/garymarcus.substack.com--p-breaking-when-it-comes-to-generative--1c11973a.md]]
+
+## Nine Predictions for 2027 + the 2026 scorecard (Dec 20, 2026)
+
+Marcus's annual predictions post, published under the "generative AI realist" banner, is wiki-worthy as a **falsifiable track record** rather than for the 2027 list itself (see caveat below).
+
+**2026 predictions, scored by Marcus at year's end:**
+
+1. **AGI did not arrive** — and **Elon Musk would have lost the $1M AGI bet** Marcus offered him in 2024 (Musk claimed AI would be smarter than any human by end of 2025). Marcus concedes AIs are "superhuman" on many tasks but "there are still lots of things that expert humans can do that AI's still can't." Also notes Jensen Huang "spouted some nonsense otherwise a couple months before his scandals broke" ([[events/nvidia-ceo-transition-2026]]).
+2. **Humanoid domestic robots** "still aren't remotely in widespread production" — 2025's demos never became 2026 products.
+3. **US-China race continues, no decisive lead**: US keeps a small frontier lead, but "on lower-end models, Chinese models are starting to beat American models on price."
+4. **Fei-Fei Li sold her world-model company to AMD for over $8 billion**; neurosymbolic AI "became ubiquitous" — vindication of his 2020 "Next Decade in AI" article.
+5. **(mostly) Bubble deflation**: Oracle down **two-thirds** since Marcus called its September 2025 OpenAI-deal pop "peak bubble"; **CoreWeave -60%+** from all-time high; **Nvidia -50%** from its high. "Anthropic's bounce is the anomaly; we will see how long that lasts" ([[concepts/ai-bubble-economics]]).
+6. **(mostly) AI backlash** escalated hugely and "was indeed an issue in the midterm elections for the first time"; many Republicans got off the AI bus — his one miss: he expected Trump to get off the bus, and Trump hasn't.
+- **Metaprediction correct**: prediction got harder because "most major companies moved beyond an orthodox commitment to pure 'scale is all you need'" toward harnesses, loops, and code interpreters — "particularly clear with Claude Code," which he names **product of the year**.
+- Going back one more year: **16 of his 17 "high-confidence predictions" made in 2025 for 2026 were correct**, per Marcus.
+
+**⚠️ Provenance caveat**: the nine 2027 predictions themselves sit behind the Substack paywall — the wiki raw capture ends at "Here are nine predictions for 2027:". The 2026 scorecard above is from the free preview and fully verifiable; the 2027 list should be filled in if a full-text source becomes available. Scorecard to be re-checked against outcomes at end-2027.
+
+Source: [[raw/articles/garymarcus.substack.com--p-nine-predictions-for-2027-from-a--30b30292.md]] ([Substack](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a))
 
 ## TAPM — Total Addressable Profitable Market (Dec 2026)
 

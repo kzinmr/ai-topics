@@ -3,7 +3,7 @@ title: "George Hotz (geohot)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-12-16
+updated: 2026-12-21
 type: entity
 ---
 
@@ -142,6 +142,20 @@ Two structural observations carry the political content:
 Two speculative tails: a **fully AI-controlled autonomous state** can survive if it is ally-enough and threat-enough-not, and the **libertarians** may finally get "a machine that can coordinate their resources well enough to form a physical state" — crediting the "Malfoid trend" as grounds for hope, in a framing he says is beyond what the post can explain.
 
 Continuity: the empire taxonomy is the positive-sociology counterpart to his anti-singleton polemic (Nov 29) — plural power centres, with hacker culture's persistence guaranteed not by virtue but by being **useful to several masters at once**. Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md`
+
+
+## "it's already too late" — the anti-IP entry (Dec 20, 2026)
+
+Ninth post in the "the singularity is nearer" series, published under file name `its-already-too-late.html`. Where technofeudalism mapped the political order, this post states its **economic base case: intellectual property is already dead**.
+
+- **Anthropic's doom PR as an outrage/stock pump**: "the latest round of Anthropic doom propaganda... the future is coming fast, it's very scary, and btw we're pulling up the ladder so you can't come." His proof-by-strategy: real restrictionists would restrict quietly and "apologize for the bad classifier (while changing nothing)"; this execution means **"the goal is the *outrage*"**. Same playbook as "Mythos won't be released to you" — which is "now surpassed by open source models."
+- **Digital everything → zero**: everyone can hire software engineers "as good as me for 100x less cost, 0 recruiting effort"; ditto AI art, music, video. His concrete test case: **ChatGPT found 5 serious mistakes in his accountant-prepared tax return that he had always approved without reading**. "Next year, do I still hire accountants?"
+- **The headline thesis**: "The cost of everything digital is going to zero. **Intellectual property is over.** Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years" — and "ironically, this description perfectly fits Anthropic themselves. They built the thing that destroys their business."
+- **Survivors**: physical manufacturing ("comma still looks pretty good... the clankers can't just conjure"); the software side of tinygrad "is going to 0."
+- **China vs US, asked in the open**: China is "much more immune to this" because it "focused on having a real economy" (but "you own nothing there") — he publicly weighs staying vs returning "to the US and try to fight."
+- **Register**: "welcome to **cybermarxism**. come join me in the **perpetual underclass**. you'll all be here eventually. maybe we can make everything not suck on the way?"
+
+Continuity: the value-theory complement to the November–December arc (anti-singleton → technofeudalism → this). Pairs with his Jun 11 "AI Will Be Massively Deflationary" thesis (see [[entities/george-hotz]] § Deflation / Great Depression 2). Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-20-its-already-too-late-html--464c6f9b.md`
 
 
 ## Related

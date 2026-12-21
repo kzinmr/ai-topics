@@ -6,7 +6,7 @@ aliases:
   - geohot
   - tomcr00se
 created: 2026-04-25
-updated: 2026-12-16
+updated: 2026-12-21
 tags:
   - entity
   - person
@@ -30,6 +30,7 @@ sources:
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-11-30-ai-is-smarter-than-me-html--465b7be7.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-01-get-in-losers-were-building-ai--e4fd0478.md
   - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md
+  - raw/articles/geohot.github.io--blog-jekyll-update-2026-12-20-its-already-too-late-html--464c6f9b.md
 ---
 
 # George Hotz
@@ -130,6 +131,7 @@ Hotz had a brief 12-week internship at **Twitter** in late 2022, joining to fix 
 | **2026 (Nov 23)** | Publishes "the singularity is nearer (slopcore)" — declares the **orthogonality thesis "hogwash"** and the "naive doomer a fool"; anti-regulation demand for 10,000+ GPUs in private hands; multi-polar accelerationism ("a plurality of AIs"); "slop core" cultural critique of despising-yet-consuming AI output; claims **GPT-6.2 micro-programming better than him** for the first time. |
 | **2026 (Nov 29)** | Publishes "the singularity is nearer (anti-singleton polemic)" — file name `dario-amodei.html`, i.e. a direct reply to [[entities/anthropic|Anthropic]] CEO Dario Amodei's safety argument. Narrows AI's *only* catastrophic path to a **singleton** (one entity stronger than everyone else combined) or an offense-over-defense reality; makes believing "the average actor is good / yin-yang balance" the ethical precondition ("If you don't believe that, we are doomed no matter what; no point building your fascist world"); concludes **more sovereign entities is better**, life's mission is a good world for children "be they carbon or silicon based", and the singularity is coming — "don't panic. Think long term." |
 | **2026 (Dec 15)** | Publishes "the singularity is nearer (**technofeudalism**)" — the settlement essay of the November arc: a five-empire map (EA, the "Elonian empire", distributed hacker culture, China, the dependent rest), an explicitly optimistic read of the politics, the American empire "splitting in two vaguely along the party lines", Anthropic lobbying as possibly "the straw that breaks the camel's back" for lobbying itself, and the "US dollar is the second most popular cryptocurrency" currency-as-empire aside. See [[entities/geohot-github-io]] for the full breakdown. |
+| **2026 (Dec 20)** | Publishes "the singularity is nearer (**it's already too late**)" — the anti-IP entry of the series: "Intellectual property is over. Asset light IP heavy businesses are cooked" (Anthropic included — "they built the thing that destroys their business"); Anthropic doom marketing diagnosed as an outrage/stock pump ("pulling up the ladder"); ChatGPT finds 5 serious mistakes in his never-read accountant tax return; tinygrad's software side "is going to 0"; "welcome to cybermarxism... come join me in the perpetual underclass." |
 
 ---
 
@@ -398,6 +400,21 @@ New positions worth recording:
 Continuity: this is the **positive-sociology complement** to the Nov 17–18 empire essays and the Nov 29 creed — plural power centres persisting through mutual usefulness rather than virtue, with hacker culture's survival guaranteed structurally rather than morally. Pairs with [[concepts/moloch-multipolar-trap]] and [[concepts/technological-singularity]].
 
 Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md]]
+
+### the singularity is nearer — "it's already too late" / anti-IP (Dec 20, 2026)
+
+The ninth entry in the series, and its most **economically nihilistic**: where technofeudalism (Dec 15) mapped who holds power, this post declares the **asset class the last 40 years of US capitalism rewarded — intellectual property — already dead**. File name `its-already-too-late.html`.
+
+- **Anthropic's doom marketing as a stock pump**: "the latest round of Anthropic doom propaganda... The future is coming fast, it's very scary, and btw we're pulling up the ladder so you can't come." Hotz's tell: if restriction were the real goal, labs would restrict quietly and apologize "for the bad classifier (while changing nothing)"; the execution shows **"the goal is the *outrage*"** — explicitly compared to the earlier "Mythos won't be released to you" episode, which he notes is now "surpassed by open source models."
+- **The deflation of digital labour**: "AI being smarter than me" means everyone can hire engineers as good as him at "100x less cost, 0 recruiting effort, no office supplies or HR overhead" — and the same across AI art, music, video. Concrete anecdote: he fed his **accountant-prepared tax return he always approved unread into ChatGPT, which found 5 serious mistakes** — "Next year, do I still hire accountants?"
+- **The core thesis**: "The cost of everything digital is going to zero. **Intellectual property is over.** Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years." The irony he savours: "this description perfectly fits Anthropic themselves. They built the thing that destroys their business, and they know the restrictions won't actually work."
+- **What survives**: manufacturing physical things ("comma still looks pretty good... the clankers can't just conjure") — but "the software side of tinygrad has to be seriously reconsidered. It's not just going to fall, **it's going to 0**."
+- **Continuity with the June deflation thesis**: picks up the Jun 11 "AI Will Be Massively Deflationary / Great Depression 2" line — "it's everything I ever wanted. Except for the deflation, which is gonna suck balls for everyone including me." New strategic question he floats publicly for the first time: **stay in China** ("where they focused on having a real economy and are much more immune to this") **or return to the US "and try to fight."**
+- **Closing register — cybermarxism**: "fuck intellectual property. May everyone who pushed for it rot in hell... NO NO THAT'S MY KNOWLEDGE U CANT HAVE IT. lol. welcome to **cybermarxism**. come join me in the **perpetual underclass**. you'll all be here eventually. maybe we can make everything not suck on the way?"
+
+Continuity: the economic complement to the November–December arc — anti-singleton (Nov 29) and technofeudalism (Dec 15) described the political order; this post describes its **value-theoretic base case**: IP-based rent extraction collapsing to zero, leaving physical manufacturing and hacker culture as the only defensible positions. Pairs with [[concepts/technological-singularity]] and [[concepts/ai-bubble-economics]] (the "asset light IP heavy" indictment includes Anthropic's own valuation story).
+
+Raw: [[raw/articles/geohot.github.io--blog-jekyll-update-2026-12-20-its-already-too-late-html--464c6f9b.md]]
 
 ## Key Writings & Tweets
 

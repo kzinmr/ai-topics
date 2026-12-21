@@ -2,6 +2,19 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-21] blog-wiki-ingest | run 20261221T100355Z
+
+Triaged batch (12 candidates + 2 unsaved): applied 4 takes + 3 references. Triage JSON recovered from `triage_latest.json` after the pre-run output-file parse failure (markdown wrapper; checkpoint was valid).
+
+- **Take**: `entities/george-hotz.md` + `entities/geohot-github-io.md` — added "the singularity is nearer — it's already too late" (Dec 20): anti-IP thesis ("Intellectual property is over. Asset light IP heavy businesses are cooked"), Anthropic outrage/stock-pump critique, ChatGPT-found 5 tax-return mistakes, tinygrad software "going to 0", cybermarxism / perpetual underclass, China-vs-US question; timeline row added.
+- **Take**: `concepts/nano-banana-3.md` — new "Independent evaluation" section from minimaxir: Arena.ai #8 (GPT-Image-2.5 Sunburst #1), unexplained Agentic Thinking benchmark, Gemini 3.6 Flash base, pricing/$0.033-0.05, 131K context, system-prompt jailbreak, `noslop` parameter (Opus 5.5-optimized 30+ smell ruleset, autoregressive-thinking-only), ChatGPT Images 4B images/week market frame. Also cross-referenced on `entities/minimaxir-com.md`.
+- **Take**: `entities/fernando-borretti.md` — new "Human Knowledge and Misuse Risk" section: post-AGI human knowledge economically useless but risky -> state withdrawal from education; misuse-risk frame mechanically translated to humans; J.D. Pressman quote.
+- **Take**: `entities/gary-marcus.md` — new "Nine Predictions for 2027 + the 2026 scorecard" section: Musk $1M AGI bet forfeit, Fei-Fei world-model company $8B+ AMD sale, Oracle -2/3 / CoreWeave -60% / Nvidia -50%, AI backlash in midterms for the first time, Claude Code product of the year, 16/17 on 2025 predictions; dated paywall caveat (2027 list itself not in free preview).
+- **Reference**: `concepts/rattle-anthropic-verified-language.md` — "Type theory positioning: Rattle vs Lean" section (chadnauseam Lean-vs-cubical explainer: refl/axiom-K vs isomorphism paths, proof irrelevance trade).
+- **Reference (noted, no page change)**: johndcook "Tensor rank" (pure math; Hexagon 4x4x4 max-rank-8 paper note only), idiallo "Write What You Understood" (16 lines, restates `concepts/ai-engineering-dekilling`).
+- **Skip**: LWN kernel 7.4/stable, NetBSD Xen/NVMM/ZFS, winter solstice, heat-sinks retro PC, 2 unsaved (Datasette Advent web component, FIRE 2-year). Skips+references archived at `raw/archived/triage/blog/2026-12-21_20261221T100355Z.json` (by triage run db913dc1e).
+
+
 ## [2026-12-21] tag-audit-weekly | CLEAN — 0 violations
 
 - `scripts/tag_audit.py`: 3782 pages scanned, 1142 unique tags in use, **0 composite kebab-case tags**, **0 tags outside SCHEMA taxonomy** (1238 valid tags loaded, coverage 108.4%).

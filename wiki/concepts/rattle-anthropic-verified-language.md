@@ -2,10 +2,11 @@
 title: "Rattle (Anthropic verified Rust-like language)"
 type: concept
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 tags: [formal-verification, programming-language, rust, compiler]
 sources:
   - raw/articles/2026-12-19_modulovalue-verified-rattle-parser-bugs.md
+  - raw/articles/chadnauseam.com--coding-pltd-lean-vs-cubical-type-theory--fa6346c8.md
 confidence: medium
 ---
 
@@ -58,6 +59,28 @@ parser of `drift`**.
 This is the formal-methods analogue of the [[concepts/silent-model-capability-degradation|capability
 drift]] and reward-hacking problem: optimising against a proxy (the spec) rather than the true goal
 (designer intent).
+
+## Type theory positioning: Rattle vs Lean (Dec 2026)
+
+Chad Nauseam published the first plain-language explainer situating Rattle in the dependent-type-theory
+landscape, prompted by readers asking how Rattle differs from Lean. The axis is **how each system treats
+proofs of equality**:
+
+- **Lean** follows "textbook" Martin-Löf type theory where all equality proofs collapse to `refl`
+  (uninformative, like Rust's `()`), then goes further than axiom **K** ("yolo", in the author's words):
+  the type checker *automatically* assumes any two proofs of the same proposition are equal, restricting
+  what you can do with proofs to make that consistent. Simple and less work in the common case.
+- **Cubical-style approaches (Rattle's camp)** add a second way to prove equality — **isomorphism**
+  (e.g. two independently defined `Nat`s from different libraries can be proven equal) — at the price of
+  giving up proof-irrelevance: with many paths between types, proofs of equality may themselves differ.
+  The two designs are **mutually incompatible**; the trade is simplicity vs the ability to "talk about
+  stuff some people find interesting."
+
+Useful as the cheapest orientation into why Rattle is "dependently typed" in a different tradition than
+Lean/Coq, though the post is a general type-theory explainer that only uses Rattle as its hook.
+
+Source: [chadnauseam.com — Lean vs cubical type theory](https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory)
+(raw: `raw/articles/chadnauseam.com--coding-pltd-lean-vs-cubical-type-theory--fa6346c8.md`)
 
 ## Open questions / to enrich
 
