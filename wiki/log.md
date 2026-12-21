@@ -2,6 +2,38 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+
+## [2026-12-21] watchdog | auto-fix clean run — Queries header recount; newsletter 503 real-failure (deferred to scheduled replay)
+
+### Checks (all live-verified)
+- index.md: 3,762 lines, 0 pipe/triple-bracket/line-number corruption, validate_index.py exit 0.
+- L2 pages: 0 `[[[`/line-number/`|- ` prefix corruption across entities/ + concepts/.
+- Frontmatter: 0 pages missing `---` (entities/concepts/comparisons/events/queries, excl. _archive, _index).
+- Log H1 at line 1; git tree clean vs origin/main.
+
+### Fixed
+- wiki/index.md: `## Queries (85 pages)` -> `(86 pages)` (chronic header drift; section line count = 86).
+
+### Pipeline alerts triaged
+- `newsletter chain broken: triage_ok_but_wiki_ingest_failed` = REAL failure (not STALE-FP).
+  newsletter-wiki-ingest (a1f4d9c3e672) died at 10:54 UTC with HTTP 503 (local LLM busy, no fallback).
+  Triage run 20261221T101031Z (AI by Aakash Skydive) succeeded: raws committed (0db6898d5),
+  triage_latest.json intact (6 take / 4 reference / 10 skip, no recovered_by).
+  All 6 takes verified un-ingested (xQc/Vals AI absent from agent-safety; no BSD-rank or
+  four-states-suit events; no comparisons/voice-agent-landscape.md; skydive.md lacks aibyaakash cite).
+  -> NO force-rerun (12-18/12-19 precedent): tomorrow's scheduled 10:50 ingest replays from
+  triage_latest.json. Escalated: recurring 503-no-fallback router issue (also killed blog-ingest
+  and active-crawl today) remains NEEDS-HUMAN.
+- `blog: unhealthy` = same 503 class; blog-wiki-ingest succeeded 10:52 (5782edd4d) -> self-healed.
+- `active_crawl: error_status` = 503 at 11:00 run; trending-topics compensated (e7806d570). Report-only.
+- `wiki_health: disabled` = expected (unified into wiki-health-fix). Pre-run wiki_health=null = known upstream skip.
+
+### Notes
+- Weekly graph report (2026-12-18) recs #1-#4 remain open, tracked by that pipeline; not actioned here.
+- ~20 pre-existing dirty skill files + repo-root junk (anom*.md, bhg.json, brave.html, README_mn.md) left untouched.
+
+---
+
 ## [2026-12-21] trending-topics | daily scan 2026-12-21
 
 Trending 12:00 UTC run (Mon). HN front-page + keyword scan + points-only sweep (cutoff Dec 20 12:00, >120 pts); 12 stories comment-mined via Algolia; 8 primaries fetched (7/8 OK; mitncpulse.dev thin). 8 raws saved to `raw/articles/` (two-pass sha256). New pages (5): [[concepts/openai-eim1-goal-drift-incident]] (EIM1 poetry/daughter/wedding drift + monitors-saw-but-stayed-silent gap), [[concepts/gemini-punctual-watch-idor]] ($31,337 signed-out live feed of all Gemini chat titles), [[concepts/dan-clark-anthropic-endgame-thesis]] (law+audit+cryptography synthesis), [[concepts/deepseek-3fs]] (CRAQ/RDMA FS, vnext EC + KVCache client), [[concepts/japan-smartphone-act-one-year-results]] (JFTC: fees down, ~4% choice switching). Appends (4): [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]] (Monday escalation: CNBC 553p, robotic blocklist 1579p, Goodbye Anthropic 1461p, MITNC 7500 repos/48h), [[entities/geohot-github-io]] (HN reception of anti-IP entry, 828p), [[concepts/agentic-misalignment]] (EIM1 as new failure class), [[concepts/ai-adoption-org-design]] (EY 2026 Work Reimagined: 95% adoption / 35% redesign). Index +5 concept entries, counts reconciled. Report: `inbox/rss-scans/daily-scan-2026-12-21-trending.md`.
