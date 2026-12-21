@@ -37,6 +37,39 @@ x_articles_fetched: 0, pages_fetched: 1, processed_cache_size: <N>
 and `wiki/log.md` has NO `x-bookmarks-ingest` entry for the day, and `git log`
 shows no wiki commit from the run. The job "succeeded" but did nothing.
 
+## Reconciliation recipe: 0-new run that is GENUINE (not a false 0)
+
+When `last_run` shows `new_bookmarks=0` but `possibly_more_unseen:false` (a genuine
+idle run, not the false-0 of root cause #1), the cache can still have *reverse*
+drift: prior runs appended raw articles + wiki commits but FAILED to append the
+tweet id, so the cache is missing IDs whose materialisation already landed. Left
+unchecked, the next full-page fetch would re-fetch and re-process them. Audit:
+
+```python
+# /tmp via write_file, run with terminal python3
+# 1. Collect every bookmark id ever emitted by an archive run
+# 2. Diff against cache tweet_ids → "drift set"
+# 3. For each drift id, STRICT-match its article.title tokens (len>4, stopwords
+#    removed, require ALL tokens present + >=3 matched) against raw/*.md
+#    filenames. Heuristic/fuzzy matching gives false positives (e.g. a "Software
+#    After Software" bookmark matching a top-questions article) — DO NOT bulk-add
+#    on fuzzy overlap.
+```
+
+Add to `tweet_ids` ONLY the strictly-verified ones. Add the matching
+`https://x.com/i/status/<id>` canonical URLs to `archive_index.json` (it has
+`urls`+`updated` at top level; the per-run archive file has `decisions`). Leave
+UNmaterialised bookmark ids OUT of the cache so a future full fetch can still
+retry them — do NOT force skip decisions for them (no `body_excerpt` available).
+
+**`ensure_ascii=False` is mandatory when rewriting archive_index.json.** A plain
+`json.dump(idx, f, indent=2)` silently re-escapes the CJK placeholder entries
+(`.../OAuthリダイレクト` → `\u30ea\u30c0...`), producing a noisy 20-line diff that
+looks like data corruption. Re-read the file with `encoding="utf-8"`, then
+`json.dump(..., ensure_ascii=False)` so the only diff lines are your 2 added URLs.
+If you already introduced the escape re-write, `git checkout HEAD -- <file>` and
+redo with `ensure_ascii=False`.
+
 ## Root causes to check, in order
 
 1. **tweet_ids cache populated without raws.** Earlier runs appended tweet ids
