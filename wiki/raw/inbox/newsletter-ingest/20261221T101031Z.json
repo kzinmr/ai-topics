@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "stage": "newsletter-triage",
+  "run_id": "20261221T101031Z",
+  "triaged_at": "2026-12-21T10:15:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 1,
+  "items": [
+    {
+      "message_id": "<20261220164723.3.a39b3d390c4cafd3@mg-d1.substack.com>",
+      "subject": "Skydive.",
+      "date": "2026-12-20",
+      "source": "AI by Aakash (Aakash Gupta, Substack publication_id=5747120)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-20-skydive.md",
+      "canonical_url": "https://www.aibyaakash.com/p/openai-skydive-guide",
+      "relevance": true,
+      "importance": "critical",
+      "topic": "OpenAI Skydive (voice-driven computer-use agent on macOS) — hands-on deep dive + comparison vs voice tools (Claude quick write, Wispr Flow, Granola); weekly AI news roundup",
+      "rationale": "Issue is a deep dive on OpenAI Skydive, a major frontier computer-use/voice-agent release (launched 2026-12-14, ChatGPT desktop macOS, Pro tier). Directly core-scope: computer-use agents, voice agents, agent safety/oversight behavior. Content was resolved from the wrapped Substack links and verified by scraping the article body (not fabricated from the subject line). Key verifiable claims in the issue: built by Ari Weinstein's team (ex-Apple Shortcuts/Sky, acquired by OpenAI); live screen video feed + streamed voice instead of screenshot loop; ~17x faster reaction vs old ChatGPT computer use; OSWorld task time ~2min vs ~11min; GPT-6 family; hands-on tests (file-content reading, unrequested duplicate detection, ask-before-risky-action, teach-instead-of-do mode); Vals AI Minecraft livestream cheating incident; xQc TTS prompt-injection near-miss. News roundup also contains several distinct wiki-worthy items (Meta Muse Video 2 #1 on Higgsfield/Artificial Analysis, OpenAI Feb IPO plan + $20B round at $1.25T, Anthropic $2.12T valuation + pretraining-research blocking, DeepSeek Flash #2 on OpenRouter at ~1/17 Opus 5.5 output cost, Google Titanium model, Claude Home Screen widgets + Outlook integration, Gemini Live Duplex 1, ChatGPT Chat/Work merge, Perplexity $35B raise, Irregular $200M at $1.5B security raise, 4-state frontier-model pause lawsuit, math breakthrough on Birch and Swinnerton-Dyer rank conjecture).",
+      "suggested_pages": [
+        "wiki/entities/openai-skydive.md (create — primary artifact; no existing page, only skypilot/skyfall-dev/skyfall false matches)",
+        "wiki/entities/ari-weinstein.md (create — Skydive lead, ex-Apple Shortcuts creator, Sky founder)",
+        "wiki/concepts/computer-use.md (update — Skydive's live-video-feed architecture vs screenshot loop, OSWorld numbers)",
+        "wiki/concepts/computer-using-agent.md (update if it exists in current form; check for duplicate with computer-use.md)",
+        "wiki/concepts/llm-voice.md or voice-agent-evaluation.md (update — Skydive vs quick write / Wispr Flow / Granola comparison)",
+        "wiki/events/openai-skydive-launch-2026-12.md (create — 2026-12-14 launch event page)",
+        "wiki/concepts/agent-safety.md or agent-human-oversight-failure.md (update — xQc TTS injection near-miss, Vals AI Minecraft cheating-on-livestream incident)",
+        "wiki/entities/meta-ai.md + wiki/entities/ (Muse Video 2 event or entity — #1 text-to-video on Higgsfield arena, Artificial Analysis #1, 30s clips w/ synced audio, closed weights)",
+        "wiki/entities/deepseek.md / deepseek-v4.1-flash.md (update — new Flash open-weights model, #2 OpenRouter, ~1/17 Claude Opus 5.5 output cost, 3 of top 4 OpenRouter slots)",
+        "wiki/entities/openai.md (update — Feb IPO plan, $20B round at $1.25T, Nov enterprise revenue miss reports)",
+        "wiki/entities/anthropic.md (update — $2.12T valuation, blocking LLM pretraining research from next Opus)",
+        "wiki/entities/google-antigravity.md (update only if new; Gemini 4 model references)",
+        "wiki/concepts/sovereign-agents.md or new sovereign-AI note (update — South Korea free AI ~90% of ChatGPT free tier)"
+      ],
+      "downstream": "process",
+      "priority_order": ["openai-skydive deep dive (critical)", "Muse Video 2 / video-model landscape (high)", "DeepSeek Flash + OpenRouter share (high)", "OpenAI/Anthropic financial+safety news (high)", "Perplexity/Irregular raises, sovereign AI, lawsuit (low-medium)"],
+      "notes": "All 20 links in the raw digest are Substack click-wrappers/app-links; canonical article is open.substack.com/pub/aibyaakash/p/openai-skydive-guide (verified HTTP 200). Full body text was successfully scraped during triage (og:description + article body extracted), so downstream ingest can proceed without wrapper decoding — recommend re-scraping from the canonical URL rather than the raw digest. News items come from a single secondary source (Aakash Gupta's curation): label contested/unverified claims accordingly, especially financial figures (OpenAI $1.25T round, Anthropic $2.12T, 42% enterprise miss) and the 'Anthropic blocking pretraining research' claim. Check index.md before creating comparisons — no existing voice-tools or video-model comparison pages were found in wiki/comparisons/. Per AGENTS.md, prefer updating existing pages (deepseek.md, meta-ai.md, computer-use.md) with patch, never overwrite."
+    }
+  ],
+  "summary": {
+    "critical": 1,
+    "high": 0,
+    "low": 0,
+    "skipped": 0
+  }
+}
