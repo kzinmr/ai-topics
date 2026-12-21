@@ -1,6 +1,18 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+## [2026-12-21] x-bookmarks-ingest | dedup-cache reconciliation (0 new bookmarks)
+
+**Run outcome**: `new_bookmarks=0`, `stop_reason=already_processed_page`, 1 page fetched. No new bookmarks to ingest — pipeline correctly idle.
+
+**Drift found & repaired**: Audit of the `x-bookmarks-ingest` dedup stores revealed a cache-vs-materialisation gap. The tweet-id cache (`processed_x_bookmarks.json`) was missing IDs for bookmarks whose raw articles had already been materialised to `wiki/raw/articles/` by prior ingest runs (risk: those bookmarks could have been re-fetched/re-processed). Per `x-bookmarks-dedup-consistency` skill.
+
+- **tweet_ids cache**: 254 → 286 (+32) — only IDs whose raw article is verified on disk were appended (the 3 recent gaps: Vivek RLHF article `2063610589621219596` → commit `39ff1eb32`, steipete loops `2063697162748260627`/`2063753896707936735` → commit `a61d5bd07`, Colvin code-IS-the-graph `2110055467007303729` → commit `06b2fb541`; plus 28 strictly-verified May–Jun 2026 batch IDs).
+- **archive_index.json**: 3883 → 3885 (+2) — added the two canonical `x.com/i/status/` URLs (RLHF article, code-IS-the-graph) whose raws + concept pages exist but were absent from the URL index. steipete loops URL was already present.
+- **Unmaterialised bookmarks (~30, low-value or no-title thread/bookmark-only)**: intentionally left OUT of the cache so a future full-page fetch can still re-attempt them. No forced skip decisions written (no body_excerpt available).
+
+**No wiki content changes** (no new pages, no enrichments — 0 new bookmarks). Only the two dedup stores were reconciled.
+
 
 
 ## [2026-12-22] skeleton-enrich-daily | enriched 3 thin entity pages (hazy-research, vannevar-labs, traversal)
