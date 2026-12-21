@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-21] tag-audit-weekly | CLEAN — 0 violations
+
+- `scripts/tag_audit.py`: 3782 pages scanned, 1142 unique tags in use, **0 composite kebab-case tags**, **0 tags outside SCHEMA taxonomy** (1238 valid tags loaded, coverage 108.4%).
+- Independent PyYAML-based frontmatter scan (entities/concepts/comparisons/queries/events, excluding logs/_archive/raw) confirmed **0 hits** across BAD / NONSTR / STR / TYPE / YAML-ERR classes.
+- `tag_normalization.py --dry-run` listed 855 pages, but per `references/tag-audit-session-2026-08-10.md` these are preference rewrites of already-valid tags, NOT violations → **did NOT run wholesale normalization** (documented pitfall: would degrade `knowledge-graph`→`rag`, `gpu`→`hardware`, etc.).
+- No TAG_NORMALIZATION additions, no SCHEMA.md additions, no page modifications, no commit. Pre-commit hook confirmed active (`core.hooksPath = .githooks`).
+- Streak: taxonomy clean. Weekly audit cadence maintained since 2026-05-08.
+
+---
+
 ## [2026-12-20] skeleton-enrich-daily: leloykun enriched
 
 - **[[entities/leloykun]]** (Franz Louis Cesista) — enriched from 54-line sparse skeleton to full profile via personal site (Jina Reader: about/papers/ponder/personal-projects), GitHub API, xurl X profile. Added: MTS @ Mirendil role, Optimizer-theory research program (Muon from first principles, LoRA-Muon, steepest descent under arbitrary norms, GRPO critique, Lean4 flash-kernel derivations), publications (RASG MIPR 2024, MMSG CVPR challenge, Lipschitz Transformers), systems repos (flash-attention-minimal 38★, flex-nano-vllm, parameter-golf), competitive programming record (2x IOI, 2x ICPC WF, Russian AI Cup finals). X handle confirmed @leloykun (~7.6K followers). index.md description updated.
