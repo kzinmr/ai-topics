@@ -2,6 +2,25 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+
+## [2026-12-21] dreaming group | run 20261221T180029Z (22 decisions: 0 takes, 5 references, 17 skips)
+
+Pattern E saturation. Checkpoint `total_articles: 0` but `recent_raw_articles: 272` (empty upstream candidate pool despite a large on-disk backlog). Ran the archive-index absence probe (`check_archive_index_absence.py`) as the decisive never-triaged signal — 41 never-archived raws in the 3-day window.
+
+**Duplicate check:** today's 10:04 blog batch (geohot anti-IP, nano-banana-3 minimaxir eval, borretti misuse-risk, garymarcus 2027 predictions, LWN, heat-sinks) was already applied by blog-wiki-ingest run `20261221T100355Z` (4 takes + 3 refs). The 12-20 11:00 active-crawl batch (compute.cheap uncensored, edwingao half-life, sshush, spanner-code-graphs) is already covered. 12-20 OpenAI Intelligent-UI + human-oversight-of-AI-research pages were created by the prior dreaming cycle. All excluded.
+
+**References (genuine gaps for downstream dreaming-wiki-ingest):**
+- `entities/harvey.md` — Command Center Analytics Agent architecture: DuckDB read-only sandbox (no network, 8GB, OOM→narrow+retry), per-workspace Parquet exports for tenant isolation, Turbopuffer semantic search over history, 2-agent → single-agent via new sandbox runtime, 63% artifact-export rate. Zero current coverage.
+- `entities/glean.md` — Glean AI Gateway auto-routing (glean-auto): per-session lightweight classifier routing across Economy/Balanced/Frontier, 14 public benchmarks / 2,182 tasks, Opus 5.5 high = 30x Haiku 5.5 cost for same result. Current page has MCP Gateway only.
+- `entities/warp-terminal.md` — How to eval your coding agents (Ben Holmes): eval-from-traces, `.claude`/`.codex` transcript mining, candidate-mining skill, 10-20 representative tasks, LLM-as-judge rubrics, shared cloud runners. No eval-methodology section.
+- `entities/glean.md` — Autosizing ML Pipelines (Spark executor autosizing, OOM tiered-profile retries, 88% single-VM, 78% cost cut) — secondary infra note.
+- `entities/elevenlabs.md` — MyCoach IA voice language coach (MyConnecting × ElevenLabs, CEFR scenarios, pedagogical memory, 10 languages) — customer-story line.
+
+**Skips:** Parallel Advanced Extract (brotli stub, body unreachable), ElevenLabs dubbing-translation (covered by Eleven Dubbing v2.5 + Interaction Models), 2 OpenAI customer stories, nesbitt package-management, 12 non-AI blogs (johndcook math, righto/oldvcr hardware, shkspr book review, construction-physics reading list, dfarq, LWN, Talk Show).
+
+Archive: 22 candidates, 20 newly archived, 2 deduped, total_archive_urls 3863 → 3883. Triage JSON at `cron/data/dreaming/triage_latest.json` (run 20261221T180029Z) for downstream consumption.
+
+
 ## [2026-12-21] watchdog | Health fix: 1 ghost entry removed, Entities header recount
 
 ### Changes
