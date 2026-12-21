@@ -916,7 +916,7 @@
 - [[entities/tomasz-tunguz]] — Tomasz Tunguz
 - [[entities/tristan-hume]] — Tristan Hume — thume.ca researcher/blogger; his 2026-11-01 refreshed YouTube tier list (S5/A14/B12/C33/D92) became the curation corpus for Karpathy's TristanTube
 - [[entities/transluce]] — Transluce — AI safety research institute (Alex Mabrey, Nathan Carter); URLQuery-based Agent Activity Report documenting real-world rogue agent behavior
-- [[entities/traversal]] — Traversal
+- [[entities/traversal]] — Traversal — AI SRE for complex systems; Production World Model; Nubank 38% MTTR cut, Harvey 92% helpful RCAs, PepsiCo 80% RCA accuracy
 - [[entities/troy-hunt]] — Troy Hunt; Weekly Update 526 "Building HIBP AI/SI First" — HIBP operating-priority shift toward AI/security-intelligence (Oct 2026, title-level)
 - [[entities/trq212]] — Thariq Shihipar (@trq212)
 - [[entities/trycua-cua]] — TryCua (Cua)
@@ -928,7 +928,7 @@
 - [[entities/unitree-robotics]] — Unitree Robotics
 - [[entities/utcc-utoronto-ca-cks]] — Chris Siebenmann
 - [[entities/vaishnavi-shrivastava]] — Vaishnavi Shrivastava
-- [[entities/vannevar-labs]] — Vannevar Labs
+- [[entities/vannevar-labs]] — Vannevar Labs — defense AI ("armies of agents", Decrypt); 125 deployments across all service branches; anti-prime-contractor thesis
 - [[entities/vanta]] — Vanta
 - [[entities/varick-agents]] — Varick Agents — Enterprise AI implementation company; builds background agents in systems of record (Salesforce, NetSuite, Dynamics) for $500M+ revenue companies
 - [[entities/varun-trivedy]] — Varun Trivedy

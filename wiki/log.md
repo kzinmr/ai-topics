@@ -3,6 +3,14 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-22] skeleton-enrich-daily | enriched 3 thin entity pages (hazy-research, vannevar-labs, traversal)
+
+- **[[entities/hazy-research]]** — full rewrite of 36-line stub into comprehensive lab page from live scrape of hazyresearch.stanford.edu + cs.stanford.edu/people/chrismre: Ré's lab mission (12+ alumni professorships, MLSys Podcast), four project lines (Snorkel→DSPy, ThunderKittens/ParallelKittens/HipKittens, Intelligence per Watt / Minions / OpenJarvis, Evo/Evo 2 with Arc Institute), 2025–26 blog catalog (Hebbian MLPs, Next-Concept Modeling, Retire the Abstractions, agentic information theory), notable-people roster (Jerry Liu, Stuart Sul, Jon Saad-Falcon, Avanika Narayan, Hermann Kumbong, Simran Arora, Omar Khattab alumnus).
+- **[[entities/vannevar-labs]]** — added "Positioning & culture (Dec 2026)" from live homepage + Why-Vannevar scrape: "Restoring Deterrence" tagline, 3 mission areas (Indo-Pacific, Homeland Security, Intelligent Statecraft), 125 deployments claim, 86%-of-MDAP anti-prime thesis, Ex-Googlers×Ex-SEALs culture, Granberg quote. Fixed broken wikilinks (anduril → plain text). Sources + index.md description updated.
+- **[[entities/traversal]]** — added "Customers & results (Dec 2026)" table from live homepage: Nubank 38% MTTR / 3,600 hrs (David Vélez quote), Harvey 92% helpful RCAs / 0 misleading / 10-min median (Siva Gurumurthy), PepsiCo 80% RCA accuracy / 6,000 hrs (Vinod Chilakalapudi); scale claims 5,000+ microservices, >1 PB/day, 140M customers. Fixed broken wikilinks (pagerduty, datadog → plain text). Sources + index.md description updated.
+- Notes: no `status: skeleton` pages remain in wiki/entities/ (grep count 0); this run targeted the thinnest non-redirect stubs instead. Cross-link suggestion: [[entities/jensen-huang]] (Stanford MSEE, ex-LSI Logic/AMD) ↔ Hazy ThunderKittens GPU-kernel work — not yet linked, left for future run.
+
+
 ## [2026-12-21] dreaming group | run 20261221T180029Z (22 decisions: 0 takes, 5 references, 17 skips)
 
 Pattern E saturation. Checkpoint `total_articles: 0` but `recent_raw_articles: 272` (empty upstream candidate pool despite a large on-disk backlog). Ran the archive-index absence probe (`check_archive_index_absence.py`) as the decisive never-triaged signal — 41 never-archived raws in the 3-day window.
