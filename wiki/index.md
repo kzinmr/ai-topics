@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-21
 
-## Entities (993 pages)
+## Entities (992 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -619,7 +619,6 @@
 - [[entities/muratcan-koylan]] — Muratcan Koylan
 - [[entities/muse-glimmer]] — Muse Glimmer — 30B open agentic model from Meta Superintelligence Labs; Apache 2.0; optimized for local agent workflows on consumer hardware; distilled from Muse Spark; DFlash speculative decoding (3.1x on RTX 5090) (Aug 2026)
 - [[entities/muse-spark]] — Muse Spark; 1.1 GA with API access (first Spark model with API), agentic tool calling improvements, llm-meta-ai plugin, "Attractor States in Self-Conversation" finding (July 2026); Muse Code beta technicals (event log runtime, Photon Sphere/Embervault/Avo Lawn agents, KDA/MLA kernel case study) (Aug 2026)
-- [[entities/muse-video-2]] — Meta Muse Video 2; text/image/video→video-with-sound model, 4-30s @720p, 6 aspect ratios, reference-consistent editing; $0.08/sec; shipped via Adobe/fal/Higgsfield/Runway (Dec 2026)
 - [[entities/mustafa-suleyman]] — Mustafa Suleyman
 - [[entities/nader-dabit]] — Nader Dabit
 - [[entities/nathan-flurry]] — Nathan Flurry

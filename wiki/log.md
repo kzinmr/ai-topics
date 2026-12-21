@@ -2,6 +2,22 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-21] watchdog | Health fix: 1 ghost entry removed, Entities header recount
+
+### Changes
+- wiki/index.md: removed ghost entry `[[entities/muse-video-2]]` (no file; canonical page is `concepts/muse-video-2.md`)
+- wiki/index.md: Entities header recount 993 -> 992 (matches actual section line count)
+
+### Verification
+- validate_index.py: clean (3761 lines, exit 0)
+- Index corruption (pipe/line-number/triple-bracket/space-prefix): 0/0/0/0
+- Ghost entries: 0; top-level orphans (entities/concepts/comparisons/events/queries): 0
+- No-frontmatter scan: 0
+
+---
+
+_Log of all wiki changes. Newest entries at top._
+
 
 ## [2026-12-21] watchdog | auto-fix clean run — Queries header recount; newsletter 503 real-failure (deferred to scheduled replay)
 
