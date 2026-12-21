@@ -1,7 +1,7 @@
 ---
 title: "Lance Martin (@rlancemartin)"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-21
 type: entity
 tags:
   - person
@@ -23,6 +23,7 @@ sources:
   - https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5
   - raw/articles/claude.dev--automating-eval-design-and-hillclimbing--2026-09-28.md
   - raw/articles/claude.dev--building-effective-agent-automations--2026-10-08.md
+  - raw/articles/2026-12-08_claude.dev_unhobbling-agent-harnesses.md
 ---
 
 # Lance Martin (@rlancemartin)
@@ -69,6 +70,22 @@ Key principles from the article:
 The article links to Anthropic's "Demystifying evals for AI agents" engineering post. Martin later replied to [[entities/hamel-husain|Hamel Husain]]'s feedback (Sep 29) saying he would update the skill accordingly, and pointed to the evals directory of the skill: [github.com/anthropics/skills/tree/main/skills/claude-api/shared/evals](https://github.com/anthropics/skills/tree/main/skills/claude-api/shared/evals).
 
 Raw: [[raw/articles/claude.dev--automating-eval-design-and-hillclimbing--2026-09-28]]
+
+### Unhobbling Agent Harnesses (Dec 2026)
+
+Martin published **"Unhobbling agent harnesses"** on the claude.dev blog (2026-12-08), the harness-side application of his Bitter-Lesson thesis: harnesses must *balance adding structure with getting out of Claude's way*, and the "goldilocks zone" of structure shifts from model to model. As Claude gets more capable, structure that once patched a limitation becomes an anti-pattern that adds cost with no performance. He introduced two commands in the `claude-api` skill to find and fix them — `harness-audit` and `prompt-audit` — and on **2026-12-21** announced their Claude Code / API variants:
+
+> *"/doctor prompt-audit" — find instructions that Opus 5.6 and Sonnet 5.6 don't need anymore. "/claude-api prompt-audit" or "harness-audit" — do the same for agents built w/ the API.*
+
+Three anti-pattern families, each quantified on a support-desk benchmark:
+
+1. **Patching a gap Claude no longer has** — verification rituals (Opus 5+ self-check → *"double-check your work"* instructions now raise cost ~23%), redundant per-step reviewers (~89% cost, no accuracy gain; move to a single completion check via `/goal` or dynamic workflows), and reasoning scaffolds (interleaved thinking is native from Claude 4; asking Opus 5.5 to write out reasoning can even get a request *declined*).
+2. **Telling Claude how to solve problems** — fixed process guidance (Claude Code removed >80% of its system prompt for Opus 5 / Fable 5 with no coding-eval loss), narrow tools that become a ceiling (give general tools — the FLT team got a SQL database, not a messaging tool), and mis-calibrated sub-agents (mandating delegation to a specialist raised cost ~55%; a single agent managing its own context often beat a pre-defined specialist team).
+3. **Hiding/distorting resource signals** — Claude can't plan around a limit it can't see; surface time/budget/difficulty rather than masking them.
+
+This is the operational counterpart to his earlier work: the Reduce/Offload/Isolate playbook ([[concepts/reduce-offload-isolate]]) and the Harness Tax ([[concepts/harness-tax]]) say *what* to strip; this post ships the `prompt-audit`/`harness-audit` tooling to actually find it, with benchmark numbers on the cost of leaving it in.
+
+Raw: [[raw/articles/2026-12-08_claude.dev_unhobbling-agent-harnesses]]
 
 ### Context Engineering for Production Agents
 

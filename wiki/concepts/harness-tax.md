@@ -1,7 +1,7 @@
 ---
 title: "Harness Tax"
 created: 2026-10-04
-updated: 2026-10-05
+updated: 2026-12-21
 type: concept
 tags:
   - concept
@@ -74,6 +74,10 @@ The Harness Tax is one of several quantified agent-overhead concepts:
 ## Independent corroboration (Unreal Agent, Sept 2026)
 
 [[concepts/unreal-agent]] — a third-party harness built on the thesis "the harness must not waste the model's context" — reaches **84.0 on Terminal-Bench 2.1 / 72.7 DeepSWE with the same GPT-6 Sol xhigh** model that Codex scores 79.3 / 69.4 with. Same weights, +4.7 pt and +2.1 pt, attributed to tool-call architecture rather than prompt tuning. Two independent measurements bracket the same conclusion from opposite sides: HarnessTax measures **cost at equal success**, Unreal measures **success at equal cost**. At fixed model weights the harness is the variable worth ablating.
+
+## Vendor corroboration: Anthropic's "Unhobbling agent harnesses" (Dec 2026)
+
+Anthropic's own [[entities/rlancemartin|Lance Martin]] published **"Unhobbling agent harnesses"** (claude.dev, 2026-12-08), which measures the harness tax from the *vendor* side and ships tooling to remove it: on a support-desk benchmark, a verification ritual raised cost ~**23%**, a reviewer checking every tool call ~**89%**, and a mandated fact-finding sub-agent ~**55%** — each with no accuracy gain. Anthropic's prescribed remedy is to delete structure as models improve (Claude Code removed >80% of its system prompt for Opus 5 / Fable 5) and to run `prompt-audit` / `harness-audit` commands in the `claude-api` skill to locate instructions "that Opus 5.6 and Sonnet 5.6 don't need anymore." This is the cost-of-structure thesis from the operator who actually builds the harness — independent of the third-party HarnessTax measurement, and converging on the same conclusion: structure has a measurable price tag that should be abliterated as the model catches up. Raw: [[raw/articles/2026-12-08_claude.dev_unhobbling-agent-harnesses]].
 
 ## See also
 

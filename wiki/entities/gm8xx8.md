@@ -4,7 +4,7 @@ tags:
   - person
   - lab
 created: 2026-04-24
-updated: 2026-05-25
+updated: 2026-12-21
 type: entity
 aliases: [Gm8xx8, gm8xx8]
 sources:
@@ -170,6 +170,18 @@ gm8xx8's HuggingFace upvote activity shows engagement with:
 - **LateOn-Code Collection** (late interaction code retrieval)
 - **GLiNER/GLiClass** (efficient zero-shot classification)
 - **OpenEarthAgent** (earth science AI agents)
+
+## Recent Curation (December 2026)
+
+### When Does Data Mixing Superscale? (2026-12-16)
+
+Shared [arXiv:2612.21025](https://arxiv.org/abs/2612.21025) (Chen, Goldfeder, Su, Liu, Hu) with the framing:
+
+> *"the next equalizer is not model architecture, but mastery over data behavior. source complementarity can improve the scaling exponent, not just the prefactor."*
+
+The paper proves — via Gaussian linear regression — that **source complementarity** (how task-relevant information overlaps across sources) can improve the data-scaling **exponent**, not just the prefactor. The concept page is [[concepts/data-mixing-superscaling]]. The tweet's architecture-vs-data framing is gm8xx8's own editorial gloss, consistent with their data-centric curation cluster (PruneFuse, DataFlex, "Data Mixing Can Induce Phase Transitions").
+
+Source: [[raw/articles/2026-12-13_arxiv_when-does-data-mixing-superscale]]
 
 ## Recent Curation (May 2026)
 
