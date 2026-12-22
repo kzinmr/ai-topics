@@ -8,9 +8,10 @@ tags:
   - harness-engineering
   - developer-tooling
   - coding-agents
-sources: []
+sources:
+  - raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md
 created: 2026-04-24
-updated: 2026-12-03
+updated: 2026-12-22
 type: entity
 ---
 
@@ -175,6 +176,17 @@ Hamel appeared as a guest on the Season 1 finale of [[entities/hugo-bowne-anders
 > *"Evals are the most important thing to get an agent working, yet no one is doing it."*
 
 > *"60-80% of dev time should be spent on error analysis and evaluation."*
+
+## December 2026 — Applied evals at OpenAI & Vanishing Gradients benchmark episode
+
+- **Affiliation change**: now reported as working on **applied evals at OpenAI** (per the Dec 22, 2026 Vanishing Gradients episode intro; previously Independent Consultant / Parlance Labs and R&D at AnswerAI).
+- **Trace triage for long-running agents**: uses **tool-call counts, number of turns, and latency** to find which multi-hour traces are worth reading — a starting index when a run is too long to inspect end-to-end.
+- **Failed-run autopsies**: opening failed runs surfaces bugs in the answer key, the grading logic, and even *how the benchmark hands the agent its tools* ("the agent got it right and the grader marked it wrong").
+- **Decision models are classifiers**: use the confusion matrix to set thresholds, since a missed failure and a false alarm cost different amounts (methodology also in his post with Antaripa Saha, "How to Use Decision Models for Evals").
+- **Public trace repository proposal — "Hell no, I'm not sharing my traces"**: the runs other builders could learn most from are proprietary product traffic, which is why shared trace corpora are so scarce.
+- **Two agents at 70% are not equal**: a reliably-partial agent beats an agent that can fail on any task, because the latter forces checking every output.
+
+Consolidated into [[concepts/agentic-eval-engineering]]; episode also featured [[entities/chris-albon]] and [[entities/shreya-shankar]].
 
 ## Related Entities
 

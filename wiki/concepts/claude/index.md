@@ -19,6 +19,8 @@ Hub page for [[entities/anthropic|Anthropic]]'s Claude model family. All model-s
 ## Model Pages
 
 ### Current Generation (2026)
+- [[concepts/claude/opus-5-6]] — Claude Opus 5.6 (Dec 2026). Flagship; same-price major upgrade, five effort levels, "great code, terrible taste" practitioner review.
+- [[concepts/claude/sonnet-5-6]] — Claude Sonnet 5.6 (Dec 2026). Same-day sibling; new free-tier model of the consumer app.
 - [[concepts/claude/fable-5]] — Claude Fable 5 (Jun 2026). Mythos-class for general use. SOTA on nearly all benchmarks.
 - [[concepts/claude/mythos]] — Claude Mythos family. Mythos Preview → Mythos 5.
 - [[concepts/claude/mythos-preview]] — Claude Mythos Preview (Apr 2026). RSP v3.0. Cybersecurity step-change. Limited release via Project Glasswing.

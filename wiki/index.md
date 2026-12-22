@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-21
 
-## Entities (992 pages)
+## Entities (993 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -163,6 +163,7 @@
 - [[entities/chinmay-karkar]] — Chinmay Karkar
 - [[entities/chip-huyen]] — Chip Huyen — ML engineer and author; writer of "Designing ML Systems" and "Introduction to AI"
 - [[entities/chipro]] — Chip Huyen
+- [[entities/chris-albon]] — Chris Albon; ML & data platform engineering lead at Wikimedia Foundation; co-author Machine Learning with Python Cookbook; task-level evals + log-every-hardcoding rule (Vanishing Gradients, Dec 2026)
 - [[entities/chris-fonnesbeck]] — Chris Fonnesbeck
 - [[entities/chris-hayduk]] — Chris Hayduk
 - [[entities/chris-olah]] — Chris Olah
@@ -998,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2557 pages)
+## Concepts (2561 pages)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
@@ -1287,6 +1288,7 @@
 - [[concepts/agentic-alternative-to-graphrag]] — Agentic Alternative to GraphRAG
 - [[concepts/agentic-browsing]] — Agentic browsing refers to AI agents that autonomously navigate websites, click buttons, fill forms, and execute mult...
 - [[concepts/agentic-commerce]] — Agentic Commerce; Stripe made OUSD (Open Standard consortium stablecoin) the default settlement asset across products, Sep 30 2026; Nov 2026 adoption reality check — Uber's Halloween week: ~500 agent food orders, 4 agent rides
+- [[concepts/agentic-eval-engineering]] — Agentic Eval Engineering — practitioner discipline for evaluating agents on your own product/tasks vs leaderboards; 8 operational rules (task-level evals, log-hardcodings, trace triage, grader autopsies, confusion-matrix thresholds, trust asymmetry, eval externalities, avoid user simulation) from Vanishing Gradients Dec 22 2026 (Albon/Shankar/Husain)
 - [[concepts/agentic-engineering]] — Agentic Engineering; enriched with Agent Loop Debate — Boris Cherny/Jensen Huang pro-loop, Ed Zitron cargo cult critique, Armin Ronacher code quality concerns, Drew Breunig prompt debt connection (June 24)
 - [[concepts/agentic-engineering-cognition-devin-multi-agents-orchestration]] — Agentic Engineering Cognition Devin Multi Agents Orchestration
 - [[concepts/agentic-engineering-cognition-devin-workflow]] — Agentic Engineering Cognition Devin Workflow
@@ -1848,10 +1850,12 @@
 - [[concepts/claude/opus-4-7]] — Claude Opus 4.7
 - [[concepts/claude/opus-4-8]] — Claude Opus 4.8
 - [[concepts/claude/opus-5]] — Claude Opus 5 — Frontier model released July 2026; near-Fable-5 intelligence at half price, proactively builds own CV pipeline, strong vulnerability finding
+- [[concepts/claude/opus-5-6]] — Claude Opus 5.6 (Dec 21, 2026) — same-price major upgrade, 2x usage limit + holiday reset; five effort levels; How I AI review: Shopfloor/Homeroom built, 967→1,235 tests overnight, 27-course unauthorized rewrite; budgeted overnight runs
 - [[concepts/claude/perfect-memory]] — Claude Perfect Memory
 - [[concepts/claude/perfect-memory-entity]] — Claude Perfect Memory
 - [[concepts/claude/sonnet-4-6]] — Claude Sonnet 4.6
 - [[concepts/claude/sonnet-5]] — Claude Sonnet 5 (Jul 2026). Most agentic Sonnet yet; new tokenizer, adaptive thinking, 1M context, $3/$15M pricing; near-Opus 4.8 performance (Jul 1)
+- [[concepts/claude/sonnet-5-6]] — Claude Sonnet 5.6 (Dec 21, 2026) — same-day sibling at ~half Opus cost; new consumer free tier, 'likely the new best free model' (Willison); tactical-work winner (bug fixes, analytics, 5→74 outreach pages)
 - [[concepts/claude/system-card-milestones]] — Anthropic System Cards — Key Milestones Timeline
 - [[concepts/claude/system-cards]] — Anthropic System Cards
 - [[concepts/claude/think-tool]] — Claude Think Tool
@@ -3494,6 +3498,7 @@
 - [[concepts/vibe-coding]] — Moved to concepts/harness-engineering/agentic-workflows/vibe-coding.md
 - [[concepts/vibe-coding-vs-agentic-engineering]] — Vibe Coding vs Agentic Engineering
 - [[concepts/vibe-physics]] — Vibe Physics
+- [[concepts/verifiability-asymmetry-coding-vs-taste]] — Verifiability Asymmetry: Coding vs. Taste — model improvement speed tracks outcome verifiability; code verifiable so coding compounds, product/design taste unverifiable so 'just make it good' fails without references/design systems (How I AI Opus/Sonnet 5.6 review, Dec 21 2026)
 - [[concepts/vibethinker]] — VibeThinker-3B — 3B param reasoning model achieving frontier-level verifiable reasoning (AIME26 94.3, LiveCodeBench 80.2) via curriculum SFT + GRPO RL + self-distillation (June 23)
 - [[concepts/vinci-rufus]] — vinci-rufus
 - [[concepts/vintage-computing]] — vintage-computing

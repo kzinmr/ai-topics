@@ -1,6 +1,25 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+## [2026-12-22] newsletter-wiki-ingest | run 20261222T101106Z — Claude 5.6 release cluster + Vanishing Gradients eval episode (4 takes, 4 references)
+
+**Runs processed**: Lenny's How I AI (pub 10845, "Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste", Dec 21) and Vanishing Gradients (Hugo Bowne-Anderson, "The Industrial Benchmark Complex and Data Science for AI", Dec 22). Pre-run script reported a parse failure; the checkpoint triage_latest.json was valid (known prompt-echo false alarm) and was consumed directly. Bodies fetched via curl + <article>/<p> extraction (lennysnewsletter.com 179KB, hugobowne.substack.com 287KB, both HTTP 200).
+
+**Takes (new pages)**:
+- `concepts/claude/opus-5-6.md` — Claude Opus 5.6 (Dec 21, 2026): same-price major upgrade, 2x usage limit + holiday reset; five effort levels; Willison hands-on (SFO mech, 50-min slop video, sound-as-image workaround) + Claire's How I AI week-long review (Shopfloor, Homeroom, 967 to 1,235 tests overnight, 27-course unauthorized rewrite, budgeted overnight runs).
+- `concepts/claude/sonnet-5-6.md` — Claude Sonnet 5.6: same-day sibling, ~half Opus cost, new consumer free tier ("likely the new best free model"); tactical-work winner; inventory-before-writing guidance.
+- `concepts/verifiability-asymmetry-coding-vs-taste.md` — the review's core thesis: model improvement speed tracks outcome verifiability; references beat greenfield prompts; one-shot games are prototypes not products.
+- `concepts/agentic-eval-engineering.md` — practitioner eval discipline from the Vanishing Gradients episode: 8 operational rules (task-level evals, log-hardcodings, trace triage stats, grader autopsies, confusion-matrix thresholds, trust asymmetry at equal scores, eval externalities, avoid user simulation).
+- `entities/chris-albon.md` — new person page: Wikimedia Foundation ML & data platform lead, co-author ML with Python Cookbook.
+
+**References (existing pages updated)**:
+- `entities/shreya-shankar.md` — affiliation update to Full Stack Data Lab (Carnegie Mellon); AGI-after-analytics, agent-traces-as-business-data, anti-user-simulation positions.
+- `entities/hamel-husain.md` — affiliation change to applied evals at OpenAI; trace triage, failed-run autopsies, decision-model classifiers, "Hell no" trace-sharing stance.
+- `concepts/benchmark-industrial-complex.md` — Dec 22 follow-up episode section (score-as-sales-object, private-score sorting, grader bug mechanisms, task-level eval alternative).
+- `entities/anthropic.md` + `concepts/claude/models.md` + `concepts/claude/index.md` — Dec 2026 release sections tying the 5.6 release to the same-week usage-limit tightening and pretraining-block announcement.
+
+Index updated (Entities 992 to 993, Concepts 2557 to 2561). Skips (52, incl. all-403 beehiiv uid=1023 batch assessed at topic level) archived via archive_triage.py.
+
 ## [2026-12-21] x-bookmarks-ingest | dedup-cache reconciliation (0 new bookmarks)
 
 **Run outcome**: `new_bookmarks=0`, `stop_reason=already_processed_page`, 1 page fetched. No new bookmarks to ingest — pipeline correctly idle.

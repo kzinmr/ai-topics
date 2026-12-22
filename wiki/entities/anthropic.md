@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-19
+updated: 2026-12-22
 sources:
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
@@ -1107,3 +1107,9 @@ In the second music-publishers suit (Universal Music Publishing Group, Concord, 
 claude.com/pricing was quietly revised: the **Ultra** tier's usage entitlement dropped from **20× Pro** to **10× Pro** (weekly allotment), halving the headline multiplier while the **$200/month** price held. The plan ladder after the change: **Pro** $20/mo (annual $200 up front), **Max** $100/mo = 5× Pro + $100/mo Platform credits, **Ultra** $200/mo = 10× Pro + **$200/mo API credits (up from $100 on Max)**. So the repricing is a trade-down on raw usage multiplier paired with a trade-up on bundled API credits — Ultra now bundles 2× the Max credit allowance. HN 50869666 (69p). Context: sits alongside the Dec-10 Claude Explore + Ultra public-profile beta and the broader pre-IPO margin pressure on this page.
 
 Source: [[raw/articles/2026-12-14_claude-pricing_claude-ultra-plan-repriced-from-20x-to-10x-pro]] (claude.com/pricing, HN 50869666).
+
+## Claude Opus 5.6 / Sonnet 5.6 released under usage-limit tightening (Dec 21, 2026)
+
+Anthropic released [[concepts/claude/opus-5-6|Claude Opus 5.6]] and [[concepts/claude/sonnet-5-6|Claude Sonnet 5.6]] on December 21, 2026 — priced the same as predecessors but major capability upgrades, accompanied by a **2× usage limit** and a holiday free reset for subscribers. Sonnet 5.6 became the **free-tier model** of the consumer Claude app (per Simon Willison, "likely the new best free model"). The release was overshadowed by the same-week announcement that the *next* Opus will block outside LLM-pretraining research ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]], Sam McCandlish's "compute multiplier" rationale) and the MITNC-1.0 "MIT + NO CLAUDE" license backlash (~11,000 repos). On release eve claude.ai was unstable while Anthropic fixed the service — Willison advised testing via claude.ai during the window. The How I AI practitioner review ("Great code, terrible taste") combined the two stories, arguing the usage tightening "overshadowed" the release; its capability findings and the multi-model workflow split are recorded on the model pages and [[concepts/verifiability-asymmetry-coding-vs-taste]].
+
+Sources: [[raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md]]; [[raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md]]

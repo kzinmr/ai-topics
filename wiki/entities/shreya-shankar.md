@@ -3,8 +3,9 @@ title: "Shreya Shankar"
 tags: [person]
 sources:
   - raw/articles/2026-07-14_sohmray_icml-2026-research-trends.md
+  - raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md
 created: 2026-04-24
-updated: 2026-07-15
+updated: 2026-12-22
 type: entity
 ---
 
@@ -13,7 +14,7 @@ type: entity
 
 | | |
 |---|---|
-| **Role** | PhD Candidate, UC Berkeley EECS (Aditya Parameswaran lab) |
+| **Role** | Computer science researcher, Full Stack Data Lab, Carnegie Mellon (previously PhD candidate, UC Berkeley EECS, Aditya Parameswaran lab) |
 | **Research Areas** | Data management, human-computer interaction, LLM-powered data systems |
 | **Known For** | Co-creator of world's #1 AI evals course (with Hamel Husain), DocETL framework, SPADE/EvalGen, PROMPTEVALS dataset |
 | **Education** | UC Berkeley — PhD Computer Science; NDSEG Fellowship recipient |
@@ -187,6 +188,17 @@ Her research has been adopted by **OpenAI and Anthropic teams** for their evalua
 > *"Binary LLM judges are more actionable than Likert scales."*
 
 > *"There's actually a term in data analysis and qualitative analysis called theoretical saturation. When do you stop? It's when you're not uncovering any new types of notes, new types of concepts, or nothing that will materially change the next part of your process."*
+
+## December 2026 — Vanishing Gradients: "The Industrial Benchmark Complex and Data Science for AI"
+
+With host Hugo Bowne-Anderson, [[entities/chris-albon]] (Wikimedia Foundation) and [[entities/hamel-husain]] (Dec 22, 2026). New positions recorded here:
+
+- **Data analytics after AGI**: once you can hand an agent a metric and have it improve the metric, the harder work becomes *choosing what to measure* and deciding *whether people can trust the result* — judgment, not optimization, is the residual human job.
+- **Agent traces as business data**: she envisions mining past agent interactions to see what worked with customers like the one you are trying to sell to now — traces become a queryable business asset, not just a debugging artifact.
+- **Avoid user simulation**: she tells people to avoid simulated users, and includes her own prototype attempts among the ones she would not trust — *"your simulated user needs an eval too."*
+- Affiliation update: now a computer science researcher at **Full Stack Data Lab, Carnegie Mellon** (creator of DocETL; co-author of *Evals for AI Engineers* with Hamel Husain — she still asks Hamel to sanity-check how she builds her own evals).
+
+Operational rules from the episode are consolidated in [[concepts/agentic-eval-engineering]].
 
 ## Related Entities
 

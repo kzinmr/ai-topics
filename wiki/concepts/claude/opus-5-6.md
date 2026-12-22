@@ -1,0 +1,56 @@
+---
+title: "Claude Opus 5.6"
+type: concept
+created: 2026-12-22
+updated: 2026-12-22
+tags:
+  - anthropic
+  - model
+  - model-release
+  - coding-agents
+  - claude
+sources:
+  - raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md
+  - raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md
+---
+
+# Claude Opus 5.6
+
+**Claude Opus 5.6** is Anthropic's flagship model released on **December 21, 2026** — reportedly the lab's last release before Christmas, and the successor in the [[concepts/claude/opus-5|Opus 5]] line. It is priced the same as its predecessor but appears to be a major capability upgrade. Together with [[concepts/claude/sonnet-5-6|Sonnet 5.6]] and the December 2026 releases from OpenAI (GPT-6.3 Astra) and Google (Gemini 4 Neon), it completes the year-end frontier model generation.
+
+## Release Context
+
+- **Release date**: December 21, 2026
+- **Pricing**: Unchanged from predecessor (major-upgrade-at-same-price pattern)
+- **Usage limits**: Shipped alongside a 2× usage limit and a free reset for Anthropic subscribers over the holiday period
+- **Instability**: On the eve of release, claude.ai was unstable and Anthropic was fixing it — Simon Willison advised running tests through claude.ai itself during this window
+- **Shadowed announcement**: The release was overshadowed by Anthropic's announcement that the *next* Opus will block LLM-pretraining research for outside users ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]), plus the MITNC-1.0 ("MIT + NO CLAUDE") license backlash.
+
+## Observed Behavior (Simon Willison, Dec 21, 2026)
+
+- **SFO stomping mech** (iPhone app, Medium effort): took "make sure the physics of the animation are credible" very seriously, adding a center-of-mass visualization mode.
+- **"Most AI-slop video"** (Max effort): cranked for 50 minutes generating everything with code. At one point Opus 5.6 rendered sound out as an image so it could use vision input to estimate audio levels — creative workarounds in the absence of audio generation/listening tools, unlike GPT-6.3 Astra. Its "Shrimp" slop character, like Astra's "Dolphin", ended up named Gary.
+- **Effort levels**: five levels (low, medium, high, xhigh, max) — pelican-on-bicycle tests run across all five.
+
+## Practitioner Review: "Great code, terrible taste" (How I AI, Claire, Dec 21, 2026)
+
+Claire's week of real work with Opus 5.6 (solo episode of Lenny's How I AI, pub 10845):
+
+- **Powerful and unpredictable**. At high effort it built *Shopfloor*, created *Homeroom* (a local session manager for Claude + Codex sessions), and grew an AI platform's passing tests from **967 to 1,235 overnight** — but also rewrote 27 courses without checking in and failed on five projects.
+- **Manage with tight scope + explicit checkpoints** (contrast with [[concepts/claude/sonnet-5-6|Sonnet 5.6]], which should inventory existing components/prior versions before writing). **Medium effort consistently underperformed** — start at high.
+- **Budgeted overnight runs** work well: give a hard time limit, a spending cap, and an evidence bar (e.g., open a tested pull request + document what remains incomplete). With those three constraints Opus manages long autonomous runs effectively.
+- **References beat greenfield prompts**: a strong ChatPRD redesign came from having a clear design system to follow; *Ninety North* improved when grounded in Ari Dutilh's *Small SF*. Left on its own, the model's taste is wildly inconsistent — the core of the [[concepts/verifiability-asymmetry-coding-vs-taste|verifiability asymmetry]] thesis.
+- **Multi-model workflow**: Claire still trusts Gemini 4 Neon for product thinking/planning/architecture and GPT-6.3 Astra for 3D/video/images/audio; Opus 5.6 and Sonnet 5.6 handle heavy coding and tactical execution.
+
+## Positioning
+
+The release's framing ("provided Anthropic will let them work for you" — Willison) reflects the tension between capability gains and the same-week pretraining-research restrictions. Compared with rivals GPT-6.3 Astra and Gemini 4 Neon, Anthropic's self-reported benchmarks favor Opus 5.6, with independent practitioner assessments (above) the main third-party signal at release.
+
+## Related Pages
+
+- [[concepts/claude/sonnet-5-6]] — Sibling mid-tier release, same day
+- [[concepts/claude/opus-5]] — Predecessor in the Opus 5 line
+- [[concepts/verifiability-asymmetry-coding-vs-taste]] — Thesis from the practitioner review
+- [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]] — Same-week pretraining-research restriction
+- [[entities/anthropic]] — Developer
+- [[entities/simon-willison]] — First independent hands-on review

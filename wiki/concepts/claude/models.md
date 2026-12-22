@@ -1,7 +1,7 @@
 ---
 title: Claude Models
 created: 2026-05-29
-updated: 2026-06-09
+updated: 2026-12-22
 type: concept
 tags:
   - model
@@ -83,6 +83,15 @@ Anthropic trains models to avoid unsupported claims. Opus 4.8's system card quan
 - **llm-anthropic** (Simon Willison's LLM plugin): Python/CLI tool for interacting with Claude models
 - **Anthropic Python SDK**: Updated for mid-conversation system messages
 - Default `max_tokens` now set to model maximum output (was 8,192)
+
+## Latest Generation (December 2026)
+
+| Model | Notes |
+|-------|-------|
+| **Claude Opus 5.6** | Released Dec 21, 2026. Same price as predecessor, major capability upgrade; five effort levels (low→max). [[concepts/claude/opus-5-6]] |
+| **Claude Sonnet 5.6** | Released Dec 21, 2026. Same price, major upgrade; now the **free tier** of the consumer Claude app — "likely the new best free model" (Willison). [[concepts/claude/sonnet-5-6]] |
+
+Both shipped with a 2× usage limit and a holiday free reset for subscribers; the release was overshadowed by the same-week pretraining-research restriction announcement ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]).
 
 ## Related Pages
 - [[Anthropic]] — Company behind Claude
