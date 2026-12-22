@@ -1,0 +1,80 @@
+{
+  "archived_at": "2026-12-22T10:37:49.052610+00:00",
+  "triage_run_id": "20261222T101106Z",
+  "source": "newsletter",
+  "summary_ja": "ニュースレター3誌（beehiiv uid=1023 / Lenny's How I AI / Vanishing Gradients）を triage。beehiiv 20リンクは全て Cloudflare 'Just a moment...' チャレンジで 403（Link 1-3 をサンプル検証）だったため、件名事実のみ inbox summary と同日の simonwillison.net 一次 raw でクロスチェックし、プリトレーニング・ブロック方針は既存 concepts/anthropic-ai-rd-safeguards-pretraining-blocks.md が詳細カバー済みと確認して reference 降级。Substack 2誌は canonical URL（www.lennysnewsletter.com / hugobowne.substack.com）から本文全文を curl + article パラグラフ抽出で取得できた。take は4件: (1) Vanishing Gradients の industrial benchmark complex 第2回（Chris Albon の Wikipedia 300+言語 eval、agent trace トリアージ、private score、user simulation 回避、confusion matrix 閾値設計 — 既存 concepts/benchmark-industrial-complex.md は35行 stub で前回放送回のみ収録、新規 concept ページ相当）、(2) Chris Albon 新規 entity（wiki 全体で 0 ヒットの greenfield）、(3) Claude Opus 5.6 / Sonnet 5.6 の 5.6 系モデルページ（concepts/claude/ に 5 と 5.5 系はあるが 5.6 の記載は皆無）、(4) 検証可能なコード能力 vs 検証困難なデザイン taste の非対称テーゼ。reference 3件（Shreya Shankar / Hamel Husain の author entity 追記、Anthropic 5.6 リリース+利用制限の同時進行）。残り59件は Substack/beehiiv の UI ノイズ。",
+  "decisions": [
+    {
+      "item_id": "<20261221.190559.e6c0a3fd@mta26>-1",
+      "source": "newsletter",
+      "source_name": "beehiiv newsletter uid=1023 (publisher unresolved)",
+      "title": "The next Claude won't help outsiders build AI like Claude (beehiiv uid=1023, publisher unresolved)",
+      "url": "https://link.mail.beehiiv.com/v2/c/46cb66a5.../eb8f92438558a834",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-21-the-next-claude-won-t-help-outsiders-build-ai-like-claude.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 本文取得失敗: 全20本の link.mail.beehiiv.com/v2/c クリックラッパーを3本サンプル（Link 1/2/3）でテストしたところ全て HTTP 403 + Cloudflare 'Just a moment...' チャレンジ（size 6.3-7.4KB、title=Just a moment...）。per-link チャレンジかを確認するため複数本試したが全滅のため、topic レベル評価に留める。件名の事実は inbox summary と、既に raw にある一次資料 simonwillison.net--2026-dec-21-claude-5-6--43fee926.md で独立に確認済み: Anthropic の Sam McCandlish が「次期 Opus から LLM プリトレーニング研究をブロックする。モデルは compute multiplier（同計算量でより強いモデルを作るアルゴリズム）発見に日益々有能になっている」と表明、自社リサーチモデルには同じ制限を課さない。この件は既に concepts/anthropic-ai-rd-safeguards-pretraining-blocks.md（12月21日 trending-topics で CNBC 553p 等とともに詳細化済み）と concepts/mitnc-no-claude-license.md、concepts/model-distillation.md がカバー済み。beehiiv 側の独自追加（uid=1023 の publisher による論評）は本文 unread のため判定不能であり、件名からの捏造は不可。よって reference に降级し、beehiiv クラウドフロア回避できた時点で再評価（active-crawl での再取得候補）。",
+      "candidate_wiki_path": "concepts/anthropic-ai-rd-safeguards-pretraining-blocks.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-21\n**Subject:** The next Claude won't help outsiders build AI like Claude\n**Collected:** 2026-12-22T10:11:01.465547+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/46cb66a564e151d35f1c43a61955f8573cf1f8df3875eaa1237790a54e3eeae2be3"
+    },
+    {
+      "item_id": "<20261221210952.3.ceff557bf6e403cb@mg-d0.substack.com>-12",
+      "source": "newsletter",
+      "source_name": "Lenny's Newsletter / How I AI (pub 10845)",
+      "title": "Anthropic 5.6 リリースと利用制限強化の同時進行（claude.md / anthropic.md 更新候補）",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** How I AI 放送回はリリース自体の一次情報ではないが、同じ日の2本の記事（12月21日リリース、20日時点の claude.ai 稼働不安定性）が5.6リリースと利用制限強化を「影を落とした（overshadowed）」として結合して論じている点は、concepts/claude/claude.md と entities/anthropic.md の Dec 2026 節への良い補強。ただしリリースの主要ファクト（価格据え置き・メジャーアップグレード、2x usage limit とホリデー用の free reset、claude.ai が前夜に不安定でAnthropic側が修正中だった、テストは claude.ai を経由して行うこと）は既に raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md に一次資料として存在し、take 側（opus-5-6.md 作成）の sources に含めるべきで、本項目単体でのページ新規作成は不要。",
+      "candidate_wiki_path": "concepts/claude/models.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-21\n**Subject:** 🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste\n**Collected:** 2026-12-22T10:11:03.067092+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2"
+    },
+    {
+      "item_id": "<20261222085827.3.a61ad87a3d313d72@mg-d0.substack.com>-19",
+      "source": "newsletter",
+      "source_name": "Vanishing Gradients (Hugo Bowne-Anderson)",
+      "title": "Shreya Shankar — Full Stack Data Lab (CMU) / Evals for AI Engineers 共著",
+      "url": "https://hugobowne.substack.com/p/the-industrial-benchmark-complex",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/shreya-shankar.md（217行、updated 2026-07-15）が既に充実。ただし今回の3つの発言は未収録で、author entity 強化候補: (1) AGI後のデータ分析 — エージェントに指標を渡して改善させられるようになったら、難しいのは「何を測るかを選ぶこと」と「結果を人が信頼できるか」の決断、(2) agent traces as business data — 過去のエージェントやり取りを漁って、今狙う顧客に何が効いたかを見る未来、(3) user simulation は避けるべき（自分自身が信頼しない試作も含めて公表）という強い推奨。加えて所属が Berkeley PhD 候補生から Full Stack Data Lab (Carnegie Mellon) の computer science researcher に更新されている点も要反映。新規ページ不要、既存ページへ patch 追記。",
+      "candidate_wiki_path": "entities/shreya-shankar.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-22\n**Subject:** The Industrial Benchmark Complex and Data Science for AI\n**Collected:** 2026-12-22T10:11:04.671092+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc29"
+    },
+    {
+      "item_id": "<20261222085827.3.a61ad87a3d313d72@mg-d0.substack.com>-20",
+      "source": "newsletter",
+      "source_name": "Vanishing Gradients (Hugo Bowne-Anderson)",
+      "title": "Hamel Husain — OpenAI applied evals / decision model evals",
+      "url": "https://hamel.dev/blog/posts/decision-model-evals/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/hamel-husain.md（211行、updated 2026-12-03）が既に充実しており、12月2日放送回の benchmark-industrial-complex 内容も反映済み。今回の追加は (1) 所属が Independent Consultant (Parlance Labs) / AnswerAI R&D から「works on applied evals at OpenAI」へ変化（frontmatter の Role 更新価値あり）、(2) 長時間エージェントtraceのトリアージを tool-call 数・ターン数・レイテンシで行う運用則、(3) grader/answer key/エージェントへのツール受け渡し方法そのものにバグを見つける失敗run解剖、(4) decision model は classifier であり confusion matrix で閾値を決める（missed failure と false alarm のコスト非対称）、(5) public trace repository 提案への「Hell no, I'm not sharing my traces」。既存ページへ reference 追記で十分（新規ページ不要）。関連外链 hamel.dev/blog/posts/decision-model-evals/（Hamel Husain & Antaripa Saha）も source 化候補。",
+      "candidate_wiki_path": "entities/hamel-husain.md",
+      "body_excerpt": "# Newsletter Digest - 2026-12-22\n**Subject:** The Industrial Benchmark Complex and Data Science for AI\n**Collected:** 2026-12-22T10:11:04.671092+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc29"
+    },
+    {
+      "item_id": "<20261221210952.3.ceff557bf6e403cb@mg-d0.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "Lenny's Newsletter / How I AI (pub 10845)",
+      "title": "Link 1 (Substack UI noise / OAuth+UUID redirect)",
+      "url": "https://substack.com/app-link/post?publication_id=10845&post_id=230225169",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md",
+      "recommended_action": "skip",
+      "reason_ja": "* * Noise フィルタ（Substack UI）: play-card / share / like / comment / author-profile / app-store / read-in-app / OAuth redirect（redirect/2/eyJ... は受信者メールセッション認証必須で外部から解決不可）/ UUID redirect（substack.com/redirect/<uuid> もメールセッション認証必須）。記事本文は canonical URL（www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review）から既に全文抽出済みで、curated link は YouTube/Spotify/Apple Podcasts とスポンサー（exa.ai/howiai, givedirectly.org/howiai）のみ。スポンサー2社は単体で wiki 価値なし（★☆☆☆☆）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-21\n**Subject:** 🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste\n**Collected:** 2026-12-22T10:11:03.067092+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3Vic2"
+    },
+    {
+      "item_id": "<20261222085827.3.a61ad87a3d313d72@mg-d0.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "Vanishing Gradients (pub 2632531)",
+      "title": "Link 1 (Substack podcast play-card / UI noise)",
+      "url": "https://substack.com/app-link/post?publication_id=2632531&post_id=230403172",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md",
+      "recommended_action": "skip",
+      "reason_ja": "* * Noise フィルタ（Substack UI）: podcast play-card（play_audio=true / play_card_* / listen_now_button）9本、share/like/comment、author profile（substack.com/@hugobowne）、app-store、gift header、OAuth redirect、UUID redirect。記事本文は canonical URL（hugobowne.substack.com/p/the-industrial-benchmark-complex）から全文抽出済み。残外链は YouTube / Spotify / Apple Podcasts / Maven コース販促（promo hugo-2026）/ workshop 一覧で、wiki take 対象としては価値なし（★☆☆☆☆）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-22\n**Subject:** The Industrial Benchmark Complex and Data Science for AI\n**Collected:** 2026-12-22T10:11:04.671092+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9odWdvYm93bmUuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc29"
+    }
+  ]
+}
