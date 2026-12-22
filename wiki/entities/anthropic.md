@@ -971,6 +971,12 @@ Anthropic's molecular biology team published **Claude Conjectures** (anthropic.c
 ## Expanding AI-research safeguards (Dec 18, 2026)
 
 Anthropic announced that starting with the next Opus model, Claude blocks LLM pretraining data, tokenizer, architecture, optimizer, and scaling research at all model sizes, with visible fallback to an earlier model in apps and opt-in for API; RL/kernel work mostly unblocked for now but expected to tighten. Capability itself is limited via training changes (not request triggers) — first disclosed with Fable 5.2 in November. Internal research models are exempt. Full analysis: [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]. HN reaction centered on the internal-exemption hypocrisy charge and renewed "the June weakening safeguard WAS sabotage" testimony.
+## December 22 escalation: refusal incidents and subscription churn wave
+
+Within 24 hours of the [[concepts/claude/opus-5-6|Opus 5.6]] / [[concepts/claude/sonnet-5-6|Sonnet 5.6]] release, three named guardrail incidents hit the HN front page — refusal to write a **tokenizer** (2261 pts, item 50999227; per in-thread reports tokenizer requests are forbidden for all 5.6+ models by design), refusal to complete an **XSS audit of the user's own website** pending "Defense Access" (784 pts, item 51002442), and blocked **genealogy research on one's own family** (537 pts, item 51000903). Details and thread quotes: [[concepts/claude-ml-task-refusal-reports]].
+
+Churn became measurable chatter the same day: "I'm canceling my Anthropic Max subscription" (482 pts, item 51002983) and "Ask HN: Where did you move to from Claude Code" (463 pts, item 51002896) collected migration destinations (Codex/Astra, Antigravity + Gemini Neon, Mistral subscriptions, OpenCode + DeepSeek Flash per-token, local models), and a Show HN plugin (`unrefuse`) auto-switches harnesses on refusals. A widely-shared mutable.cc analysis (771 pts, item 51000839) argues the root cause is **DeepSeek-class pricing (33-56x cheaper per request)** leaving Anthropic no competitive answer but regulatory capture — an adversarial but on-the-record reading (Amodei-company "prefer government pass laws… with government power to block training runs") of the pretraining-block move; see [[concepts/deepseek-price-gap-regulatory-capture-thesis]].
+
 ## Related Pages
 - [[Claude models]] — Model family details
 - [[concepts/ai-economics]] — Tokenmaxxing, AI ROI debate

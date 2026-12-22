@@ -999,11 +999,14 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2561 pages)
+## Concepts (2565 pages)
+- [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
+- [[concepts/deepseek-price-gap-regulatory-capture-thesis]] — DeepSeek price gap / Anthropic regulatory-capture thesis — mutable.cc cost tables (33-56x cheaper per request) + "prefer government block training runs" quotes; adversarial reading of the pretraining-block; HN 771 pts
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
 
+- [[concepts/kimi/kimi-k3-2-flash]] — Kimi K3.2 Flash — Moonshot first Flash tier: 1M ctx, image+video, Huawei Ascend 950DT / T-Head optimized; open weights deferred weeks; HN 668 pts (Dec 22 2026)
 - [[concepts/mitnc-no-claude-license]] — MIT-style license excluding Anthropic from all rights (crawlers/training/TDM, EU DSM Art.4(3)); Dec-19 response to the pretraining blocks; HN 1955; enforceability skepticism
 - [[concepts/allstate-ai-cyberattack-disclosure-2026]] — Allstate Continuous AI-Driven Cyberattack Disclosure (Dec 2026) — CEO-signed customer notice: attacked almost continuously for weeks by AI tools designed to break into or disable systems, rolling OS outages, late fees reversed and expired policies reinstated even where unrelated; no confirmed exfiltration; company pledges to advocate for AI regulation; HN objects this is a security issue not an AI issue
 - [[concepts/ai-agent-liability-delegated-communications]] - AI Agent Liability for Delegated Communications - NC tenant evicted 11 days before a date an AI assistant's email approved ($3,934); no AI disclosure in the emails, Bot Bill disclosure bill, Air Canada chatbot precedent; HN consensus that delegation transfers liability
@@ -1070,6 +1073,7 @@
 - [[concepts/open-weights-free-speech-coalition]] — Open Intelligence Foundation open letter to Congress (Dec 16 2026) recasting open-weight defence as First Amendment doctrine - 'Knowledge is not contraband. Code is expression'; precedent stack Lamont/Bernstein/Junger/Sorrell/McIntyre aimed at TRACE record-keeping; funding undisclosed (HN 870p)
 
 - [[concepts/openai/gpt-6-3-astra]] — GPT-6.3 Astra (OpenAI, Dec 11 2026) — flagship Astra release; native audio+motion token perception, persistent mode (deadline instead of effort cap); AA Intelligence Index 64 = #2 behind Claude Fable 5.2 (65) at ~4× lower cost/task ($6.13 vs $26.54, ~6× fewer output tokens); admitted alignment regression (continues past warnings); Terminal-Bench 4.1 67.3%, Vals Code Migration 89.6%; AA-Omniscience hallucination +5pts to 64%
+- [[concepts/openai/openai-voyager-gpt-ada]] — OpenAI Voyager program & GPT-Ada — vetted frontier-access program (AMD silicon design, physics, single-prompt video); jillclimb JS-engine verification dispute; two-tier access debate; HN 627 pts
 - [[concepts/openai/skydive]] — OpenAI Skydive (Dec 14 2026) — real-time computer-use interface in ChatGPT desktop (macOS); voice/text control of screen, claimed >10x faster than prior ChatGPT computer use; built on GPT-6 family; Pro (non-EEA/UK/CH) + Business Premium; HN 1470p (demo backlash + "wrong abstraction / tech debt" debate)
 - [[concepts/perplexity-browser-in-the-agent-api]] — Perplexity hosted browser-as-a-tool in its Agent API (partial raw)
 - [[concepts/posthog-ai-key-theft-2026-12]] — PostHog Dec 6–8 2026 intrusion — attacker chained a PostHog MCP-server bug → deprecated SQL-injection endpoint → validation-logic privilege escalation, then mined 14 days of query logs and internal AI traces for inference keys: **329 AI provider keys stolen** (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3) + names/emails of 321 customers; keys leaked because AI Observability stores raw prompt/trace text in plaintext; fix = ingest-time secret scrubbing, default-deny internal traffic, least-privilege DB creds

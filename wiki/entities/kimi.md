@@ -10,7 +10,7 @@ tags:
   - china
   - open-source
 created: 2026-04-30
-updated: 2026-12-04
+updated: 2026-12-22
 type: entity
 sources: ["raw/articles/2026-05-04_nathanbenaich-state-of-ai-may-2026.md", "[[raw/articles/2026-06-03_solo-ai-agency-kimi-2-6]]", "[[raw/articles/2026-06-13_fireworks-ai_kimi-k2p7-code]]", "raw/articles/simonwillison.net--2026-jul-16-kimi-k3--ac21263e.md", "raw/articles/2026-05-10_fireworks-ai_kimi-qkclip.md", "raw/articles/simonwillison.net--2026-oct-23-kimi-k31-pro--a41c8d02.md"]
 sources:
@@ -405,6 +405,10 @@ Anthropic's and OpenAI's models are not open, so it doesn't make sense to contri
 (atemerev). Counter-pressure noted on adoption: "it would take at least a meaningful % of global
 scientists to protest AI so their domain doesn't get automated, so there's a super hard collective
 action problem there" (ianm218).
+
+## Kimi K3.2 Flash — first Flash-tier model (Dec 22, 2026)
+
+Moonshot released **Kimi K3.2 Flash** (HN 668 pts, item 51000756), its first small/fast/cost-efficient tier: **1M context, native image+video input**, day-one availability in Kimi Work / Kimi Code / Kimi.ai / app, **API access and open weights deferred "in the coming weeks"** — the first break from Moonshot's same-day-openweights record, which HN read as incentive-driven. Vendor-optimized for **Huawei Ascend 950DT and T-Head Zhenwu M890** accelerators. Parameter count undisclosed; community size guesses span 92B-class to ~500B. Moonshot itself states a remaining gap to frontier models and keeps K3.1 Pro as the demanding-task tier. Thread memes tie the launch to Anthropic's 5.6 refusal wave ("miles ahead on the 'build me a basic tokenizer' benchmark") and harness-over-model economics. Full page: [[concepts/kimi/kimi-k3-2-flash]].
 
 ## Related Pages
 

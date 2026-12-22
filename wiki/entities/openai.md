@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-12-07
+updated: 2026-12-22
 tags:
   - company
   - model
@@ -819,6 +819,10 @@ Context for the controversy that forced the rollback loop: the original unificat
 - **OpenAI API Sandbox Docs** — [developers.openai.com](https://developers.openai.com/api/docs/guides/agents/sandboxes)
 - **Simon Willison: GPT-5.5 prompting guide (2026-04-25)** — [simonwillison.net](https://simonwillison.net/2026/Apr/25/gpt-5-5-prompting-guide/)
 - **Alex Banks, The Signal: "OpenAI Is Cooking, The Anthropic Sweep, and SpaceX Courts Cursor" (2026-04-26)** — [substack.com](https://open.substack.com/pub/thesignal/p/openai-is-cooking-the-anthropic-sweep)
+
+## OpenAI Voyager program + GPT-Ada (Dec 21-22, 2026)
+
+OpenAI announced **Voyager** (HN 627 pts / 413 c, item 50990681), a program giving vetted companies and research organizations early access to frontier capability ("next major leaps… previously impossible results," built on "iterative deployment"), anchored by the research model line **GPT-Ada**: AMD-endorsed progress on **complex silicon design tasks**, a physicists-facing post on decades-old problems (HN 357 pts, item 50990663), single-prompt video/3D generation, and game-development claims. The launch's contested artifact is the **jillclimb** autonomous JS engine (377,512 Rust lines, claimed 100% pass rate) — HN's verification-skeptical response ("100% pass rates have no value now"; production parity failures) is recorded on [[concepts/openai/openai-voyager-gpt-ada]], alongside the two-tier-access reading that pairs with Anthropic's same-week internal-model exemptions.
 
 ## References
 

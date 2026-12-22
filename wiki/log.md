@@ -1,3 +1,6 @@
+## [2026-12-22] trending-topics: commontraces, K3.2 Flash, DeepSeek capture thesis, Voyager
+
+Trending-topics run (12:00 UTC). Created 4 concept pages from HN lead stories: `concepts/commontraces-agent-trace-commons.md` (CC0 coding-agent trace commons, HN 795), `concepts/kimi/kimi-k3-2-flash.md` (Moonshot first Flash tier, HN 668), `concepts/deepseek-price-gap-regulatory-capture-thesis.md` (mutable.cc 33-56x price table + capture thesis, HN 771, confidence low), `concepts/openai/openai-voyager-gpt-ada.md` (Voyager program + GPT-Ada + jillclimb verification dispute, HN 627). Appended sections to `concepts/claude-ml-task-refusal-reports.md` (tokenizer/XSS/family-tree 5.6 refusals + churn wave), `entities/anthropic.md` (Dec 22 refusal/churn escalation), `entities/kimi.md` (K3.2 Flash), `entities/openai.md` (Voyager). Raw: `raw/articles/2026-12-22_commontraces_agent-log-commons.md`, `raw/articles/2026-12-22_openai-voyager-gpt-ada.md`. SCHEMA minted: huawei, tokenizer, training-data-commons (Models); model-economics-analysis, frontier-access-program (Meta). Already covered by morning pipelines (verified): Claude 5.6 pages, pretraining-blocks, Goodbye-Anthropic/robotic/MITNC, goal-drift, Gemini chat-titles, EY study.
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
