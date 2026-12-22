@@ -285,9 +285,11 @@
     "https://cohere.com/blog/the-future-of-work-debate-has-an-evidence-problem",
     "https://cohere.com/blog/unpacking-ai-safety",
     "https://cohere.com/de/blog/cohere-welcomes-jaya-baloo-as-first-ciso",
+    "https://cohere.com/de/blog/how-ai-amplifies-what-makes-us-unique",
     "https://cohere.com/de/blog/open-source-model-vault",
     "https://colossus.com/article/sane-asylum-turbopuffer/",
     "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+    "https://compute.cheap/models/deepseek-v4-1-flash",
     "https://construction-physics.com/p/biological-evolution-and-information",
     "https://construction-physics.com/p/converting-coal-plants-to-natural",
     "https://cotypist.app/",
@@ -737,6 +739,7 @@
     "https://fireworks.ai/blog/best-open-source-llms-may-2026",
     "https://fireworks.ai/blog/claude-code-pricing",
     "https://fireworks.ai/blog/cursor-composer-2",
+    "https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location",
     "https://fireworks.ai/blog/fine-tuning-your-own-embeddings-model",
     "https://fireworks.ai/blog/glm-5p2",
     "https://fireworks.ai/blog/glm5p2-fast-an-engineering-productivity-story",
@@ -1874,6 +1877,7 @@
     "https://openai.com/index/stampli",
     "https://openai.com/index/ten-advances-in-mathematics/",
     "https://openai.com/index/unlocking-self-improvement-gpt-red/",
+    "https://openai.com/index/voyager/",
     "https://openai.com/index/warp",
     "https://openai.com/supply/co-lab/work-louder/",
     "https://openai.github.io/openai-agents-python/",
@@ -2290,6 +2294,7 @@
     "https://simonwillison.net/2026/Dec/16/datasette/",
     "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
     "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "https://simonwillison.net/2026/Dec/2/datasette/",
     "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -3909,5 +3914,5 @@
     "substack.com/ui-wrapper (Link 9)",
     "various"
   ],
-  "updated": "2026-12-22T10:37:49.053499+00:00"
+  "updated": "2026-12-22T18:16:36.481975+00:00"
 }

@@ -2,6 +2,20 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-22] dreaming group | run 20261222T180026Z (6 decisions: 0 takes, 1 reference, 5 skip batches)
+
+Checkpoint `collected=0 articles` / `recent_raw=264` -> Pattern E filesystem scan. `check_archive_index_absence.py`: 31 never-archived (3d window) -> body-read + wiki coverage gate.
+
+**Duplicate check:** Today's watchdog (17:35) applied together.ai SkyPilot + Willison artificial-analysis (opus-5-6 AA Index); trending-topics (12:00) created voyager + commontraces; newsletter-wiki-ingest created opus-5-6/sonnet-5-6 (Willison claude-5-6). 12-21 10:04 blog batch (geohot, nano-banana-3 minimaxir, borretti misuse-risk, garymarcus 2027) applied by blog-wiki-ingest `20261221T100355Z`. 12-20 active-crawl batch (compute.cheap uncensored, edwingao half-life, sshush, spanner-code-graphs) and prior dreaming cycle (intelligent-ui, human-oversight) covered. All excluded.
+
+**Reference (genuine gap for downstream dreaming-wiki-ingest):**
+- `entities/fireworks-ai.md` — Fireworks Dec 18, 2026 two account-wide governance settings: **Data Retention Controls** (restrict Responses API `store`/`background`, Chat Completions `store:true`, custom model uploads) and **Inference and Dedicated Training Location** (region pinning), enforceable at account level, no enterprise contract. Distinct from the existing "Zero Data Retention Policy (Dec 2026)" and "IP Allowlists + WIF (Dec 17)" sections. Source: `raw/articles/2026-12-21_fireworks-ai_data-retention-controls-and-inference-and-dedicated-training-location.md`.
+
+**Skips:** 06:00 sitemap batch — Cohere DE True North Summit creative-essay (no technical content), Glean FR RAG-vs-fine-tuning guide (covered), Glean FR Google Cloud 2025 partner award (business news), ElevenLabs Academy agent-training course launch (marketing). Non-AI — johndcook x4 (pure math: variance/Fermat/shape), dfarq x3 (retro-PC CRT/heat-sinks/actiplaque), nesbitt npm weekly link roundup, theverge ChatGPT skydive hands-on, Willison quote-posts x3.
+
+Archive: 6 candidates, 5 newly archived, 1 deduped, total_archive_urls 3908 -> 3913. Triage JSON at `cron/data/dreaming/triage_latest.json` (run 20261222T180026Z) for downstream consumption.
+
+
 ## [2026-12-22] health-fix | orphan registration — concepts/data-mixing-superscaling
 
 wiki-health-fix cron run. index.md corruption scan (live grep, not just wiki_health.py --json): pipe_prefix=0, line_number_prefix=0, triple_bracket=0, space_prefix=0 — clean, no Phase 1 action needed. validate_index.py exit 0.

@@ -1,0 +1,101 @@
+{
+  "archived_at": "2026-12-22T18:16:36.481125+00:00",
+  "triage_run_id": "20261222T180026Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming checkpoint collected=0 articles / recent_raw=264 -> Pattern E (filesystem scan) 実行。check_archive_index_absence で never-archived 31 件を検出し body-read + wiki カバレッジ検証。06:00 sitemap 陣(Cohere DE summit 随想/Glean FR マーケティング×2/ElevenLabs Academy 告知)と非AI(johndcook 数学/dfarq レトロPC)、既に watchdog/trending/newsletter/blog-ingest/active-crawl で適用済みの重複を skip。唯一の genuine gap は Fireworks の12月18日投入アカウント全体ガバナンス設定(Data Retention Controls + Dedicated Training Location)。reference 1 / skip batch 6、take 0。",
+  "decisions": [
+    {
+      "item_id": "dreaming-fw-governance-settings",
+      "source": "dreaming",
+      "source_name": "Fireworks AI",
+      "title": "Data Retention Controls and US-only processing on Fireworks",
+      "url": "https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location",
+      "raw_path": "2026-12-21_fireworks-ai_data-retention-controls-and-inference-and-dedicated-training-location.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 既存 entities/fireworks-ai.md の Zero Data Retention Policy / IP Allowlist+WIF セクションとは別トピック。12月18日投入の2つのアカウント全体ガバナンス設定 (Data Retention Controls と Inference and Dedicated Training Location) が未収録。Responses API store/background、モデルアップロード制限、リージョン準拠を account 単位で強制できる点を追記価値あり。",
+      "candidate_wiki_path": "entities/fireworks-ai.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-cohere-glean-elevenlabs-sitemap",
+      "source": "dreaming",
+      "source_name": "Cohere/Glean/ElevenLabs",
+      "title": "Sitemap batch: DE/FR marketing + academy",
+      "url": "https://cohere.com/de/blog/how-ai-amplifies-what-makes-us-unique",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* cohere DE True North Summit 記録(魔術師+チェスの創作的随想、技術内容なし)、glean FR RAG vs fine-tuning 決定ガイド(既存 concepts/retrieval-augmented-generation, fine-tuning でカバー)、glean FR Google Cloud 2025 パートナー賞(企業ニュース)、elevenlabs academy(無償エージェント研修コース告知、マーケティング)。全て skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(batch skip; see reason)",
+      "member_urls": [
+        "https://cohere.com/de/blog/how-ai-amplifies-what-makes-us-unique",
+        "https://www.glean.com/fr/blog/retrieval-augmented-generation-vs-fine-tuning",
+        "https://www.glean.com/fr/blog/google-cloud-partner-award-2025",
+        "https://elevenlabs.io/blog/elevenlabs-academy"
+      ]
+    },
+    {
+      "item_id": "dreaming-skip-already-applied-1222",
+      "source": "dreaming",
+      "source_name": "OpenAI/Willison/Together",
+      "title": "Already applied by today's watchdog/trending/newsletter runs",
+      "url": "https://openai.com/index/voyager/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* openai voyager と commontraces は trending-topics(12:00)が concepts 作成済み。together skypilot と willison artificial-analysis(opus-5-6 AA Index)は watchdog(17:35)が適用済み。willison claude-5-6 は newsletter-wiki-ingest が opus-5-6/sonnet-5-6 作成済み。重複。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(batch skip; see reason)",
+      "member_urls": [
+        "https://openai.com/index/voyager/",
+        "https://commontraces.org/",
+        "https://www.together.ai/blog/skypilot-gpu-clusters",
+        "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      ]
+    },
+    {
+      "item_id": "dreaming-skip-active-crawl-1220",
+      "source": "dreaming",
+      "source_name": "active-crawl batch",
+      "title": "12-20 active-crawl batch already covered",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* compute.cheap uncensored、edwingao half-life、sshush(policy-aware ssh-agent)、spanner code-graphs は active-crawl/前dreaming cycle で concepts/entities 作成済み。重複。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(batch skip; see reason)",
+      "member_urls": [
+        "https://compute.cheap/models/deepseek-v4-1-flash",
+        "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+        "https://sshu.sh/",
+        "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on"
+      ]
+    },
+    {
+      "item_id": "dreaming-skip-nonai-1220",
+      "source": "dreaming",
+      "source_name": "Non-AI batch",
+      "title": "12-20 non-AI / already-covered / quote-posts",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* openai intelligent-ui と human-oversight-of-ai-research は前 dreaming cycle が concepts 作成済み。johndcook ×4 は純数学(分散/フェルマー/形状)、dfarq ×2 はレトロPC、nesbitt は npm 週次リンク集、theverge ChatGPT skydive は小手記事、willison quote-post ×2(既存 entity に集約)。全て skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(batch skip; see reason)",
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/19/datasette-io/",
+        "https://openai.com/index/how-we-built-intelligent-ui",
+        "https://openai.com/index/human-oversight-of-ai-research",
+        "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/",
+        "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+        "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+        "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+        "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+        "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/"
+      ]
+    }
+  ]
+}
