@@ -3,7 +3,7 @@ title: Bryan Bischof
 type: entity
 handle: "@BEBischof"
 created: 2026-04-10
-updated: 2026-12-07
+updated: 2026-12-22
 tags:
   - person
   - x-account
@@ -189,10 +189,15 @@ A talk presenting his framework for systematic AI agent evaluation. The talk cov
 - **R.I.P. grep** (rip-grep.com) — Ongoing project tracking technology death claims. Features data visualizations showing how often various technologies are declared "dead" over time. Satirical tone but genuine analytical value.
 - **The Hunt for a Trustworthy Data Agent** (Theory Ventures blog) — Detailed account of running an AI hackathon to evaluate data-focused agents. Covers evaluation methodology, failure patterns, and lessons learned about what makes an agent reliable vs. unreliable.
 - **America's Next Top Modeler: A Hackathon Built for AI Engineering** (Theory Ventures video series) — Documentation of building an evaluation-focused hackathon for AI agents. Emphasizes that "evaluation should drive agent design, not vice versa."
+- **Still Riding the Sugar High: Celebrating the Winners of the Great Business Bake Off** (Theory Ventures, Dec 17, 2026, co-authored with Mischa Lamoureux) — Reflections on Theory's *second* annual AI-agent hackathon (SF, Dec 11, 2026). Where 2025's "America's Next Top Modeler" asked whether an agent could *answer* questions about a business, the 2026 "Great Business Bake Off" asked whether it could *run* one: 193 solo players each inherited a simulated bakery whose history lived in **MotherDuck**; agents queried it (many via MCP) and made decisions on a live clock, most-profitable-wins. First and second place finished **$6.14 apart**. Winners: Harry Xie ("Unlimited Token", multi-agent read-only-team architecture, orchestrated with T3 Code), Kamayani Rai ("The Serverless Scones", instruction-file + decision-log, MCP-to-MotherDuck), Surya Pugazhenthi ("Big Back Bakery", poker-game framing, single lean MCP server). Common lesson: all three handed data work to agents but kept the judgment calls. Sponsors/partners: OpenAI ($10k credits), NVIDIA (RTX 5090), MotherDuck, Sail, LanceDB; speakers Rachita Jain & Suddu Seshadri; guest judges Shreya Shankar & Hamel Husain. A technical deep-dive on building the simulation is slated for January. Raw: `raw/articles/2026-12-18_theoryvc_still-riding-the-sugar-high-great-business-bake-off.md`.
 - **Evaluating The Evaluators** (Theory Ventures) — Meta-analysis of evaluation methodologies for AI agents. Argues that the evaluation framework itself needs to be evaluated for bias, coverage, and reliability.
 - **The Gordian Knot of Inventory Management** (Theory Ventures) — Case study of AI applied to supply chain and inventory problems. Demonstrates the gap between AI promise and production reality in complex, real-world domains.
 - **Sell Coffee and Jeans, Not Picks and Shovels** (Theory Ventures) — Investment thesis arguing that the best AI opportunities are in applied verticals, not infrastructure tools.
 - **subtext-skills** (Nov 2026, [TheoryVentures/subtext-skills](https://github.com/TheoryVentures/subtext-skills)) — Previewed by Bischof on X: agent skills for **subtext documents**, prose structured sentence-by-sentence where each sentence carries author-supplied clarifications (undefined acronyms, ambiguous references, vague dates, missing context) in a self-describing columnar JSON (`contextdoc/columnar-v1`). Two skills: `subtext-annotate` (converts raw text, then *interviews you* with batched clarifying questions and attaches answers to the sentences they clarify) and `subtext-read` (renders a `.subtext.json` with clarifications woven in at the point of confusion, plus a list of open questions). Ships as Agent Skills (SKILL.md + YAML frontmatter) for Claude Desktop/Code, Cursor, and any compatible client; MIT-licensed. Raw: `raw/articles/2026-11-14_github_theoryventures-subtext-skills.md`.
+
+## Podcast
+
+- **Bischof & Husain podcast** (launched Dec 2026) — Bischof co-started a podcast with [[entities/hamel-husain]] covering AI evaluation and tooling topics. **Episode 1**: "How to Use AI Benchmarks to Choose a Model" ft. **Florian Brand** — on the limits and proper use of AI benchmarks for model selection. Promoted by Bischof on X (Dec 17, 2026) as a recommended starting point. [YouTube](https://youtu.be/U_lvjXwg19g).
 
 ## Related Concepts
 

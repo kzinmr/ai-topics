@@ -10,6 +10,7 @@ tags:
   - coding-agents
   - claude
 sources:
+  - raw/articles/2026-12-21_claude_prompting-claude-opus-5-6.md
   - raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md
   - raw/articles/simonwillison.net--2026-dec-21-artificial-analysis--bbe03a00.md
   - raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md
@@ -32,6 +33,10 @@ sources:
 - **SFO stomping mech** (iPhone app, Medium effort): took "make sure the physics of the animation are credible" very seriously, adding a center-of-mass visualization mode.
 - **"Most AI-slop video"** (Max effort): cranked for 50 minutes generating everything with code. At one point Opus 5.6 rendered sound out as an image so it could use vision input to estimate audio levels — creative workarounds in the absence of audio generation/listening tools, unlike GPT-6.3 Astra. Its "Shrimp" slop character, like Astra's "Dolphin", ended up named Gary.
 - **Effort levels**: five levels (low, medium, high, xhigh, max) — pelican-on-bicycle tests run across all five.
+
+## Official prompting guide (Anthropic, Dec 2026)
+
+Anthropic shipped a dedicated prompting page for Opus 5.6 — `platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6` — covering how to calibrate effort, steer agentic work, shape written/visual output, and handle refusals. One section that drew practitioner attention is **"unnecessary check-ins"**: Opus 5.6's tendency to pause and ask permission mid-task (the same behavior Claire flagged when it "rewrote 27 courses without checking in" on the flip side). Eugene Yan ([[entities/eugene-yan]]) pointed at this section on Dec 21 as a *prompt intervention* for Matthew Berman ([[entities/matthew-berman]])'s complaint about the model being overly cautious — i.e. the official doc offers a prompt pattern to suppress the over-check-in behavior rather than only relying on effort-level tuning. Raw: `raw/articles/2026-12-21_claude_prompting-claude-opus-5-6.md`.
 
 ## Practitioner Review: "Great code, terrible taste" (How I AI, Claire, Dec 21, 2026)
 

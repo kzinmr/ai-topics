@@ -372,6 +372,10 @@ Raw: `raw/articles/2026-12-14_eugeneyan_neurips2026-evals-iceberg-keynote.md`;
 ([[concepts/evaluation/pass-k-metric|pass^k]], [[concepts/evaluation/llm-as-judge|LLM-as-judge]],
 [[concepts/evaluation/evals-vs-monitoring-debate|evals vs monitoring]]).
 
+## Recent X activity (Dec 2026)
+
+- **Opus 5.6 prompting intervention** (Dec 21, 2026) — Pointed Matthew Berman at Anthropic's official **"unnecessary check-ins"** section of the new [[concepts/claude/opus-5-6|Claude Opus 5.6]] prompting guide as a *prompt intervention* for the model being overly cautious about pausing to check in. Signals Yan's continued focus on practitioner-level prompting patterns for frontier agentic models. Raw: `raw/articles/2026-12-21_claude_prompting-claude-opus-5-6.md`.
+
 ## Sources
 
 - https://www.eugeneyan.com/about/ — About page and career timeline

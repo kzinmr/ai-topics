@@ -1,15 +1,30 @@
 ---
 title: "Vasek Mlejnsky"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-12-22
 type: entity
 tags:
   - entity
   - person
   - ai-agents
   - agent-infrastructure
+  - ai-infrastructure
+  - developer-tooling
+  - startup
+aliases:
+  - mlejva
+  - Vasek Mlejnsky
+related:
+  - "[[entities/e2b]]"
+  - "[[entities/tomas-valenta]]"
+  - "[[concepts/sandbox]]"
+  - "[[concepts/agent-sandbox-patterns]]"
 sources:
   - raw/articles/2026-10-16_mlejva_sandboxes-are-dead.md
+  - https://e2b.dev/
+  - https://x.com/mlejva
+  - https://github.com/mlejva
+  - https://github.com/e2b-dev/E2B
 ---
 
 # Vasek Mlejnsky
