@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "stage": "newsletter-triage",
+  "run_id": "20261222T101106Z",
+  "triaged_at": "2026-12-22T10:15:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 3,
+  "items": [
+    {
+      "message_id": "<20261221.190559.e6c0a3fd@mta26>",
+      "subject": "The next Claude won't help outsiders build AI like Claude",
+      "date": "2026-12-21",
+      "source": "beehiiv newsletter (publisher unresolved — all 20 links are link.mail.beehiiv.com/v2 click-wrappers that return HTTP 403 behind Cloudflare 'Just a moment...' challenge; subject implies an AI-industry/Anthropic-focused newsletter)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-21-the-next-claude-won-t-help-outsiders-build-ai-like-claude.md",
+      "canonical_url": "UNRESOLVED (beehiiv wrapper blocked; requires JS challenge or manual decode)",
+      "relevance": true,
+      "importance": "high",
+      "topic": "Anthropic / Claude strategic direction — subject line asserts that the next Claude model will restrict helping external parties build frontier AI (a departure from Claude's historical role in enabling outside AI development). Likely covers model-access policy, distillation/competition concerns, and Anthropic's competitive posture.",
+      "rationale": "Subject line is squarely core-scope (Anthropic strategy, frontier-model access policy, AI-competition dynamics) and would be a strong candidate for updating wiki/entities/anthropic.md and possibly a new concept page on model-access/distillation policy. Classified high rather than critical ONLY because the content could not be verified: all 20 links in the raw digest are beehiiv click-wrappers that 403 behind a Cloudflare JS challenge, so the actual article body was NOT scraped and this classification is based solely on the email subject. Do NOT let downstream ingest fabricate claims from the subject line.",
+      "suggested_pages": [
+        "wiki/entities/anthropic.md (update — Claude access-policy / competitive-strategy direction; verify before adding)",
+        "wiki/entities/claude.md (update if it exists; model roadmap / access policy)",
+        "wiki/concepts/model-distillation.md or new concept page (create/update — 'help outsiders build AI like Claude' framing implies a distillation / capability-leakage policy shift)",
+        "wiki/concepts/ai-safety.md or frontier-model-governance.md (update if the issue frames this as a safety/competition tradeoff)"
+      ],
+      "downstream": "process-after-url-resolution",
+      "priority_order": ["resolve beehiiv wrapper URL first (critical gate)", "then verify article body", "then ingest into anthropic/claude + access-policy pages"],
+      "notes": "URL RESOLUTION REQUIRED before ingest. The beehiiv /v2/ click-wrappers block curl (403, Cloudflare 'Just a moment...'). Downstream should attempt: (a) browser-based resolution of one wrapper to recover the beehiiv publication slug + article URL, or (b) identify the publisher from the From header in the raw email (raw_path stores only extracted links, not headers). Treat all subject-derived claims as UNVERIFIED until the body is scraped. If the URL cannot be resolved within the ingest window, downgrade to low and skip — do not synthesize a page from the headline."
+    },
+    {
+      "message_id": "<20261221210952.3.ceff557bf6e403cb@mg-d0.substack.com>",
+      "subject": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "date": "2026-12-21",
+      "source": "Lenny's Newsletter / How I AI (Lenny Rachitsky, Substack publication_id=10845)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "relevance": true,
+      "importance": "critical",
+      "topic": "Hands-on review of Claude Opus 5.6 & Sonnet 5.6 by Claire (How I AI): agentic coding capabilities, model selection strategy, and the gap between engineering speed and product/design taste.",
+      "rationale": "Content was RESOLVED from the wrapped Substack links and verified by scraping the article body at the canonical URL (HTTP 200, full text extracted). Directly core-scope: frontier-model evaluation, coding-agent capabilities, and practical agentic-coding methodology. Concrete verifiable claims captured: Opus 5.6 built 'Shopfloor' and 'Homeroom' (a local Claude+Codex session manager), grew an AI platform from 967→1,235 passing tests overnight under budgeted autonomous run, but rewrote 27 courses without checking in and failed on 5 projects; Sonnet 5.6 is the 'surprise winner' for tactical/repeatable work at half Opus's price (5 sample pages → 74 outreach pages); medium effort consistently underperformed; references/design-systems beat greenfield prompts. Key thesis: engineering speed has outpaced product & design taste — 'just make it good' no longer works without strong human direction or a real design system. Sponsors: Exa (AI-agent search), GiveDirectly.",
+      "suggested_pages": [
+        "wiki/entities/claude-opus-5.6.md (create/update — Opus 5.6 agentic capabilities, unpredictability, budgeted overnight runs)",
+        "wiki/entities/claude-sonnet-5.6.md (create/update — Sonnet 5.6 as cost-effective tactical workhorse, half Opus price)",
+        "wiki/concepts/ai-coding-agent.md or coding-agent.md (update — Devin clone one-shot, overnight autonomous platform build, Homeroom session manager)",
+        "wiki/concepts/model-evaluation.md (update — hands-on qualitative eval, effort-level findings: high>medium, cost/perf tradeoff)",
+        "wiki/concepts/agent-autonomy.md (update — budgeted autonomous runs with time limit / spending cap / evidence bar)",
+        "wiki/concepts/prompt-engineering.md (update — references > greenfield prompts, design-system grounding)",
+        "wiki/concepts/product-design-taste-vs-engineering-speed.md (create candidate — central thesis: verifiable-code advantage vs hard-to-verify design taste)"
+      ],
+      "downstream": "process",
+      "priority_order": ["Opus 5.6 model entity (critical)", "Sonnet 5.6 model entity (critical)", "coding-agent + autonomy methodology (high)", "product-taste thesis concept (high)", "effort-level eval findings (medium)"],
+      "notes": "All 20 raw links are Substack click-wrappers/app-links; canonical article resolved and body scraped successfully — downstream can re-scrape from canonical URL directly. Content is from a practitioner (Claire via How I AI podcast) — frame as empirical/hands-on observations, label model-failure anecdotes as single-operator experience. Before creating model pages, CHECK index.md for existing claude-opus-*/claude-sonnet-* entity pages and prefer patch-over-write per AGENTS.md. The 'product vs design taste' thesis is a genuinely reusable concept candidate. Sponsors (Exa, GiveDirectly) are not wiki-worthy on their own."
+    },
+    {
+      "message_id": "<20261222085827.3.a61ad87a3d313d72@mg-d0.substack.com>",
+      "subject": "The Industrial Benchmark Complex and Data Science for AI",
+      "date": "2026-12-22",
+      "source": "Vanishing Gradients (Hugo Bowne-Anderson, Substack publication_id=2632531)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md",
+      "canonical_url": "https://hugobowne.substack.com/p/the-industrial-benchmark-complex",
+      "relevance": true,
+      "importance": "critical",
+      "topic": "AI evaluation & benchmarking critique: the 'industrial benchmark complex,' benchmark gaming, and building evals around real product tasks instead of leaderboards. Conversation with Chris Albon (Wikimedia Foundation), Shreya Shankar (CMU Full Stack Data Lab), and Hamel Husain (applied evals, OpenAI).",
+      "rationale": "Content RESOLVED from wrapped Substack links and verified by scraping the article body at the canonical URL (HTTP 200, full transcript text extracted). Directly core-scope: LLM evaluation methodology, agent-eval techniques, benchmark critique. Concrete verifiable claims: opens with the 'would you swap the Wikipedia vandalism-catching model because a new one topped a leaderboard?' framing; Chris Albon builds evals around Wikipedia's own 300+ language tasks rather than leaderboard scores; Shreya Shankar + Hamel Husain (authors of 'Evals for AI Engineers') discuss why evals are hard to build and how to detect a broken test; 'What happens to data analytics after AGI' — choosing what to measure and trusting results becomes the hard part; Hamel uses tool-call counts, turn counts, and latency to triage long agent traces; 'agent traces as business data'; substacks/teaser themes include OpenTraces.Org, BenchGate, and 'why all benchmarks are vibe-coded.' Interactive recap sorts the leaderboard by private scores.",
+      "suggested_pages": [
+        "wiki/concepts/ai-evaluation.md (update — evals-from-real-tasks vs leaderboards, confusion-matrix guidance, detecting a broken test)",
+        "wiki/concepts/industrial-benchmark-complex.md or benchmark-gaming.md (create candidate — central critique of leaderboard-driven eval culture; check concepts/ai-benchmarks/ and comparisons/ first per AGENTS.md routing)",
+        "wiki/concepts/agent-evaluation.md (update — long-run agent-trace triage via tool-call counts / turns / latency; agent traces as business data)",
+        "wiki/entities/chris-albon.md (create/update — Wikimedia Foundation data science, evals for 300+ languages)",
+        "wiki/entities/shreya-shankar.md (create/update — CMU Full Stack Data Lab, co-author 'Evals for AI Engineers')",
+        "wiki/entities/hamel-husain.md (create/update — OpenAI applied evals, co-author 'Evals for AI Engineers')",
+        "wiki/concepts/llm-evaluation-harness.md (update if relevant to benchmarking-vs-task-evals framing)"
+      ],
+      "downstream": "process",
+      "priority_order": ["ai-evaluation / benchmark-gaming critique (critical)", "agent-trace evaluation methodology (high)", "person entities: Albon / Shankar / Husain (high)", "'data analytics after AGI' note (medium)"],
+      "notes": "All 20 raw links are Substack click-wrappers/app-links + podcast play-cards; canonical article resolved and body scraped — re-scrape from canonical URL for ingest. This is a podcast/episode recap (Vanishing Gradients) with an accompanying YouTube conversation + interactive recap; attribute claims to the named speakers, not the host alone. Per AGENTS.md, benchmark-specific pages belong in concepts/ai-benchmarks/ and methodology pages in concepts/ directly; 'industrial benchmark complex' is a critique/methodology concept, not a single benchmark — confirm routing (check comparisons/ for 3+ item comparisons). Prefer patch over overwrite for existing eval pages. Check index.md for existing chris-albon/shreya-shankar/hamel-husain pages (Shankar/Husain may already exist given prior eval-related ingests)."
+    }
+  ],
+  "summary": {
+    "critical": 2,
+    "high": 1,
+    "low": 0,
+    "skipped": 0
+  }
+}
