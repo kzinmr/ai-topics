@@ -2,7 +2,7 @@
 title: "Together AI"
 type: entity
 created: 2026-05-08
-updated: 2026-12-17
+updated: 2026-12-22
 tags:
   - company
   - infrastructure
@@ -228,6 +228,14 @@ Method notes worth keeping:
 - Whole experiment is a single recipe in the post-training cookbook (`post_training_cookbook.mopd`).
 
 **Source:** [[raw/articles/together.ai--blog-multi-teacher-on-policy-distillation--7dab1dbf.md]]
+
+## Native SkyPilot support on Together GPU Clusters (Dec 21, 2026)
+
+Together announced **native [SkyPilot](entities/skypilot) support** on Together GPU Clusters: connect a Together cluster to SkyPilot with one command (`tg clusters get-credentials [CLUSTER_ID] --set-default-context` writes the kubeconfig context; `sky check k8s` verifies) and run training, RL, batch inference, and serving on it in minutes. The same SkyPilot YAML scales from one GPU to multi-node InfiniBand training — `network_tier: best` gets preinstalled NVIDIA network operator + RDMA device plugin on a fabric validated before handover, and a `k8s/my-together-context` field pins a specific cluster, making the examples library portable across providers.
+
+Fit with SkyPilot's model: Together clusters (NVIDIA H100→B300, InfiniBand, managed K8s or Slurm, 8–4,000+ GPUs, on-demand/reserved/preemptible) become one more pool in SkyPilot's BYOC unified resource pool — team quotas/queueing/autostop keep reserved GPUs busy, interruption-tolerant jobs (sweeps, evals, batch inference) run on Together's **preemptible nodes at a 50% discount**, and multi-region clusters fall back automatically when one region is full. No Kubernetes/Slurm manifests required.
+
+**Source:** [[raw/articles/together.ai--blog-skypilot-gpu-clusters--9eca01a1.md]]
 
 ## Related
 

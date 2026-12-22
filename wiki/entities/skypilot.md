@@ -6,7 +6,7 @@ tags:
   - developer-tooling
   - open-source
 created: 2026-06-15
-updated: 2026-10-30
+updated: 2026-12-22
 sources:
   - "https://skypilot.co"
   - "https://github.com/skypilot-org/skypilot"
@@ -109,6 +109,7 @@ See [[entities/coreweave]] for the full acquisition and integration picture.
 - [[entities/coreweave]] — Acquirer (2025)
 - [[entities/weights-and-biases|Weights & Biases]] — Sister acquisition (platform layer)
 - [[entities/openpipe|OpenPipe]] — Sister acquisition (training layer)
+- [[entities/together-ai|Together AI]] — Native GPU Cluster integration (Dec 2026)
 
 ## Rack-scale scheduling for Grace Blackwell (2026-10-29)
 

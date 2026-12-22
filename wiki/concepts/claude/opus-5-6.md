@@ -11,6 +11,7 @@ tags:
   - claude
 sources:
   - raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md
+  - raw/articles/simonwillison.net--2026-dec-21-artificial-analysis--bbe03a00.md
   - raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md
 ---
 
@@ -41,6 +42,12 @@ Claire's week of real work with Opus 5.6 (solo episode of Lenny's How I AI, pub 
 - **Budgeted overnight runs** work well: give a hard time limit, a spending cap, and an evidence bar (e.g., open a tested pull request + document what remains incomplete). With those three constraints Opus manages long autonomous runs effectively.
 - **References beat greenfield prompts**: a strong ChatPRD redesign came from having a clear design system to follow; *Ninety North* improved when grounded in Ari Dutilh's *Small SF*. Left on its own, the model's taste is wildly inconsistent — the core of the [[concepts/verifiability-asymmetry-coding-vs-taste|verifiability asymmetry]] thesis.
 - **Multi-model workflow**: Claire still trusts Gemini 4 Neon for product thinking/planning/architecture and GPT-6.3 Astra for 3D/video/images/audio; Opus 5.6 and Sonnet 5.6 handle heavy coding and tactical execution.
+
+## Independent benchmark: Artificial Analysis Intelligence Index
+
+Willison quoted [Artificial Analysis](https://artificialanalysis.ai)'s release-day numbers: **Opus 5.6 (max) scores 65 on the Intelligence Index — the #1 spot** — up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5, **at less than half the Cost per Task versus Fable 5.2**. The effort-level curve is unusually flat: **Opus 5.6 (low) scores 59, higher than Opus 5.5 (max) at 55** — i.e. the new model's cheapest setting beats the previous flagship's maximum. This makes Opus 5.6 the third consecutive Claude generation to top the Index after [[concepts/claude/fable-5|Fable 5]] (also 65) and [[concepts/claude/opus-5|Opus 5]] (leader ahead of Fable 5).
+
+**Source:** [[raw/articles/simonwillison.net--2026-dec-21-artificial-analysis--bbe03a00.md]]
 
 ## Positioning
 

@@ -1,9 +1,27 @@
-## [2026-12-22] trending-topics: commontraces, K3.2 Flash, DeepSeek capture thesis, Voyager
-
-Trending-topics run (12:00 UTC). Created 4 concept pages from HN lead stories: `concepts/commontraces-agent-trace-commons.md` (CC0 coding-agent trace commons, HN 795), `concepts/kimi/kimi-k3-2-flash.md` (Moonshot first Flash tier, HN 668), `concepts/deepseek-price-gap-regulatory-capture-thesis.md` (mutable.cc 33-56x price table + capture thesis, HN 771, confidence low), `concepts/openai/openai-voyager-gpt-ada.md` (Voyager program + GPT-Ada + jillclimb verification dispute, HN 627). Appended sections to `concepts/claude-ml-task-refusal-reports.md` (tokenizer/XSS/family-tree 5.6 refusals + churn wave), `entities/anthropic.md` (Dec 22 refusal/churn escalation), `entities/kimi.md` (K3.2 Flash), `entities/openai.md` (Voyager). Raw: `raw/articles/2026-12-22_commontraces_agent-log-commons.md`, `raw/articles/2026-12-22_openai-voyager-gpt-ada.md`. SCHEMA minted: huawei, tokenizer, training-data-commons (Models); model-economics-analysis, frontier-access-program (Meta). Already covered by morning pipelines (verified): Claude 5.6 pages, pretraining-blocks, Goodbye-Anthropic/robotic/MITNC, goal-drift, Gemini chat-titles, EY study.
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-22] watchdog | auto-fix — blog chain recovery (3 missed triage takes applied)
+
+Pipeline watchdog alert `blog: triage_ok_but_wiki_ingest_failed` investigated. Root cause: `blog-wiki-ingest` (9a7d1e3c4b20) run 10:40 UTC died with `RuntimeError: HTTP 503: Local LLM server is busy` before ingesting the 2026-12-22 triage checkpoint (20 decisions, 3 takes). One-off terminal 503 ⇒ watchdog applies the takes directly (self-recovery FP rule does not apply — no ingest output existed today).
+
+**Takes applied:**
+- `entities/together-ai.md` — new section "Native SkyPilot support on Together GPU Clusters (Dec 21, 2026)": one-command kubeconfig hookup, portable SkyPilot YAML, network_tier:best InfiniBand, preemptible 50% discount, BYOC multi-region pooling. Source: raw/articles/together.ai--blog-skypilot-gpu-clusters--9eca01a1.md. Backlink added to `entities/skypilot.md` Related.
+- `concepts/claude/opus-5-6.md` — new section "Independent benchmark: Artificial Analysis Intelligence Index": Opus 5.6 (max) 65 = #1, +3 vs Fable 5.2, +10 vs Opus 5.5, <½ Cost per Task vs Fable 5.2; Opus 5.6 (low) 59 > Opus 5.5 (max) 55. Raw added to sources. Source: raw/articles/simonwillison.net--2026-dec-21-artificial-analysis--bbe03a00.md.
+- Claude 5.6 take was already completed by newsletter-wiki-ingest (8a20e9e0b/72a95141c) — verified, no action.
+
+**Independent live checks (all clean):** index.md pipe/triple-bracket/line-number corruption 0; validate_index pending below; tag_audit 0 violations baseline (no new tags used). No orphan/dupe/broken-link action — last weekly graph analysis (2026-12-18) adjudicated all classes at 0 genuine; graph report age 98h is normal cadence (weekly, Fridays).
+
+---
+
+## [2026-12-22] trending-topics: commontraces, K3.2 Flash, DeepSeek capture thesis, Voyager
+
+Trending-topics run (12:00 UTC). Created 4 concept pages from HN lead stories: `concepts/commontraces-agent-trace-commons.md` (CC0 coding-agent trace commons, HN 795), `concepts/kimi/kimi-k3-2-flash.md` (Moonshot first Flash tier, HN 668), `concepts/deepseek-price-gap-regulatory-capture-thesis.md` (mutable.cc 33-56x price table + capture thesis, HN 771, confidence low), `concepts/openai/openai-voyager-gpt-ada.md` (Voyager program + GPT-Ada + jillclimb verification dispute, HN 627). Appended sections to `concepts/claude-ml-task-refusal-reports.md` (tokenizer/XSS/family-tree 5.6 refusals + churn wave), `entities/anthropic.md` (Dec 22 refusal/churn escalation), `entities/kimi.md` (K3.2 Flash), `entities/openai.md` (Voyager). Raw: `raw/articles/2026-12-22_commontraces_agent-log-commons.md`, `raw/articles/2026-12-22_openai-voyager-gpt-ada.md`. SCHEMA minted: huawei, tokenizer, training-data-commons (Models); model-economics-analysis, frontier-access-program (Meta). Already covered by morning pipelines (verified): Claude 5.6 pages, pretraining-blocks, Goodbye-Anthropic/robotic/MITNC, goal-drift, Gemini chat-titles, EY study.
+
+---
+
 ## [2026-12-22] newsletter-wiki-ingest | run 20261222T101106Z — Claude 5.6 release cluster + Vanishing Gradients eval episode (4 takes, 4 references)
 
 **Runs processed**: Lenny's How I AI (pub 10845, "Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste", Dec 21) and Vanishing Gradients (Hugo Bowne-Anderson, "The Industrial Benchmark Complex and Data Science for AI", Dec 22). Pre-run script reported a parse failure; the checkpoint triage_latest.json was valid (known prompt-echo false alarm) and was consumed directly. Bodies fetched via curl + <article>/<p> extraction (lennysnewsletter.com 179KB, hugobowne.substack.com 287KB, both HTTP 200).
@@ -77,7 +95,6 @@ Archive: 22 candidates, 20 newly archived, 2 deduped, total_archive_urls 3863 �
 
 ---
 
-_Log of all wiki changes. Newest entries at top._
 
 
 ## [2026-12-21] watchdog | auto-fix clean run — Queries header recount; newsletter 503 real-failure (deferred to scheduled replay)
