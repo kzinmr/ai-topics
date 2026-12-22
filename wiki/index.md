@@ -999,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2565 pages)
+## Concepts (2566 pages)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
@@ -2048,6 +2048,7 @@
 - [[concepts/data-engineering]] — Data Engineering
 - [[concepts/data-engineering-for-ml]] — Data Engineering for ML
 - [[concepts/data-filtering-scaling-laws]] — A Bitter Lesson for Data Filtering — Stanford 2026
+- [[concepts/data-mixing-superscaling]] — Data Mixing Superscaling — arXiv:2612.21025 (Chen et al., Dec 2026): source complementarity improves the scaling exponent, not just the prefactor; less mixed data can beat single-source data
 - [[concepts/data-repetition-in-training]] — Internal Data Repetition Destroys Language Models — Chinchilla-era scaling law analysis showing verbatim duplicates waste up to 33% of compute; damage peaks at intermediate repeat counts following a power law in model size (Jun 26)
 - [[concepts/data-scaling-limits]] — Data Scaling Limits
 - [[concepts/datalog]] — Datalog

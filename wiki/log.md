@@ -2,6 +2,15 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-22] health-fix | orphan registration — concepts/data-mixing-superscaling
+
+wiki-health-fix cron run. index.md corruption scan (live grep, not just wiki_health.py --json): pipe_prefix=0, line_number_prefix=0, triple_bracket=0, space_prefix=0 — clean, no Phase 1 action needed. validate_index.py exit 0.
+
+### Changes
+- Registered orphan `concepts/data-mixing-superscaling` (arXiv:2612.21025, Chen et al. Dec 2026; real content 48 lines, 3 KB, sources set, all 6 tags SCHEMA-valid) in index.md Concepts section, alphabetical (after data-filtering-scaling-laws).
+- Recounted Concepts header 2565 -> 2566 (index-line based). Entities/Comparisons/Events/Queries headers matched actual counts (993/35/61/86) — no other recount needed.
+
+---
 
 ## [2026-12-22] watchdog | auto-fix — blog chain recovery (3 missed triage takes applied)
 
