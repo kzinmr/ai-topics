@@ -1,6 +1,13 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+## [2026-12-23] newsletter-wiki-ingest | run 20261223T101054Z (rebuilt triage; 0 takes, 1 reference, 1 skip)
+**Recovery**: newsletter-triage agent crashed with `HTTP 503: Local LLM server is busy` (output file 2026-12-23_10-38-48.md is a prompt-echo with no recommended_action). triage_latest.json was STALE (run_id 20261222T101106Z != current 20261223T101054Z), so the ingest rebuilt the triage itself from the fresh checkpoint + inbox pre-triage summary (20261223T101309Z.json).
+**Batch**: 2 newsletters.
+- **Claude Opus 5.6 takes the crown (beehiiv, uid=1028, 20 links)** -> SKIP. All link.mail.beehiiv.com/v2/c/ links return HTTP 403 (curl-verified, no redirect chain = expired-token window); body unverifiable, so the subject-only anti-hallucination gate blocks a take. Additionally, concepts/claude/opus-5-6.md (68 lines, built Dec 22) already captures "takes the crown" = Artificial Analysis Intelligence Index #1 (Opus 5.6 max 65, +3 over Fable 5.2). No reachable body + surface claim already covered.
+- **Lenny's Podcast: Why AI is creating a boom of new artists (Jack Brody, Suno CPO, uid=1027)** -> REFERENCE. schema.org-verified 73-min audio ep (isAccessibleForFree=false). Themes: AI music + copyright, PM demand, retention flywheel. Periphery of core LLM/agent scope; concepts/ai-music-copyright.md already covers Suno (GEMA suit, Warner partnership); thin text body. Archived only, no page edit (low-priority suno entity deferred).
+Archive: 2 skip/reference items -> raw/archived/triage/newsletter/2026-12-23_20261223T101054Z.json (total_archive_urls 3922).
+
 ## [2026-12-23] blog-wiki-ingest | run 20261223T100017Z (3 takes, 2 references)
 
 Processed the blog-ingest checkpoint (13 candidates + 7 unsaved_articles).
