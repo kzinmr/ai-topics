@@ -1,6 +1,23 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+## [2026-12-23] health-fix | clean run — 0 fixes applied
+
+**Verification (all live-checked per skill protocol):**
+- index.md corruption: pipe=0, line_number=0, triple_bracket=0, space_prefix=0. validate_index.py exit 0 (3779 lines).
+- wiki_health.py --json: orphan_count=0, orphans=[].
+- Ghost entries: 0 (recursive scan; top-level entities/concepts/comparisons/events all indexed).
+- Section header recount: Entities 993/993, Concepts 2574/2574, Comparisons 35/35, Events 61/61, Queries 86/86 — all match actual line counts.
+- log.md H1 intact (grep -c '^# Wiki Log' = 1).
+
+**Report-only (out of auto-fix scope):** stale 3067, unprocessed raw 8064/12909 — dreaming / raw-backlog pipeline territory. No `updated:` bulk touch.
+
+**Sibling wip:** config/hermes/skills/ dirty tree + untracked raw articles from sibling cron jobs — not staged (scope-staging policy).
+
+No changes made to wiki pages. Clean-run baseline recorded: references/cron-health-fix-clean-run-2026-12-23.md.
+
+---
+
 ## [2026-12-23] watchdog | auto-fix 1 (git-only duplicate) + pipeline alerts = recovered FPs
 
 **Pipeline alerts (both false positives, self-recovered upstream):**
