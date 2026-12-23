@@ -1,6 +1,20 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+## [2026-12-23] watchdog | auto-fix 1 (git-only duplicate) + pipeline alerts = recovered FPs
+
+**Pipeline alerts (both false positives, self-recovered upstream):**
+- `blog chain broken: triage_ok_but_wiki_ingest_failed` — FP: log.md line 21 records blog-wiki-ingest run 20261223T100017Z completed (3 takes, 2 references; METR monitor-honesty concept, gary-marcus, hillel-wayne/formal-methods). Checkpoint status field stale, work committed.
+- `newsletter chain broken: ingest_ok_but_triage_failed` — FP (known class, ref watchdog-session-2026-12-02): triage agent hit HTTP 503, ingest rebuilt triage itself (20261223T101309Z.json, 0 takes / 1 reference / 1 skip). Log line 14.
+
+**Wiki health:** live scan clean — index.md 0 pipe/line-number/triple-bracket corruption (validate_index.py pass, 3779 lines), 0 `|- [` in entities/concepts, 0 no-frontmatter pages, log.md H1 intact (1x), tags clean (weekly report 12-18 confirmed).
+
+**Fixed:** removed git-tracked extensionless duplicate `wiki/concepts/gram-recursive-reasoning` (byte-identical twin of `gram-recursive-reasoning.md`, both from commit a0d83c176; on-disk file was untracked) — resolves the 1 residual `[[concepts/reasoning]]` broken-link hit reported by the 12-18 weekly analysis. Canonical .md untouched.
+
+**No action:** stale baseline flat; weekly-report alias-redirect batch already applied (modal/quantization/deepmind etc. now 0 refs); 12-23 503 recovery commit 7b505b89d.
+
+---
+
 ## [2026-12-23] trending-topics | Mistral Discovery, Opus 5.6 retention/EFS, Verified ZDR, defection wave
 
 Trending-topics run (12:00 UTC). Created 4 concept pages from HN lead stories: `concepts/mistral-discovery.md` (Mistral scientific research team, HN 1513, anti-gating positioning vs Anthropic/OpenAI access models), `concepts/anthropic-opus-5-6-enterprise-data-retention-efs.md` (30-day self-serve retention + EFS, HN 652), `concepts/openrouter-verified-zdr.md` (quarterly-audited ZDR tier, HN 493), `concepts/anthropic-consumer-defection-wave-dec-2026.md` (five 300+ pt threads Dec 21-23, destinations mapped). Appended sections to `entities/mistral-ai.md`, `concepts/claude/opus-5-6.md`, `concepts/zero-data-retention.md`, `concepts/dumpclaude-cancel-claude-campaign.md`, `entities/anthropic.md`. Raw (4): mistral-discovery, opus-5-6-data-retention-changelog, openrouter-verified-zdr, kimi-k3-2-flash-quickstart. SCHEMA minted: dumpclaude-cancel-claude-campaign (Domain Concepts). Kimi K3.2 Flash API docs saved as raw supplement to yesterday's page. Already covered by active-crawl/morning (verified, not duplicated): METR Anthropic control assessment, Cloudflare no-train-promise removal, Gradiated decision model, Claude 5.6 model pages, DeepSeek capture thesis, commontraces.
