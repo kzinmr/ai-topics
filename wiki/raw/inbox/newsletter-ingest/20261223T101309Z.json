@@ -1,0 +1,59 @@
+{
+  "checkpoint_run_id": "20261223T101054Z",
+  "triage_timestamp": "2026-12-23T10:13:09Z",
+  "summary_ja": "2件のニュースレターをトリアージ。Lenny's Podcast(Jack Brody / Suno CPO、AI音楽とクリエイターエコノミー)はcanonical URL解決・schema.org検証済みで、AI生成コンテンツ/著作権の文脈としてreference相当(★★★☆☆)。Claude Opus 5.6(beehiiv)は件名がfrontrier modelの重要スコープだが、20リンク全てCloudflare 403で本文未検証のため、subject-onlyの反ハルシネーション・ゲートによりhigh+process-after-url-resolutionに留置。wiki側には既にOpus 5.6関連の傍証(2026-12-21 prompting記事、Simon Willison 12-21)があり、IMAP再取得で検証できればtakeに昇格可。即_ingest可能: 0件、URL解決待ち: 1件、reference候補: 1件。",
+  "decisions": [
+    {
+      "item_id": "<20261222133157.3.440c57ab50484a3f@mg2.substack.com>",
+      "source": "newsletter",
+      "source_name": "Lenny's Newsletter (Lenny Rachitsky)",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://open.substack.com/pub/lenny/p/why-ai-is-creating-a-boom-of-new",
+      "canonical_url": "https://open.substack.com/pub/lenny/p/why-ai-is-creating-a-boom-of-new",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy.md",
+      "classification": "medium",
+      "recommended_action": "reference",
+      "verified": true,
+      "reason_ja": "★★★☆☆ 解決済み・schema.org検証済み(canonical URL解決成功、headline/description取得、isAccessibleForFree=false=podcast episode 73分)。ゲストはJack Brody(CPO of Suno)、テーマはAIと音楽著作権、PM需要、リテンション・フライホイール。コアスコープ(AI agent/LLM)そのものではないが、AI生成コンテンツ・著作権・AIネイティブ製品戦略という文脈でAI/LLM wikiに接点あり。wikiにsuno/creator-economy関連ページは現在未作成。新規conceptページを興す程のスコープ中心性ではないためreference相当とし、既存entityや今後できる可能性のあるAI-generated-content / AI-music権益関連ページへの追記材料として扱う。",
+      "wiki_relevance": "ai-generated-content, ai-music, copyright-and-ai-rights, ai-native-product-strategy, creator-economy",
+      "candidate_wiki_path": "entities/suno.md (新規・低優先) または concepts/ai-generated-content.md への reference 追記",
+      "body_excerpt": "Lenny's Podcast episode。SunoのCPO Jack Brodyが、AIが新たなアーティスト爆発を生む理由、AI音楽と著作権(rights)の扱い、PM(プロダクトマネージャー)需要の高まり、コンパウンドするリテンション・フライホイールの作り方を語る。73分の音声ep。",
+      "notes": "schema.org検証のみ(全文bodyは未取得・podcastのためtext body限定的)。isAccessibleForFree=falseだがheadline/descriptionで分類は十分。"
+    },
+    {
+      "item_id": "<20261222.193038.80129132@mta12>",
+      "source": "newsletter",
+      "source_name": "Claude Opus 5.6 takes the crown (beehiiv newsletter)",
+      "title": "Claude Opus 5.6 takes the crown",
+      "url": "unresolved://beehiiv-links-403",
+      "canonical_url": null,
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-22-claude-opus-5-6-takes-the-crown.md",
+      "classification": "high",
+      "recommended_action": "take",
+      "verified": false,
+      "downstream": "process-after-url-resolution",
+      "reason_ja": "★★★★☆(条件付き) 件名はfrontrier modelの重要スコープ(Claude Opus 5.6がベンチマーク首位)。ただしraw .mdは20個のbeehiiv tracking URLのみでanchor textゼロ、全リンクがCloudflare 403で解決不能、本文未検証。subject-only反ハルシネーション・ゲートによりcriticalにはしない(high+process-after-url-resolution)。wiki側に既にOpus 5.6の傍証(2026-12-21_claude_prompting-claude-opus-5-6.md、simonwillison.net--2026-dec-21-claude-5-6)があり、IMAP再取得等で本文検証できればtake昇格。URL解決ウィンドウ内で解決不能ならlowへ降格・SKIPし、見出しからページを合成しないこと。",
+      "wiki_relevance": "claude-opus-5-6, anthropic, frontier-models, llm-benchmarks, model-releases",
+      "candidate_wiki_path": "concepts/claude-ml-task-refusal-reports.md ではなく、既存 anthropic model-lineage / frontier-model レーシング系ページ。まず entities/anthropic.md または concepts/ 内のClaudeモデル系ページを確認して統合(新規重複ページを作らない)。",
+      "body_excerpt": "【body未検証・件名のみに基づく推定】Claude Opus 5.6がベンチマークで首位に立ったというfrontrier modelリリース/ランキング関連のbeehiivニュースレターと推定。具体的な主張は本文未取得のため未検証。",
+      "resolution_paths": [
+        "resolve wrapper URL first (critical gate)",
+        "verify article body",
+        "then ingest"
+      ],
+      "notes": "URL解決REQUIRED before ingest。subject由来の主張はUNVERIFIEDとして扱う。解決経路: (a) IMAP再取得(newsletter-triage-url-resolution.md sec.0 が確実)、(b) browser-based decodeでbeehiiv publication slug + article URL復元、(c) raw emailのFromヘッダ読取(raw .mdはheaders非保存のためIMAP必要)。beehiiv web version(hp.beehiiv.com)リンクは本raw .md内に存在せず。"
+    }
+  ],
+  "summary": {
+    "total_newsletters": 2,
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0,
+    "key_themes": ["frontier-models/claude-opus-5-6", "ai-generated-content/ai-music/creator-economy"],
+    "recommended_wiki_updates": [
+      "IMAP再取得でClaude Opus 5.6 beehiiv本文を検証 → 検証できたら既存 anthropic / Claude model-lineage ページにOpus 5.6首位を反映(take)。解決不能ならSKIP。",
+      "Lenny / Suno CPO epはAI生成コンテンツ・著作権文脈のreference材料として、既存/計画中のAI-generated-content関連ページに追記候補(低優先)。"
+    ]
+  }
+}
