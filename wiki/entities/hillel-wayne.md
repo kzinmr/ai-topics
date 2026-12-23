@@ -3,14 +3,16 @@ title: Hillel Wayne
 type: entity
 aliases: [buttondown-com-hillelwayne, computer-things-newsletter]
 created: 2026-04-10
-updated: 2026-12-12
+updated: 2026-12-23
 tags:
   - person
   - blogger
   - formal-methods
   - software-engineering
   - testing
-sources: []
+  - agentic-coding
+sources:
+  - raw/articles/buttondown.com--hillelwayne-archive-my-challenge-to-everyone-making-tla-mode--7a33a42a.md
 ---
 
 
@@ -134,6 +136,29 @@ As AI labs prove C code and formalization becomes cheap, Wayne warns of **formal
 His caveat: these are indicators, not proofs of malpractice — an expert can use each responsibly, but on sighting them he assumes the author is performing for the Twitter audience. See [[concepts/formal-methods]], [[concepts/formal-verification-llm-agents]].
 
 Source: `raw/articles/buttondown.com--hillelwayne-archive-formal-methods-theater--b497bfba.md`
+
+## The 22 Model Checkers of 2026 — a challenge to vibe-coded TLA+ checkers (Dec 2026)
+
+> **Primary source**: ["My challenge to everyone making TLA+ model checkers"](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) — raw: [[raw/articles/buttondown.com--hillelwayne-archive-my-challenge-to-everyone-making-tla-mode--7a33a42a.md]]
+
+Wayne opens with a running gag — "*Sir, another vibe-coded TLA+ model checker has appeared — Andrew Helwer, every three days now*" — and then states the number that makes 2026 a genuine discontinuity: **at the start of 2026 there were two TLA+ model checkers, TLC (the official one shipped with the tools) and Apalache. One week before the end of 2026, there are 22.** Many claim to check specs **100× faster than TLC; one claims 4,500×.**
+
+**Why the speedups are unsurprising, and why they are also a trap.** Wayne is not impressed by the numbers: TLC is "a Java program from 1997," heavily optimized already, and **"agents are *very* good at hill-climbing on performance."** The real constraint is that hill-climbing is only possible if you already know the new checker is *correct* — and the agents establish correctness by **differential testing against TLC on the same spec**. That single design choice, in his read, "makes all of the new checkers less interesting to me, because **they can only do what TLC does *faster***." Anything TLC cannot check stays uncheckable no matter how many cores the rewrite throws at it. He also flags the incentive structure: no existing spec uses the missing features, so "people (except me) aren't going to change their model checker just to get `-+->`."
+
+**The challenge list — features TLC does not support:**
+
+- **`\EE` (existential quantification over state functions) / refinement** — the feature he most wants and possibly the hardest. Standard TLA+ refinement requires the author to *write out the refinement mapping* by hand (`THEOREM Spec => Abstract!Spec` with explicit substitutions). With `\EE` one can instead write `THEOREM Spec => \EE foo : Abstract(foo)!Spec` — *there exists* a `foo` making the implementation refine the abstraction. Wayne's listed payoffs: refine only part of a large system (an abstract "interaction spec" plus several detailed "component" specs); add verification machinery such as auxiliary variables and monitors to abstract specs without reimplementing them in every refinement; and model **encapsulation and private variables**. He expects it to be "a computational nightmare to check, which is why TLC doesn't have it" — and answers in advance: "if you're advertising 100x speedups then you can afford a 50x slowdown on one really cool feature."
+- **`-+->`** ("G is true at least one state longer than F is true") — an obscure operator that barely appears outside Lamport's *Specifying Systems*, useful for open temporal specifications and for **differentiating machines from environments**. Two traps he supplies for implementers: it is defined between *temporal* formulas (so `F -+-> []<>G` is legal), and it does not "reactivate" when F toggles, which is why it cannot be replaced by `[][F => G']_v`.
+- **Reals and real time** — real numbers are in TLA+'s *semantics* (`1.2 / 3.5` passes the syntax checker) but TLC cannot evaluate them, which "is kind of a problem for automatically translating code to TLA+, since the only numbers you can use are integers." Adding floats means reimplementing IEEE 754 (he notes that at least can be done at the library level); TLA+ also ships a real-time standard module for constraints like "X within five seconds of Y," enabling bounded liveness. Expect both to explode the state space.
+- **A wider range of ordinary equations** — cases that are formally equivalent to what TLC checks but crash it. `[]<><<A>>_v` works; `<><<A>>_v` ("every trace has *at least one* A action that changes v") does not. `[][counter' >= counter]_vars` works; the same formula guarded by an initial-state condition (`OnlyIncConf => ...`) does not. And `x' = x + 1 /\ x' > x` checks while the identical-in-meaning `x' > x /\ x' = x + 1` crashes TLC — "this puts an unfortunate ordering on the conjuncts." Wayne's verdict on these: "There's no reason, aside from developer opportunity cost, that it couldn't be checked!"
+
+**Andrew Helwer's wishlist** (Wayne asked him directly, since they use TLA+ differently): checking `ENABLED Next^+ /\ P` for **reachability properties** (requiring action composition and recursive actions, `Next^+ == Next \/ Next · Next^+`); **linting that a fairness formula is machine-closed**; and **monotonic data types**, which would be a checker extension rather than TLA+ proper. Wayne adds his own asks — liveness checking on symmetry sets, and ordinal symmetry.
+
+**Won't happen**: unbounded `CHOOSE` and quantification over infinite sets — "technically part of the TLA+ specification, but... they're infinite." His summary of why the hard list is hard: **"you can't just use 'matches TLC' as your correctness criteria."**
+
+**Bonus — against the "proofs will replace model checking" argument.** Wayne's rebuttal is a concrete **Antithesis** experiment: they proved a **Raft model with 1.6 million states for ~$1,200 in API tokens and several hours of wall time**. Model-checking the same model in a tenth of a second would allow **500 check-debug-fix rounds for one minute of delay** to the eventual formal proof — and since "you can only prove correct things that *are* correct," it is worth confirming the spec isn't horribly broken before paying for proofs.
+
+See [[concepts/formal-methods]] (The 2026 TLA+ checker explosion) for the placement of this incident in the AI × formal-methods argument.
 
 ## Key Quotes
 

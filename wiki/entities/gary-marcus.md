@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-12-21
+updated: 2026-12-23
 tags:
   - lab
   - benchmark
@@ -50,6 +50,8 @@ sources:
   - raw/articles/garymarcus.substack.com--p-breaking-when-it-comes-to-generative--1c11973a.md
   - raw/articles/garymarcus.substack.com--p-nine-predictions-for-2027-from-a--30b30292.md
   - raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md
+  - raw/articles/garymarcus.substack.com--p-how-bad-might-things-get--8ac4c04b.md
+  - raw/articles/garymarcus.substack.com--p-anthropics-efforts-at-ai-safety-have--5847f607.md
 ---
 
 # Gary Marcus
@@ -608,6 +610,24 @@ Source: [[raw/articles/garymarcus.substack.com--p-nine-predictions-for-2027-from
 ## TAPM — Total Addressable Profitable Market (Dec 2026)
 
 In a Dec 2026 Substack post, Marcus coins a new term, **TAPM ("Total Addressable Profitable Market")**, to capture how much *profit* a company can plausibly earn — as opposed to TAM, which he dismisses as a PR figure "that often reminds me of late-night college bullshit sessions" and which "by design … ignore[s] factors like competition, costs, and so on." The term crystallized while listening to **Julien Garran** (partner at MacroStrategy) speak on a panel convened by **George Noble**. His framing device is the old joke of offering to sell $10 bills for $1: the TAM is essentially infinite, but the TAPM is zero (or negative) — "there are no parts of that business that will ever make money. Generative AI might turn out to be similar." The coinage extends his recurring critique that frontier-lab / IPO valuations rest on addressable-market claims untethered from real unit economics — a direct companion to his capex-vs-revenue arguments and the [[concepts/ai-bubble-economics]] thesis. ^[raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md]
+
+## How bad might things get? — the Hofstadter exchange (Dec 2026)
+
+Doug Hofstadter (author of *Gödel, Escher, Bach*), a subscriber, emailed Marcus about **prediction #2 of the 2027 list above** — "AI won't kill all or even most humans in 2027" — which the "Nine Predictions" post could not elaborate because the list itself is paywalled. This post reposts the exchange with Hofstadter's permission, and is therefore the **authoritative public gloss on that prediction**.
+
+**Hofstadter's challenge**: the phrasing reads as though Marcus expects AI to kill many humans in 2027 — perhaps a billion — and merely not *most*. He also asked whether Marcus endorses the **AI 2027 report** (Daniel Kokotajlo et al., 2025), which projects all of humanity wiped out by AI by 2030.
+
+**Marcus's answer, in three tiers:**
+
+- **Deliberate mass killing: ruled very unlikely.** "I will be surprised if AI *deliberately* kills any humans in 2027," and he "seriously doubt[s]" a deliberate billion-death scenario. This is an explicit distance from the [[entities/daniel-kokotajlo|Kokotajlo]] / AI 2027 extinction timeline, which he does not adopt.
+- **Accidental and indirect death: expected, and quantified loosely.** He will "not entirely rule out" an **accidental nuclear war in which AI played a role**, via mistargeting (*à la* the **Minab school bombing**) or hallucinated reasoning — citing the near-miss in which AI **misidentified cargo aboard a Chinese ship as nuclear-weapons components**, reportedly triggering military planes to scramble. Deliberate **deepfake campaigns** could start or escalate wars. Beyond war, he expects deaths from **AI-enabled cyberattacks on infrastructure**: refrigeration (cf. the attacks on refrigeration in France), blood banks, hospitals losing power during AI-induced outages, heat deaths when grid attacks preclude air conditioning, bank shutdowns producing violence. His range: **hundreds, thousands, maybe hundreds of thousands** of deaths from infrastructure cyberattacks — "the cyberattack stuff seems near certain; the war stuff is more speculative."
+- **Structural worry, not doomerism.** He "is no doomer" but thinks current systems are (a) very difficult or impossible to fully control, (b) being granted **far too much control over essential systems**, and (c) given **far too much liberty to roam the internet**, with near-total absence of regulation and enforcement compounding all three. He expects 2027 to "be rough," and holds that these risks **escalate over time** unless entirely new AI paradigms appear — "I honestly don't think anyone can reliably predict where we will be a decade from now."
+
+He closes by noting, without irony-management, that Sam Altman is building a **$30 million prepper compound with a bunker**.
+
+The exchange is the wiki's clearest statement of Marcus's risk position: he rejects the deliberate-extinction frame while asserting a **high-probability, medium-casualty** class (infrastructure cyberattack deaths) that most 2027 forecasts omit — and it pairs directly with his Dec 2026 indictment of Anthropic's safeguards at [[concepts/anthropic-monitor-honesty-failure-metr-dec-2026]], where the oversight layer that would catch such failures is itself shown to be untrustworthy.
+
+Source: [[raw/articles/garymarcus.substack.com--p-how-bad-might-things-get--8ac4c04b.md]] ([Substack](https://garymarcus.substack.com/p/how-bad-might-things-get))
 
 ## References
 

@@ -2,7 +2,7 @@
 title: "Formal Methods"
 type: concept
 created: 2026-04-25
-updated: 2026-11-25
+updated: 2026-12-23
 tags:
   - concept
   - formal-methods
@@ -11,6 +11,8 @@ tags:
   - reliability
   - safety
   - mathematics
+  - agentic-coding
+  - hill-climbing
 aliases:
   - formal methods
   - rigorous engineering
@@ -18,6 +20,7 @@ aliases:
 sources:
   - raw/articles/crawl-2026-04-21-kleppmann-formal-verification-ai.md
   - raw/articles/crawl-2026-04-21-shuvendu-intent-formalization.md
+  - raw/articles/buttondown.com--hillelwayne-archive-my-challenge-to-everyone-making-tla-mode--7a33a42a.md
 related:
   - "[[concepts/formal-verification-llm-agents]]"
   - "[[concepts/intent-formalization]]"
@@ -55,6 +58,19 @@ Three forces have moved formal methods from a niche assurance practice into the 
 3. **Automation collapses the cost curve** — the seL4 20-person-years figure is the barrier formal methods never crossed; learned proof search, premise selection, and RL reward from proof-checker feedback are the first credible mechanism for removing it.
 
 The **unsolved half** is not proving, it is specifying: [[concepts/intent-formalization]] — turning vague natural-language intent into a correct formal spec — is the bottleneck that remains stubbornly human (see the "remove duplicates" ambiguity example there).
+
+## The 2026 TLA+ Checker Explosion — and the Differential-Testing Ceiling
+
+A 2026 data point that belongs in the "automation collapses the cost curve" argument above, with a caveat attached: **the number of TLA+ model checkers went from 2 to 22 within one year.** At the start of 2026 there were only **TLC** (official, shipped with the TLA+ tools) and **Apalache**; by late December 2026 there were **22**, many advertising **100× speedups over TLC and one claiming 4,500×** ([Hillel Wayne](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/), Dec 2026).
+
+Wayne's reading is the useful correction to a naive "agents are rewriting formal methods" narrative:
+
+- **The speedups are an artifact of the baseline, not a breakthrough.** TLC is "a Java program from 1997," already heavily optimized, and **"agents are very good at hill-climbing on performance."**
+- **Correctness is outsourced to the old checker.** Every new checker establishes its correctness by **differential testing against TLC on the same spec** — which caps its capability at TLC's capability. As Wayne puts it, "they can only do what TLC does *faster*," and cannot handle the substantial set of TLA+ features TLC itself cannot check (`\EE`-style refinement without a hand-written refinement mapping, the `-+->` operator, reals and real-time, several formally-expressible equation and action forms that crash TLC).
+- **The incentive is missing.** Since no existing spec uses the unsupported features, "people (except me) aren't going to change their model checker just to get `-+->`" — so a rewrite that wants to be adopted on speed alone has no reason to expand the frontier. His challenge to checker authors is precisely to spend some of the advertised 100× on a feature that costs 50×: "you can't just use 'matches TLC' as your correctness criteria."
+- **Against "proofs will make model checking obsolete."** Wayne cites an **Antithesis** experiment in which a **Raft model with 1.6 million states** was proved with **~$1,200 in API tokens** and several hours wall time; model-checking that same model in a tenth of a second buys 500 check-debug-fix rounds for a one-minute delay before the proof. Since "you can only prove correct things that *are* correct," cheap model checking is the correct pre-filter for expensive proof generation — a directly opposing position to the full-proof-maximalists in the [[concepts/formal-verification-llm-agents]] vericoding movement, worth keeping as contested rather than settled.
+
+Full detail, including the challenge feature list and Andrew Helwer's wishlist: [[entities/hillel-wayne]] (The 22 Model Checkers of 2026).
 
 ## Related Concepts
 
