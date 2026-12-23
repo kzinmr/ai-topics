@@ -2,7 +2,7 @@
 title: Mistral AI
 type: entity
 created: 2026-05-04
-updated: 2026-12-19
+updated: 2026-12-23
 tags:
   - company
   - model
@@ -197,6 +197,10 @@ Both are previews under a flexible open-weight license, on Hugging Face, OpenRou
 Three days after the Mistral 5 / NemoChonks open-weight release, **chonk.cpp** (github.com/V3sr/chonk.cpp, HN 319 pts) demonstrated decoding NemoChonk-Nano-95B-A7B (49.7 GiB on disk) at **108.2 tok/s** on diverse 4,096-token prose and 119.3 tok/s on warm short-code prompts on a single 24 GB RTX 3090 — 2x the VRAM of the weights' fit.
 
 Technique: llama.cpp CUDA extensions that cache frequently-used MoE experts in VRAM, overlap PCIe expert fills with computation, and use speculative decoding (MTP-2) with compact recurrent-state representation. MIT licensed, 165 stars within a day. Practical significance: MoE activation sparsity (A7B active of 95B total) plus expert-caching inference makes frontier-adjacent open weights viable on consumer GPUs — reinforcing the [[concepts/open-weights-local-llm]] trajectory. See raw file for README + HN thread.
+## Mistral Discovery (Dec 2026)
+
+On December 22, 2026 Mistral launched **Mistral Discovery**, a dedicated scientific-discovery research team (~a dozen scientists, Bell Labs framing) partnered with CNRS, INRIA and CERN, explicitly positioning against frontier-lab access gating: "Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery." Vendor claims: Mistral 5 Flash/Nano lead open-weight models on CritPt and RiemannBench (ahead of Claude Fable 5.1), models "7x smaller" than Kimi K3.1, laptop-runnable Nano. Released methodologies, datasets and thinking traces per its open-weight culture. HN 1513 pts (item 51008586). See [[concepts/mistral-discovery]].
+
 ## Related
 
 - [[entities/anthropic]] — US competitor (frontier models, safety focus)

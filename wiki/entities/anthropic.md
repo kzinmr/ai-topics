@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-22
+updated: 2026-12-23
 sources:
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
@@ -1009,6 +1009,10 @@ Reported by [[entities/the-signal|The Signal]] (2026-11-08). Neither appears els
 
 - **Claude Personal Finance**: connects bank, card, loan and investment accounts so users can ask Claude about their money. Reads **up to 24 months** of transactions; **cannot move money** (read-only); **US-only** at launch. Banks's framing — many people already connect cards/banks to other software without thinking twice, "this is the same thing, just with AI in the name," and the read-only constraint is the design point that makes the trust bargain acceptable.
 - **Claude-assisted structural biology**: Anthropic says Claude helped its biology team determine what it describes as the **first 3D structure of a "vault particle"** from bacterial life — a barrel-shaped structure whose function remains unknown. Preprint live **Nov 5, 2026**.
+
+## Dec 21-23: retention requirement + consumer defection wave
+
+Two coupled developments Dec 21-23: (1) Opus 5.6 self-serve API **requires 30-day data retention** (HN 652, item 51009951), with ZDR demoted to an applied-for status and the new **Enterprise Frontier Safeguards** (customer-encrypted data, automated abuse monitoring) as the escape hatch — [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]]; (2) a multi-thread **defection wave** across five 300+ pt HN threads (cancel-Max 1282, where-moved-from-CC 1328, stop-using-at-work 509, speedrunning-trust 325, Claude-stopping-everything 393) with documented migration to Codex, Gemini Neon, Mistral and open-model hybrids — [[concepts/anthropic-consumer-defection-wave-dec-2026]]. Commentators split between "Anthropic is sabotaging itself" and "deliberate pivot to government/enterprise revenue atop an $80B warchest."
 
 ## Related
 - [[entities/anthropic]] — The model family

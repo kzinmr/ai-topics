@@ -1,7 +1,7 @@
 ---
 title: "Dump Claude / Cancel Claude campaign"
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-23
 type: concept
 tags:
   - anthropic
@@ -54,6 +54,10 @@ The Mark K post — "Anthropic is rapidly becoming one of the greatest threats t
 ## Assessment
 
 Treat the campaign's ledger as **self-reported advocacy**, not audited data (the site discloses screenshots are discarded after processing, so entries are unverifiable). Its wiki significance is as a coordination artifact: it converts diffuse HN resentment over the pretraining blocks into an organized consumer action with a public metric. Whether it moves measurable subscriptions is unknown; the "hypocrisy" framing (internal-model exemption + June silent-degradation precedent) is the recurring causal thread across all six items above.
+
+## Dec 21-23, 2026 defection wave
+
+The campaign's ambient discontent became a measurable wave over Dec 21-23: five HN threads above 300 pts — "I'm canceling my Anthropic Max subscription" (1282, item 51002983), "Ask HN: Where did you move to from Claude Code" (1328, item 51002896), "Ask HN: Are you going to stop using Claude at work?" (509, item 51010756), "Anthropic is speedrunning the 'trust' problem" (325, item 51010557), "Tell HN: Claude Is Stopping My Everything" (393, item 51019938). Destinations: Codex, Gemini 4 Neon, Mistral (values-driven), $20-OpenAI + open-model hybrids, and local where hardware allows. Counter-signals: non-programmer usage rising, enterprise/government pivot thesis, guardrail-equilibrium skepticism. Detail: [[concepts/anthropic-consumer-defection-wave-dec-2026]].
 
 ## Related
 

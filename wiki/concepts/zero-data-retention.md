@@ -2,7 +2,7 @@
 title: "Zero Data Retention (ZDR) in LLM Inference"
 type: concept
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-23
 tags:
   - concept
   - zero-data-retention
@@ -69,6 +69,10 @@ Fireworks' own commitments: no prompts/outputs after the request except an **acc
 **Caveat**: this is a vendor's self-description of its own policy, written months after the November 2026 Fireworks/Notion transcript leak. It documents intent and controls, not verified behavior — the attestation gap below is unresolved by it, and a forthcoming whitepaper on encryption/lifetime controls had not been published at time of writing.
 
 **Source:** raw/articles/2026-12-12_fireworks-ai_what-zero-data-retention-means-at-fireworks.md — see also [[entities/fireworks-ai]].
+
+## Institutionalization: OpenRouter Verified ZDR (Dec 2026)
+
+On Dec 22, 2026 OpenRouter launched **Verified ZDR** (HN 493 pts): a quarterly-reaudited tier by approved independent security firms, testing against a single published ZDR definition (no writes to disk/logs/traces/metrics/crash dumps; no training/eval/human review; exceptions like legally required abuse retention disclosed on the endpoint), with providers paying auditors directly and OpenRouter receiving full unedited reports. It is the clearest response to the "ZDR is a promise, not a property" failures documented above; HN skeptics note the residual trust holes (auditor capture, CSAM screening, exception clauses). Same week, Anthropic made retention *mandatory* for self-serve Opus 5.6 — the provider-side mirror. See [[concepts/openrouter-verified-zdr]] and [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]].
 
 ## Related
 

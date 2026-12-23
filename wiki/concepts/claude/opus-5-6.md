@@ -2,7 +2,7 @@
 title: "Claude Opus 5.6"
 type: concept
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - anthropic
   - model
@@ -57,6 +57,10 @@ Willison quoted [Artificial Analysis](https://artificialanalysis.ai)'s release-d
 ## Positioning
 
 The release's framing ("provided Anthropic will let them work for you" — Willison) reflects the tension between capability gains and the same-week pretraining-research restrictions. Compared with rivals GPT-6.3 Astra and Gemini 4 Neon, Anthropic's self-reported benchmarks favor Opus 5.6, with independent practitioner assessments (above) the main third-party signal at release.
+
+## Enterprise data-retention requirement (Dec 21-22, 2026)
+
+Anthropic's Dec 21 changelog (updated Dec 22) makes **30-day data retention a requirement for self-serve Claude Platform customers** using Opus 5.6 (consumer plans unchanged; enterprise retains ZDR; self-serve users must apply via a Verification Portal). Safety rationale: cross-session attack detection. Escape hatch: **Enterprise Frontier Safeguards (EFS)** — customer-side encryption with automated abuse monitoring. HN 652 pts (item 51009951); became one of the triggers of the same-week defection wave. Full analysis: [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]].
 
 ## Related Pages
 
