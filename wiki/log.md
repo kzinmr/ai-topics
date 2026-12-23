@@ -1,6 +1,22 @@
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
+
+
+## [2026-12-23] dreaming group | run 20261223T180016Z (9 decisions: 0 takes, 4 references, 5 skip batches)
+
+Pattern E filesystem scan (checkpoint collected=0 / recent_raw=236). `check_archive_index_absence` returned 30 never-archived raws; body-read + wiki coverage verification. Genuine gaps surfaced as **reference candidates for downstream `dreaming-wiki-ingest`**:
+
+- `entities/fireworks-ai.md` — Fireworks **Flex/Spot** GA: two low-cost serverless inference modes for background agents (Flex = 50% off Standard, never preempted; Spot = spare capacity, 50% off, retryable; Flex Spot = up to 75% off), free cached input on DeepSeek V4.1 Flash 1214 Flex (94% cache hit), 110T tokens / 190 teams >100M tokens in Nov 19–Dec 10 window. Not in current entity page.
+- `entities/elevenlabs.md` — ElevenLabs **Engineers OSS Fund Cycle 2**: $52,200 over 3 months to 14 OSS projects via GitHub Sponsors ($17,400/mo, >2x first cycle); iced $2,800, Loro (CRDT) $2,500, FFmpeg $2,100 (7x prior). Absent from page; ties to open-source sustainability.
+- `concepts/warp-factories.md` — Warp **Shared Factory Components** (Dec 22) on the Open Factory Spec: publish/version shared blueprints, settings, workers, runners, routers, automations, scorers, skills in Git; extend + branch-track or tag/commit pin. Current page (93 lines) covers Open/Closed-Loop Spec but not this.
+- `entities/elevenlabs.md` — ElevenLabs **code-switching** STT guide: scribe_v3 `secondary_language_codes`, realtime `multilang_mode=true`, `numbers_format`, 3 switching types, Razorpay Hinglish. Overlaps the existing multilingual guide; incremental.
+
+**Skipped (already covered / sibling-applied)** — MiniMax M4 SII post (covered in `concepts/minimax-m4.md` 12/17; only DeepSWE 69.4% + M4+Astra pairing 88%@$2.83 are minor gaps); Together native SkyPilot support (already in `entities/together-ai.md` L232, Dec 21); Hex best-BI-tools guide (Hex 4.0/$100m in `entities/hex-technologies.md`); Glean RAG-vs-fine-tuning (already `entities/glean.md` L323, this is the FR localization); ElevenLabs ElevenAPI Year-in-Review + Academy + Glean GCP award (marketing); Gary Marcus ×2 and Hillel Wayne TLA+ (already applied TODAY by blog-wiki-ingest run 20261223T100017Z); johndcook post-quantum signatures (crypto, covered by `concepts/cloudflare-post-quantum-2027`); dfarq/shkspr/susam/entropicthoughts non-AI hobby blogs.
+
+**Duplicates checked against adjacent jobs** — blog-wiki-ingest (3 takes / 2 refs today), trending-topics (Mistral Discovery / Opus 5.6 / Verified ZDR / defection), active-crawl (3 pages), newsletter-wiki-ingest (rebuilt, 0 take / 1 ref) all reviewed; no re-processing. Prior dreaming triage (run 20261222) consumed 22nd; this is a fresh pass.
+
+Archive: 9 skip/reference items → `raw/archived/triage/dreaming/2026-12-23_20261223T180016Z.json` (total_archive_urls 3922→3930).
 ## [2026-12-23] health-fix | clean run — 0 fixes applied
 
 **Verification (all live-checked per skill protocol):**

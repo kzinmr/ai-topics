@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-23T18:18:13.566628+00:00",
+  "triage_run_id": "20261223T180016Z",
+  "source": "dreaming",
+  "summary_ja": "dreaming checkpoint collected=0 articles / recent_raw=236 -> Pattern E (filesystem scan)。check_archive_index_absence で never-archived 30 件、body-read + wiki カバレッジ検証。06:00 sitemap 陣から genuine gap を4件特定: Fireworks Flex/Spot サーバーレス推論pricing (entities/fireworks-ai)、ElevenLabs OSS Fund Cycle 2 ($52,200/14件)、Warp Shared Factory Components (concepts/warp-factories)、ElevenLabs code-switching scribe_v3。既存収録済み (minimax-m4 SII/Together SkyPilot/Hex 4.0/Glean RAG-vs-FT) と本日の blog-ingest/trending/active-crawl/newsletter 適用済み重複を skip。take 0 / reference 4 / skip batch 5。下流 dreaming-wiki-ingest で参照先の強化を予定。",
+  "decisions": [
+    {
+      "item_id": "dreaming-fw-flex-spot",
+      "source": "dreaming",
+      "source_name": "Fireworks AI",
+      "title": "Cost-efficient inference for background agents with Flex and Spot",
+      "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+      "raw_path": "2026-12-23_fireworks-ai_flex-spot-generally-available.md",
+      "recommended_action": "reference",
+      "reason_ja": "**** 既存 entities/fireworks-ai.md は110兆トークン/Flex/Spot/serverless プライシングtierを未収録。背景エージェント用の低コスト推論2モード (Flex=標準比50%減・実行中preemptなし / Spot=余剰容量50%減・retry前提 / Flex Spot=最大75%減)、DeepSeek V4.1 Flash 1214 Flexのキャッシュ入力無料 (94%キャッシュヒット)、11/19-12/10で110兆トークン・10億トークン超え190チーム。agent-economics/price-performance-frontier と接続。",
+      "candidate_wiki_path": "entities/fireworks-ai.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-el-oss-fund",
+      "source": "dreaming",
+      "source_name": "ElevenLabs",
+      "title": "ElevenLabs Engineers OSS Fund: $52,200 For Open Source (Cycle 2)",
+      "url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+      "raw_path": "2026-12-23_elevenlabs_elevenlabs-engineers-oss-fund-cycle-2.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 既存 entities/elevenlabs.md はOSS Fundを未収録。エンジニア投票制OSS Fund Cycle 2 (総額$52,200/3ヶ月・14プロジェクト・月額$17,400、GitHub Sponsors経由、初回の2倍超)。iced $2,800、Loro(CRDT) $2,500、FFmpeg $2,100(前回7倍)等。open-source-sustainability と接続する一次一次データ点。",
+      "candidate_wiki_path": "entities/elevenlabs.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-warp-shared-factory",
+      "source": "dreaming",
+      "source_name": "Warp",
+      "title": "The shared component system for software factories",
+      "url": "https://www.warp.dev/blog/shared-factory-components",
+      "raw_path": "2026-12-23_warp_shared-factory-components.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 既存 concepts/warp-factories.md (93行・Open Factory Spec/Closed-Loop Specは収録済み) は、12月22日投入の Shared Factory Components (blueprint/settings/worker/runner/router/automation/scorer/skill を Git で版管理・共有/extends、branch追跡 or tag/commit pin) を未収録。ソフトウェアファクトリ部品を npm/pip 風に共有可能にする流れ。open-source-agent-harness-and-gitops と接続。",
+      "candidate_wiki_path": "concepts/warp-factories.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-el-codeswitch",
+      "source": "dreaming",
+      "source_name": "ElevenLabs",
+      "title": "Code-Switching In Speech To Text: How To Transcribe It",
+      "url": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+      "raw_path": "2026-12-23_elevenlabs_code-switching-for-mixed-language-speech.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 既存 entities/elevenlabs.md の multilingual transcription guide (Scribe v2) と重なるが、scribe_v3 の secondary_language_codes / realtime の multilang_mode=true / numbers_format、3類型 (inter/intra-sentential, tag-switching)、Razorpay Hinglish案件は未収録。voice-agent-evaluation と接続する小追記。",
+      "candidate_wiki_path": "entities/elevenlabs.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-fw-minimax",
+      "source": "dreaming",
+      "source_name": "Fireworks AI",
+      "title": "Getting better performance per dollar with MiniMax M4",
+      "url": "https://fireworks.ai/blog/minimax-m4-agent-performance-and-cost",
+      "raw_path": "2026-12-23_fireworks-ai_minimax-m4-agent-performance-and-cost.md",
+      "recommended_action": "skip",
+      "reason_ja": "*** concepts/minimax-m4.md (12/17作成) が SII の τ3-Banking 53.8/RedlineBench 55.4/MSA2/コスト比 (Astra比1/10) を既に詳細収録。本文の追記は DeepSWE 69.4%と M4+Astra pairing (88%@$2.83 vs Astra単独78%@$6.98) のみで minor gap。下流が望めば minimax-m4 へ小追記。",
+      "candidate_wiki_path": "concepts/minimax-m4.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-hex-bi",
+      "source": "dreaming",
+      "source_name": "Hex Technologies",
+      "title": "Best BI tools 2026 (Hex 4.0 / agent-native analytics)",
+      "url": "https://hex.tech/blog/best-bi-tools/",
+      "raw_path": "2026-12-23_hex-technologies_best-bi-tools.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Hex 4.0/$100m/Context Studio/Semantic Model Agent/Codex plugin は entities/hex-technologies.md が DataBench と併せて既に包括収録 (10/28)。本文は同社 BI マーケティング系ガイドで新データなし。",
+      "candidate_wiki_path": "entities/hex-technologies.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-together-skypilot",
+      "source": "dreaming",
+      "source_name": "Together AI",
+      "title": "Native SkyPilot support on Together GPU Clusters",
+      "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+      "raw_path": "together.ai--blog-skypilot-gpu-clusters--9eca01a1.md",
+      "recommended_action": "skip",
+      "reason_ja": "*** entities/together-ai.md L232 に '12月21日 Together GPU Clusters のネイティブ SkyPilot サポート (tg clusters get-credentials / preemptible 50%割引)' が既に収録済み。同一内容を重複収録する必要なし。",
+      "candidate_wiki_path": "entities/together-ai.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-glean-rag",
+      "source": "dreaming",
+      "source_name": "Glean",
+      "title": "Retrieval-augmented generation vs fine-tuning (jp localization)",
+      "url": "https://www.glean.com/fr/blog/retrieval-augmented-generation-vs-fine-tuning",
+      "raw_path": "2026-12-22_glean_retrieval-augmented-generation-vs-fine-tuning.md",
+      "recommended_action": "skip",
+      "reason_ja": "** entities/glean.md L323 に 'RAG vs Fine-Tuning Guide (Feb 2026)' セクションが既存 (full FT/PEFT/continued pretraining、選択指針)。本文は FR 版ローカライズで新データなし。",
+      "candidate_wiki_path": "entities/glean.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-nonai",
+      "source": "dreaming",
+      "source_name": "(multiple)",
+      "title": "Non-AI / marketing / sibling-applied batch",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 以下を batch skip: ElevenLabs ElevenAPI 2026 Year in Review (マーケ年次まとめ)、ElevenLabs Academy 告知、Glean Google Cloud Partner Award (広報)、Gary Marcus 2記事 (本日 blog-ingest が gary-marcus.md へ適用済)、Hillel Wayne TLA+ challenge (本日 blog-ingest が formal-methods/hillel-wayne へ適用済)、johndcook ポスト量子署名 (暗号・PQは cloudflare-post-quantum-2027 で網羅)、dfarq/shkspr/susam/entropicthoughts (非AI趣味ブログ)。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Batch of non-AI, marketing, and same-day sibling-applied items; no new AI/LLM/agent knowledge to fold."
+    }
+  ]
+}
