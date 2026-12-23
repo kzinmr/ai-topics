@@ -3,7 +3,7 @@ title: Philipp Schmid
 type: entity
 handle: "@_philschmid"
 created: 2026-04-10
-updated: 2026-12-16
+updated: 2026-12-23
 tags:
   - person
   - model
@@ -199,6 +199,28 @@ Schmid's X activity (@_philschmid) typically covers:
 8. **Gemini API CLI + agent skill** (Nov 3, 2026): announced the `gemini-api-cli` skill for the experimental Gemini API CLI — "It gives your agent a CLI to call Gemini models (images, TTS, video, files) without writing one-off scripts" (`npx skills add google-gemini/gemini-skills --skill gemini-api-cli`). See [[events/gemini-api-cli-agent-skill]].
 
 ## X Activity Log (Dec 2026)
+
+- **Dec 23 — `google-gemini/demolab` skills via `npx skills add`.** Schmid pointed at
+  **[google-gemini/demolab](https://github.com/google-gemini/demolab)** — "Skills, prompts, and
+  scripts used to build and reproduce Gemini model demos" — with two install lines to run
+  *alongside deep-research*: `npx skills add google-gemini/demolab --skill deep-research` and
+  `npx skills add google-gemini/demolab --skill research-visuals`. The durable signal is not the
+  repo itself but the **distribution convention**: Google is shipping official agent skills through
+  the third-party **`npx skills add`** installer (same pattern Schmid himself used for the
+  `gemini-api-cli` skill, and for `warpdotdev-demos`, `elevenlabs/skills`, `togethercomputer/skills`),
+  i.e. `npx skills add <org>/<repo> --skill <name>` is converging into a **cross-lab standard for
+  distributing first-party agent skills**. Continues his DevRel pattern of surfacing same-day
+  Gemini tooling at the agent-usable angle.
+
+- **Dec 22 — Antigravity's one-click Claude Code migration.** Schmid suggested trying "a new harness
+  or coding agent during the holidays" with a link to
+  [Migrate from Claude Code](https://antigravity.google/docs/migration/claude-code/) — Google
+  Antigravity's **single reversible plugin** that imports a Claude Code setup's **MCP servers,
+  skills, slash commands, subagents, `CLAUDE.md` instructions, and plugins**. The durable fact:
+  Antigravity now treats Claude Code as a **first-class migration source**, explicitly mapping each
+  Claude Code artifact type onto its Antigravity equivalent — a competitive move to lower switching
+  cost into the [[entities/google-antigravity|Antigravity]] harness. (logged; folded on
+  [[entities/google-antigravity]]).
 
 - **Dec 16 — Gemini Decision 2 + Decisions API on Google Cloud.** Schmid amplified the
   **Gemini Decision 2** launch blog (*"Read more"*) and, in two replies, pushed its availability in

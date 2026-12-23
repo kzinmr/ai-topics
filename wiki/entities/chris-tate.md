@@ -2,7 +2,7 @@
 title: Chris Tate
 type: entity
 created: 2026-04-10
-updated: 2026-12-16
+updated: 2026-12-23
 source: "x-account"
 related: [entities/simonw, entities/antirez-com, entities/geoffreylitt-com, entities/mitsuhiko]
 tags:
@@ -151,6 +151,19 @@ He occasionally shares **technical threads** explaining the reasoning behind his
 - **Nov 23 — [ui-feed](https://ui-feed.dev), a weekend project:** Tate shipped a scrolling gallery of **89 live interface components** built with the **Vercel UI SDK** — *"A feed of live interface components. Scroll through and try each one."* Each entry is a working component (prism, VCR timer, mercury-tilt switch, Newton's-cradle switch, darkroom enlarger timer, Morse-key autocomplete…) with a copyable prompt and an internal ID, presented as a "ui sdk system / Inspiration for your next UI" feed. Functionally it is the **prompt-and-component catalogue** for Tate's Generative-UI line: instead of describing a component to a model, an agent can be pointed at an existing rendered example plus its prompt. Same substrate as [[#X Activity Log (Nov 2026)|WebMCP]] and SPEC-01, one week later.
 
 ## X Activity Log (Dec 2026)
+
+- **Dec 21–22 — [zerolang](https://github.com/vercel-labs/zerolang): "984 bytes of proved
+  agent-written machine code."** Tate amplified the December pivot of [[entities/zero-language|Zero/zerolang]]
+  from an agent-oriented *language* to a **toolchain for agent-written machine code** — "no
+  compiler, no build step." He surfaced the `examples/pingpong` demo (root tweet): an HTTP
+  server answering "pong" on localhost built by an
+  agent with **no runtime, no libc, no compiler — 984 bytes of proved agent-written machine
+  code**, default release builds with no size tuning. He followed up that "**Zero verify checked
+  the bytes and Zero prove proved its request parser for every input**" — the `zero verify`
+  fail-closed checker + `zero --experimental=prove` SMT-solver path that mechanically guarantees
+  the agent-authored code before it runs. In a separate reply he confirmed "**every Vercel Labs
+  project is open source**." This is the most concrete public artifact yet for the formal-
+  verification-as-agent-safety-gate thesis. Raw: `raw/articles/github.com--vercel-labs-zerolang--2026-12-23.md`.
 
 - **Dec 16 — [wterm](https://wterm.dev), a DOM-rendering web terminal.** Tate praised both the speed
   of his own TUI work and **wterm**, a terminal emulator for the web by **@RaillyHugo** (Vercel OSS):

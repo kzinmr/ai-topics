@@ -3,6 +3,23 @@
 _Log of all wiki changes. Newest entries at top._
 
 
+## [2026-12-23] ingest | x-accounts-scan: zerolang formal-verification pivot (main); Antigravity Claude-Code migration; gemini demolab skills; 2 log-only
+
+Scanned 11 of 83 tracked accounts (12-request budget; 72 deferred to rotation, `cursor 28→39`, `with_errors: 0` — no dead handles this run). 6 substantive candidates from 4 accounts.
+
+**Substantive ingest:**
+- **`entities/zero-language.md`** — added "The December 2026 pivot: agent-written *machine code*, formally checked" section. Repo now `github.com/vercel-labs/zerolang`; tagline hardened from "a language for agents" to "the toolchain for agent-written machine code" — no compiler / no build step; agents emit machine code directly. New two-tier verification: `zero verify` (fail-closed: Zydis decoder-disagreement, unbounded loops, illegal memory, unapproved syscalls) + `zero --experimental=prove` (SMT solver → `zerolang-proof-receipt-v2`). Flagship `examples/pingpong`: 984-byte HTTP/1.1 server, proved. Added `formal-verification` tag + raw source. Raw: `raw/articles/github.com--vercel-labs-zerolang--2026-12-23.md` (scraped README + parent tweet). (@ctatedev 2 replies + fetched root parent 2135449167329714222.)
+- **`entities/vercel-labs.md`** — added Dec 2026 sub-section under "Zero Language" mirroring the pivot, + `formal-verification` tag + raw source.
+- **`entities/chris-tate.md`** — one folded Dec 21–22 bullet in the Dec 2026 X Activity Log (both ctatedev posts = one zerolang story).
+- **`entities/philipp-schmid.md`** — two Dec 2026 bullets: (a) `google-gemini/demolab` skills via `npx skills add` (cross-lab skill-distribution-convergence signal), (b) Antigravity Claude Code migration pointer.
+- **`entities/google-antigravity.md`** — "December 2026 — one-click migration path from Claude Code" section (official reversible-import plugin: MCP servers, skills, slash commands, subagents, CLAUDE.md, plugins). Docs page not separately scraped; captured from link description + tweet framing.
+
+**Log-only (no page/raw):**
+- `entities/pratik-bhavsar.md` — Dec 18 own essay "How to grow with the scaling laws of AI" (pakodas.substack.com), one activity-context bullet.
+- `entities/nader-dabit.md` — Dec 23 isdevingood.com reply; labeled first-party (Cognition Growth Engineer) sentiment-page amplification.
+
+No new pages → index.md counts unchanged (all 7 touched pages already indexed). Budget-limited run: 72 accounts skipped is request-budget exhaustion, not dropped handles.
+
 ## [2026-12-23] dreaming group | run 20261223T180016Z (9 decisions: 0 takes, 4 references, 5 skip batches)
 
 Pattern E filesystem scan (checkpoint collected=0 / recent_raw=236). `check_archive_index_absence` returned 30 never-archived raws; body-read + wiki coverage verification. Genuine gaps surfaced as **reference candidates for downstream `dreaming-wiki-ingest`**:

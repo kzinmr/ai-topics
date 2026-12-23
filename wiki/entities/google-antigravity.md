@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-05-23
-updated: 2026-12-06
+updated: 2026-12-23
 type: entity
 tags:
   - entity
@@ -249,6 +249,19 @@ User-reported texture from the HN thread:
   enforcement are being applied at the same time.
 
 Source: raw/articles/2026-12-06_koody_google-antigravity-5m-weekly-users.md
+
+## December 2026 — one-click migration path from Claude Code
+
+Antigravity published an official **["Migrate from Claude Code"](https://antigravity.google/docs/migration/claude-code/)**
+docs page describing a **single reversible plugin** that imports an existing Claude Code setup's
+**MCP servers, skills, slash commands, subagents, `CLAUDE.md` instructions, and plugins** into
+Antigravity in one step. Surfaced via [[entities/philipp-schmid|Philipp Schmid]] (Dec 22, 2026,
+framed as "try a new harness or coding agent during the holidays"). The durable fact is the
+competitive posture: Antigravity now treats **Anthropic's Claude Code as an explicit, structured
+migration source**, mapping each Claude Code artifact type onto its Antigravity equivalent —
+lowering switching cost by making an existing Claude Code investment portable rather than
+throwaway. Reversibility is the trust-reducing detail (a trial user can undo it).
+(official docs page; not scraped separately — captured from the link description + tweet framing).
 
 ## Related
 

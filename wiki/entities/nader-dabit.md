@@ -1,7 +1,7 @@
 ---
 title: "Nader Dabit"
 created: 2026-04-24
-updated: 2026-11-30
+updated: 2026-12-23
 type: entity
 tags:
   - person
@@ -159,6 +159,7 @@ Per nader.codes: React Native AI, Eliza (ai16z), CDK, fal.ai, Layer (layer.xyz),
 ## Recent X Activity
 
 - **2026-11-30** — Promoted **BOTOPIA**, the Afore × Cognition Devin Bots hackathon (registration open through Wed Dec 2): *"Win up to $500,000 in Devin credits, $10,000,000 in funding and a 1:1 with Cognition cofounder @walden_yan... All you need to bring is an idea, you'll get $5K in Devin credits to build it!"* 🔗 [cognition.afore.vc](https://cognition.afore.vc/). See [[entities/cognition#BOTOPIA — Devin Bots hackathon (Nov–Dec 2026)]].
+- **2026-12-23** — Defended Devin in a reply, linking **[isdevingood.com](https://www.isdevingood.com/)** — an aggregator of what people on X are saying about Devin ("Newest first") — with the retort *"pretty sure you've never used devin."* Notable because Dabit is **Cognition's own Growth Engineer**, so this is a first-party amplification of a sentiment-tracking page that showcases positive Devin chatter; the page itself is the artifact (public-perception monitoring for a coding agent), not an independent review. (logged only; no new page — vendor-adjacent sentiment page.)
 
 ## Related
 

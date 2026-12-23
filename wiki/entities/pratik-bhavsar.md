@@ -3,7 +3,7 @@ title: Pratik Bhavsar
 type: entity
 handle: "@ptkbhv"
 created: 2026-04-13
-updated: 2026-12-15
+updated: 2026-12-23
 tags:
   - person
   - x-account
@@ -196,6 +196,10 @@ Founded in 2019, now 1,000+ members:
 - **DAIR.AI** — Collaborated on Agent Evaluation Playbook webinar
 
 ## Recent X Activity
+
+### Dec 18, 2026 — "How to grow with the scaling laws of AI"
+
+Shared his own essay **"How to grow with the scaling laws of AI"** ([pakodas.substack.com](https://pakodas.substack.com/p/how-to-grow-with-the-scaling-laws)) with the framing *"Grow with the scaling laws of AI."* The article poses the career-strategy question that runs through his work — *"If the next model is 10x better, does work become more valuable or irrelevant?"* — i.e. how an AI practitioner positions themselves as model capability compounds rather than being commoditized by it. Thematically adjacent to his 30x-taste essay and Token Meter line (both about the practitioner's durable edge as agents get cheaper/better). (logged; author's own essay, no new page — captured as activity context.)
 
 ### Dec 12–15, 2026 — promoting splunk/token-meter
 

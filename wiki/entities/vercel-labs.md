@@ -2,7 +2,7 @@
 title: "Vercel Labs"
 type: entity
 created: 2026-05-18
-updated: 2026-10-19
+updated: 2026-12-23
 tags:
   - company
   - product
@@ -10,8 +10,10 @@ tags:
   - developer-tooling
   - programming-language
   - infrastructure
+  - formal-verification
 sources:
   - raw/articles/2026-05-18_vercel-labs_zero-language-for-agents.md
+  - raw/articles/github.com--vercel-labs-zerolang--2026-12-23.md
 ---
 
 # Vercel Labs
@@ -28,6 +30,10 @@ See [[concepts/agent-first-design]] for the full concept page. Key features:
 - **Agent-first tooling** — all diagnostics output structured JSON with repair metadata and stable diagnostic codes
 
 Zero is Apache 2.0 licensed. Lead contributor: ctate. Written primarily in C (65.9%).
+
+### December 2026 update — agent-written machine code + formal verification
+
+By December 2026 the project (repo now [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang), homepage `zerolang.ai`) repositioned as **"the toolchain for agent-written machine code"**: agents write **machine code directly, no compiler / no build step**, and the toolchain **checks it before it runs** via a two-tier **`zero verify`** (fail-closed: decoder disagreements vs. Zydis, unbounded loops, illegal memory, unapproved syscalls) + opt-in **`zero --experimental=prove`** (SMT solver → `zerolang-proof-receipt-v2`). Flagship demo: a **984-byte HTTP/1.1 server** on localhost proved to answer "pong" with no runtime/libc/compiler. Full detail on [[entities/zero-language]].
 
 ## Relation to Vercel
 
