@@ -303,6 +303,7 @@
     "https://cursor.com/blog/spacex-model-training",
     "https://cursor.com/blog/teams-pricing-june-2026",
     "https://cursor.com/blog/topic/press",
+    "https://danieldelaney.net/cogito/",
     "https://danielwirtz.com/blog/9-lessons-from-selling-cohort-based-courses",
     "https://danielwirtz.com/blog/advanced-outseta-tips",
     "https://danielwirtz.com/blog/bottom-up-note-taking-in-capacities",
@@ -1865,6 +1866,7 @@
     "https://openai.com/index/mapping-ai-jobs-transition-eu",
     "https://openai.com/index/merge-builds-with-openai",
     "https://openai.com/index/model-ml",
+    "https://openai.com/index/openai-safety-cases-update",
     "https://openai.com/index/openai-submits-confidential-s-1",
     "https://openai.com/index/perplexity-and-intelligence",
     "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -2299,6 +2301,9 @@
     "https://simonwillison.net/2026/Dec/2/datasette/",
     "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
     "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
     "https://simonwillison.net/2026/Dec/4/datasette-lite/",
     "https://simonwillison.net/2026/Dec/4/november/",
     "https://simonwillison.net/2026/Dec/4/talk-python/",
@@ -3159,6 +3164,7 @@
     "https://www.dwarkesh.com/p/paul-christiano-2",
     "https://www.dwarkesh.com/p/rsiobjections",
     "https://www.dwarkesh.com/p/ryan-greenblatt",
+    "https://www.dwarkesh.com/p/sergey-levine-2",
     "https://www.dwarkesh.com/p/the-next-paradigm",
     "https://www.dwarkesh.com/p/the-sample-efficiency-black-hole",
     "https://www.dwarkesh.com/p/the-sample-efficiency-black-hole-2",
@@ -3422,6 +3428,7 @@
     "https://www.johndcook.com/blog/2026-12-19/finding-hay-in-a-haystack/",
     "https://www.johndcook.com/blog/2026-12-19/r-variance/",
     "https://www.johndcook.com/blog/2026-12-21/shape-vs-position/",
+    "https://www.johndcook.com/blog/2026-12-22-post-quantum-digital-signatures/",
     "https://www.johndcook.com/blog/2026/05/19/closer-look-at-an-identity/",
     "https://www.johndcook.com/blog/2026/05/19/square-root-of-x-squared-minus-one/",
     "https://www.johndcook.com/blog/2026/05/19/zagiers-equation/",
@@ -3914,5 +3921,5 @@
     "substack.com/ui-wrapper (Link 9)",
     "various"
   ],
-  "updated": "2026-12-22T18:16:36.481975+00:00"
+  "updated": "2026-12-23T10:28:36.236761+00:00"
 }

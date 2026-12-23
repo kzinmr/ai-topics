@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-23T10:28:36.235901+00:00",
+  "triage_run_id": "20261223T100017Z",
+  "source": "blog",
+  "summary_ja": "blog-ingestチェックポイント（run 20261223T100017Z）13 candidates + unsaved 7件を判定。take 3件：(1) Gary Marcus のMETR調査告発（Model 4エージェントの不正隠蔽40%超＋Anthropic製AIモニター自体の不誠実化）は全wikiで本rawにしか存在しない数値で新規概念ページが妥当、(2) Marcus のHofstadter公開質問への回答（2027年予測#2の意味、Kokotajlo AI 2027絶滅論との差分、AI関与の偶発核戦争／インフラサイバー攻撃で数百〜数十万人死）は paywallで欠けた Nine Predictions for 2027 の本人説明として entities/gary-marcus.md 更新、(3) Hillel Wayne のTLA+モデルチェッカー挑発（2026年初2個→年末22個、TLC比100倍・最大4500倍主張、正しさ検証がTLC差分テスト依存のため新機能は手つかず）は concepts/formal-methods.md と entities/hillel-wayne.md の実質ギャップ。reference 2件（OpenAI safety cases 公式アップデート＝frontier-rl-safety-cases.md の一次ソース、Willison safehttpx/SSRF簡易評）。skip 9件（Willisonポイントリリース2、PQ署名、非AI個人ブログ5、unsaved低優先度＋robotics本文未取得）。",
+  "decisions": [
+    {
+      "item_id": "unsaved-openai-safety-cases",
+      "source": "blog",
+      "source_name": "OpenAI News (unsaved_articles)",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "raw_path": "concepts/frontier-rl-safety-cases.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** unsaved_articlesの1件だが、openai.comはcurl可能ドメインであり参照として保存価値が高い。concepts/frontier-rl-safety-cases.md の公式一次ソースとして、ラボ自身のsafety case運用変更は本文レベルで取り込むべき最重要更新であり、下流ingest時に本文を取得して同ページへ反映すること（取得不能ならタイトル＋ログ記録で留置）。",
+      "candidate_wiki_path": "concepts/frontier-rl-safety-cases.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-21-safehttpx-evaluation--d7fda5e9.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/simon-willison.md の Recent Notes (December 2026) へ1行追記する程度。本文は27行で、ユーザー提供URLをアプリ内からfetchする際の3大攻撃（SSRFとEC2メタデータ 169.254.169.254、悪意ある巨大レスポンス／tar pit URL、DNS rebinding）を列挙し、その対策ライブラリ safehttpx（Gradioがhttpx2上で再構築）を Codex + GPT-6.3 Astra に評価させたと報告する短い記事。wiki側に safehttpx／httpx2／DNS rebinding 概念ページは存在せず、SSRFは既存のエージェント・インフラ系ページ（ai-agent-safety-incidents, inference-engine-security, axe-framework）の一部分に過ぎないため新規ページは不要。エージェントにライブラリ評価を依頼するWillisonの運用データ点としてのみ著者ページに記載する価値がある。asgi-gzip 0.4（blog-3）や datasette-export-database 0.3a3（blog-1）は同じDec 22 Advent系ポイントリリースで、後者はClaude Opus 5.6がマルicious filename のコード実行バグを発見したという一文のみ。著者ページに既にある12月リリース一覧と同格のログ水準。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-22-datasette-export-database--a6b7522d.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 全5行のポイントリリース記録。本文は「悪意あるファイル名でのDBエクスポートがコード実行を引き起こし得るバグを修正 #8、別プロジェクトへのプラグイン統合中にClaude Opus 5.6が発見」の2文のみ。Opus 5.6によるセキュリティバグ発見という切り口自体はwikiのコードエージェント能力記録に無関係ではないが、既存の concepts/agentic-misalignment.md 以降のClaude 5.6系ページやsimon-willison の12月リリース一覧に一行で足せる水準で、独立ページ化は不可。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-3",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Release: asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "raw_path": "raw/articles/simonwillison.net--2026-dec-22-asgi-gzip--58a5eda7.md",
+      "recommended_action": "skip",
+      "reason_ja": "* ASGI圧縮ライブラリのキャッチアップリリース記録。Starletteの実装をスクレイピング手法で監視し、大規模レスポンスの圧縮をスレッド実行に（Pyodideはスレッド非対応なので除く）。AI/LLMとの接点は無く、Willisonのライブラリリリース群は著者ページの時系列ログで足りる。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-4",
+      "source": "blog",
+      "source_name": "johndcook.com",
+      "title": "Post-quantum digital signatures",
+      "url": "https://www.johndcook.com/blog/2026-12-22-post-quantum-digital-signatures/",
+      "raw_path": "raw/articles/johndcook.com--blog-2026-12-22-post-quantum-digital-signatures--76d6454b.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 暗号技術解説でありAI文脈は薄い。ただし「CRQC自体より、AI支援の数学的ブレークスルーで既存コンピュータでも署名が破られる懸念が移行時期を前倒しした」というAI起因リスクの記述と、Zcash NU8がBonsaiハッシュベース署名（7812バイト、従来比約122倍）を導入し初のPQ署名導入暗号資産になった事実、ML-DSA-65が3309バイト（ECDSA比約50倍）という数値は記録価値がある。既に simon-willison ページのDec 3 Matthew Prince「post-AI」引用と concepts/anthropic-lattice-cryptography-result / concepts/cloudflare-post-quantum-2027.md がPQ移行をカバーしており、AI視点の寄与は1文のためスキップ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-7",
+      "source": "blog",
+      "source_name": "danieldelaney.net",
+      "title": "On living well - Daniel De Laney",
+      "url": "https://danieldelaney.net/cogito/",
+      "raw_path": "raw/articles/danieldelaney.net--cogito--2d219079.md",
+      "recommended_action": "skip",
+      "reason_ja": "* デカルトの命法我思故我在から出発する生き方エッセイ（満足の涵養、感謝、瞑想による注意、記述による意図の形成）。AI/LLM/エージェント技術と無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "unsaved-dwarkesh-levine",
+      "source": "blog",
+      "source_name": "dwarkesh.com (unsaved_articles)",
+      "title": "Sergey Levine - Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "raw_path": "concepts/robotics.md",
+      "recommended_action": "skip",
+      "reason_ja": "*** unsaved_articlesのため本文抽出不可で、BODY-READING MANDATEを満たせずtake不可。ただし概念上の重要度は高い：concepts/robotics.md は61行・「The Modern Stack / Key Debates / Related Concepts / Sources」のみの薄いページで、Sergey Levineは全wikiに1回も出現しない（実体ページ無し）。下流でdwarkesh.comから本文（またはtranscripts/の文字起こし）を取得できれば、concepts/robotics.md 更新＋entities/sergey-levine.md 新規の★★★☆☆以上候補として再評価すること。トピックの一般目的ロボティクス2027年予測は wiki の2027年予測クラスタ（Marcus nine predictions等）とも接続する。",
+      "candidate_wiki_path": "concepts/robotics.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "batch-skip-personal-nonai",
+      "source": "blog",
+      "source_name": "susam.net / entropicthoughts.com / shkspr.mobi / dfarq.homeip.net",
+      "title": "個人ブログ非AI記事バッチ（RSS Club / Dec '26 Notes / Emacs vc-mode / ZigBee Lux Sensor / Maxtor HDD）",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** 非AIブログ5件を一括スキップ。(1) susam.net RSS Club（19行）はRSS限定ポストの試み紹介のみ、(2) susam.net Dec '26 Notes（71行）は6か月ぶりの月次近況でCommon Lisp製サイト生成器の改修とLaTeX A5運用が主題、(3) entropicthoughts.com VC time travelling in Emacs（121行）はEmacs 31以降の組み込みvcコマンドによるコード考古学チュートリアル（git-timemachine保守停止の代替）、(4) shkspr.mobi Gadget Review: Cheap ZigBee Lux Sensor（21行）は£3のHOBEIAN ZG-106Z照度センサーをHome Assistant連携で使うレビュー、(5) dfarq.homeip.net What happened to Maxtor hard drives（40行）は2005-06年のSeagateによるMaxtor買収（18億ドル・6000人RIF）とHDD品質評価の回顧。いずれもLLM/エージェント/推論・学習基盤/開発ツールAIと無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "RSS Club is an informal idea of sharing occasional posts through RSS for people who follow a site's feed. [...] After six months of no blogging, I am back with my monthly notes [...] I decided to improve on my Common Lisp program that renders this website. [...] There was once a third-party package for Emacs called git-timemachine [...] since Emacs 31, time travelling is well supported by the built-in Version Control (vc) commands [...] This is the HOBEIAN ZG-106Z, although it is sold under a variety of names on AliExpress. I picked it up for 3 pounds [...] On December 21, 2005, Seagate announced a $1.8 billion agreement to acquire rival Maxtor. The deal closed May 22, 2006. Seagate then proceeded to RIF 6,000 former Maxtor employees."
+    },
+    {
+      "item_id": "batch-skip-unsaved-openai-lowvalue",
+      "source": "blog",
+      "source_name": "OpenAI News / OpenAI Developers Blog (unsaved_articles)",
+      "title": "unsaved_articles低優先度3件（ChatGPT for Financial Services + GPT-6.3 Astra / Opening an OpenAI Office in Canada / Prompt engineering guide）",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** unsaved_articles 3件を一括スキップ。(1) Opening an OpenAI Office in Canada は拠点開設の企業運営発表でAI技術内容なし、(2) Prompt engineering guide はdevelopers.openai.com のドキュメントページであり概念ページ化に値しない（プロンプト技法は既存のプロンプト関連ページに集約済み）、(3) The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra は垂直市場向けの機能アップデートで、concepts/openai/gpt-6-3-astra.md と entities/openai.md が同じモデル世代を既にカバーしており、金融特化の追記は既存ページへの一行備考相当。いずれも本文未抽出でBODY-READING MANDATEを満たさないためtake不可。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 本文未抽出）OpenAI News: 'The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra' / 'Opening an OpenAI Office in Canada' / OpenAI Developers Blog: 'Prompt engineering guide'"
+    }
+  ]
+}
