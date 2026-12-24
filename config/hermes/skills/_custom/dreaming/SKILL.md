@@ -461,6 +461,10 @@ In saturation scenarios, the active-crawl wiki pages may cover the same topics a
 
 > 📖 See `references/dreaming-saturated-day-commit-pattern.md` — selective staging when Takes=0 + stale git tree, AND the archive timestamp-churn rule: after upstream committed the archive, a downstream re-run leaves only `archived_at`/`updated` diffs on the archive JSON + index — `git checkout --` those files, never commit pure timestamp churn.
 >
+> 📖 See `references/prepend-anchor-frontmatter-sources-double-insert.md` — **the `## Sources` / `## References` heading anchor matches a FRONTMATTER KEY or an earlier same-named body heading, silently double-inserting a section (+80 lines where +42 expected)**. Fix: match `^## X$` against `split('\n')` lines and take the **LAST** occurrence; guard idempotency on the section heading you add, never on the anchor; scope `sources:` list appends to `s.split('---\n',2)[1]`. Pre-commit hooks do NOT catch it.
+>
+> 📖 See `references/archive-postcommit-rerun-clobber.md` — **run `archive_triage.py` exactly ONCE, immediately before `git add`; a "verification" re-run after the commit collapses the dated JSON (42 deletions, only `archived_at`/`updated` added) even with the `171e037c` merge fix.** Verify by reading the committed file, never by re-invoking. Recovery: `git checkout --` the dated file + index.
+>
 > 📖 See `references/dreaming-commit-scope-guard.md` for the commit-scope guard against sibling/cron artifacts being swept into a dreaming commit (validated 2026-08-22, commit `2ead23f7`).
 >
 > 📖 See `references/dreaming-filesystem-scan.md` for the saturation-scenario workflow — prior triage consolidation, depth checks on prior takes, source field normalization, yield tables.
