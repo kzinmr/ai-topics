@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "run_id": "20261224T101040Z",
+  "triaged_at": "2026-12-24T10:15:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "total_messages": 3,
+  "summary": {
+    "critical": 2,
+    "high": 0,
+    "low": 1
+  },
+  "classifications": [
+    {
+      "message_id": "<20261224040253.3.c456fd122a2ba1b0@mg-d1.substack.com>",
+      "subject": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
+      "date": "2026-12-24",
+      "source_label": "uid=1031",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes-agentic-ux-beyond-chat.md",
+      "importance": "critical",
+      "relevance": "Directly on-topic: agentic UX design paradigm. Author Hugo Bowne-Anderson is a tracked entity (wiki/entities/hugo-bowne-anderson.md), co-branded with intellectronica (Roi Ben Ishay). Core LLM Agent interaction-design content.",
+      "suggested_pages": [
+        "concepts/agentic-ux-beyond-chat (new)",
+        "concepts/agentic-scaffolding (update)",
+        "concepts/agentic-knowledge-work (update)",
+        "entities/hugo-bowne-anderson (update)"
+      ],
+      "canonical_url": "https://open.substack.com/pub/hugobowne/p/attention-surfaces-not-decision-inboxes",
+      "note": "URLs in digest are tokenized Substack redirects; downstream ingest should resolve via canonical open.substack.com link."
+    },
+    {
+      "message_id": "<20261223.190757.105b5b4a@mta18>",
+      "subject": "Anthropic has a shadow company of AI agents. Even insiders struggle to understand it",
+      "date": "2026-12-23",
+      "source_label": "uid=1030",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-23-anthropic-has-a-shadow-company-of-ai-agents-even-insiders-struggle-to-understand.md",
+      "importance": "critical",
+      "relevance": "Anthropic internal multi-agent organization ('shadow company of AI agents') — core agent-organization / autonomy topic. Directly relevant to entities/anthropic and internal agent fleet governance.",
+      "suggested_pages": [
+        "entities/anthropic (update)",
+        "concepts/anthropic-shadow-company (new, candidate)",
+        "concepts/shadow-ai-governance (cross-reference)",
+        "concepts/agentic-scaffolding (update)"
+      ],
+      "canonical_url": null,
+      "note": "All links are beehiiv click-tracker redirects; downstream ingest must resolve through redirect to get the true article URL."
+    },
+    {
+      "message_id": "<20261223140311.3.a45b8361e5a75c93@mg-d0.substack.com>",
+      "subject": "Congress Is Sleepwalking Into War With China",
+      "date": "2026-12-23",
+      "source_label": "uid=1029",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-23-congress-is-sleepwalking-into-war-with-china.md",
+      "importance": "low",
+      "relevance": "SemiAnalysis (tracked: entities/semianalysis.md) publication, but the headline is geopolitical (US-China chip war). Only ingest if the piece contains substantive AI-infrastructure/semiconductor supply-chain analysis relevant to wiki. Authors listed: Daniel Nishball, Chaim Eisenberg.",
+      "suggested_pages": [
+        "entities/semianalysis (update, only if infra substance found)"
+      ],
+      "canonical_url": "https://open.substack.com/pub/semianalysis/p/congress-is-sleepwalking-into-war",
+      "note": "Geopolitics-heavy title; downstream ingest should verify AI-infra content density before creating pages. Skip if purely policy commentary."
+    }
+  ]
+}
