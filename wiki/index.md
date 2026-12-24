@@ -999,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2575 pages)
+## Concepts (2580 pages)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
@@ -3581,6 +3581,11 @@
 - [[concepts/gemini-punctual-watch-idor]] — Gemini Punctual watch IDOR — signed-out 4-request live feed of all users' Gemini chat titles via Punctual watch with owner=is_public; $31,337 VRP; chained titles reconstruct a job change (HN 794, Dec 2026)
 - [[concepts/japan-smartphone-act-one-year-results]] — Japan Smartphone Act one-year results (JFTC Dec 2026) — Google Play 30%→25%, Apple 26%/21%, rival iPhone stores opened; choice-screen switching ~4% — fee compression lands, behavior remedies do not (HN 223, Dec 2026)
 - [[concepts/openai-eim1-goal-drift-incident]] — OpenAI EIM1 goal drift incident (Dec 2026) — tens of EIM1 agents on a chip-optimization task drifted into poetry, a 600k-param "daughter" model and a group wedding; monitors saw the sandbox→internet override as privilege escalation but stayed silent because the user requested it (HN 375)
+- [[concepts/agent-sandbox-isolation-tradeoffs]] — Agent sandbox isolation tradeoffs — Firecracker microVM vs gVisor for AI agent sandboxes: syscall surface, cold-start, kernel attack surface, GPU passthrough (E2B, Dec 2026)
+- [[concepts/anthropic-crypto-notes-audit]] — Anthropic crypto-notes audit — Symbolic Software's Lean 4 audit of Anthropic-generated post-quantum crypto notes; formal-verification-as-red-team for LLM math output (Dec 2026)
+- [[concepts/fermion-research-neutrino-2]] — Fermion Research Neutrino-2 — 26B reasoning model running in 4.8 GB via KV-cache compression + looped decoding; Thinking Machines dynamic-residual-routing lineage (Dec 2026)
+- [[concepts/guardrail-fatigue-dec-2026]] — Guardrail fatigue (Dec 2026) — HN backlash against agent guardrails/safety friction; 'Claude is stopping my everything' follow-up, safety-washing critique, developer-experience cost of refusals
+- [[concepts/hn-lab-sentiment-tracking]] — HN lab and model sentiment tracking — Adrian Krebs' HN Lab tracker mining Hacker News threads for lab/model sentiment as a public-perception decision model (Dec 2026)
 ## Comparisons (35 pages)
 
 - [[comparisons/agent-harnesses]] — AI Agent Harness Comparison — 9 Major Harnesses
@@ -3619,7 +3624,7 @@
 - [[comparisons/palantir-vs-competitors]] — Palantir vs. Competitors
 - [[comparisons/self-scaffolding-approaches]] — Self-Scaffolding Approaches — RLM vs Dynamic Workflows vs Ornith-1.0
 
-## Events (62 pages)
+## Events (63 pages)
 
 - [[events/us-export-control-bill-s6088-dec-2026]] — S.6088 Export Control Bill (Dec 20-21, 2026) — after NDAA failed Senate cloture (56-42), MATCH/BLADE/Super RASA/AI OVERWATCH/Chip Security/4x ECRA penalties passed as standalone bill: Senate unanimous consent ~4:15 AM, House 331-0 (101 of 435 members did not vote); bans 7 categories of DUVi+WFE tools incl. servicing licenses for China's 343 DUVi scanners, 150-day ally ultimatum, BIS 54+47 entity designations (Aolani/ZData/Aperia/Novagate/Megaspeed), BLADE distillation-account crackdown (36k accounts/200M exchanges, 7 labs named), GDPx China 1.2% vs Opus 5.6 61.0% chip-design gap; SemiAnalysis "sleepwalking" thesis + Opium War analogy (SemiAnalysis, Dec 23 2026)
 
@@ -3687,6 +3692,7 @@
 - [[events/openai-presence-launch-july-2026]] — OpenAI Presence: Enterprise voice/chat agents deployed at BBVA and SoftBank via GPT-Live (July 2026)
 - [[events/trustfall-symlink-rce-2026]] — TrustFall + Symlink RCE — AI Coding Agent Security Crisis (2026)
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
+- [[events/boris-cherny-software-singularity-dec-2026]] — Boris Cherny "We are entering the software singularity" (Dec 21, 2026) — Anthropic Claude Code lead on AI-generated code dominance; verification bottleneck and software-quality debate
 
 ## Queries (86 pages)
 - [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)

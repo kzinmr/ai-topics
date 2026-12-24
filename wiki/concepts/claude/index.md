@@ -57,6 +57,7 @@ Hub page for [[entities/anthropic|Anthropic]]'s Claude model family. All model-s
 - [[concepts/claude/tokenizer-47]] — Claude 4.7 tokenizer changes.
 - [[concepts/anthropic/agent-sdk-sre-patterns]] — Claude Agent SDK SRE patterns.
 - [[concepts/claude/designing-loops-with-fable-5]] — Fable 5 loop design patterns (Lance Martin).
+- [[concepts/claude/structured-output-rollback-dec-2026]] — Claude 5.6 structured-output rollback & failure billing — guaranteed JSON output removed, constrained-decoding regressions, disputed failed-turn billing (Dec 2026).
 
 ## See Also
 

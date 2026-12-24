@@ -1,3 +1,37 @@
+# Wiki Log
+
+_Log of all wiki changes. Newest entries at top._
+
+
+
+
+## [2026-12-24] watchdog | auto-fix — log header repair, tag one-off cleanup, lost-commit page recovery
+
+Daily watchdog (context from pipeline-watchdog report 2026-12-24_12-00-44.md).
+
+### Auto-fixed
+- **log.md header re-burial** — `# Wiki Log` had been buried to line 32 by sibling prepends. Ran `fix_log_header_burial.py` → header at line 1, 320 entries preserved, 1 H1.
+- **Tag taxonomy (10 one-off non-SCHEMA tags deleted, 5 files)** — `constant-time` (anthropic-crypto-notes-audit), `over-refusal` (guardrail-fatigue-dec-2026), `gvisor` (agent-sandbox-isolation-tradeoffs), `model-compression` (fermion-research-neutrino-2), and 6 from hn-lab-sentiment-tracking (`hn-lab-sentiment-tracking`, `sentiment-analysis`, `community-sentiment`, `llm-judge`, `measurement`, `agent-identity-and-reputation`). All count==1 per tag_audit; `tag_audit.py` now reports **0 non-SCHEMA tags**, 0 composite tags.
+- **Lost-commit recovery: 7 wiki pages were untracked in git** (created 2026-12-24 by an upstream job that never committed them) and none were indexed or logged. Committed the pages + their 12 referenced raw articles, and registered them:
+  - 5 top-level concepts appended to the Concepts section of index.md (2575 → 2580) — batch-append at the section boundary because the f/g/h region of that section has drifted far from alphabetical order (observed gap: gemini-punctual-watch-idor → japan-smartphone-act).
+  - 1 event (boris-cherny-software-singularity-dec-2026) added to Events (62 → 63).
+  - 1 nested page (`concepts/claude/structured-output-rollback-dec-2026`) registered in its hub `concepts/claude/index.md` Features & Tools list — nested pages are served by hub indexes, not main index.md.
+  - No duplicate entries created: pre-checked each slug against index.md and the opposite namespace before inserting.
+
+### Verified clean (no action)
+- index.md: pipe-prefix / double-pipe / triple-bracket / quad-bracket / line-number corruption all 0; `validate_index.py` exit 0 (3788 lines); all 5 section header counts match actual entry counts.
+- L2 pages: 0 `|- ` / `||- ` pipe-prefix bullets in entities+concepts; 0 empty wikilinks (`-  — `); 0 pages missing frontmatter.
+
+### Pipeline alert triage
+- **`blog` chain broken: ingest_ok_but_triage_failed — REAL, one-off 503, DEFERRED to next scheduled run.** blog-triage (58c2f4a7e1bd, 10:29 UTC) and blog-wiki-ingest (9a7d1e3c4b20, 10:42 UTC) both died with `RuntimeError: HTTP 503: Local LLM server is busy`; `blog_ingest/triage_latest.json` is still run 20261223T100017Z. Classified NEEDS-HUMAN rather than replayed by hand because the 12:00 pipeline-watchdog alert has not yet self-cleared (unlike the 12-02/12-09 self-recovery false positives) — see "one-off terminal 503 = report-only" in watchdog-session-2026-11-13-pipeline-alert-triage.md. blog-ingest itself succeeded (66 new, 15 saved, 5 unsaved; 3 of the 5 unsaved already recovered upstream this morning).
+- **wiki_graph_analysis age 146h — expected, no action.** The job is a Friday-cadence weekly (last ran 2026-12-18); the 2026-12-18 report adjudicated 0 genuine orphans/duplicate forks and 0 tag violations.
+- **`llm-wiki` skill missing — known name-collision shadowing**, not an absence.
+
+### Notes
+- Repo root carries untracked scratch files from other jobs (`README_mn.md`, `anom*.md/json`, `brave.html`, …); deliberately excluded via scope-staging of explicit paths only (no `git add -A`).
+
+---
+
 ## [2026-12-24] newsletter-wiki-ingest | run 20261224T101040Z
 
 Processed the newsletter-triage checkpoint for run 20261224T101040Z (the triage markdown wrapper failed JSON parsing downstream; the pipeline checkpoint `triage_latest.json` was valid and used directly). 58 triage decisions: 3 take / 21 reference / 34 skip. All three takes independently re-verified against the wiki (grep: "attention surface", "decision inbox", "S.6088" all zero hits outside raw/) before editing.
@@ -29,10 +63,7 @@ Skipped (off-domain / paywalled):
 - WSJ "Clint Eastwood Dies at 96" (daringfireball relay) - 401 paywall + celebrity obit, off-domain.
 - construction-physics "Is Technological Stagnation Behind Construction's Poor Productivity?" - off-domain (construction productivity); AI only mentioned as research tooling. Left to blog-triage archival.
 
-# Wiki Log
-
-_Log of all wiki changes. Newest entries at top._
-
+---
 
 ## [2026-12-23] ingest | x-accounts-scan: zerolang formal-verification pivot (main); Antigravity Claude-Code migration; gemini demolab skills; 2 log-only
 
