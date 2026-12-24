@@ -287,7 +287,7 @@ curl -sL "<url>" -o /tmp/x.html && wc -c /tmp/x.html   # then read the HTML
 - Full-size HTML, article text visibly present in the markup → **recover**: hand-write the raw and patch the checkpoints. For Willison beats the text lives in `<div class="beat-content">`, `<span class="beat-commit">`, and `<div class="beat-note blogmark-body">`.
 - Body is an empty `<div id="root">` / `__NEXT_DATA__` shell → genuinely unscrapeable, leave it.
 
-Hand-written raw must match a sibling raw's frontmatter exactly (`title`, `url`, `fetched_at`, `source`, `tags: [blog, raw]`) with a plausible 8-hex filename suffix, then be appended to `saved_articles` (with `raw_path`) in BOTH `cron/data/blog_ingest/latest.json` and the run archive, removed from `unsaved_articles`, and recorded in `supplemental.extra_saved`.
+Hand-written raw must match a sibling raw's frontmatter exactly (`title`, `url`, `fetched_at`, `source`, `tags: [blog, raw]`) with a plausible 8-hex filename suffix — compute that suffix as `hashlib.md5(url.encode()).hexdigest()[:8]`, NEVER guess it by hand (a wrong suffix breaks dedup and forces a `mv`; see `blogwatcher` skill's "Recovering unsaved_articles" hash rule), then be appended to `saved_articles` (with `raw_path`) in BOTH `cron/data/blog_ingest/latest.json` and the run archive, removed from `unsaved_articles`, and recorded in `supplemental.extra_saved`.
 
 **Also write the daily scan report in the same commit batch.** After recovering, `write_file` a `~/ai-topics/inbox/rss-scans/daily-scan-YYYY-MM-DD.md` (per-blog grouped list of all fetched articles, top-story note, recovered/leave-alone notes), then `git add inbox/rss-scans/ && git commit && git push` as a second commit. This is a standing expectation of the blog-ingest cron, not optional.
 

@@ -43,3 +43,10 @@ Newsletter: "The Stage and the Factory Floor" by Manu Sharma
 
 - Any newsletter hosted on beehiiv platform (check `link.mail.beehiiv.com` in URLs)
 - Common in: AI news roundups, tech opinion newsletters, creator economy newsletters
+
+## Related
+
+- **Subject-only classification gate:** if the unresolvable beehiiv digest is a single-essay piece
+  whose SUBJECT is core-scope, do NOT mark `critical` from the headline — classify `high` with
+  `downstream: "process-after-url-resolution"` and an explicit anti-fabrication note. See
+  `references/newsletter-triage-subject-only-antifabrication.md`.

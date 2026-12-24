@@ -120,6 +120,25 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   session had already done most of this run's ingestion, which only became
   visible by grepping before writing). If detailed content exists, skip
   creation, cross-link only, and say so in the report.
+- **GitHub repo RENAME / repo-identity check before create-vs-update (VERIFIED 2026-12-23,
+  vercel-labs zerolang)**: a scan post whose `external_urls` is a GitHub repo can LOOK like a
+  brand-new project yet actually be an EXISTING wiki entity under a renamed repo — the "new
+  release" framing is then wrong AND creating a page would mint a duplicate. The tell that it
+  is the SAME project is an **invariant identifier across the rename**: constant homepage
+  domain and/or unchanged binary/CLI name. 2026-12-23: scan linked
+  `github.com/vercel-labs/zerolang` described as "The toolchain for agent-written machine code",
+  but the wiki already had `entities/zero-language.md` (built May 2026 from `github.com/vercel-labs/zero`
+  + `zerolang.ai`). The shared `zerolang.ai` homepage + the `zero` binary name proved it was one
+  project, so the correct action was to UPDATE `zero-language.md` with the Dec-2026 pivot — not
+  create `zerolang.md` and not call it a new launch. When in doubt, scrape the README and check
+  its description/identity against the existing page before deciding. Grep BOTH the slug AND the
+  homepage domain, not just the repo path.
+- **Never invent an unverified handle when quoting a reply chain (VERIFIED 2026-12-23)**: when
+  folding a reply into an X Activity Log bullet, name ONLY the handles you actually saw in the
+  fetched `referenced_tweets`/parent JSON. This run a bullet said the pingpong reply was "reply
+  to @bradgessler-adjacent discussion" — a handle that was never verified from any fetched tweet
+  and had to be deleted before commit. If you fetched the parent but only read its text (not the
+  author handle), say "(root tweet)" rather than guessing who it replied to.
 - When resuming after a context compaction, re-verify state with grep/`git show
   --stat` before redoing work — commit messages and stat output tell you exactly
   what's already ingested.
@@ -270,6 +289,39 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
 - When a single prolific tracked account (the Willison pattern) contributes 3-4 scan posts in a run spanning genuinely different classes — a tooling video, a re-share of an already-ingested blog post, a charity/fundraiser promo, a conference CFP deadline — do NOT create a page per post and do NOT skip the off-topic ones entirely. Write ONE `## X Activity Log (<Mon> <Year>)` section (create it if absent, above any prior month's log) carrying every post, tagged inline: substantive-but-no-page items get a cross-link to the existing page they belong on (e.g. sqlite-utils migrations video → link the sqlite-utils 4.0 migrate framework in Major Works); pure logistics/charity/CFP items get `(logged only; no new page)`. Completeness of the person's activity timeline is the goal; the AI-relevance filter applies to PAGES, not to LOG bullets.
 - **A re-share of a post already ingested earlier the same run/day** (e.g. Willison's datasette-llama-server Qwen-local-model tweet re-sharing his Day-9 blog post already in Recent Notes) is an AMPLIFICATION, not a new ingest: one dated bullet noting it's the X amplification of the existing entry, plus any framing delta (his tweet said "custom JS dashboards" vs blog "custom dashboard via Datasette Apps" — worth a parenthetical only if it adds a fact). Do not re-write the substantive entry.
 - **A video link whose payload duplicates an already-covered product** (the 2nd Qwen/Datasette video, YouTube 429 on the scan's unwound_url) → log-only; do not chase the transcript just because the first video in the series was transcribed. The product facts are already on file from the blog ingest.
+
+## Recurring support-reply / support-routing pattern from a vendor founder = one dated log line, NOT a page
+
+- Distinguish TWO shapes of a tracked founder's support reply (the "Support-reply link-drops" section above covers only the FIRST):
+  1. The reply ENCODES a durable product fact (a new build shipped, a feature works a specific way) → fold ONE dated section on the founder's entity page + a Recent bullet on the product concept page.
+  2. The reply merely ROUTES support traffic to a canonical location — "can you make a GitHub issue at <issues-url>", "file a bug here", "see the docs" — with NO new product fact → do NOT page and do NOT write a dated section. Append ONE dated bullet under the founder's `## X/Twitter Activity` style block as a **recurring support-handling pattern** ("routes bug reports to the public issue tracker"), with the tweet link. Verified 2026-12-19 (@danielhanchen → `github.com/unslothai/unsloth/issues`). The value is the pattern (where the founder sends bugs), not the URL.
+
+## Aphorism / quote-tweet whose only external link is a non-payload domain = log-only, cross-link the existing theme
+
+- When a tracked person's post is an aphorism or assertion and the lone `external_urls` entry is a filler domain with no content (the classic `https://example.com` — "Example Domain … for use in documentation examples"), there is NO article to ingest. Do NOT scrape, do NOT create a page or raw file.
+- Instead check whether the SAYING restates a theme the person's entity page ALREADY documents (Lopopolo's "software is vastly underspecified" was already a Core Idea), then add ONE dated bullet to the person's `## X Activity Log (<Mon> <Year>)` section (create it if absent) quoting the line verbatim + a `[[#Core Ideas|...]]` in-page anchor to the existing theme. Verified 2026-12-19 (@_lopopolo). The `links[].description` saying "This domain is for use in documentation examples" is the tell that there's no payload.
+
+## Author's own re-share of a tracked concept = reinforce existing section, don't mint
+
+- When the scan post is a tracked PERSON promoting/amplifying a concept the wiki already documents (MacIver sharing his own topology-by-example leaderboard), prefer a dated sub-section INSIDE the existing concept page over a new page or a new event. Capture the person's verbatim framing only if it adds a dimension; if it merely repeats an angle already quoted (here the SETI@home leaderboard-gamification quote was already on file), label the addition "reinforces X rather than a new fact" and keep it to one paragraph. Verified 2026-12-19.
+
+## Official vendor DOCS page shared as a practitioner's "prompt intervention" = enrich the model concept page + a dated bullet on the practitioner's page (verified 2026-12-22)
+
+- Shape: a tracked practitioner (@eugeneyan) replies to a complainer (@MatthewBerman, "model is too cautious") by linking an **official first-party docs page** — here `platform.claude.com/docs/.../prompting-claude-opus-5-6#unnecessary-check-ins`. The payload is a section of Anthropic's OWN prompting guide offering a *prompt pattern* to fix the named behaviour, not a third-party article.
+- Routing: this is NOT a thin link-drop to skip, but it is also NOT a standalone page/raw-of-record for a new topic. Write ONE raw file for the docs page (scrape it — see scrape-class note below), then:
+  1. Add a dated `## Official prompting guide (<vendor>, <Mon> <Year>)` section to the model's concept page (`concepts/claude/opus-5-6.md`), naming the specific section the practitioner foregrounded (here "unnecessary check-ins") and tying it to any existing practitioner observation on the same page (Claire's "rewrote 27 courses without checking in" was the flip side of the same over/under-check-in behaviour). Add the raw path to `sources:`.
+  2. Add ONE dated `## Recent X activity` bullet on the practitioner's entity page (`entities/eugene-yan.md`) capturing that THEY pointed the complainer at the official doc — the *framing* ("prompt intervention" vs the model's default effort-level tuning) is the person-attributable insight.
+  3. If the complainer (@MatthewBerman) has no entity page, mention them in **plain prose**, do NOT mint a `[[entities/...]]` wikilink (watchdog-orphan trap, see "Co-presenter with no entity page" rule).
+- This is a distinct class from "Vendor-DevRel claims that contradict an independent reviewer" (no contradiction here — the practitioner *endorses* the vendor doc) and from "author-run product funnel" (the person didn't write the doc). The durable value is (a) the official doc's existence + its specific section, and (b) which practitioner surfaced it for which complaint.
+
+## Scrape-class: `platform.claude.com` docs pages are server-rendered (plain urllib scrape works)
+
+- `platform.claude.com/docs/...` returns the FULL body server-side. A bare
+  `python3` `urllib.request` fetch with a `Mozilla/5.0` UA (no URL inside the UA string,
+  per the tirith note) + `<script|style>` strip + regex tag-strip recovers the complete
+  prompting-guide content (nav + every section incl. the `#anchor` target) in one fetch,
+  ~26 KB clean text. No browser tool, no `__NEXT_DATA__` digging (that's HF-blog-only).
+  Same server-rendered class as insurance-study / vendor-marketing pages above.
 
 ## Budget-limited runs: `accounts_skipped_budget` is not an error — report it, don't fix it
 
@@ -446,6 +498,23 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   the new open clone should be positioned against the page's existing "no moat" debate and
   the prior openjev/Kev clone sections.
 
+## Maven Lightning Lesson / course page already cited by the person = enrich the existing reference, don't mint a new page (verified 2026-12-17)
+
+- A scan post promoting a **Maven Lightning Lesson or course** the person's entity page ALREADY links (2026-12-17: @hugobowne's "10 Things People Building Agentic Organizations Told Me" — `entities/hugo-bowne-anderson.md` already named that exact Maven lesson inside its Nov-25 agentic-org section) is a **delivery/update event, not a new topic**. Do NOT create `events/…` or a new concept page. Add ONE dated blockquote `> **Update (Mon DD, 2026)**: …` INSIDE the existing section that already cites the lesson, capturing the co-presenter + the author's own pitch framing, and link the Maven page once.
+- **Co-presenter with no entity page yet → plain text, not a wikilink.** The lesson was co-delivered by @intellectronica, who has NO `entities/` page; a `[[entities/intellectronica|…]]` would commit cleanly (hooks don't validate wikilinks) then be flagged by the watchdog. Write the name + handle in prose until a second signal justifies a page. Same rule for any `[[entities/x]]` you're tempted to mint for a one-mention collaborator — `ls entities/ | grep -i` first, fall back to prose.
+- **Same URL promoted by MULTIPLE posts over several days = ONE page section, not N.** 2026-12-17: @softwaredoug posted the SAME Maven lesson (`maven.com/p/ddd7b7/build-search-that-learns-from-your-agents`) three times (Dec 14 "last talk of the year", Dec 16 "reminder tomorrow", Dec 17 "see you in an hour"), each a promo for @dtaivpp's session. Fold all three into ONE `## Maven Lightning Lessons (Dec 2026)` section on the PROMOTER's page (Turnbull), naming the actual instructor (Dylan Patel, who has `entities/dylan-patel.md`) and quoting the lesson pitch once. The promo count is itself the signal (he was hammering it), not three log lines. Dedupe by `external_urls` BEFORE deciding page count — see "Thread folding" below.
+
+## Author-run product: a multi-feature launch burst from one tool → sections on the PRODUCT page + activity log on the AUTHOR page (2026-12-17)
+
+- When one tracked author ships several features of their OWN product in a run (2026-12-17 @iannuttall: SEO Skill added a hidden-prompt-injection crawler, a free SEOFOMO page-examples library, and a public results page), the durable content belongs as **dated `##` sections on the PRODUCT's entity page** (`entities/seo-skill.md`), and the author's page (`entities/ian-nuttall.md`) gets only an activity bullet or is left to cross-link. This is the product-page-of-record split from "Author-run product funnel" — product facts age well, promo framing does not.
+- **A security detector bolted onto a promotional tool is itself the insight** — call it out explicitly ("category-blurring: a *promotional* SEO tool adding a *security* detector"). Nuttall's crawler now flags prompt injection in `llms.txt`/hidden text used to make AI assistants recommend a site; that is the `llms.txt`-as-attack-surface governance question, cross-link `concepts/prompt-injection`. When a scan post sits at a category boundary, the boundary crossing is the wiki-worthy fact, more than the feature list.
+- Record a feature's position in the product's existing agent LOOP (reverse-engineer → study page examples → generate → lint) rather than as an isolated capability — it lets a future run extend the same pipeline map instead of re-deriving it.
+- **`.dev`/`.app` link URLs (seoskill.dev, linear.app, maven.com is fine) trip the tirith `lookalike_tld` scan and stay pending_approval in cron** — a chained multi-URL `curl` health check aborting whole-command. Don't fight it: the scan output's `links[].description` already carries the title + a 1–2 sentence summary, which is enough to write the dated section without scraping. Verify a `.dev`/`.app` page only with a single-domain curl when genuinely needed.
+
+## Batch `updated:` bump across touched pages in one cron-safe call (verified 2026-12-17)
+
+- After patching several entity pages, bump every touched page's frontmatter `updated:` to the run date in ONE terminal call — `for f in seo-skill hugo-bowne-anderson karri-saarinen doug-turnbull-speaking; do sed -i 's/^updated: .*/updated: 2026-12-17/' entities/$f.md; done` — then `grep -n updated:` to confirm. Cheaper than one `patch` tool call per file, and `^updated:` is anchored to the frontmatter line so it won't touch an `updated:` in body prose. (This is the mechanical-edit case where `terminal` heredoc/loop beats per-file patches; `execute_code` is blocked in cron.)
+
 ## Thread folding
 
 - Several tweets from one thread promoting a single announcement (e.g. Tomaarsen's
@@ -499,6 +568,7 @@ dedups and attaches link metadata; wiki ingestion is the agent's job.
   (2) if no successor is verifiable, comment the entry out or leave it and report it as a
   permanent skip. Do NOT silently drop entries. Confirmed 2026-11-11: `@willccbb` (Will Brown)
   dead → replaced with verified-resolvable `@willcarnes` (id 46984246).
+- **Comment-out (no successor) mechanics, verified 2026-12-19 (`@realmcore_` / Akira / Random Labs)**: prefix every line of the entry with `# ` and append a `#   status: DEAD HANDLE — confirmed <date> via /2/users/by/username (Could not find user); no verifiable successor; commented out pending replacement` line. The active tracked count then DROPS (84→83) — report that delta in the Discord report and the log entry (the `tracked_accounts: 84` figure in later summaries is the yaml-entry count INCLUDING the commented line, so it stays 84 while the *scannable* count is 83). Validate after editing: `python3 -c "import yaml; d=yaml.safe_load(open('config/feeds/x-accounts.yaml')); print(len([a for a in d.get('accounts', d) if isinstance(a,dict) and a.get('handle')]))"` → expect 83.
 
 ## YouTube-link posts when transcripts/subtitles are blocked
 

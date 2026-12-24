@@ -2,6 +2,7 @@
 
 ## Outcome
 7 non-SCHEMA tags → 0. Commit `367240b4`, pre-commit tag validator passed WITHOUT `--no-verify`.
+(2026-12-21 re-confirmed: a fully clean audit run should ALSO commit its log entry without `--no-verify` — the cron prompt's `--no-verify` instruction applies only when normalization actually changed tags. See `tag-audit-independent-scan-and-clean-commit-2026-12-21.md`.)
 
 ## Violations and fixes
 - **Mapped (2x multi-use)**: `wealth-distribution`→`wealth-concentration`, `roi`→`business-model`, `ai-cost`→`cost`, `token-billing`→`token-economics` (every canonical target verified present in SCHEMA.md first with word-boundary grep).

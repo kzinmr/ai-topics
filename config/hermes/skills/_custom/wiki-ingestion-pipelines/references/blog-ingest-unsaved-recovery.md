@@ -4,9 +4,10 @@ The `blog-ingest` cron runs a `no_agent` script (`blog_ingest.py`) that emits a
 checkpoint with `saved_articles[]` and `unsaved_articles[]`. When the agent stage
 fires, the job is to salvage what the script couldn't save. Procedure verified
 2026-11-05 (3 OpenAI News + 1 Simon Willison recovered out of 5 unsaved), again
-2026-11-09 (1 Simon Willison `hn-*` comment beat recovered out of 5 unsaved), and
+2026-11-09 (1 Simon Willison `hn-*` comment beat recovered out of 5 unsaved),
 2026-11-18 (all 3 OpenAI News recovered via RSS fallback; see scan-report section
-below for the agent-side deliverable checklist).
+below for the agent-side deliverable checklist), and 2026-12-22 (1 Simon Willison
+Datasette-Advent `entry entryPage` link-beat recovered; see Simon Willison section).
 
 ## Cron-mode tooling constraints (READ FIRST — this is the #1 time sink)
 
@@ -24,6 +25,11 @@ Canonical workaround that always works:
    reads the temp file, prints/writes the cleaned article).
 3. `terminal` → `python3 /tmp/<name>.py` to run it.
 This three-step file-based path is the only reliable way to parse scraped HTML here.
+- **`/tmp/<name>.py` sibling-clobber warning**: `write_file` to a generic `/tmp/` path may
+  emit `was modified by sibling subagent ... but this agent never read it`. The write still
+  succeeds and is correct when you authored it this turn, but to avoid ambiguity use a
+  pipeline-unique name: `/tmp/blog_ingest_recover_<runid>.py`. Do not blind-run a `/tmp`
+  script you did not just author — re-`read_file` it first.
 
 ## Simon Willison `hn-*` / comment beats (script drops these)
 
@@ -41,6 +47,18 @@ fallback (not `<article>`):
   which is noise you must not persist.
 - Drop the `Sponsored by: …` line.
 - Body is short (a single comment paragraph) — that's expected, not a failed scrape.
+
+**Simon Willison link-beats / Datasette-Advent-style posts (validated 2026-12-22)**:
+The `<article>` selector ALSO fails on the `entry entryPage` link-blog format (e.g.
+`datasette-files` Datasette Advent Day 21). The `entry-content` → `blog-entry` →
+`main` → `body` fallback chain above is too greedy — the `main`/`body` branch returns
+the nav header ("Simon Willison's Weblog / Newsletter") as the body and DROPS the real
+paragraph. The correct container for these link-beats is `<div class="entry entryPage">`.
+Selector order that works on all known SW formats: `entry-content` → `entry entryPage`
+→ `article` → `main` → `body`. After extraction, cut at the first of `Recent articles`
+/ `Sponsored by` / `Sign up for the newsletter`, and strip the trailing `<div` remnant.
+These link-beats ARE worth persisting (short plugin/tool intros, Datasette Lite / GitHub
+links, AI-adjacent) even when <5 lines — do not skip them as noise.
 
 ## Site-specific recovery selectors (validated 2026-12-07)
 
@@ -132,6 +150,15 @@ During blog-ingest the repo tree typically carries ~30 untracked raw files
   (would sweep unrelated files into your commit).
 - Commit message: `wiki: blog-ingest <date> recovered N raw articles (...)`.
 - Push. Pre-commit hooks only validate staged content, so scoped adds are safe.
+- **Two-commit pattern (validated 2026-12-22)**: The script-saved raws from the current
+  run typically sit UNTRACKED alongside the agent-recovered file. Commit them in TWO
+  scoped commits rather than one: (1) `git add wiki/raw/articles/<all script-saved files>`
+  → commit `wiki: blog-ingest raws <runid> (...)`; (2) `git add` the recovered file + the
+  scan report → commit `wiki: blog-ingest <date> recovered N raw articles ... + scan report`.
+  This keeps the recovery commit clean and reviewable, and ensures the script-saved raws
+  land even if recovery hits a snag. Never `git add wiki/raw/articles/` wholesale either —
+  the sitemap job (06:00) and other pipelines drop same-day untracked files there too; list
+  your explicit paths.
 
 ## Why skill_manage can't reach blogwatcher this session
 

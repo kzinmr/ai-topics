@@ -20,3 +20,11 @@ Working tree had ~30 untracked junk files at repo root (brave.html, ddg*.html, g
 
 ## 5. Baseline numbers for next run
 index.md 3,734 lines, validate_index exit 0, all 5 corruption counts 0; L2 pipe-prefix 0; empty wikilinks 0; tags 0 violations; hooksPath .githooks; entities 984 / concepts 1918. `wiki_health.py --json` exceeded 60s terminal timeout again — skip it, use the watchdog-healthy-baseline grep checks instead.
+
+## 6. Alias-redirect batch recipe (executed 2026-12-19, weekly rec #1 partial — commit `39101ed53`)
+The 12-18 weekly report's rec #1 (~120 refs) is a mechanical bulk fix the watchdog CAN do — same shape as the dir-hub repoint above, just multi-pair. Recipe that worked (full detail: `watchdog-session-2026-12-19-newsletter503-alias-batch.md`):
+- **Recount refs LIVE before the batch** — report figures overstate (claimed 8–15/pair; live exact-match counts were 3–9).
+- write_file a /tmp script (execute_code blocked in cron), walk `entities/ concepts/ comparisons/ events/ queries/`, skip `raw/ transcripts/ _archive/ log.md log-2026*`, replace exact `[[src]]` and `[[src|` only; assert every canonical target exists first; print residual after.
+- **⚠️ MANDATORY revert**: the walk rewrites `queries/wiki-graph-analysis-weekly-*` report pages, which quote the old slugs as audit data. `git checkout --` those before staging (same family as the log.md bulk-rewrite exclusion).
+- Verified-good mappings (canonical twins all exist): reasoning→reasoning-models, diffusion→diffusion-language-models, agent-harness-comparison→comparisons/agent-harnesses, google-deepmind→deepmind, modal→modal-labs, quantization→model-quantization, agent-security→ai-agent-security, memory-systems→ai-memory-systems.
+

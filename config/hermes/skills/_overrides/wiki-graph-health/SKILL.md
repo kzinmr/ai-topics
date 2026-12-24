@@ -1076,13 +1076,12 @@ The graph analysis typically detects ~1,000 fixable links, but actual runs can f
 
 ## Support Files — full-wiki frontmatter YAML scan (wiki_health.py returns {} on YAML failure → blind spot). Patterns + scoping rule: `references/yaml-frontmatter-corruption-2026-08-15.md`. `llm-wiki` name-collision shadowing + `-2026-11-26-llmwiki-ambiguous-and-fixer-path.md` (fixer path)
 - `scripts/add_updated_dates.py` — Batch-add `updated` date. ⚠️ Inserts into nested FM blocks (revert via git diff); dry-run lies. `references/new-corruption-classes-2026-11-25.md`.
-- `references/cron-mode-pitfalls.md` — Cron-mode `execute_code` blocks, `_index.md` counting in health reports, `str.replace()` anchor swallowing
-- `references/watchdog-healthy-baseline.md` — watchdog baseline: decision flow.
+- `references/cron-mode-pitfalls.md` — cron-mode blocks, `_index.md` counting, `str.replace()` anchor swallowing. Clean runs `cron-health-fix-clean-run-*` refs
 - `scripts/fix_broken_wikilinks.py` — Raw empty-wikilink fixer (KNOWN_MAPPINGS only, NOT fuzzy; verify targets, see Pattern B). Safe: `fix_empty_wikilinks_safe.py` (see Pattern B for location)
 - `scripts/tag_normalization.py` — tag normalization (synonym mapping, body-safe)
 - `scripts/tag_normalization_diff_scan.py` — classify dry-run: violations vs preference rewrites (ref 2026-08-10)
 - `scripts/tag_audit.py` — Tag analysis and auditing (canonical: `~/ai-topics/scripts/tag_audit.py`)
-- `scripts/validate_index.py` — Pre-commit validator: numbers, pipe prefixes, truncation in wiki/index.md (exit 0 clean). · `references/watchdog-autofix-dirhub-barelink-and-report-fp-2026-12-10.md` — watchdog dir-link stub/FP.
+- `scripts/validate_index.py` — Pre-commit validator: numbers, pipe prefixes, truncation in wiki/index.md (exit 0 clean). · refs `cron-health-fix-clean-run-2026-12-{18,19,23}.md` clean baselines; recount headers at orphans=0; transcripts unindexed-by-design.
 - `references/wiki-health-script-optimization.md` wiki_health.py perf · `references/json-output-processing.md` · `references/raw-article-coverage-audit.md` · `references/bare-wikilink-batch-fix.md` scan→map→regex · `references/broken-wikilink-repair.md` · `references/index-corruption-recovery.md` · `references/wiki-file-move.md` · `references/wiki-bulk-link-fix.md` · `references/wiki-works-source-linking.md` · `references/wiki-page-splitting.md` · `references/wiki-entity-dedup.md` · `references/watchdog-session-2026-10-24.md` — no-frontmatter hot-post pages; run no-FM scan + recount when cleancode-block-stripped link scanner
 See `references/log-prepend-header-burial-and-cron-tool-blocks-2026-11-02.md` (**READ BEFORE ANY log.md PREPEND** — buried-header bug; fixer LAST — restores buried H1, remove mid-file dup H1 by patch; sibling preps re-bury: `references/log-prepend-rereburial-end-of-run-repair-2026-11-13.md`), `references/duplicate-log-entry-recovery.md`, `references/log-prepend-and-header-fix-recipe-2026-11-06.md`, `references/log-entry-level-normalization-and-dirty-tree-commit-2026-11-22.md` (`# [`→`## [` fix; dirty-tree ⇒ skip pull, scope-stage, push). **HEADER-BURIAL (2026-11-14, refined 12-06): fixer LAST — AFTER your own prepend, else re-buried: `references/log-header-burial-fix-sequencing-2026-12-06.md`.** `references/watchdog-session-2026-11-16.md` — cron prepend recipe, clean-run baseline.
 - `references/entity-concept-cross-reference.md` — entity/concept dup resolution: redirect stubs, cross-link comparable pairs
@@ -1096,7 +1095,7 @@ See `references/log-prepend-header-burial-and-cron-tool-blocks-2026-11-02.md` (*
 - `references/tag-audit-session-2026-08-17.md` — stale-chain fix (VALUE non-SCHEMA); bump `updated:` on tag-only patches
 - `references/watchdog-session-2026-09-28.md` — orphan `??` in git ⇒ upstream skipped commit; `training-data`→`datasets`
 - `references/watchdog-session-2026-11-06.md` — cron bulk literal-replace (write_file→python3), 503 cascade triage
-`references/watchdog-session-2026-12-01.md` — orphan query-page registration + inbound-link req; queries header recount; `/tmp` temp-script collision; fixer path. `references/watchdog-session-2026-12-04-clean-run-orphan-registration.md` — baseline, sed anchors, header recount, fixer path, dirty-tree skip-pull
+`references/watchdog-session-2026-12-01.md` — orphan query-page registration + inbound-link req; queries header recount. `references/watchdog-session-2026-12-04-clean-run-orphan-registration.md` · `-12-21.md` ghost-other-ns⇒delete; H1 fix post-prepend · `-12-23-git-only-duplicate-and-h1-reburial.md` git-only phantom dup (`git rm --cached`+disk `rm` BOTH); H1 reorder
 ---
 
 ## Section H: Index.md Corruption Recovery (wiki-index-corruption)
