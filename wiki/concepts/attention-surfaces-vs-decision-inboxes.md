@@ -10,6 +10,7 @@ sources:
   - raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes-agentic-ux-beyond-chat.md
   - raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md
   - https://open.substack.com/pub/hugobowne/p/attention-surfaces-not-decision-inboxes
+  - raw/articles/2026-12-24_hugobowne_attention-surface-prompt-gist.md
 related:
   - concepts/attention-bottleneck
   - concepts/malleable-software
@@ -65,6 +66,14 @@ related:
 
 - The goal is not clearing the queue faster but **shrinking it**: writing down the principle behind each recurring decision extracts you from a loop; as agents improve, which decisions should humans be making at all?
 - The post ships a four-phase agent prompt (silent read-only scan → adaptive interview → build plan → build) to bootstrap a personal attention surface.
+
+## The prompt (shipped alongside the essay, Dec 24 2026)
+
+Bowne-Anderson published the actual bootstrap prompt on a gist ([raw](../raw/articles/2026-12-24_hugobowne_attention-surface-prompt-gist.md)), framed as a one-liner you hand to your agent: *"Want your own? Here's the prompt. Hand it to your agent: it looks at how you already work, interviews you, offers a few different layouts, and builds a first version."* The prompt opens:
+
+> Build me a personal attention surface where my AI agents and apps can send updates, alerts, digests, and items that need my attention, and where I can review what matters, respond or act, and hand work back to an agent. The goal is an owned, low-upkeep surface outside any single chat thread or vendor. Do not start coding right away. Work through the four phases below in order.
+
+The four phases (research footprint read-only → adaptive interview → build/verify/wire → teach it how I work) turn the essay's "agent builds the surface" thesis into a runnable artifact. The engineering defaults it bakes in are the operationalized form of the essay's architecture section: **vendor-decoupling** ("outside any single chat thread or vendor"), **idempotent/deduplicated writes**, **untrusted-content rendering hygiene** (treat stored item bodies as untrusted when agents read them back — a prompt-injection-aware default), and a **plain-file standing-feedback loop** ("next time give me this as a slide / show me this less often") that every writing agent reads, so the surface improves across agents rather than one.
 
 ## See also
 

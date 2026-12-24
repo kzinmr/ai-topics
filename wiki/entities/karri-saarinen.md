@@ -2,7 +2,7 @@
 title: Karri Saarinen
 type: entity
 created: 2026-04-10
-updated: 2026-12-17
+updated: 2026-12-24
 tags:
   - person
   - company
@@ -185,3 +185,19 @@ His posting style is **measured, thoughtful, and design-literate** — he rarely
 ## X Activity Log
 
 - **Linear Documents — external sharing launch** (Dec 17, 2026): "External sharing for @Linear Documents is here, see it live." Demonstrated with his own public document *"Pino: building an email client with stacks over a weekend"* ([link](https://linear.app/kmsaa/document/pino-building-an-email-client-with-stacks-over-a-weekend-a94561433997)). This extends Linear from issue tracking into a **publishable knowledge/doc surface** — the "see it live" framing and use of a personal build-writeup as the demo both signal Linear is positioning Documents as a writing/publishing tool, not just internal notes. Consistent with his "Your Product Needs a Soul" craft thesis and the Nov 3 Coding Sessions push ([events/linear-coding-sessions-launch](../events/linear-coding-sessions-launch.md)).
+
+- **Linear Workbench + Signals launch** (Dec 22, 2026): announced two new products
+  minutes apart in a reply chain under @linear — the clearest marker yet of Linear
+  repositioning from issue tracker to **agent-native shared workspace**. *Workbench*
+  is a single built-in space for projects/documents/code where *"the agents (cloud,
+  local, custom ones)"* live with project/team/customer context, a terminal, a live
+  browser and a review interface ([link](https://linear.app/workbench)). *Signals*
+  is *"our new version of the customer requests"* that intakes customer feedback,
+  turns it into product signals, and *"automatically funneled customers signals to
+  work on every day"* for projects/people/teams ([link](https://linear.app/signals)).
+  His framing root: *"Building a system around the needs, ideas, ways to work on it
+  manually or automatically, and review against team or customer context."* The
+  "cloud, local, custom" trio continues his runtime-agnostic stance from the Nov 3
+  Coding Sessions post. Full detail on [[entities/linear]] §Workbench + Signals;
+  raw: [Workbench](../raw/articles/2026-12-22_linear_workbench-agent-native-workspace.md),
+  [Signals](../raw/articles/2026-12-22_linear_signals-customer-feedback-to-work.md).

@@ -3,7 +3,7 @@ title: Will McGugan
 type: entity
 handle: "@willmcgugan"
 created: 2026-04-10
-updated: 2026-12-01
+updated: 2026-12-24
 tags:
   - person
   - x-account
@@ -172,6 +172,12 @@ Dinkus extends the Textualize product line alongside Ishmael (novel-writing) int
 
 ### Updates (Dec 2026)
 
+- **Performance fix for large docs** (Dec 24, 2026): *"I fixed a performance
+  regression in Dinkus, which caused very large documents to be slow in the Outline
+  view. Now fixed, so you can easily navigate around humungous CHANGELOG files."*
+  Notable because it targets the Outline view specifically — the same navigation
+  surface that matters most for the "single-file shareable artifact" and
+  CHANGELOG-scale documents his tool is aimed at ([dinkus.textualize.io](https://dinkus.textualize.io/)).
 - **v1.14.0 released to the Mac App Store** (Nov 29) — added **multiple panes, full-text search,
   code view, and export to PDF or single-file HTML archive** on top of the distraction-free visual
   editor.

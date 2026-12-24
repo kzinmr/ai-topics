@@ -2,6 +2,22 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-24] ingest | x-accounts-scan: Linear Workbench + Signals, Dinkus perf fix, Hynek svcs, Bowne-Anderson attention-surface prompt
+
+Run 20261224T223027Z (cursor 39→50, 10/83 accounts, 12-req budget, 7 new posts). 1 error (`koylanai`: could not resolve user_id — deferred to a run with spare budget; not chased mid-scan). `source_posts: 0` in summary but 7 linked posts present — trusted `new_posts[]`.
+
+**Pages updated (all existing — enrichment, no new pages, no index count changes):**
+- `entities/linear.md` — **Workbench + Signals (Dec 2026)** section + product-table rows + sources. Two agent-native products announced by Karri Saarinen minutes apart: Workbench = single workspace unifying projects/docs/code with cloud/local/custom agents + terminal/browser/review; Signals = customer-feedback → product-signals auto-funnel to projects/people/teams. `.app` TLD blocked in cron → reconstructed from full tweet text (xurl) + link cards.
+- `entities/karri-saarinen.md` — X Activity Log bullet for the Workbench + Signals launch (continues the Nov-3 Coding Sessions + Dec-17 Documents arc).
+- `entities/will-mcgugan.md` — Dinkus §Updates (Dec 2026): Outline-view performance regression fix for humungous CHANGELOG docs (Dec 24).
+- `entities/hynek-schlawack.md` — added **svcs** to Libraries & Tools table + Dec-24 log bullet: third-party (Sergi Pons Freixes "How I Build APIs 2026") validation of his framework-free DI pkg; his framing ties DI value to a project growing a worker queue / CLI entrypoint.
+- `concepts/attention-surfaces-vs-decision-inboxes.md` — new §The prompt section + raw source: the four-phase bootstrap prompt gist Bowne-Anderson shipped alongside the essay (already ingested today by newsletter-wiki-ingest).
+- `entities/hugo-bowne-anderson.md` — added the bootstrap-prompt gist bullet (reply promotion to @JonhernandezIA + Eleanor Berger).
+
+**Raw articles (3):** `2026-12-22_linear_workbench-agent-native-workspace.md`, `2026-12-22_linear_signals-customer-feedback-to-work.md`, `2026-12-24_hugobowne_attention-surface-prompt-gist.md`.
+
+**Skips:** Hugo's substack essay (Dec 24) already ingested today as the concept page by newsletter-wiki-ingest run `20261224T101040Z` — only cross-linked, not re-written. Hynek's svcs link and the Bowne-Anderson conversation roots (JonhernandezIA "dashboard for human limitations", intellectronica) are third-party/context posts → folded as activity bullets, no standalone pages. `@intellectronica` (Eleanor Berger co-author) already has `entities/eleanor-berger`; JonhernandezIA has no page (plain prose, no wikilink).
+
 ## [2026-12-24] dreaming wiki-ingest | Pattern E saturation + 2 take-enrichments (NVIDIA channel-stuffing, Fireworks open-vs-frontier SII)
 
 Checkpoint `20261224T180037Z`: `total_articles: 0`, `recent_raw_articles: 233` → Pattern E filesystem scan. Duplicate check first: same-day blog-ingest (16:00), newsletter-wiki-ingest (`20261224T101040Z`: S.6088 export-control event, attention-surfaces concept, Hugo Bowne-Anderson), active-crawl, trending-topics, hot-post (21:30 night) and the watchdog auto-fix had already consumed the day's RSS/newsletter pool. Prior `triage_latest.json` (08:09 run `20261223T180016Z`, 9 decisions) confirmed consumed by the 2026-12-23 dreaming-wiki-ingest entry. Decisive never-triaged pool taken from the umbrella `archive_index.json` URL-absence test (3,983 URLs pre-run) over the 15 untracked raw articles.

@@ -2,7 +2,7 @@
 title: "Linear"
 type: entity
 created: 2026-05-08
-updated: 2026-11-03
+updated: 2026-12-24
 tags:
   - company
   - developer-tooling
@@ -17,6 +17,8 @@ sources:
   - raw/articles/2025-xx-how-is-linear-so-fast-technical-breakdown.md
   - raw/articles/linear.app--code-review-should-be-fast--2026-05-28.md
   - raw/articles/linear.app--coding-sessions--2026-11-03.md
+  - raw/articles/2026-12-22_linear_workbench-agent-native-workspace.md
+  - raw/articles/2026-12-22_linear_signals-customer-feedback-to-work.md
 ---
 
 # Linear
@@ -28,7 +30,7 @@ Purpose-built project management and issue tracking tool designed for high-perfo
 | **Type** | Private (VC-backed, Unicorn) |
 | **Founded** | 2019 |
 | **Leadership** | Karri Saarinen (Co-Founder & CEO), Jori Lallo (Co-Founder & CPO), Tuomas Artman (Co-Founder & CTO), Cristina Cordova (COO) |
-| **Key Products** | Linear (issue tracking, sprints, roadmaps), Linear Agent, Linear Asks, **Linear Diffs (May 2026)** |
+| **Key Products** | Linear (issue tracking, sprints, roadmaps), Linear Agent, Linear Asks, **Linear Diffs (May 2026)**, **Coding Sessions (Nov 2026)**, **Workbench (Dec 2026, beta)**, **Signals (Dec 2026, waitlist)** |
 | **Website** | [linear.app](https://linear.app) |
 | **Tech Blog** | [linear.app/blog](https://linear.app/blog) ("Now") |
 
@@ -44,6 +46,37 @@ Purpose-built project management and issue tracking tool designed for high-perfo
 - **Linear Asks**: Structured intake for product requests
 - **Linear Diffs**: Code review inside Linear (launched May 28, 2026). Pull requests reviewed directly within the Linear workspace, attached to issues and projects. Key features: guided reviews (structural chapter-based diff navigation), structural diff highlighting (strips formatting noise), fast near-instant loading. Designed for the agent era where PR volumes are growing rapidly.
 - Linear for Microsoft Teams, MCP support, multi-level sub-teams
+- **Workbench** (Dec 2026, beta): a single built-in space for projects, documents, and code where cloud/local/custom agents live with project/team/customer context, plus a terminal, live browser, and review interface. See [[#Workbench + Signals (Dec 2026)|below]].
+- **Signals** (Dec 2026, waitlist): new version of customer requests — intakes customer/user feedback, distills it into product signals, and automatically funnels work to projects/people/teams.
+
+## Workbench + Signals (Dec 2026)
+
+On Dec 22, 2026 CEO [[entities/karri-saarinen|Karri Saarinen]] announced two
+products minutes apart in a reply chain, together forming an agent-native
+workspace loop. Both pages are waitlist/beta-gated (the `linear.app` `.app` TLD
+is blocked for direct scraping in cron, so framing is from Karri's own tweets).
+
+- **Workbench** ([raw](../raw/articles/2026-12-22_linear_workbench-agent-native-workspace.md)) —
+  *"new built in space for working on projects, documents, and code. You have the
+  agents (cloud, local, custom ones) in there with project/team/customer context,
+  terminal, live browser and review interface."* It composes the issue/project
+  surface, Documents (Dec-17 external sharing), and the Coding Sessions / Diffs
+  code surfaces into one workspace. Tagline: *"The best place to build with
+  agents."* Its "cloud, local, custom" trio is a deliberately runtime-agnostic
+  posture (same agnosticism as the Nov-3 Coding Sessions pitch over a specific
+  vendor cloud), and the agent bundle mirrors the execution/verification/review
+  triad other agent harnesses ship.
+- **Signals** ([raw](../raw/articles/2026-12-22_linear_signals-customer-feedback-to-work.md)) —
+  *"our new version of the customer requests. I will intake customer/user
+  feedback, then product signals for projects, people and teams. So your teams
+  can get automatically funneled customers signals to work on every day."* It is
+  the intake/trigger end paired with Workbench's workspace end: Signals generates
+  the customer signals Workbench's agents carry as preload context.
+- **Continuity**: these extend Linear's 2026 agent arc (Agent → Coding Sessions →
+  Documents + Workbench + Signals), pushing from "an issue tracker that calls
+  agents" to "the workspace agents and humans share," keeping the human-side
+  primitives (review, browser) next to the agent-side primitives (terminal,
+  context). Related: [[events/linear-coding-sessions-launch]].
 
 ## Code Review: Linear Diffs (May 2026)
 

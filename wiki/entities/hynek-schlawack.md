@@ -2,7 +2,7 @@
 title: Hynek Schlawack
 type: entity
 created: 2026-04-10
-updated: 2026-12-16
+updated: 2026-12-24
 tags:
   - person
   - developer-tooling
@@ -111,6 +111,7 @@ He advocates for:
 |---------|-------------|--------|
 | **attrs** | Classes without boilerplate; inspired Python 3.7 dataclasses | 1B+ downloads, PEP 557 lineage |
 | **structlog** | Production-ready structured logging for Python | 4.6K+ GitHub stars, used since 2013 |
+| **svcs** | Dependency injection for Python, without the framework | Lets DI live in plain objects/contexts; praised by third parties in frameworks that *do* have built-in DI (see Dec 2026 log) |
 | **PyOpenSSL** | Python wrapper for OpenSSL | Core cryptography infrastructure |
 | **Twisted** | Event-driven networking engine | Long-time contributor and committer |
 | **cryptography** | Python cryptographic primitives | Rust backend advocate |
@@ -203,6 +204,18 @@ Hynek's blog at [hynek.me/articles](https://hynek.me/articles) covers Python dev
   for LLM-generated contributions to Go** — directly in line with his
   [[#Fighting Misinformation in Open Source|sustainable-maintenance]] stance on rationing maintainer
   attention. Raw: `raw/articles/2026-12-16_go_dev_blog_go-contributions-in-the-llm-era.md`.
+
+- **2026-12-24 — third-party validation of `svcs`**: Hynek amplified Sergi Pons Freixes's
+  *"How I Build APIs in 2026"* (sergiswriting.com, #dependency-injection section), writing
+  *"Great to see spelled out the value of my **svcs** pkg within a framework that has builtin
+  injection support by someone who isn't me. The vast majority of nontrivial, long-term
+  projects at some point grow the need for a worker queue or CLI entrypoint or both."* The
+  durable signal is the independent (non-self) endorsement of `svcs` — his framework-free
+  dependency-injection library — landing *inside* a practitioner's write-up on frameworks
+  that ship DI natively, which is precisely the adoption story he cares about. Note his
+  framing ties DI value to the moment a project grows a **worker queue or CLI entrypoint**,
+  i.e. the seam where class-based/implicit DI starts to hurt. (logged; the linked article is
+  a third-party practitioner post, no standalone page.)
 
 ## X Activity Log (Nov 2026)
 

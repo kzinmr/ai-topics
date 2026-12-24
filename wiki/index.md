@@ -521,7 +521,7 @@
 - [[entities/litellm]] — LiteLLM — open-source Python LLM proxy/gateway; **1.107.0 PyPI compromise (Oct 21, 2026)**: credential stealer + hourly RCE beacon in all 7 wheels via a single maturin `data = "cook"` line absent from the public repo; exfiltrated provider API keys from the proxy DB
 - [[entities/lilian-weng]] — Lilian Weng — OpenAI researcher, author of Lil'Log (lilianweng.github.io); comprehensive technical surveys on scaling laws, AI safety, agents, harness engineering for RSI, training (Jul 26)
 - [[entities/lilianweng]] → [[entities/lilian-weng]]
-- [[entities/linear]] — Linear
+- [[entities/linear]] — Linear (issue tracking + agent-native workspace: Agent, Coding Sessions, Diffs, Workbench + Signals Dec 2026)
 - [[entities/ling-2-6-1t]] — Ling 2.6-1T
 - [[entities/liquid-ai]] — Liquid AI
 - [[entities/liquid-ai-lfm2-5-retrievers]] — LFM2.5 Retrievers — 350M-param multilingual retrieval models (ColBERT + Embedding); bidirectional LFM architecture; 11 languages; best-in-class NanoBEIR/MKQA-11; GGUF for llama.cpp edge deployment (June 29)
