@@ -70,6 +70,7 @@ Given ~5,300 employees, the March figure already implied a large agent message v
 - **Genuine methodological contribution**: the *team scaling factor* concept plus the explicit "smaller teams catch up given time" caveat. That caveat is the opposite of what a marketing post would emphasise.
 - **What would strengthen it**: the scaling-factor curve itself (performance vs team size vs compute), a definition of "task level," and disclosure of how failed agent teams were counted. Without the failure accounting, "larger teams are faster" is vulnerable to survivor bias.
 - **Cross-check available**: the METR time-horizon doubling result and the earlier "Claude leads 26% of AI R&D" post are the closest independent/semi-independent anchors. The 500× agent-hours figure has no external anchor.
+- **Downstream citation (Dec 24, 2026)**: Bowne-Anderson & Berger's [[concepts/attention-surfaces-vs-decision-inboxes]] uses the 99%-agent-messages + "reading one week of agent output takes more than ten workweeks" numbers as the empirical core of their human-attention-bottleneck argument (with Eugene Yan's corollary: "cost per task is a misleading metric; the scarce resource is human attention, not token cost").
 
 ## Related
 

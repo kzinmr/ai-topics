@@ -1,3 +1,22 @@
+## [2026-12-24] newsletter-wiki-ingest | run 20261224T101040Z
+
+Processed the newsletter-triage checkpoint for run 20261224T101040Z (the triage markdown wrapper failed JSON parsing downstream; the pipeline checkpoint `triage_latest.json` was valid and used directly). 58 triage decisions: 3 take / 21 reference / 34 skip. All three takes independently re-verified against the wiki (grep: "attention surface", "decision inbox", "S.6088" all zero hits outside raw/) before editing.
+
+**Takes applied:**
+- **New** `events/us-export-control-bill-s6088-dec-2026.md` — SemiAnalysis "Congress Is Sleepwalking Into War With China" (Dec 23). Full free-portion article body (127 paragraphs, 37KB) recovered via curl `<article>` extraction from open.substack.com and saved to `raw/newsletters/2026-12-23-congress-is-sleepwalking-into-war-with-china.body.md` (the checkpoint raw file contained only tracking URLs). Key facts: NDAA failed cloture 56-42 (Dec 20, 3:38 AM) → MATCH/BLADE/Super RASA/AI OVERWATCH/Chip Security/4x ECRA penalties bundled into standalone S.6088, Senate unanimous consent ~4:15 AM, House 331-0 Dec 21 (101 of 435 did not vote); 7 banned tool categories incl. all immersion DUVi + servicing licenses for China's 343 DUVi scanners; 150-day ally ultimatum; BIS Entity List rounds (Nov 23: 7 entities; Dec 18: 47 entities / 12 countries — Aolani, ZData, Aperia, Novagate, Megaspeed arm); BLADE distillation crackdown (Anthropic 36k accounts / 200M+ exchanges, 7 labs named); GDPx chip-design China 1.2% vs Opus 5.6 61.0%; BIS capacity (433/585 staffed, 23 cases per field agent); China MOFCOM Dec 22 response + MOFCOM Announcement 63 legged-robot controls from Dec 29.
+- **New** `concepts/attention-surfaces-vs-decision-inboxes.md` — Bowne-Anderson & Berger (Vanishing Gradients, Dec 24). 64-paragraph body recovered via curl extraction → `raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md`. Greenfield term (0 wiki hits). Core: attention surface = what your agent builds for you vs decision inboxes as human-built UX; Eugene Yan's two-70%-agents; Anthropic 99%/ten-workweeks; 9-pattern menu; Booch disposable/durable + Huber 12-Factor; UBIK Doc Studio; portability precondition.
+- **Enriched** `entities/hugo-bowne-anderson.md` — new Dec-24 section with Hugo-specific facts (VIVO controller workflow, Opus 5.6 37-apps flying island, quiet monorepo inbox, column-per-project board, UBIK Doc Studio, Dot→Grokbot→Claude Duet portability, mixed-reality Incarna/ismail, Maven workshop Jan 21 2027); `updated:` bumped, page log entry added.
+
+**References applied (4 pages):**
+- `concepts/anthropic-agent-team-scaling-evidence.md` — downstream-citation note (the 99% / ten-workweeks numbers are the empirical core of the attention-surfaces argument).
+- `concepts/malleable-software.md` — Related Concepts cross-link (agent-built disposable surfaces).
+- `concepts/attention-bottleneck.md` — Sources cross-link (model-side vs human-side attention bottleneck companion).
+- `entities/china-ai-industry.md` — MATCH Act line updated from April 2026 proposal to Dec 20-21 enactment as S.6088 with wikilink to the event page; `updated:` bumped.
+
+**Not applied:** beehiiv uid=1030 "Anthropic shadow company" batch (20 tracking URLs, all 403/Cloudflare) — topic already covered by `concepts/anthropic-agent-team-scaling-evidence.md` from its primary source; no duplicate page created (per triage). Skips/references archived via archive_triage.py.
+
+Index: +2 entries (Concepts 2574→2575, Events 61→62). Note: two sibling index.md writes in this run (concepts entry, events entry) were sequential and verified.
+
 ## [2026-12-24] blog-ingest | unsaved-article recovery
 
 Recovered 3 of 5 `unsaved_articles` from blog-ingest run 20261224T100054Z:

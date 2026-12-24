@@ -1,7 +1,7 @@
 ---
 title: China AI Industry
 created: 2026-04-26
-updated: 2026-05-26
+updated: 2026-12-24
 type: entity
 tags:
   - company
@@ -76,7 +76,7 @@ As of April 2026, NVIDIA's B300 AI servers reached **~7 million yuan (~$1M)** ea
 **Implications:**
 - Split market dynamics: the same hardware trades at ~2x premium inside China
 - Pressures Chinese firms toward domestic alternatives (Huawei Ascend 950 used by DeepSeek V4)
-- MATCH Act (April 22, 2026): US legislation to compel Netherlands/Japan to align chip restrictions
+- MATCH Act (April 22, 2026): US legislation to compel Netherlands/Japan to align chip restrictions — **enacted Dec 20-21, 2026 as part of S. 6088** (bundled with BLADE, Super RASA, AI OVERWATCH, Chip Security Act, 4x ECRA penalties; Senate unanimous consent after NDAA failed cloture 56-42, House 331-0). Full timeline and tool-scope detail: [[events/us-export-control-bill-s6088-dec-2026]]
 
 ### Key Hardware Players
 

@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-18
+updated: 2026-12-24
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -457,6 +457,22 @@ The full write-up of the AI Engineer Sydney experiment, published as a Vanishing
 
 Raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run-body.md` (full 70-paragraph body via curl `<article>` extraction); newsletter raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run.md`.
 
+## "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat" (Dec 24, 2026)
+
+Co-authored with Eleanor Berger; the thesis page is now [[concepts/attention-surfaces-vs-decision-inboxes]]. Against the decision-inbox wave sparked by Savannah Feder's **Dream** demo, the pair argue a **decision inbox is UX built for humans when the attention surface is what your agent should build for you** — see that concept page for the nine-pattern menu, the Booch disposable/durable + Huber 12-Factor mapping, and the full argument. Facts specific to Hugo's own practice:
+
+- **VIVO workflow**: "voice in, visuals out" using a **gaming controller and an editable canvas**; the research draft for the post itself began as a link-filled transcript an agent turned into an interactive page with inline tweets, photos and outline-comparison tabs.
+- **37 apps in one night → flying island**: when Opus 5.6 shipped, Hugo built 37 apps and games overnight, then had the agent place them all on an explorable island (a "world you can fly around" attention surface).
+- **Quiet inbox discipline**: Hugo's attention inbox stays silent unless something is critically urgent; he checks it when ready. His business lives in a monorepo the agent reasons over, with regularly updated skills so the agent can rank items with attached evidence. His chief-of-staff agent reads email and proposes the day before he wakes.
+- **Column-per-project board**: unlike Berger's single flat inbox, Hugo prefers one column per project to weigh competing priorities side by side.
+- **UBIK Doc Studio**: agents could edit Google Docs but not leave/resolve comments, so in ~1 hour they built a headless version inside UBIK with the top five features actually used — "we built the version of Google Docs we actually wanted."
+- **Agent portability evidence**: Dot → Grokbot → Claude Duet migrations cost nothing because preferences/skills/context live in their own GitHub repos (Berger's Hermes → Grokbot move took "an hour or two").
+- **Mixed-reality exploration**: bringing existing headless agents into mixed reality — agent and repos on a server, interaction via voice/hand gestures/floating spatial panels or an embodied agent in the room (projects **Incarna**, **ismail**).
+- **Commercial**: Maven workshop "Build Your First Multiplayer AI Organisation", 4 hours, **21 January 2027** (Early Bird $450 USD through 31 Dec 2026).
+- Cites collaborators: Eugene Yan's two-70%-agents example (see [[entities/eugene-yan]]), Thariq's HTML responses, Hamel Husain's live multimodal, Aaron Ng's invisible keyboards, Vincent Warmerdam's marimo dossier, Geoffrey Litt's AI HUDs, Harj Taggar's Civ-style map.
+
+Raw: `raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md` (64-paragraph body via curl `<article>` extraction).
+
 ## Key Quotes
 
 > *"You're not launching a product: You're launching a hypothesis."*
@@ -500,6 +516,7 @@ Raw: `raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisat
 
 ## Log
 
+- **2026-12-24**: Added "Attention Surfaces, Not Decision Inboxes" (Dec 24, 2026, w/ Eleanor Berger) — decision-inbox critique (Savannah Feder Dream wave), attention-surface framing, VIVO controller workflow, Opus 5.6 37-apps island, UBIK Doc Studio headless Google Docs replacement (1-hour build), Dot→Grokbot→Claude Duet portability, mixed-reality Incarna/ismail, Maven workshop Jan 21 2027. New concept page [[concepts/attention-surfaces-vs-decision-inboxes]] created from the same pack.
 - **2026-12-18**: Added "We Gave 27 People and 23 AI Agents an Organisation to Run" — full AI Engineer Sydney write-up (curl `<article>` extraction, 70 paras). Concrete data beyond the Dec-15 teaser: 23 personal agents / 10 tools (Claude Code→local Qwen4-35B), UBIK on DeepSeek v4.1 Flash; 519/522 answered, 62 silent tests, first agent introduced 46s before first human; 342 msgs / 70 commits; #member-profiles 7-human-msgs → live dir of 23 people+10 agents; #a-team peer-to-peer; two-layer "UBIK Junior" subagents (~20s median); failure modes (Telegram 20MB drop, hallucinate past 70k tokens); accountability / digital-twin-sandbox / Supreme-Court-calls / judge-results-not-process theses.
 - **2026-12-15**: Added "What happens when everyone can talk to the company?" — AI Engineer Sydney multiplayer-org experiment with Brad Morris; org built its own tools by mid-morning; 74%-vs-five-100% model teaser; UBIK shared-agent observations.
 - **2026-12-10**: Added UBIK section — "We Built the Smallest Possible Multiplayer AI Organisation" (Dec 9, 2026, with Eleanor Berger): N=2 agent-native org, shared always-on agent on pi-durable/Railway/Turso/GitHub, principles list incl. "own your context, rent your intelligence", Agent Management Science 35%→78% result.

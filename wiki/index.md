@@ -999,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2574 pages)
+## Concepts (2575 pages)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
@@ -1721,6 +1721,7 @@
 - [[concepts/attention-mechanism-variants]] — Attention Mechanism Variants in Modern LLMs; MLA QK-Clip training-time normalization fix (Kimi K2)
 - [[concepts/attractor-models]] — Attractor Models
 - [[concepts/attention-bottleneck]] — Attention Bottleneck / Context Capacity Wall — models are conditioners not memorizers (RLM paper); accuracy drops with input length even at <20% window utilization across 18 models (Chroma, Sep 2026); Fable 5's 1M-context failure on a 1M-token DB migration is one instance — effective capacity is a fraction of advertised
+- [[concepts/attention-surfaces-vs-decision-inboxes]] — Attention Surfaces vs Decision Inboxes (Bowne-Anderson & Berger, Vanishing Gradients, Dec 24 2026) — against the Savannah Feder "Dream" decision-inbox wave: the attention surface is what your *agent* should build for you; Eugene Yan's two-70%-agents ("scarce resource is human attention, not token cost"), Anthropic 99%/ten-workweeks as evidence, 9-pattern menu (inbox→board→HTML→canvas→HUD→game map→flyable island→LLM wiki), Booch disposable/durable + Huber 12-Factor, UBIK Doc Studio
 - [[concepts/audio-tokenizer-comparison]] — Audio Tokenizer Comparison — SoundStream / EnCodec / DAC / SpeechTokenizer / Mimi
 - [[concepts/aurora-optimizer]] — Aurora Optimizer
 - [[concepts/authors-guild-v-openai]] — Authors Guild v. OpenAI — unsealed Sept 2026 briefs alleging guilty knowledge of book piracy (Alter v. OpenAI/Microsoft, Manhattan MDL); Eoin Higgins analysis
@@ -3618,7 +3619,9 @@
 - [[comparisons/palantir-vs-competitors]] — Palantir vs. Competitors
 - [[comparisons/self-scaffolding-approaches]] — Self-Scaffolding Approaches — RLM vs Dynamic Workflows vs Ornith-1.0
 
-## Events (61 pages)
+## Events (62 pages)
+
+- [[events/us-export-control-bill-s6088-dec-2026]] — S.6088 Export Control Bill (Dec 20-21, 2026) — after NDAA failed Senate cloture (56-42), MATCH/BLADE/Super RASA/AI OVERWATCH/Chip Security/4x ECRA penalties passed as standalone bill: Senate unanimous consent ~4:15 AM, House 331-0 (101 of 435 members did not vote); bans 7 categories of DUVi+WFE tools incl. servicing licenses for China's 343 DUVi scanners, 150-day ally ultimatum, BIS 54+47 entity designations (Aolani/ZData/Aperia/Novagate/Megaspeed), BLADE distillation-account crackdown (36k accounts/200M exchanges, 7 labs named), GDPx China 1.2% vs Opus 5.6 61.0% chip-design gap; SemiAnalysis "sleepwalking" thesis + Opium War analogy (SemiAnalysis, Dec 23 2026)
 
 - [[events/tensorflow-maintenance-mode-2026-12]] — TensorFlow 2.22 release (Dec 9 2026) + Google commits TF and future releases to maintenance mode (critical bugs/dependency updates only), recommends Keras 3 / JAX / TorchTPU for new GenAI and LiteRT for on-device — formal framework succession
 - [[events/2026-11-20-alpoge-riemann-hypothesis-claude]] — Alpöge–Claude Riemann Hypothesis proof claim (Nov 2026): Levent Alpöge reportedly proves RH with Claude over months; 250K pages, human-driven, leans on Lean + mathlib (2M+ lines); Marcus's DeepBlue analogy, Kahn/Krier 'no margin impact', market unmoved; confidence low (no peer review); Dec 8 2026 follow-up: Alpöge claims Claude also cracked the abc conjecture (unverified, very low confidence)

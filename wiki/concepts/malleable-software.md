@@ -54,6 +54,7 @@ Litt's essay "Malleable software in the age of LLMs" argued that LLMs represent 
 - [[concepts/ink-switch]] — Research lab where the malleable-software agenda was developed
 - [[concepts/local-first-software]] — Related architectural movement: user data control, offline capability, portability
 - [[entities/geoffrey-litt]] — Leading researcher and essayist on malleable software in the LLM era
+- [[concepts/attention-surfaces-vs-decision-inboxes]] — Agent-built disposable attention surfaces (Bowne-Anderson & Berger, Dec 2026): the pattern applied to personal agent UX, with the Booch disposable/durable split
 
 ## Sources
 

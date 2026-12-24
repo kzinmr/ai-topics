@@ -58,3 +58,4 @@ No architecture-only fix exists: **sub-quadratic attention ≠ associative memor
 - Chroma, "Attention Is All You Need Is Not Enough" (Sep 2026) — raw source missing, re-ingest pending
 - [[concepts/context-engineering/context-rot]] — Chroma experiments (this wiki)
 - RLM paper "conditioners not memorizers" — via log entry, raw source pending
+- [[concepts/attention-surfaces-vs-decision-inboxes]] — the *human-side* attention bottleneck (reviewing parallel agent output), companion to this model-side page
