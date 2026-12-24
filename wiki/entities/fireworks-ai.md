@@ -2,7 +2,7 @@
 title: "Fireworks AI"
 type: entity
 created: 2026-05-02
-updated: 2026-12-17
+updated: 2026-12-24
 tags:
   - entity
   - company
@@ -47,6 +47,7 @@ sources:
   - raw/articles/2026-11-18_fireworks-ai_what-minimax-m3-1-flash-reveals-about-choosing-and-combining-models.md
   - raw/articles/2026-11-18_fireworks-ai_should-you-switch-your-agents-to-kimi-k3-1-pro.md
   - raw/articles/2026-12-04_fireworks-ai_practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work.md
+  - raw/articles/2026-12-24_fireworks-ai_open-models-are-rapidly-changing-the-economics-of-building-ai-agents.md
 ---
 
 # Fireworks AI
@@ -824,6 +825,34 @@ Fireworks shipped two zero-trust controls for API access, both GA for **all cust
 Fireworks was one of the first inference platforms to serve [[concepts/minimax-m4|MiniMax M4]] (2.74T/66B MoE, 1M ctx) on Standard and Priority serverless tiers with the full context window, image input, and tool use. In Fireworks' own SII evaluation M4 ranks **first among open-weight models**, with the LAB: Contracts / τ³-Banking / CorporateBench / RedlineBench price-performance table on the model's page. Serverless pricing: **$0.80/$0.05 cached/$3.10** per MTok (Standard), **$1.20/$0.075/$4.65** (Priority).
 
 **Source:** [[raw/articles/2026-12-17_fireworks-ai_minimax-m4-fireworks.md]] — related practitioner studies: [[concepts/ai-benchmarks/legal-agent-benchmark]], [[concepts/decision-model-playbook]].
+
+## Open models vs frontier on agentic workloads — 13-benchmark SII study (Dec 23, 2026)
+
+Fireworks published its largest head-to-head open-vs-frontier evaluation to date: **13 Specialized Intelligence Index (SII) benchmarks and thousands of individual agent runs**, focused on **DeepSeek V4.1 Flash 1214**. The headline claim is that on some of the most demanding agentic tasks the model "now rivals frontier models at **98% lower inference cost**."
+
+**The per-task price gaps are the durable content** (per-task API cost, not per-token pricing — the distinction Fireworks itself presses):
+
+| Benchmark | Open model result | Frontier comparator | Cost gap |
+|---|---|---|---|
+| **DeepSWE** (issue resolution in real codebases) | V4.1 Flash **80%** | GPT-6.3 Astra 77.8% (within statistical uncertainty) | **$0.16 vs $6.98** per attempt — ~**44×** |
+| **DeepSWE**, tasks solved in 3 attempts (19 models) | **Inkling 2 Small ranked 2nd** | ahead of GPT-6.3 Astra and Claude Opus 5.5 | — |
+| **PWNBench** (vulnerability discovery, 4 attempts/app) | V4.1 Flash **3rd overall, 1st open**: 42% of known vulns @ **$5.28** | Gemini 4 Argon 43% @ **$155**; Claude Opus 5.5 **57%** @ **$301** | ~29× vs Gemini |
+| **Epiq CorporateBench** (legal, corporate email archives) | Inkling 2 Small **75.0%** | GPT-6.1 Sol 82.2% (leader) | **71% lower** cost/task |
+| **Rogo Big Finance Benchmark** | **Muse Spark Open** within **1.4 pt** of leader | Gemini 4 Argon | **64% lower** cost/task |
+
+Fireworks does **not** flatten the comparison in its own favour: on PWNBench it notes Gemini was *more precise* and found a greater share of **higher-severity** vulnerabilities, so "for security teams, those differences could justify the premium." The stated decision rule is that once an agent clears a workflow's quality bar, **cost becomes a product decision** — it determines run frequency, task scope, and which features a vendor can afford to ship.
+
+**Cost is moving faster than procurement cycles.** Between the October and December releases V4.1 Flash improved on **every tracked benchmark while its token prices halved** — so "the economics of a model can change in the time it takes a company to evaluate and deploy it." Concrete deltas: DeepSWE 69.6% → **80%**, Uniphore WARC-Bench (screenshot-driven web navigation) 70.5% → **78.6%**.
+
+**Mechanism: parallel tool calling, measured at the trace level.** In one DeepSWE task the October release read source files **two at a time**; the December release requested **eight at once**, finishing in **94 turns instead of 164** and passing all 43 tests including two the predecessor missed. Across **Claude Code, Kimi Code and Pi**, the December release grouped more actions per turn and needed **40–50% fewer turns per task**.
+
+**Harness matters as much as model** — the finding most useful to this wiki's harness-engineering cluster. Re-running on Fireworks serverless across seven benchmark × agent-environment combinations, Terminal-Bench gains were *not* portable: in **Claude Code** execution time nearly halved at similar accuracy (parallel-call frequency unchanged, but ~half the output tokens); in **Codex** accuracy improved **+5.6 pt** while execution time **increased 28%**. Fireworks' conclusion for teams forecasting inference spend: *test the model in your own agent environment*, because token-price comparisons alone mislead.
+
+**Budget as a capability axis.** Cited external evidence: **Ramp** gave three models **$1,000 each** to scan a critical infrastructure repository — **DeepSeek found 34 potential vulnerabilities vs 10 for GPT-6.3 Astra and 8 for Claude Mythos**, with *both frontier models exhausting budget before completing the task*. This is the cleanest published demonstration that cheapness converts into coverage, not just savings — see [[concepts/coding-agents/ai-coding-cost-optimization]] and [[concepts/agent-experience]].
+
+**Caveats for readers.** Fireworks is a commercial party: it serves V4.1 Flash, Inkling 2 Small and Muse Spark Open day-0, and its own SII is the only source for most of these tables (independent reproductions of the DeepSWE numbers are on [[concepts/ai-benchmarks/deepswe-benchmark]]). "98% lower cost" is scoped to *some* agentic tasks, not the suite. Still, the harness-dependence and parallel-tool-call findings are methodologically independent of the vendor's interest and worth citing.
+
+**Source:** [[raw/articles/2026-12-24_fireworks-ai_open-models-are-rapidly-changing-the-economics-of-building-ai-agents]] — related: [[concepts/open-weight-vs-closed-llm-gap]], [[concepts/price-performance-frontier]], [[concepts/ai-benchmarks/terminal-bench]], [[concepts/agent-experience]], [[concepts/ai-vulnerability-detection-at-scale]].
 
 ## Sources
 

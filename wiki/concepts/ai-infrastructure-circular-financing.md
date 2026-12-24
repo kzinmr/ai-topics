@@ -1,7 +1,7 @@
 ---
 title: "AI Infrastructure Circular Financing"
 created: 2026-07-13
-updated: 2026-12-08
+updated: 2026-12-24
 type: concept
 tags:
   - hardware
@@ -19,6 +19,7 @@ tags:
 sources:
   - https://io-fund.com/ai-stocks/nvidia-coreweave-nebius-circular-financing-gpu-boom
   - https://news.ycombinator.com/item?id=48790001
+  - raw/articles/wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble--c4787ef7.md
 ---
 
 # AI Infrastructure Circular Financing
@@ -135,6 +136,31 @@ Raw: `raw/articles/2026-11-15_wsj-nvidia-circular-financing-kress.md`
 On Dec 4, 2026 Will Francis published **ai-circular-economy.com** (HN 50802529, 55 pts), a sourced, interactive map of circular-financing flows categorized as Equity / Compute / Partnerships / Venture / M&A, distinguishing signed-or-completed deals (solid) from letters-of-intent/paused (dashed). Its headline discipline point: **headline and contract can differ by half a trillion dollars** — the "$600B Nvidia–OpenAI financing" reported in July 2026 became a signed $105B guarantee in August. The site includes a bubble index and a deal log.
 
 The HN thread replays the "isn't all money circular?" objection ([pokstad]) and its standard answers, with two comments worth preserving for this page's analysis: ([torben-friis]) formalizes the circularity-as-number-cooking loop (Nvidia invests $1B in OpenAI → OpenAI buys Microsoft cloud → Microsoft buys Nvidia hardware; "the product itself could have 0 market fit, and the process still works"); ([Rury)] argues the more precise mechanism is **debt on-loading via proxy SPVs** — big tech invests in neoclouds/labs, who pledge big-tech customers themselves as collateral for VC/private-credit debt, letting big tech report the flow as revenue while commitments sit off-book. The steelman ([treebeard901]): what makes it bubble-like is that valuations are priced off revenue expectations requiring historically unprecedented growth (Anthropic alone needs hundreds-of-billions→trillion revenue by 2030). A map worth citing as the canonical visual artifact of the circular-financing debate. Raw: `raw/articles/2026-12-08_willfrancis-ai-circular-economy-map.md`. HN: https://news.ycombinator.com/item?id=50802529
+
+## 2026 Hater's Guide To The AI Bubble — NVIDIA channel-stuffing charge (Dec 24, 2026)
+
+Ed Zitron's year-end capstone (`wheresyoured.at`, free) escalates the circular-financing critique from "self-reinforcing loop" to an explicit **channel-stuffing** allegation, and supplies numbers that replace several long-standing "unverified" caveats on this page.
+
+**Reported payment terms (Semafor / Business Insider / Culper Research, via Zitron):**
+- NVIDIA extended **billions in vendor financing to Oracle**, and let **Amazon pay 364 days after chip receipt** — a term Semafor reports was tailored so the sale booked inside **Fiscal Year 2026** (ended January 2026).
+- Business Insider: Amazon took delivery of billions of dollars of GPUs **months before a "clear forecasted path" existed to install them**.
+- **NVIDIA accounts receivable: $33.3B → $81B** year-over-year (latest quarter). Zitron: an AR is an unpaid bill — the sweetheart terms should have been disclosed.
+- **Culper Research**: Amazon's **$80B of disclosed vendor financing** is directly tied to its **two-million-GPU** plan; $55K/GPU ≈ $110B, $40K ≈ $80B, financed **by NVIDIA itself**, repaid a year later. Culper alleges nothing fraudulent but asks whether this is "what a company does when it knows demand for its products is collapsing." Zitron's stronger claim — that discount + vendor financing + preferential terms without disclosure **violates securities law** — is his own editorial judgment, not the short-seller's.
+- **Uninstalled inventory estimate: >$200 billion of GPUs sitting in warehouses**, attributed to data-center construction and grid-expansion limits. This is the reported version of the earlier HN-thread "chips sitting unused / possible channel-stuffing" claim recorded above, now with a magnitude and a citation.
+
+**The dot-com precedent chain Culper invokes** (the analytical spine, since it is the strongest historical argument in the piece): **Nortel** (SEC revenue-recognition charges 2007, bankruptcy 2009), **Lucent** (SEC settlement over $1.1B improperly recognized revenue concealed in "side agreements, credits, and other incentives"), **Sunbeam** ("guaranteed sales, improper 'bill and hold' sales … undisclosed acceleration of sales through channel-stuffing"). Culper: "history has not been especially kind to companies that lend their customers money to buy their products." The 1998–2000 **Cisco** parallel raised in the HN discussion of the November WSJ piece belongs alongside this list.
+
+**Two framing distinctions the page should carry forward:**
+1. **Demand for AI data-center debt ≠ demand for AI.** The debt is raised against commitments from customers who are themselves loss-making, at rising rates — the "The More You Buy, The More You Lose" spiral.
+2. **Price-increase-driven revenue ≠ AI benefit.** Zitron's charge is that media conflation of the two lets hyperscalers claim their bets paid off without ever demonstrating it; the alternative reading is **>$1T of capex for little to no benefit**.
+
+**Demand-side corroboration in the same piece** (which is what makes the channel-stuffing charge bite — the customers generating the revenue line are two unprofitable labs): per Bloomberg, **70% of Microsoft's FY2026 AI revenue ($34B, against $265B+ AI capex) came from OpenAI**; analysts put **OpenAI + Anthropic at 70%+ of all hyperscaler AI revenue**; **Amazon transferred $50B to OpenAI in 2026**, apparently to service OpenAI's **$138B eight-year** compute commitment; **SpaceX took 33% of last-quarter revenue from Anthropic compute spend**; only the **cloud platforms** of Amazon and Google met analyst expectations.
+
+**Assessment.** Fact-level confidence on the payment terms and AR figures is *high* — they are attributed to named outlets (Semafor, Business Insider, The Information, Bloomberg) and a named research firm, not asserted. Intent-level confidence (deliberate revenue inflation / securities-law violation) is *disputed*: it is Zitron's inference, and Culper deliberately declines to allege fraud. NVIDIA has not responded to this specific characterization in the source. Treat as **contested**, retained alongside the counter-argument recorded above (vendor financing is lawful and Cisco-like; NVIDIA took *equity*, so recorded cash flow is partly its own cash returning).
+
+**Related coverage gap flagged in the same piece**: Zitron names **SiliconData's compute index** as "extremely questionable and industry-boosting." Any wiki page citing third-party GPU/inference pricing indices should note that its reliability is contested by a prominent industry critic.
+
+Source: `raw/articles/wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble--c4787ef7.md` (ad-free mirror: `wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble-ad-free--4e4d71f1.md`) — author's full synthesis at [[entities/ed-zitron]]. See also [[concepts/ai-bubble-economics]], [[concepts/ai-subprime-crisis]], [[concepts/ai-industry-financial-sustainability]].
 
 ## Related Concepts
 

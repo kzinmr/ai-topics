@@ -1590,6 +1590,7 @@
     "https://nesbitt.io/2026-12-07-in-defence-of-lockfiles.html",
     "https://nesbitt.io/2026-12-09/this-week-in-source-control.html",
     "https://nesbitt.io/2026-12-19/this-week-in-package-management.html",
+    "https://nesbitt.io/2026-12-23-this-week-in-source-control.html",
     "https://nesbitt.io/2026/05/19/dumb-ways-for-an-open-source-project-to-die.html",
     "https://nesbitt.io/2026/05/21/rfc-artificial-contributors-to-open-source.html",
     "https://nesbitt.io/2026/05/22/dependency-pruning.html",
@@ -2331,6 +2332,7 @@
     "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
     "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
     "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "https://simonwillison.net/2026/Dec/23/",
     "https://simonwillison.net/2026/Dec/4/datasette-lite/",
     "https://simonwillison.net/2026/Dec/4/november/",
     "https://simonwillison.net/2026/Dec/4/talk-python/",
@@ -3642,6 +3644,7 @@
     "https://www.macrumors.com/2026/08/03/apple-john-ternus-hiring-retired-vp/",
     "https://www.macworld.com/article/3175482",
     "https://www.manton.org/2026-10-17/in-john-grubers-initial-thoughts.html",
+    "https://www.martinalderson.com/posts/inference-economics-overview",
     "https://www.masteringemacs.org/article/announcing-dreamcoder",
     "https://www.mediapost.com/publications/article/391876/bmw-exec-no-plans-to-sell-in-vehicle-ads.html",
     "https://www.merge.dev/blog/agent-handler-quartr-connector",
@@ -3986,5 +3989,5 @@
     "unresolved://beehiiv-links-403",
     "various"
   ],
-  "updated": "2026-12-24T10:40:14.762575+00:00"
+  "updated": "2026-12-24T18:27:58.662871+00:00"
 }

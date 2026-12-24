@@ -2,6 +2,29 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-24] dreaming wiki-ingest | Pattern E saturation + 2 take-enrichments (NVIDIA channel-stuffing, Fireworks open-vs-frontier SII)
+
+Checkpoint `20261224T180037Z`: `total_articles: 0`, `recent_raw_articles: 233` → Pattern E filesystem scan. Duplicate check first: same-day blog-ingest (16:00), newsletter-wiki-ingest (`20261224T101040Z`: S.6088 export-control event, attention-surfaces concept, Hugo Bowne-Anderson), active-crawl, trending-topics, hot-post (21:30 night) and the watchdog auto-fix had already consumed the day's RSS/newsletter pool. Prior `triage_latest.json` (08:09 run `20261223T180016Z`, 9 decisions) confirmed consumed by the 2026-12-23 dreaming-wiki-ingest entry. Decisive never-triaged pool taken from the umbrella `archive_index.json` URL-absence test (3,983 URLs pre-run) over the 15 untracked raw articles.
+
+**Takes applied (2, both to existing pages — enrichment not creation):**
+
+- [[entities/ed-zitron]] + [[concepts/ai-infrastructure-circular-financing]] — *The 2026 Hater's Guide To The AI Bubble* (free year-end capstone, Dec 24). Genuine gap: the concept page previously carried "unverified reports of sold chips sitting unused in warehouses (possible channel-stuffing)" as a **HN-commenter** claim; the article replaces it with named reporting — **Semafor** (Amazon paying **364 days** after chip receipt, a term cut to book revenue inside **FY2026**; billions in vendor financing to Oracle), **Business Insider** (Amazon took GPUs months before a "clear forecasted path" to install them), NVIDIA **accounts receivable $33.3B → $81B**, and short-seller **Culper Research** tying Amazon's **$80B vendor financing** to the **two-million-GPU** plan. Zitron's own number: **>$200B of GPUs uninstalled in warehouses**. Preserved the **Nortel / Lucent ($1.1B, "side agreements, credits, and other incentives") / Sunbeam (bill-and-hold, channel-stuffing)** precedent chain, and marked the securities-law charge **contested** — Culper alleges nothing fraudulent, and Zitron's "violates securities law" is his editorial inference. Added the demand-side corroboration that makes the charge bite: **70% of Microsoft's FY2026 AI revenue ($34B vs $265B+ capex) from OpenAI**, OpenAI+Anthropic **≥70% of all hyperscaler AI revenue**, Amazon→OpenAI **$50B** against OpenAI's **$138B/8-year** commitment, **SpaceX 33% of revenue from Anthropic**, and Microsoft halting **M365 Copilot paid-seat disclosure** after $1/user/month discounts (cross-linked to [[concepts/ai-engineering-metrics-vanity]]). Also recorded his **SiliconData compute-index** challenge ("extremely questionable and industry-boosting") as a reliability caveat for every page citing third-party compute pricing.
+- [[entities/fireworks-ai]] — *Open models are changing the economics of AI agents* (Dec 23; page `updated` was 2026-12-17, so this was absent). Added the **13-benchmark SII** study with per-task API cost rather than token price: DeepSWE **V4.1 Flash 80% vs GPT-6.3 Astra 77.8%** at **$0.16 vs $6.98**/attempt (**44×**); **Inkling 2 Small 2nd of 19** on DeepSWE ahead of Astra and Opus 5.5; **PWNBench** 42% @ **$5.28** vs Gemini 4 Argon 43% @ $155 vs Opus 5.5 57% @ $301 (with Fireworks' own concession that Gemini found more high-severity bugs); CorporateBench Inkling 75.0% vs GPT-6.1 Sol 82.2% at 71% lower cost; Muse Spark Open within **1.4 pt** of Gemini 4 Argon on Rogo Big Finance at 64% lower cost. Two mechanism findings worth the harness cluster: October→December gains came from **parallel tool calling** (2→8 files read per request, **164→94 turns**, 40–50% fewer turns in Claude Code / Kimi Code / Pi), and Terminal-Bench improvements were **harness-dependent** — time halved in Claude Code but **+28% execution time in Codex** at +5.6 pt accuracy. Flagged the vendor-interest caveat (Fireworks serves these models day-0; its own SII is the sole source).
+
+**Skips (archived for cross-cycle dedup):**
+
+| Candidate | Status | Reason |
+|-----------|--------|--------|
+| Modal ×6 (RBAC/audit logs/SSO+SCIM, rollout architecture, Datology, Snorkel agent sims, Inductive FEP, Kepler) | ✅ skip | Sitemap batch 06:00; enterprise-feature notice + customer case studies, no new architectural concept beyond [[entities/modal-labs]] / [[concepts/modal-sandboxes]] |
+| Martin Alderson — inference economics overview | ✅ skip | [[entities/martin-alderson]] already accumulates his pricing/inference-economics posts; the Fireworks article carried the concrete per-task numbers on the same theme |
+| nesbitt.io — This Week in Source Control (Dec 23) | ✅ skip | Weekly git/Forgejo link roundup; no AI/agent-specific claim. Redis-dev breach and S.6088 items in the same window already handled by newsletter-wiki-ingest today |
+| Simon Willison ×2 (Boris Cherny quote-post, datasette-edit release) | ✅ skip | Quote-post dedup: Cherny material already reflected in `concepts/claude-code/*` by a same-day pipeline; datasette-edit is a small tool release |
+| repebble Mega Pebble firmware, shkspr.mobi Zigbee sewage sensors, dfarq Egghead breach of 2000 | ✅ skip | Non-AI: embedded gadget firmware, IoT environmental sensing, security-history retrospective |
+
+**Archive:** `scripts/archive_triage.py dreaming --keep-reference` → candidates 5, newly archived 5, dedup-skipped 0, `total_archive_urls` 3,983 → 3,988. Fresh `triage_latest.json` written for run `20261224T180037Z` (7 decisions: 2 take / 5 skip) so the downstream cycle sees the consumed state.
+
+**Gaps filled from adjacent jobs:** none missed — the watchdog's 07:00-style lost-commit recovery had already indexed 7 untracked pages from upstream jobs, and today's hot-post covered attention surfaces. No new pages created; no SCHEMA tags added. Both pre-commit hooks (index validator + tag validator, plus the language policy check) run clean — 0 CJK characters introduced.
+
 
 
 

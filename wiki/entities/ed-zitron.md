@@ -4,7 +4,7 @@ description: Tech columnist and AI industry critic. Author of Where's Your Ed At
 url: https://www.wheresyoured.at/
 type: entity
 created: 2026-05-09
-updated: 2026-12-19
+updated: 2026-12-24
 aliases: [edward-zitron, "Where's Your Ed At"]
 tags:
   - person
@@ -46,6 +46,7 @@ sources:
   - raw/articles/wheresyoured.at--four-horsemen-of-the-aipocalypse--4b0fae4c.md
   - raw/articles/wheresyoured.at--dont-look-up--b2b70566.md
   - raw/articles/wheresyoured.at--the-rot-bomb-bubble--ca21b114.md
+  - raw/articles/wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble--c4787ef7.md
 ---
 
 # Ed Zitron
@@ -1017,6 +1018,45 @@ Zitron quotes **Rohan Goswami (Semafor)**: people "in and around Super Micro …
 Supermicro is the **server-manufacturing chokepoint** linking NVIDIA revenue concentration, the Megaspeed GPU-smuggling ring, and the neocloud supply chain (supplier to SpaceX, Lambda, CoreWeave, Applied Digital). It gives Zitron's circular-economy thesis a concrete hardware-tier case study beyond the lab/neocloud layer. Relevant to [[concepts/gpu-smuggling]], [[concepts/neocloud]], [[concepts/ai-bubble-economics]], and [[events/nvidia-ceo-transition-2026]].
 
 Source: [[raw/articles/wheresyoured.at--premium-the-haters-guide-to-supermicro--f53aaa55.md]]
+
+## The 2026 Hater's Guide To The AI Bubble — year-end free edition (December 24, 2026)
+
+Zitron's annual capstone: a free, long-form wrap-up of the year written "to end the year," framed as "a comprehensive rundown of this problematic, dangerous, insincere and frustrating industry that threatens to blow up our economy." It is the first *free* consolidation of the premium bubble series (Oracle ×3, AI Data Center Financial Crisis, Private Equity / Private Credit, SaaSpocalypse, Supermicro, SoftBank, Broadcom), and it adds reporting not present in any earlier entry on this page.
+
+### The NVIDIA channel-stuffing allegation (new primary material)
+
+The centerpiece is an escalation of the circular-financing thesis from "self-reinforcing revenue loop" to an explicit **channel-stuffing** charge, sourced to **Semafor**, **Business Insider** and short-seller **Culper Research**:
+
+- NVIDIA extended **billions in vendor financing to Oracle**, and let **Amazon pay for chips 364 days after receipt** — a term Semafor notes was cut specifically to **book the revenue inside Fiscal Year 2026** (which ended January 2026).
+- Business Insider separately reported Amazon taking delivery of billions of dollars of GPUs **months before having a "clear forecasted path" to installing them**.
+- NVIDIA's **accounts receivable ballooned to $81 billion** in the latest quarter, from **$33.3 billion** a year earlier. Zitron's reading: an accounts receivable is an unpaid bill, and NVIDIA should have disclosed that it gave Amazon a sweetheart deal and used it to inflate the year's results.
+- **Culper Research** alleges Amazon's **$80B in disclosed vendor-financing arrangements** is directly connected to its **two-million-GPU purchase plan** — at $55K/GPU ≈ $110B, or $80B at a $40K aggregate price — with Amazon borrowing the cash **from NVIDIA** and paying a year later. Zitron's own claim goes further than Culper's: that combining discount + vendor financing + preferential payment terms **without disclosure** would violate securities law. Culper explicitly alleges nothing fraudulent, but frames it as "what a company does when it knows demand for its products is collapsing."
+- **Culper's dot-com parallel**, preserved verbatim as the analytical spine: **Nortel** (SEC charged revenue-recognition fraud in 2007, bankruptcy 2009), **Lucent** (settled SEC charges over $1.1B of improperly recognized revenue hidden in "side agreements, credits, and other incentives"), **Sunbeam** ("guaranteed sales, improper 'bill and hold' sales … undisclosed acceleration of sales through channel-stuffing"). Culper: "history has not been especially kind to companies that lend their customers money to buy their products."
+
+This converts a long-standing wiki open question into reported fact with named sources: `concepts/ai-infrastructure-circular-financing` previously carried "unverified reports of sold chips sitting unused in warehouses (possible channel-stuffing)" as a *HN commenter* claim. Zitron's estimate is now a number: **over $200 billion worth of GPUs sat uninstalled in warehouses**, attributed to data-center construction difficulty and grid expansion limits.
+
+### The "we don't know any of the real numbers" list
+
+Zitron's methodological core is an enumerated list of things nobody in the industry can obtain: any hyperscaler's AI revenues; the AI industry's revenues; any hyperscaler's operational AI-specific capacity; OpenAI/Anthropic's actual compute access; operational AI-specific data-center capacity (every public estimate "clumps together any and all data center capacity"); the cost of running a data center, a GPU, or inference; and the margins on AI compute. Against this he flags **SiliconData's compute index** by name as "extremely questionable and industry-boosting" — relevant to every benchmark-and-index page in this wiki that cites third-party compute pricing.
+
+### Hyperscaler revenue concentration — the specific numbers
+
+- Per **Bloomberg**, **70% of Microsoft's FY2026 AI revenues came from OpenAI**, and those AI revenues were **$34 billion** against **$265B+** of AI capital expenditure.
+- Analysts estimate **Anthropic + OpenAI make up 70% or more of all hyperscaler AI revenues** — i.e. the AI revenue line is two unprofitable labs the hyperscalers themselves funded.
+- **Amazon gave OpenAI $50 billion in 2026**, likely so OpenAI could service its **$138 billion, eight-year** compute contract.
+- **SpaceX took 33% of last quarter's revenue from Anthropic's compute spend.**
+- The only parts of Google's and Amazon's businesses that met analyst expectations were their **cloud platforms** — where OpenAI/Anthropic spend lands.
+- **Microsoft stopped disclosing paid Microsoft 365 Copilot seats** because growth slowed sharply once discounts were withdrawn (**The Information**): customers had been sold seats **as low as $1/user/month**, and interim CFO Hood privately blamed the sales organization. This is the cleanest public case yet of subscription seat counts as a discount-inflated vanity metric — see [[concepts/ai-engineering-metrics-vanity]].
+
+### Framing: "demand for AI data center debt is not demand for AI"
+
+Two distinctions Zitron presses that the bubble pages should carry: (1) **data-center debt demand ≠ AI demand** — the debt is being raised against commitments from customers who are themselves loss-making, at rising interest rates, creating the "The More You Buy, The More You Lose" spiral documented in the July premium piece; (2) media conflation of **price-increase-driven revenue** with "AI benefit," which lets hyperscalers claim their bets paid off without ever showing it — because the alternative reading is that they have spent **over a trillion dollars in capex for little to no benefit**. He also notes the exposure surface: retail investors now hold **10% of the US stock market**, **38% of US household wealth** is in stocks, and **more than half the NASDAQ 100** (including Anthropic) is "AI trade" stock that tripled on unrealized returns.
+
+The year-end verdict: "while things might be taking a little longer than expected, I've never been more confident that this is all going to end in tears."
+
+Source: `raw/articles/wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble--c4787ef7.md` (ad-free mirror: `wheresyoured.at--the-2026-haters-guide-to-the-ai-bubble-ad-free--4e4d71f1.md`)
+
+See also: [[concepts/ai-infrastructure-circular-financing]] (NVIDIA channel-stuffing section added alongside this entry), [[concepts/ai-bubble-economics]], [[concepts/ai-subprime-crisis]], [[entities/nvidia]], [[concepts/ai-engineering-metrics-vanity]].
 
 ## References
 

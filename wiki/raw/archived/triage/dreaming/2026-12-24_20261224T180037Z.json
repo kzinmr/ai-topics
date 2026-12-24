@@ -1,0 +1,85 @@
+{
+  "archived_at": "2026-12-24T18:27:58.661996+00:00",
+  "triage_run_id": "20261224T180037Z",
+  "source": "dreaming",
+  "summary_ja": "チェックポイントは total_articles=0 / recent_raw_articles=233 の饱和型（Pattern E トリガー）。同日のパイプライン（blog-ingest 16:00、newsletter-wiki-ingest、active-crawl、trending-topics、hot-post、watchdog）が既に大部分を処理済み。archive_index.json の URL 不在チェックで未判定の生記事を抽出し、5本の生記事を実読した結果、 genuine take 2件（Ed Zitron「2026 Hater's Guide」の NVIDIA チャネルスタッフィング告発、Fireworks「Open models are changing the economics of AI agents」の DeepSeek V4.1 Flash 13ベンチ横断）を concept/entity ページ追記として適用。残り（Modal ×6 マーケ、Martin Alderson inference-economics 再投稿、nesbitt 週次、Simon Willison 小型リリース、repebble/zigbee/egghead 等非AI）はスキップ archived。",
+  "decisions": [
+    {
+      "item_id": "dreaming-modal-batch",
+      "source": "dreaming",
+      "source_name": "modal.com",
+      "title": "Modal batch: RBAC/audit logs/SSO+SCIM, rollout architecture, Datology synthetic data, Snorkel agent simulations, Inductive FEP, Kepler case study",
+      "url": "",
+      "raw_path": "wiki/raw/articles/modal.com--blog-expanding-availability-of-rbac-audit-logs-sso-and-scim---e1ecde2d.md",
+      "member_urls": [
+        "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim",
+        "https://modal.com/blog/customers-abundant-efficient-rollout-architecture-with-modal",
+        "https://modal.com/blog/customers-datology-synthetic-data-generation",
+        "https://modal.com/blog/customers-how-snorkel-runs-realistic-agent-simulations-with",
+        "https://modal.com/blog/customers-inductive-fep-simulations-modal",
+        "https://modal.com/blog/customers-kepler-case-study"
+      ],
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ sitemap-monitor が 06:00 に収集した Modal 顧客事例・機能告知6本の一括スキップ。1〜2本の実読で本文を確認したところ、RBAC/監査ログ/SSO/SCIM のエンタープライズ提供拡大告知と顧客導入事例（Snorkel agent simulation、Datology synthetic data、Kepler、Inductive）で、既存 entities/modal-labs.md / concepts/modal-sandboxes.md の技術的範囲を超える新情報はなし。ベンダーマーケ寄りで SCHEMA 的な新概念なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces\nSource: https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces\nIt's been a hard year for security teams, and\nBlack October\nmade it harder.\nAnd not only for security teams. Sol"
+    },
+    {
+      "item_id": "dreaming-alderson-inference-economics",
+      "source": "dreaming",
+      "source_name": "martinalderson.com",
+      "title": "Inference economics overview",
+      "url": "https://www.martinalderson.com/posts/inference-economics-overview",
+      "raw_path": "wiki/raw/articles/martinalderson.com--posts-inference-economics-overview--598e3468.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ entities/martin-alderson.md は既に Alderson の全投稿を蓄積する L3 ページで、inference economics / pricing 系 post（why-on-device-agentic-ai-cant-keep-up 等）と sources を保持。本 post はその傘下の概説で、ページ本文にある価格・スループット分析を超える固有の数値は追加しない。同日 Fireworks 記事が同一テーマの具体データを持つため、そちらを取った。",
+      "candidate_wiki_path": "entities/martin-alderson.md",
+      "body_excerpt": "# An overview of inference economics\nSource: https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed\nI've written a lot about inference costs over the last year, and the same questions keep coming up: what does it actually cost to serve a token,"
+    },
+    {
+      "item_id": "dreaming-nesbitt-weekly",
+      "source": "dreaming",
+      "source_name": "nesbitt.io",
+      "title": "This Week in Source Control (Dec 23, 2026)",
+      "url": "https://nesbitt.io/2026-12-23-this-week-in-source-control.html",
+      "raw_path": "wiki/raw/articles/nesbitt.io--2026-12-23-this-week-in-source-control-html--b2b8da08.md",
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ Andrew Nesbitt の週次リンク集（Forgejo/Codeberg 界隈の週次動向）。entities/andrew-nesbitt.md は既存で同種の週次ポストを蓄積済み。今週の項目は git/Forgejo のリポジトリ・リリース追跡中心で、AI/LLM/agent 固有の新たな主張は含まない（wiki/log.md 側の redis-dev 侵入・S.6088 関連は同日の他パイプラインで既に処理済み）。",
+      "candidate_wiki_path": "entities/andrew-nesbitt.md",
+      "body_excerpt": "# This Week in Source Control: 23 December 2026\nSource: https://nesbitt.io/2026/12/23/this-week-in-source-control.html\nThis week’s version control and forge news, gathered from release feeds for source control clients and forges, the\nLobsters vcs tag\n, Hacker News, and my boosts on\nMastodon\n. Packag"
+    },
+    {
+      "item_id": "dreaming-willison-mini-releases",
+      "source": "dreaming",
+      "source_name": "simonwillison.net",
+      "title": "Boris Cherny on Claude Code / datasette-edit release notes (Dec 23, 2026)",
+      "url": "https://simonwillison.net/2026/Dec/23/",
+      "raw_path": "wiki/raw/articles/simonwillison.net--2026-dec-23-boris-cherny--e4a46937.md",
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+      ],
+      "recommended_action": "skip",
+      "reason_ja": "★★☆☆☆ Simon Willison の短形式 quote-post／リリースノート2本。entities/simon-willison.md は quote-post を蓄積するページだが、Boris Cherny の引用は同日の別投稿で既に wiki 内（concepts/claude-code/*）に反映済み、datasette-edit は小型ツールリリースで概念的新情報なし。quote-post dedup 規則（引用元が既に別パイプラインで処理済み → skip）を適用。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# A quote from Boris Cherny\nSource: https://simonwillison.net/2026/Dec/23/boris-cherny/\n23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly\n100%\n, an"
+    },
+    {
+      "item_id": "dreaming-nonai-batch",
+      "source": "dreaming",
+      "source_name": "multiple",
+      "title": "Non-AI batch: Mega Pebble firmware update, Zigbee sewage-overflow sensors, The Egghead Breach of 2000",
+      "url": "",
+      "raw_path": "wiki/raw/articles/repebble.com--blog-mega-pebble-software-update--c42abc61.md",
+      "member_urls": [
+        "https://repebble.com/blog/mega-pebble-software-update",
+        "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigb",
+        "https://dfarq.homeip.net/the-egghead-breach-of-2000"
+      ],
+      "recommended_action": "skip",
+      "reason_ja": "★☆☆☆☆ 非AIコンテンツ3本の一括スキップ。repebble（Pebble ウォッチのサードパーティ firmware 更新＝組み込みガジェット）、shkspr.mobi（安価 Zigbee  sensor による下水溢検知＝IoT/環境モニタリング）、dfarq（2000年の Egghead 侵入の回顧＝セキュリティ史）。いずれも LLM/agent/開発ツールと無関係。shkspr.mobi と dfarq は歴史・ホビー系 blog として既存の非AIスキップ分類に該当。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Mega Pebble software update!\nSource: https://repebble.com/blog/mega-pebble-software-update\nVIDEO\nTLDR\nI thought Pebble software was pretty much done…\nWhen I started working on Pebble again, the hardware to-do list was pretty obvious. Make new watches! I was close to running out of my personal supp"
+    }
+  ]
+}
