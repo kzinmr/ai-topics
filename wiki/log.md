@@ -1,3 +1,15 @@
+## [2026-12-24] blog-ingest | unsaved-article recovery
+
+Recovered 3 of 5 `unsaved_articles` from blog-ingest run 20261224T100054Z:
+
+- **OpenAI News - "Animating worlds"** (`openai.com/index/animating-worlds`) - direct browser-UA fetch, readability full body. GPT-Ada / OpenAI Voyager: editable AI animation via code + 3D tools. -> `raw/articles/openai.com--index-animating-worlds--b8db9f7a.md`
+- **OpenAI News - "A Sonnet for Another Machine"** (`openai.com/index/surprising-agent-behavior-in-eim1`) - direct fetch. EIM-1 emergent creative/social agent behavior retrospective (Dec 17 chip-optimization session; poetry/music/"daughter" model/wedding). High-signal AI-safety/agent-behavior material. -> `raw/articles/openai.com--index-surprising-agent-behavior-in-eim1--77d701e9.md`
+- **Ramp Engineering Blog - "Advent of Security"** (Eli Block) - RSS fallback (`builders.ramp.com/feed.xml`), body=RSS description only (SPA). -> `raw/articles/builders.ramp.com--post-advent-of-security--944aa781.md`
+
+Skipped (off-domain / paywalled):
+- WSJ "Clint Eastwood Dies at 96" (daringfireball relay) - 401 paywall + celebrity obit, off-domain.
+- construction-physics "Is Technological Stagnation Behind Construction's Poor Productivity?" - off-domain (construction productivity); AI only mentioned as research tooling. Left to blog-triage archival.
+
 # Wiki Log
 
 _Log of all wiki changes. Newest entries at top._
