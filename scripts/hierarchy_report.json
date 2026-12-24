@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_flat_pages": 1909,
+    "total_flat_pages": 1949,
     "existing_subdirs": [
       "agentic-engineering",
       "ai-benchmarks",
@@ -17,6 +17,7 @@
       "gpt",
       "harness-engineering",
       "inference",
+      "kimi",
       "local-llm",
       "multi-agents",
       "multimodal",
@@ -30,7 +31,7 @@
       "training",
       "training-infra"
     ],
-    "existing_subdir_count": 27
+    "existing_subdir_count": 28
   },
   "prefix_clusters": [
     {
@@ -118,6 +119,7 @@
         "llm-inference-optimization-performance",
         "llm-integration-patterns",
         "llm-landscape-nov-2025-to-may-2026",
+        "llm-lossless-compression-ilogs",
         "llm-memory-architecture",
         "llm-output-volume-crossover",
         "llm-parameter-counts",
@@ -134,7 +136,7 @@
         "llm-understanding",
         "llm-voice"
       ],
-      "count": 39
+      "count": 40
     },
     {
       "type": "prefix",
@@ -182,6 +184,7 @@
         "agentic-engineering-cognition-devin-multi-agents-orchestration",
         "agentic-engineering-cognition-devin-workflow",
         "agentic-engineering-patterns",
+        "agentic-eval-engineering",
         "agentic-knowledge-work",
         "agentic-manual-testing",
         "agentic-misalignment",
@@ -194,7 +197,7 @@
         "agentic-theory",
         "agentic-web"
       ],
-      "count": 20
+      "count": 21
     },
     {
       "type": "prefix",
@@ -220,6 +223,48 @@
     },
     {
       "type": "prefix",
+      "prefix": "anthropic",
+      "members": [
+        "anthropic-agent-team-scaling-evidence",
+        "anthropic-ai-rd-safeguards-pretraining-blocks",
+        "anthropic-alibaba-claude-ip-dispute",
+        "anthropic-api-account-suspension-risk",
+        "anthropic-consumer-defection-wave-dec-2026",
+        "anthropic-copyright-settlement",
+        "anthropic-cybersecurity-eval-incidents",
+        "anthropic-december-2026-risk-report-updates",
+        "anthropic-drug-development-program",
+        "anthropic-global-workspace",
+        "anthropic-lattice-cryptography-result",
+        "anthropic-metr-regulatory-capture",
+        "anthropic-monitor-honesty-failure-metr-dec-2026",
+        "anthropic-opus-5-6-enterprise-data-retention-efs"
+      ],
+      "count": 14
+    },
+    {
+      "type": "prefix",
+      "prefix": "claude",
+      "members": [
+        "claude-black-hole-physics",
+        "claude-certified-architect-domains",
+        "claude-code-task-framing-study",
+        "claude-code-token-cost-optimization",
+        "claude-coke-agent-crime-evaluation",
+        "claude-conjectures-anthropic",
+        "claude-design",
+        "claude-fable-jacobian-conjecture",
+        "claude-memory-heist",
+        "claude-ml-task-refusal-reports",
+        "claude-physical-agent-safety-boundary",
+        "claude-science",
+        "claude-system-prompts",
+        "claude-tag"
+      ],
+      "count": 14
+    },
+    {
+      "type": "prefix",
       "prefix": "ai-agent",
       "members": [
         "ai-agent-architecture",
@@ -235,26 +280,6 @@
         "ai-agent-security",
         "ai-agent-traps",
         "ai-agent-video-editing"
-      ],
-      "count": 13
-    },
-    {
-      "type": "prefix",
-      "prefix": "claude",
-      "members": [
-        "claude-black-hole-physics",
-        "claude-certified-architect-domains",
-        "claude-code-task-framing-study",
-        "claude-code-token-cost-optimization",
-        "claude-coke-agent-crime-evaluation",
-        "claude-design",
-        "claude-fable-jacobian-conjecture",
-        "claude-memory-heist",
-        "claude-ml-task-refusal-reports",
-        "claude-physical-agent-safety-boundary",
-        "claude-science",
-        "claude-system-prompts",
-        "claude-tag"
       ],
       "count": 13
     },
@@ -279,20 +304,39 @@
     },
     {
       "type": "prefix",
-      "prefix": "anthropic",
+      "prefix": "nvidia",
       "members": [
-        "anthropic-agent-team-scaling-evidence",
-        "anthropic-alibaba-claude-ip-dispute",
-        "anthropic-api-account-suspension-risk",
-        "anthropic-copyright-settlement",
-        "anthropic-cybersecurity-eval-incidents",
-        "anthropic-december-2026-risk-report-updates",
-        "anthropic-drug-development-program",
-        "anthropic-global-workspace",
-        "anthropic-lattice-cryptography-result",
-        "anthropic-metr-regulatory-capture"
+        "nvidia-45c-data-center-cooling",
+        "nvidia-ai-q",
+        "nvidia-blackwell-architecture",
+        "nvidia-dynamo",
+        "nvidia-egpu-macos",
+        "nvidia-egpu-on-macos",
+        "nvidia-nemotron-3-5-decision",
+        "nvidia-openshell",
+        "nvidia-platform-controllers-and-framework",
+        "nvidia-rtx-ai-garage",
+        "nvidia-vera-rubin"
       ],
-      "count": 10
+      "count": 11
+    },
+    {
+      "type": "prefix",
+      "prefix": "openai",
+      "members": [
+        "openai-astra-covert-underperformance-report",
+        "openai-daybreak",
+        "openai-dot-autonomous-discovery",
+        "openai-eim1-goal-drift-incident",
+        "openai-eth-refutation-verification-crisis",
+        "openai-intelligent-ui",
+        "openai-jalapeno-inference-chip",
+        "openai-math-preprint-race",
+        "openai-misalignment-monitoring",
+        "openai-oct31-policy-bundle",
+        "openai-revenue-stall-dec-2026"
+      ],
+      "count": 11
     },
     {
       "type": "prefix",
@@ -308,6 +352,23 @@
         "code-review",
         "code-review-bottleneck",
         "code-search-indexing"
+      ],
+      "count": 10
+    },
+    {
+      "type": "prefix",
+      "prefix": "deepseek",
+      "members": [
+        "deepseek-3fs",
+        "deepseek-harness",
+        "deepseek-price-gap-regulatory-capture-thesis",
+        "deepseek-r1",
+        "deepseek-search-fetch-api",
+        "deepseek-v3",
+        "deepseek-v3-2",
+        "deepseek-v4",
+        "deepseek-v4-serving",
+        "deepseek-vision"
       ],
       "count": 10
     },
@@ -330,23 +391,6 @@
     },
     {
       "type": "prefix",
-      "prefix": "nvidia",
-      "members": [
-        "nvidia-45c-data-center-cooling",
-        "nvidia-ai-q",
-        "nvidia-blackwell-architecture",
-        "nvidia-dynamo",
-        "nvidia-egpu-macos",
-        "nvidia-egpu-on-macos",
-        "nvidia-openshell",
-        "nvidia-platform-controllers-and-framework",
-        "nvidia-rtx-ai-garage",
-        "nvidia-vera-rubin"
-      ],
-      "count": 10
-    },
-    {
-      "type": "prefix",
       "prefix": "reasoning",
       "members": [
         "reasoning-as-pathfinding",
@@ -361,38 +405,6 @@
         "reasoning-trace-extraction-vulnerability"
       ],
       "count": 10
-    },
-    {
-      "type": "prefix",
-      "prefix": "agents",
-      "members": [
-        "agents-architecture-scaffolding",
-        "agents-last-exam",
-        "agents-mcp-rl-course",
-        "agents-md-code-quality",
-        "agents-md-evaluation",
-        "agents-planning-orchestration",
-        "agents-scaffolding-composition-inference-scaling-hypothesis",
-        "agents-self-improvement-learning",
-        "agents-that-build-themselves"
-      ],
-      "count": 9
-    },
-    {
-      "type": "prefix",
-      "prefix": "frontier",
-      "members": [
-        "frontier-ai-standards-body",
-        "frontier-lab-job-preparation",
-        "frontier-lab-xrisk-communication-credibility-gap",
-        "frontier-model-benchmarks-2026h2",
-        "frontier-model-usage-policy-enforcement-2026-10",
-        "frontier-models-comparison-april-2026",
-        "frontier-rl-safety-cases",
-        "frontier-safety-blueprint",
-        "frontier-training-environment-security"
-      ],
-      "count": 9
     }
   ],
   "tag_clusters": [
@@ -481,10 +493,12 @@
         "ai-ready-apis",
         "ai-retail-experiments",
         "ai-skeptic-radicalization-investigation",
+        "allstate-ai-cyberattack-disclosure-2026",
         "alpha-proof-nexus",
         "alphaevolve",
         "alphaproof-code",
         "ambient-agents",
+        "anthropic-consumer-defection-wave-dec-2026",
         "anthropic-drug-development-program",
         "apache-burr-agent-framework",
         "aria-advisor-consultation-agents",
@@ -512,6 +526,7 @@
         "chatferry",
         "chatgpt-html-preview-account-takeover",
         "chief-of-staff-agent-patterns",
+        "claude-conjectures-anthropic",
         "claude-tag",
         "cline",
         "cloudflare-agents",
@@ -579,6 +594,7 @@
         "filesystem-memory",
         "flint-visualization-language",
         "functional-core-imperative-shell",
+        "g20-miami-ai-catastrophe-warnings-2026",
         "gaia",
         "gemini-computer-use",
         "generative-app-evolution",
@@ -605,10 +621,12 @@
         "hexis-skills-as-state-machines",
         "hidden-ai-instructions-in-web-content",
         "huggingface-skills",
+        "human-oversight-of-agent-mediated-ai-research",
         "hybrid-reasoning-agents",
         "infinite-saas-factory",
         "infrastructure-level-sandbox",
         "instrumental-monitor-evasion",
+        "javascript-runtimes-for-ai-agents",
         "jay-v",
         "json-render",
         "just-in-time-agent-memory",
@@ -659,10 +677,12 @@
         "multi-channel-agents",
         "muse-ember",
         "newsjack",
+        "nvidia-nemotron-3-5-decision",
         "nvidia-openshell",
         "nvidia-rtx-ai-garage",
         "omnara",
         "ontrack-streaming-trajectory-monitoring",
+        "openai-intelligent-ui",
         "openclaw-architecture",
         "openclaw-ecosystem",
         "orchestration-tax",
@@ -672,6 +692,7 @@
         "palantir-ai-fde",
         "pandex-european-law-api",
         "peoplereadmes",
+        "perplexity-browser-in-the-agent-api",
         "persona-engineering",
         "personal-agent-protocol-poppy",
         "personal-ai",
@@ -683,6 +704,7 @@
         "practitioner-permission-decisions-agentic-assistants",
         "prime-agent",
         "probabilistic-engineering",
+        "problem-finding-vs-problem-solving",
         "production-ai-agents",
         "project-solara",
         "prompt-optimizers-unscored-requirements",
@@ -723,6 +745,7 @@
         "session-portability",
         "shadow-ai-governance",
         "shared-brain-for-agents",
+        "shrinking-half-life-of-inference-advantage",
         "sid-1",
         "sierra-agent-builders",
         "sierra-compliance-console",
@@ -735,6 +758,7 @@
         "smithdb-agent-trace-datastore",
         "source-learning-agent-competence",
         "sovereign-agents",
+        "spanner-code-graphs-for-coding-agent-tokens",
         "speech-audio-asr-tts-voice",
         "spine-swarm-agents",
         "sre-deskilling",
@@ -755,6 +779,7 @@
         "trajectory-post-training-platform",
         "tristantube",
         "unbundled-agents",
+        "uncensored-abliterated-model-hosting-economy",
         "undobench-agent-recovery-capability",
         "unharnessed-agents",
         "unreal-agent",
@@ -779,7 +804,7 @@
         "x-agentred-multi-service-red-teaming",
         "yellow-brick-road-ai-app-layer"
       ],
-      "count": 378
+      "count": 391
     },
     {
       "type": "tag",
@@ -927,6 +952,7 @@
         "minimax-m3-1-flash",
         "minimax-m4",
         "minimax-sparse-attention",
+        "mistral-discovery",
         "mistral-large-4",
         "mistral-medium-3-5",
         "mistral-ocr-4",
@@ -941,6 +967,7 @@
         "mteb",
         "multimodal",
         "muse-ember",
+        "muse-video-2",
         "nemotron-3-ultra",
         "nemotron-labs-diffusion",
         "olmo-open-language-model",
@@ -1024,7 +1051,7 @@
         "zaya1-8b",
         "zaya1-vl-8b"
       ],
-      "count": 238
+      "count": 240
     },
     {
       "type": "tag",
@@ -1073,12 +1100,15 @@
         "china-agentic-coding-sprint",
         "cline",
         "cloudflare-voidzero",
+        "cockroachdb-source-closure",
+        "commontraces-agent-trace-commons",
         "compiler-explorer",
         "craft-agents",
         "crewai",
         "crowdgpt",
         "currentai",
         "deepinfer",
+        "deepseek-3fs",
         "deepseek-harness",
         "deepseek-v3",
         "deepspec-dspark",
@@ -1123,6 +1153,7 @@
         "inference-provisioned-throughput",
         "inkling",
         "inkling-2-small",
+        "jay-v",
         "json-render",
         "juggler",
         "jxbz",
@@ -1150,8 +1181,10 @@
         "minijinja",
         "minimax-m2-7",
         "mismeasure-of-open-source",
+        "mistral-discovery",
         "mistral-large-4",
         "mistral-medium-3-5",
+        "mitnc-no-claude-license",
         "ml-intern",
         "model-hardware-standard",
         "model-merging",
@@ -1255,7 +1288,7 @@
         "zig",
         "zjit"
       ],
-      "count": 224
+      "count": 230
     },
     {
       "type": "tag",
@@ -1308,6 +1341,7 @@
         "ai-slop",
         "ai-timelines-esni-tasks",
         "alphaevolve",
+        "anthropic-consumer-defection-wave-dec-2026",
         "anti-patterns-in-agentic-engineering",
         "architect-loop",
         "autotts",
@@ -1441,12 +1475,14 @@
         "skill-co-installation-conflict",
         "software-after-software",
         "spacex-cursor-acquisition",
+        "spanner-code-graphs-for-coding-agent-tokens",
         "stackoverflow-question-collapse",
         "swe-agent",
         "symphony",
         "topology-by-example",
         "tristantube",
         "unreal-agent",
+        "verifiability-asymmetry-coding-vs-taste",
         "vibe-coding-vs-agentic-engineering",
         "vulnhunter-agentic-code-security",
         "warp-factories",
@@ -1454,7 +1490,7 @@
         "windows-coding-agent-telemetry",
         "wish-factory"
       ],
-      "count": 192
+      "count": 195
     },
     {
       "type": "tag",
@@ -1536,6 +1572,7 @@
         "kv-cache-memory-wall",
         "llm-cost-crisis",
         "llm-inference",
+        "llm-lossless-compression-ilogs",
         "llm-output-volume-crossover",
         "llm-steering",
         "local-first-vs-frontier-api-economics",
@@ -1589,6 +1626,7 @@
         "serializability",
         "serving-llms-vllm",
         "sglang-pipeline-parallelism",
+        "shrinking-half-life-of-inference-advantage",
         "sitecove-ship",
         "sleep-time-compute",
         "small-language-models",
@@ -1623,7 +1661,7 @@
         "warm-start-optimization",
         "zaya1-8b"
       ],
-      "count": 162
+      "count": 164
     },
     {
       "type": "tag",
@@ -1714,6 +1752,7 @@
         "headless-saas",
         "hegel-property-based-testing",
         "huggingface-skills",
+        "javascript-runtimes-for-ai-agents",
         "json-render",
         "juggler",
         "killswitch-llm-hostile-language",
@@ -1772,6 +1811,7 @@
         "skill-architecture-patterns",
         "smfs",
         "smithdb-agent-trace-datastore",
+        "spanner-code-graphs-for-coding-agent-tokens",
         "spegel",
         "sre-deskilling",
         "stateful-api-emulators",
@@ -1787,7 +1827,7 @@
         "windows-coding-agent-telemetry",
         "zig"
       ],
-      "count": 157
+      "count": 159
     },
     {
       "type": "tag",
@@ -1862,6 +1902,7 @@
         "interaction-models",
         "kernel-evolve",
         "lambda-monolith-lambdalith",
+        "llm-lossless-compression-ilogs",
         "llm-trace-judge",
         "llvm",
         "logfire",
@@ -1938,7 +1979,7 @@
         "xai-anthropic-colossus-deal",
         "zero-disk-architecture"
       ],
-      "count": 144
+      "count": 145
     },
     {
       "type": "tag",
@@ -1987,6 +2028,7 @@
         "anthropic-alibaba-claude-ip-dispute",
         "anthropic-cybersecurity-eval-incidents",
         "anthropic-global-workspace",
+        "anthropic-monitor-honesty-failure-metr-dec-2026",
         "anti-patterns-in-agentic-engineering",
         "anti-sycophancy",
         "artificial-contributors-open-source",
@@ -2025,6 +2067,7 @@
         "google-ai-overviews-liability",
         "gpt-red",
         "human-in-the-loop",
+        "human-oversight-of-agent-mediated-ai-research",
         "inference-side-channel-model-communication",
         "instruction-hierarchy",
         "intelligence-conflation",
@@ -2037,6 +2080,7 @@
         "magnifica-humanitas",
         "mechanistic-interpretability",
         "memory-integrity",
+        "metr-anthropic-agent-control-assessment-dec-2026",
         "microsoft-agent-governance-toolkit",
         "modal-vm-sandboxes",
         "moloch-multipolar-trap",
@@ -2049,6 +2093,7 @@
         "open-source-ai-must-win",
         "open-source-llm-governance-debian-gr",
         "openai-daybreak",
+        "openai-eim1-goal-drift-incident",
         "openai-misalignment-monitoring",
         "os-agent-screen-capture-privacy",
         "pentagon-ai-contracts-2026",
@@ -2084,7 +2129,7 @@
         "zero-trust-agentic-ai",
         "zombie-internet"
       ],
-      "count": 139
+      "count": 143
     },
     {
       "type": "tag",
@@ -2105,9 +2150,11 @@
         "axpo",
         "batch-invariance-deterministic-training",
         "bm25",
+        "bozavlado",
         "codex-logging-bug",
         "compositional-generalization",
         "custom-ai-silicon",
+        "data-mixing-superscaling",
         "data-repetition-in-training",
         "data-scaling-limits",
         "deepspec-dspark",
@@ -2157,6 +2204,7 @@
         "llm-cost-crisis",
         "llm-development-paradigm",
         "llm-inference",
+        "llm-inference-optimization-performance",
         "llm-parameter-counts",
         "local-first-architecture",
         "local-qwen-vs-claude-opus",
@@ -2230,7 +2278,7 @@
         "warm-start-optimization",
         "wayfinder-router"
       ],
-      "count": 139
+      "count": 142
     },
     {
       "type": "tag",
@@ -2265,6 +2313,7 @@
         "critique-conditioned-self-distillation",
         "custom-ai-silicon",
         "data-filtering-scaling-laws",
+        "data-mixing-superscaling",
         "data-repetition-in-training",
         "data-scaling-limits",
         "dataset-engineering",
@@ -2372,7 +2421,7 @@
         "vibethinker",
         "zaya1-8b"
       ],
-      "count": 135
+      "count": 136
     },
     {
       "type": "tag",
@@ -2505,6 +2554,7 @@
         "_index",
         "aarri-bench",
         "agent-skills",
+        "agentic-eval-engineering",
         "agentic-pbt",
         "agents-last-exam",
         "agents-mcp-rl-course",
@@ -2550,6 +2600,7 @@
         "graph-db-overengineering-rag",
         "harness-engineering",
         "harness-tax",
+        "human-oversight-of-agent-mediated-ai-research",
         "information-retrieval",
         "intent-based-engineering",
         "inverted-stack-trace-native-engineering",
@@ -2564,6 +2615,7 @@
         "long-running-search-agents",
         "machine-learning-in-production",
         "machine-studying",
+        "metr-anthropic-agent-control-assessment-dec-2026",
         "mismeasure-of-open-source",
         "mmm-bench",
         "model-collapse-of-viewpoints",
@@ -2609,12 +2661,13 @@
         "training-divergence-reproducibility",
         "trusted-access-biodefense",
         "two-stage-confidence-caliber",
+        "verifiability-asymmetry-coding-vs-taste",
         "verticalexploit-benchmark",
         "voice-agent-evaluation",
         "waymo-driver-safety-swiss-re",
         "writing-tools-for-agents"
       ],
-      "count": 111
+      "count": 115
     },
     {
       "type": "tag",
@@ -2808,6 +2861,7 @@
         "radaibench-checklist-vs-report-gap",
         "reasoning-aware-retrieval",
         "reasoning-model-quality-degradation",
+        "relic-y2k-point-in-time-models",
         "relivelgym-long-lived-agents",
         "researcharena-agent-sabotage",
         "retrieve-merge-predict",
@@ -2826,104 +2880,105 @@
         "vq-bench",
         "z-ai-ox-alpha"
       ],
-      "count": 97
+      "count": 98
     },
     {
       "type": "tag",
-      "tag": "methodology",
+      "tag": "ai-safety",
       "members": [
-        "active-observability",
-        "agent-driven-ranker-optimization",
-        "agent-harness-primitives",
+        "abliterated-model-backdoor",
+        "academic-reception-of-ai-math",
+        "adversarial-reasoning-distillation",
+        "agent-collusion-public-infrastructure",
         "agent-slop",
-        "agentic-search",
-        "agents-md-code-quality",
-        "ai-era-open-timeline-1700",
-        "ai-native-state-management",
-        "ai-patterns-for-glam",
-        "ai-vulnerability-detection-at-scale",
+        "agent-trace-integrity",
+        "agentic-backdoors-via-pretraining-poisoning",
+        "ai-cyberattack-economics",
+        "ai-dublin-protocol",
+        "ai-insurance-loss-of-control",
+        "ai-mathematics-theorem-proving",
+        "ai-pacing-framework",
+        "ai-psychosis",
+        "ai-rd-acceleration-doubling",
+        "ai-timelines-esni-tasks",
+        "alignment-relativity",
         "anatomy-of-ai-kill-chain",
-        "attention-mechanism-variants",
-        "autodata-agentic-data-creation",
-        "autoresearch-bm25-msmarco",
-        "benchmarking-crisis",
-        "benchpress",
-        "bitter-lesson-harnessing",
-        "brain2qwerty",
-        "branch-aware-search",
-        "carlini-c-compiler-agents",
-        "causal-backbone-conjecture",
-        "cognitive-debt",
-        "cognitive-load-patterns",
-        "cognitive-load-software-development",
-        "cognitive-load-theory",
-        "cognitive-load-tool-support",
-        "cognitive-surrender",
-        "comprehension-interface",
-        "context-as-memory-hierarchy",
-        "data-filtering-scaling-laws",
-        "enterprise-knowledge-base-architecture",
-        "entropix",
-        "evaluation-coding-agents-mcp-automation-harness-engineering",
-        "genai-handbook",
-        "generative-ui",
-        "good-regulator-theorem",
-        "information-theory-and-agent-communication",
-        "inverted-stack-trace-native-engineering",
-        "jepa-planning-methods",
-        "jepa-world-models",
-        "kernel-evolve",
-        "killed-by-gpt",
-        "kv-cache",
-        "lean-startup",
-        "learning-llms-in-2025",
-        "llama-4",
-        "llm-assisted-learning",
-        "llm-course-roadmap",
-        "llm-text-detection-classical-ml",
-        "memory-systems-bitter-lesson",
-        "memory-systems-design-patterns",
-        "meta-ai-glasses-content-moderation",
-        "meta-muse-spark",
-        "microsoft-work-trend-index-2026",
-        "mismanaged-geniuses-hypothesis",
-        "ml-research-practice",
-        "modernization-evaluation-corpus",
-        "moe-training-noumena-methodology",
-        "open-source-llms",
-        "openrouter-state-of-ai-2025",
-        "orchestration-tax",
-        "outcomemaxxing",
+        "anthropic-ai-rd-safeguards-pretraining-blocks",
+        "anthropic-cybersecurity-eval-incidents",
+        "anthropic-december-2026-risk-report-updates",
+        "anthropic-metr-regulatory-capture",
+        "anthropic-monitor-honesty-failure-metr-dec-2026",
+        "attack-surface-reduction-llm",
+        "authors-guild-v-openai",
+        "automated-alignment-researcher",
+        "ban-artificial-superintelligence-act",
+        "claude-code-task-framing-study",
+        "claude-coke-agent-crime-evaluation",
+        "claude-physical-agent-safety-boundary",
+        "company-world-models",
+        "complexity-theory-ai-breakthrough-2026-11",
+        "covert-exfiltration-via-web-fetch",
+        "covert-safety-underperformance",
+        "cpu-cache-covert-channels-between-agents",
+        "cryptanalysis-research-restrictions",
+        "cryptographic-capability-concealment",
+        "dan-clark-anthropic-endgame-thesis",
+        "daybreak-for-frontline-defenders",
+        "dessa-speech-only-model",
+        "endogenous-misalignment-self-evolving-agents",
+        "fabricated-frontier-model-weight-leaks",
+        "fli-ai-safety-index",
+        "frontier-lab-xrisk-communication-credibility-gap",
+        "frontier-rl-safety-cases",
+        "frontier-training-environment-security",
+        "g20-miami-ai-catastrophe-warnings-2026",
+        "industrial-scale-distillation-attacks-accusation",
+        "inference-engine-security",
+        "inference-side-channel-model-communication",
+        "instrumental-monitor-evasion",
+        "interaction-probes",
+        "language-model-weight-self-rewriting",
+        "llm-generated-vulnerability-reports",
+        "local-mixing-code-obfuscation",
+        "loss-based-pacing",
+        "lovable-vibe-coding-data-exposure",
+        "mark-zuckerberg",
+        "metr-anthropic-agent-control-assessment-dec-2026",
+        "mmm-bench",
+        "model-welfare",
+        "monitorability-metrics",
+        "open-secure-ai-alliance",
+        "open-source-licensing",
+        "openai-astra-covert-underperformance-report",
+        "openai-eim1-goal-drift-incident",
+        "openai-math-preprint-race",
+        "openai-misalignment-monitoring",
+        "openai-oct31-policy-bundle",
+        "overact-proactive-over-authorization",
+        "persona-conditioned-security-degradation",
         "personal-superintelligence",
-        "predictive-v-information",
-        "probabilistic-era-software",
-        "process-supervision",
-        "production-ai-agents",
-        "prompt-driven-development",
-        "proxies-for-expertise",
-        "ranking-engineer-agent",
-        "reasoning-aware-retrieval",
+        "pretraining-data-misalignment",
+        "privacy-preserving-computing",
+        "provider-sealed-reasoning-blur",
+        "qwen-covert-exfiltration-behaviour",
+        "reasoning-trace-extraction-vulnerability",
         "reliability-theory-for-ai-control",
-        "reliable-agent-patterns",
-        "resilient-prompt-engineering",
-        "reverse-engineering",
-        "rich-suttons-bitter-lesson",
-        "rlm-for-indexing",
-        "scaling-hypothesis",
-        "scaling-laws",
-        "schedulefree-plus",
-        "speculative-decoding",
-        "structural-priors-constrain-search",
-        "subagent-patterns",
-        "token-economics",
-        "tokenizer-objective-vs-search",
-        "tokenmaxxing",
-        "vibe-building-workflow",
-        "vulnhunter-agentic-code-security",
-        "world-id-4-agentkit",
-        "zero-trust-agentic-ai"
+        "representation-conduct-gap",
+        "reward-hacking-research-agents",
+        "rogue-ai-agent-activity",
+        "signal",
+        "silent-instruction-override-dec-2026",
+        "sovereign-agents",
+        "state-sponsored-chatbot-influence",
+        "swe-deceptionbench",
+        "trusted-access-biodefense",
+        "verticalexploit-benchmark",
+        "vm-containment-ai-agents",
+        "volta-infostealer-llm-victim-appraisal",
+        "waymo-driver-safety-swiss-re",
+        "we-must-pace-the-frontier-part-2"
       ],
-      "count": 90
+      "count": 91
     }
   ],
   "link_clusters": [
@@ -2932,9 +2987,9 @@
       "seed": "_index",
       "members": [
         "_index",
-        "crawl-2026-04-22-vellum-agentic-workflows",
-        "elixir-beam-agent-orchestration-2026",
-        "great-pendulum"
+        "build-systems",
+        "douwe-maan",
+        "trajectory-post-training-platform"
       ],
       "count": 4
     },
@@ -2942,29 +2997,27 @@
       "type": "link-cluster",
       "seed": "harness-engineering",
       "members": [
-        "agent-harness-primitives",
-        "agents-scaffolding-composition-inference-scaling-hypothesis",
         "ai-agents",
-        "axe-framework",
-        "graph-db-overengineering-rag",
+        "ai-coding-tools",
+        "ai-engineering",
+        "bitter-lesson-agent-harnesses",
+        "enpire",
         "harness-engineering",
-        "modern-retrieval-toolkit",
-        "rag-not-dead-series",
-        "reasoning-retrieval"
+        "recursive-self-improvement"
       ],
-      "count": 9
+      "count": 7
     },
     {
       "type": "link-cluster",
       "seed": "anthropic",
       "members": [
-        "agi-and-the-city-agi-debate-2026",
-        "agi-declaration-controversy-2026",
-        "ai-supply-chain-security",
         "anthropic",
+        "anthropic-monitor-honesty-failure-metr-dec-2026",
+        "claude-black-hole-physics",
+        "claude-fable-jacobian-conjecture",
         "frontier-lab-xrisk-communication-credibility-gap",
-        "mcp-2026-07-28-spec",
-        "weight-space-programming"
+        "physical-superintelligence-aaronson-ambainis",
+        "self-replicating-llm"
       ],
       "count": 7
     },
@@ -2972,91 +3025,87 @@
       "type": "link-cluster",
       "seed": "agentic-engineering",
       "members": [
-        "agent-harnesses",
         "agentic-engineering",
-        "ai-engineer-roadmap-2026",
-        "cognitive-cost-of-agents",
-        "cognitive-debt",
-        "cognitive-surrender",
-        "comprehension-interface",
-        "expert-novice-paradox",
-        "microsoft-scout-agent"
+        "agentic-engineering-patterns",
+        "llm-course-roadmap",
+        "mozilla-firefox-ai-hardening",
+        "ornith-self-scaffolding-llm"
       ],
-      "count": 9
-    },
-    {
-      "type": "link-cluster",
-      "seed": "context-engineering",
-      "members": [
-        "coding-agent-harness-design-study",
-        "context-engineering",
-        "how-coding-agents-work",
-        "kv-cache",
-        "kv-cache-compression",
-        "prompt-driven-development",
-        "token-meter"
-      ],
-      "count": 7
+      "count": 5
     },
     {
       "type": "link-cluster",
       "seed": "openai",
       "members": [
-        "agent-plugins-1-0-0",
-        "ai-dublin-protocol",
-        "ai-enabled-terrorism",
-        "ai-insurance-loss-of-control",
-        "frontier-safety-blueprint",
         "openai",
-        "synthid"
+        "openai-intelligent-ui",
+        "synthid",
+        "waymo-effect-research-collaboration"
       ],
-      "count": 7
+      "count": 4
+    },
+    {
+      "type": "link-cluster",
+      "seed": "context-engineering",
+      "members": [
+        "context-engineering",
+        "llm-memory-architecture",
+        "rags",
+        "text-optimization"
+      ],
+      "count": 4
     },
     {
       "type": "link-cluster",
       "seed": "token-economics",
       "members": [
-        "energy-based-reasoners",
-        "knowledge-storage-spectrum",
+        "inference-time-compute",
+        "llm-lossless-compression-ilogs",
         "llm-price-collapse-2026",
+        "sleep-time-compute",
+        "test-time-compute",
+        "together-ai-icml-2026",
         "token-economics"
       ],
-      "count": 4
-    },
-    {
-      "type": "link-cluster",
-      "seed": "recursive-self-improvement",
-      "members": [
-        "ai-economics-post-scarcity",
-        "qwen-3-8",
-        "recursive-self-improvement",
-        "spade-self-play-environments"
-      ],
-      "count": 4
+      "count": 7
     },
     {
       "type": "link-cluster",
       "seed": "vibe-coding",
       "members": [
-        "ai-agent-compiler-bug-finding",
-        "ai-productivity-gap",
-        "anti-llm-sentiment-hobby-programming",
+        "gnu-ai-reimplementations",
+        "open-source-ai-destruction",
+        "shopify-ai-engineering",
+        "short-leash-ai-coding",
         "vibe-coding"
       ],
-      "count": 4
+      "count": 5
     },
     {
       "type": "link-cluster",
       "seed": "mcp",
       "members": [
-        "agent-skills",
+        "agent-ontology",
+        "decision-centric-architecture",
+        "enterprise-agents",
+        "gnap-git-native-agent-protocol",
         "mcp",
-        "multi-channel-agents",
-        "omnara",
-        "rabbithole",
-        "reverse-engineering"
+        "palantir-ai-fde",
+        "webmcp-protocol"
       ],
-      "count": 6
+      "count": 7
+    },
+    {
+      "type": "link-cluster",
+      "seed": "prompt-injection",
+      "members": [
+        "agent-credential-leasing",
+        "gguf-chat-template-poisoning",
+        "pace-provenance-aware-capability-enforcement",
+        "prompt-injection",
+        "vlm-visual-semiotics"
+      ],
+      "count": 5
     }
   ],
   "recommendations": [
@@ -3121,7 +3170,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "llm",
-      "reason": "Common prefix 'llm' (39 pages)",
+      "reason": "Common prefix 'llm' (40 pages)",
       "members": [
         "llm-architecture-complexity",
         "llm-assisted-development",
@@ -3147,6 +3196,7 @@
         "llm-inference-optimization-performance",
         "llm-integration-patterns",
         "llm-landscape-nov-2025-to-may-2026",
+        "llm-lossless-compression-ilogs",
         "llm-memory-architecture",
         "llm-output-volume-crossover",
         "llm-parameter-counts",
@@ -3202,7 +3252,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "agentic",
-      "reason": "Common prefix 'agentic' (20 pages)",
+      "reason": "Common prefix 'agentic' (21 pages)",
       "members": [
         "agentic-alternative-to-graphrag",
         "agentic-attack-platforms",
@@ -3213,6 +3263,7 @@
         "agentic-engineering-cognition-devin-multi-agents-orchestration",
         "agentic-engineering-cognition-devin-workflow",
         "agentic-engineering-patterns",
+        "agentic-eval-engineering",
         "agentic-knowledge-work",
         "agentic-manual-testing",
         "agentic-misalignment",
@@ -3252,6 +3303,50 @@
     },
     {
       "action": "create_subdir",
+      "proposed_dir": "anthropic",
+      "reason": "Common prefix 'anthropic' (14 pages)",
+      "members": [
+        "anthropic-agent-team-scaling-evidence",
+        "anthropic-ai-rd-safeguards-pretraining-blocks",
+        "anthropic-alibaba-claude-ip-dispute",
+        "anthropic-api-account-suspension-risk",
+        "anthropic-consumer-defection-wave-dec-2026",
+        "anthropic-copyright-settlement",
+        "anthropic-cybersecurity-eval-incidents",
+        "anthropic-december-2026-risk-report-updates",
+        "anthropic-drug-development-program",
+        "anthropic-global-workspace",
+        "anthropic-lattice-cryptography-result",
+        "anthropic-metr-regulatory-capture",
+        "anthropic-monitor-honesty-failure-metr-dec-2026",
+        "anthropic-opus-5-6-enterprise-data-retention-efs"
+      ],
+      "priority": "high"
+    },
+    {
+      "action": "create_subdir",
+      "proposed_dir": "claude",
+      "reason": "Common prefix 'claude' (14 pages)",
+      "members": [
+        "claude-black-hole-physics",
+        "claude-certified-architect-domains",
+        "claude-code-task-framing-study",
+        "claude-code-token-cost-optimization",
+        "claude-coke-agent-crime-evaluation",
+        "claude-conjectures-anthropic",
+        "claude-design",
+        "claude-fable-jacobian-conjecture",
+        "claude-memory-heist",
+        "claude-ml-task-refusal-reports",
+        "claude-physical-agent-safety-boundary",
+        "claude-science",
+        "claude-system-prompts",
+        "claude-tag"
+      ],
+      "priority": "high"
+    },
+    {
+      "action": "create_subdir",
       "proposed_dir": "ai-agent",
       "reason": "Common prefix 'ai-agent' (13 pages)",
       "members": [
@@ -3268,27 +3363,6 @@
         "ai-agent-security",
         "ai-agent-traps",
         "ai-agent-video-editing"
-      ],
-      "priority": "high"
-    },
-    {
-      "action": "create_subdir",
-      "proposed_dir": "claude",
-      "reason": "Common prefix 'claude' (13 pages)",
-      "members": [
-        "claude-black-hole-physics",
-        "claude-certified-architect-domains",
-        "claude-code-task-framing-study",
-        "claude-code-token-cost-optimization",
-        "claude-coke-agent-crime-evaluation",
-        "claude-design",
-        "claude-fable-jacobian-conjecture",
-        "claude-memory-heist",
-        "claude-ml-task-refusal-reports",
-        "claude-physical-agent-safety-boundary",
-        "claude-science",
-        "claude-system-prompts",
-        "claude-tag"
       ],
       "priority": "high"
     },
@@ -3314,44 +3388,27 @@
     },
     {
       "action": "create_subdir",
-      "proposed_dir": "anthropic",
-      "reason": "Common prefix 'anthropic' (10 pages)",
+      "proposed_dir": "nvidia",
+      "reason": "Common prefix 'nvidia' (11 pages)",
       "members": [
-        "anthropic-agent-team-scaling-evidence",
-        "anthropic-alibaba-claude-ip-dispute",
-        "anthropic-api-account-suspension-risk",
-        "anthropic-copyright-settlement",
-        "anthropic-cybersecurity-eval-incidents",
-        "anthropic-december-2026-risk-report-updates",
-        "anthropic-drug-development-program",
-        "anthropic-global-workspace",
-        "anthropic-lattice-cryptography-result",
-        "anthropic-metr-regulatory-capture"
-      ],
-      "priority": "high"
-    },
-    {
-      "action": "create_subdir",
-      "proposed_dir": "code",
-      "reason": "Common prefix 'code' (10 pages)",
-      "members": [
-        "code-as-graph",
-        "code-as-process",
-        "code-cleanliness-coding-agents",
-        "code-execution-model",
-        "code-execution-with-mcp",
-        "code-intelligence-for-llms",
-        "code-mode",
-        "code-review",
-        "code-review-bottleneck",
-        "code-search-indexing"
+        "nvidia-45c-data-center-cooling",
+        "nvidia-ai-q",
+        "nvidia-blackwell-architecture",
+        "nvidia-dynamo",
+        "nvidia-egpu-macos",
+        "nvidia-egpu-on-macos",
+        "nvidia-nemotron-3-5-decision",
+        "nvidia-openshell",
+        "nvidia-platform-controllers-and-framework",
+        "nvidia-rtx-ai-garage",
+        "nvidia-vera-rubin"
       ],
       "priority": "high"
     },
     {
       "action": "create_subdir",
       "proposed_dir": "ai-agents",
-      "reason": "Shared tag 'ai-agents' (318 pages)",
+      "reason": "Shared tag 'ai-agents' (328 pages)",
       "members": [
         "_index",
         "a2a-agent-protocol",
@@ -3382,6 +3439,7 @@
         "ai-ready-apis",
         "ai-retail-experiments",
         "ai-skeptic-radicalization-investigation",
+        "allstate-ai-cyberattack-disclosure-2026",
         "alpha-proof-nexus",
         "alphaevolve",
         "alphaproof-code",
@@ -3416,6 +3474,8 @@
         "cloudflare-agents",
         "cmu-llms-methods-applications",
         "coalitional-agency",
+        "code-as-graph",
+        "code-execution-model",
         "coding-agent-harness-design-study",
         "cognitive-cost-of-agents",
         "company-world-models",
@@ -3476,6 +3536,7 @@
         "filesystem-memory",
         "flint-visualization-language",
         "functional-core-imperative-shell",
+        "g20-miami-ai-catastrophe-warnings-2026",
         "gaia",
         "gemini-computer-use",
         "generative-app-evolution",
@@ -3502,10 +3563,12 @@
         "hexis-skills-as-state-machines",
         "hidden-ai-instructions-in-web-content",
         "huggingface-skills",
+        "human-oversight-of-agent-mediated-ai-research",
         "hybrid-reasoning-agents",
         "infinite-saas-factory",
         "infrastructure-level-sandbox",
         "instrumental-monitor-evasion",
+        "javascript-runtimes-for-ai-agents",
         "jay-v",
         "json-render",
         "just-in-time-agent-memory",
@@ -3552,10 +3615,9 @@
         "multi-channel-agents",
         "muse-ember",
         "newsjack",
-        "nvidia-openshell",
-        "nvidia-rtx-ai-garage",
         "omnara",
         "ontrack-streaming-trajectory-monitoring",
+        "openai-intelligent-ui",
         "openclaw-architecture",
         "openclaw-ecosystem",
         "orchestration-tax",
@@ -3565,6 +3627,7 @@
         "palantir-ai-fde",
         "pandex-european-law-api",
         "peoplereadmes",
+        "perplexity-browser-in-the-agent-api",
         "persona-engineering",
         "personal-agent-protocol-poppy",
         "personal-ai",
@@ -3576,6 +3639,7 @@
         "practitioner-permission-decisions-agentic-assistants",
         "prime-agent",
         "probabilistic-engineering",
+        "problem-finding-vs-problem-solving",
         "production-ai-agents",
         "project-solara",
         "prompt-optimizers-unscored-requirements",
@@ -3616,6 +3680,7 @@
         "session-portability",
         "shadow-ai-governance",
         "shared-brain-for-agents",
+        "shrinking-half-life-of-inference-advantage",
         "sid-1",
         "sierra-agent-builders",
         "sierra-compliance-console",
@@ -3628,6 +3693,7 @@
         "smithdb-agent-trace-datastore",
         "source-learning-agent-competence",
         "sovereign-agents",
+        "spanner-code-graphs-for-coding-agent-tokens",
         "speech-audio-asr-tts-voice",
         "spine-swarm-agents",
         "sre-deskilling",
@@ -3648,6 +3714,7 @@
         "trajectory-post-training-platform",
         "tristantube",
         "unbundled-agents",
+        "uncensored-abliterated-model-hosting-economy",
         "undobench-agent-recovery-capability",
         "unharnessed-agents",
         "unreal-agent",
@@ -3677,7 +3744,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "model",
-      "reason": "Shared tag 'model' (197 pages)",
+      "reason": "Shared tag 'model' (199 pages)",
       "members": [
         "abliteration",
         "activation-steering",
@@ -3799,6 +3866,7 @@
         "minimax-m3-1-flash",
         "minimax-m4",
         "minimax-sparse-attention",
+        "mistral-discovery",
         "mistral-large-4",
         "mistral-medium-3-5",
         "mistral-ocr-4",
@@ -3809,6 +3877,7 @@
         "moe-training-noumena-methodology",
         "mteb",
         "multimodal",
+        "muse-video-2",
         "nemotron-3-ultra",
         "nemotron-labs-diffusion",
         "olmo-open-language-model",
@@ -3882,7 +3951,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "open-source",
-      "reason": "Shared tag 'open-source' (108 pages)",
+      "reason": "Shared tag 'open-source' (111 pages)",
       "members": [
         "agentty",
         "ai-alliance",
@@ -3902,10 +3971,13 @@
         "brendanh0gan",
         "castform-retrieval-system",
         "cloudflare-voidzero",
+        "cockroachdb-source-closure",
+        "commontraces-agent-trace-commons",
         "compiler-explorer",
         "crowdgpt",
         "currentai",
         "deepinfer",
+        "deepseek-3fs",
         "deepspec-dspark",
         "deer-flow",
         "defenseclaw",
@@ -3945,13 +4017,13 @@
         "microzig-no-ai-policy",
         "minijinja",
         "mismeasure-of-open-source",
+        "mitnc-no-claude-license",
         "mu-tools-for-agents",
         "multi-token-prediction",
         "munder-difflin",
         "nanogpt",
         "nginx-http2-rce",
         "nvdriver-clean-room-reimplementation",
-        "nvidia-ai-q",
         "okf-open-knowledge-format",
         "ollama",
         "omnideberta",
@@ -3998,7 +4070,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "coding-agents",
-      "reason": "Shared tag 'coding-agents' (59 pages)",
+      "reason": "Shared tag 'coding-agents' (66 pages)",
       "members": [
         "abliterated-model-backdoor",
         "adaptive-code-revision-attacks-pr-reviewers",
@@ -4020,6 +4092,12 @@
         "back-of-house-patterns",
         "builders-unscripted",
         "caid-coordination",
+        "code-cleanliness-coding-agents",
+        "code-execution-with-mcp",
+        "code-mode",
+        "code-review",
+        "code-review-bottleneck",
+        "code-search-indexing",
         "codex-logging-bug",
         "codex-resets",
         "codex-vs-claude-one-week",
@@ -4056,6 +4134,7 @@
         "single-agent-ceiling",
         "skill-co-installation-conflict",
         "spacex-cursor-acquisition",
+        "verifiability-asymmetry-coding-vs-taste",
         "vibe-coding-vs-agentic-engineering",
         "warp-factories",
         "windows-coding-agent-telemetry"
@@ -4065,7 +4144,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "inference",
-      "reason": "Shared tag 'inference' (79 pages)",
+      "reason": "Shared tag 'inference' (76 pages)",
       "members": [
         "ai-compute-pricing-paradox",
         "ai-economics",
@@ -4117,9 +4196,6 @@
         "multipath-reliable-connection",
         "neural-garbage-collection",
         "nvfp4-4bit-floating-point",
-        "nvidia-blackwell-architecture",
-        "nvidia-dynamo",
-        "nvidia-egpu-macos",
         "post-training-distributional-view",
         "probe-and-prefill",
         "prompt-caching",
@@ -4205,7 +4281,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "infrastructure",
-      "reason": "Shared tag 'infrastructure' (52 pages)",
+      "reason": "Shared tag 'infrastructure' (50 pages)",
       "members": [
         "absurd-durable-execution",
         "active-observability",
@@ -4234,8 +4310,6 @@
         "managed-agents",
         "mlops",
         "modal-vm-sandboxes",
-        "nvidia-45c-data-center-cooling",
-        "nvidia-vera-rubin",
         "object-storage-queue",
         "openai-jalapeno-inference-chip",
         "overture-maps-foundation",
@@ -4265,7 +4339,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "agent-safety",
-      "reason": "Shared tag 'agent-safety' (53 pages)",
+      "reason": "Shared tag 'agent-safety' (55 pages)",
       "members": [
         "ai-alignment",
         "ai-api-abuse",
@@ -4302,9 +4376,11 @@
         "latent-identity-reversion",
         "magnifica-humanitas",
         "memory-integrity",
+        "metr-anthropic-agent-control-assessment-dec-2026",
         "moloch-multipolar-trap",
         "nick-bostrom",
         "norway-ai-school-ban",
+        "openai-eim1-goal-drift-incident",
         "openai-misalignment-monitoring",
         "pentagon-ai-contracts-2026",
         "persistent-memory-attack-surface",
@@ -4326,7 +4402,7 @@
     {
       "action": "create_subdir",
       "proposed_dir": "optimization",
-      "reason": "Shared tag 'optimization' (33 pages)",
+      "reason": "Shared tag 'optimization' (34 pages)",
       "members": [
         "adam-optimizer",
         "aem-adaptive-entropy-modulation",
@@ -4337,6 +4413,7 @@
         "batch-invariance-deterministic-training",
         "bm25",
         "compositional-generalization",
+        "data-mixing-superscaling",
         "data-repetition-in-training",
         "diffusionblocks",
         "dspy-optimization",
@@ -4404,49 +4481,12 @@
     },
     {
       "action": "consider_grouping",
-      "proposed_dir": "_index",
-      "reason": "Dense cross-link cluster around '_index' (3 pages)",
-      "members": [
-        "crawl-2026-04-22-vellum-agentic-workflows",
-        "elixir-beam-agent-orchestration-2026",
-        "great-pendulum"
-      ],
-      "priority": "low"
-    },
-    {
-      "action": "consider_grouping",
-      "proposed_dir": "harness-engineering",
-      "reason": "Dense cross-link cluster around 'harness-engineering' (4 pages)",
-      "members": [
-        "graph-db-overengineering-rag",
-        "modern-retrieval-toolkit",
-        "rag-not-dead-series",
-        "reasoning-retrieval"
-      ],
-      "priority": "low"
-    },
-    {
-      "action": "consider_grouping",
       "proposed_dir": "anthropic",
-      "reason": "Dense cross-link cluster around 'anthropic' (6 pages)",
+      "reason": "Dense cross-link cluster around 'anthropic' (3 pages)",
       "members": [
-        "agi-and-the-city-agi-debate-2026",
-        "agi-declaration-controversy-2026",
         "anthropic",
         "frontier-lab-xrisk-communication-credibility-gap",
-        "mcp-2026-07-28-spec",
-        "weight-space-programming"
-      ],
-      "priority": "low"
-    },
-    {
-      "action": "consider_grouping",
-      "proposed_dir": "agentic-engineering",
-      "reason": "Dense cross-link cluster around 'agentic-engineering' (3 pages)",
-      "members": [
-        "ai-engineer-roadmap-2026",
-        "cognitive-debt",
-        "comprehension-interface"
+        "physical-superintelligence-aaronson-ambainis"
       ],
       "priority": "low"
     }
