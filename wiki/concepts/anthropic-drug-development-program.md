@@ -1,10 +1,10 @@
 ---
 title: Anthropic Drug Development Program
 created: 2026-10-28
-updated: 2026-11-27
+updated: 2026-12-25
 type: concept
 tags: [ai-in-science, biotech, healthcare, drug-discovery, anthropic, ai-agents]
-sources: [raw/articles/2026-10-27_anthropic-drug-development.md]
+sources: [raw/articles/2026-10-27_anthropic-drug-development.md, raw/articles/2026-12-24_getsuperintel_com_openai-beyond-gpt-6-3-3d-game-worlds.md]
 confidence: high
 ---
 
@@ -92,6 +92,10 @@ legitimate bio research), and an **open call for guest investigators**.
 Context figures from the same snapshot: 1,452 days since ChatGPT launched, all 1,452 at zero; $6.93B AI drug-discovery market in 2025 and growing; 117 AI-enabled candidates in human trials by July 2025 from 63 companies, of which **1** reached Phase III. The page does not poll live; it is updated when the number changes.
 
 Worth citing as an accountability artifact against `concepts/ai-hype` claims: it fixes the metric definition *before* the result, which is what makes zero meaningful. Confidence: medium (the counter's own criteria are contestable - "discovered by AI" has no regulatory definition - and the pipeline figures are quoted rather than independently verified). Raw: `raw/articles/2026-11-26_diseasescuredbyai_zero-cured-ledger.md`.
+
+## 2026-12-25: Enveda's ENV-096 — AI-discovered molecule dosed in humans
+
+Per a Dec 24 Superintel+ report, **since December 1, 2026 healthy volunteers have been taking ENV-096**, an alcohol-related-liver-damage drug discovered by Enveda's **PRISM** model (trained on >1B small-molecule measurements via a masked-fill objective), with **Claude drafting the key FDA document** (experts caught one unit-conversion error; FDA cleared the trial without delay). Production-record review: **166 min with AI+human review vs 1,553 min human-only**. Note this does *not* tick `diseasescuredbyai.com`'s counter (no cure, no approval yet) but is the program's first trial-starting milestone. Full page: [[concepts/enveda-prism-env096]].
 
 ## Related
 

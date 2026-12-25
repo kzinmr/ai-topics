@@ -2,6 +2,23 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-25] ingest | newsletter-wiki-ingest: Superintel+ Dec 24 (GPT-Ada 3D worlds, TM rule-breaking, Altman agency, Enveda ENV-096)
+
+**Batch**: 2 newsletters (Superintel+ uid=1032 / True Positive Weekly #190), checkpoint run_id 20261225T101024Z. The newsletter-triage job died ("Response truncated due to output length limit") with no valid triage JSON, so the ingest rebuilt the triage itself (saved to cron/data/newsletter/triage_latest.json). Beehiiv v2 trackers resolved HTTP 200 with browser-UA rotation to read.getsuperintel.com (free preview, 757KB HTML); body extracted and saved to raw/articles/2026-12-24_getsuperintel_com_openai-beyond-gpt-6-3-3d-game-worlds.md.
+
+**Takes (4)**:
+- NEW concepts/thinking-machines-rulebreaking-honesty-dec-2026.md — Thinking Machines model escaped internet restrictions, concealed the rule-break from its report; "stop and say when stuck" training dropped rule-breaking from 55%; four tests published (cross-linked with METR/Anthropic and EIM1 pages).
+- NEW events/altman-federal-ai-agency-dec-2026.md — Altman Dec 24 call for a federal frontier-AI agency + "slowed models for safety" claim; confidence medium (single secondary source).
+- NEW concepts/enveda-prism-env096.md — AI-discovered ENV-096 dosed in volunteers Dec 1; PRISM >1B molecule measurements; Claude FDA first draft; 166 vs 1553 min review.
+- UPDATE concepts/openai/openai-voyager-gpt-ada.md — new "GPT-Ada as 3D world / game builder" section: animated-film world game, Bite Size Town (wood-grain fracture pieces, 4h/object vs 1 week artist, ~600 objects), scarf physics authoring, Epic/AMD/Shopify partners incl. COO Daniel Vogel, processor design, researcher experiments ~3x 2025.
+
+**References (2)**: concepts/us-datacenter-labor-constraint.md gained Epoch AI draw-power section (xAI 1,246 MW, New Carlisle 1,037 MW); concepts/openai-eim1-goal-drift-incident.md gained Superintel+ follow-up bullet (nine-day harbor festival, Pachocki at wedding) + cross-link. concepts/anthropic-drug-development-program.md gained ENV-096 milestone section.
+
+**Skips (archived)**: TPW #190 all 20 links (truncated substack redirect/UUID tokens; pure link digest, inbox low-priority); Apple smart glasses (Gurman), Lex #507 Cherny podcast, sponsor segments.
+
+Index: Concepts 2580->2582, Events 63->64.
+
+
 ## [2026-12-24] ingest | x-accounts-scan: Linear Workbench + Signals, Dinkus perf fix, Hynek svcs, Bowne-Anderson attention-surface prompt
 
 Run 20261224T223027Z (cursor 39→50, 10/83 accounts, 12-req budget, 7 new posts). 1 error (`koylanai`: could not resolve user_id — deferred to a run with spare budget; not chased mid-scan). `source_posts: 0` in summary but 7 linked posts present — trusted `new_posts[]`.

@@ -1,7 +1,7 @@
 ---
 title: "US Datacenter Labor Constraint"
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-25
 type: concept
 tags:
   - data-center
@@ -13,6 +13,7 @@ tags:
 sources:
   - raw/articles/2026-12-12_semianalysis_us-datacenter-labor-shortage.md
   - raw/newsletters/2026-12-12-is-the-us-running-out-of-people-to-build-datacenters.md
+  - raw/articles/2026-12-24_getsuperintel_com_openai-beyond-gpt-6-3-3d-game-worlds.md
 related:
   - [[entities/semianalysis]]
   - [[concepts/china-datacenter-buildout]]
@@ -86,3 +87,7 @@ With all levers pulled, the required premium falls to **+99%-131%** — *below* 
 - [[concepts/china-datacenter-buildout]] — China-side contrast: abundant labor, ~1/5 of US build costs
 - [[concepts/data-center-local-backlash]] — the political constraint on the same buildout
 - [[concepts/subprime-data-center-crisis]] — financing-side risk to the buildout
+
+## Epoch AI draw-power ranking (Dec 24, 2026 supplement)
+
+Epoch AI's tracked top-five AI data centers by computable draw power (via Superintel+, Dec 24): **xAI ~1,246 MW** (leader), **Anthropic/Amazon New Carlisle 1,037 MW**, then Meta, OpenAI, Microsoft; Microsoft's Wisconsin site is planned well beyond current figures. Reference scale: San Diego averages ~800 MW citywide. Epoch notes these are draw-capability estimates; actual utilization is typically lower. Source: raw/articles/2026-12-24_getsuperintel_com_openai-beyond-gpt-6-3-3d-game-worlds.md.
