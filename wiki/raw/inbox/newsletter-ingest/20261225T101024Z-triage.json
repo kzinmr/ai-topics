@@ -1,0 +1,50 @@
+{
+  "triage_run_id": "20261225T101024Z",
+  "triage_date": "2026-12-25T10:10:24Z",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "newsletters": [
+    {
+      "message_id": "<20261224.191316.5c72b168@mta5>",
+      "subject": "OpenAI already has a model beyond GPT-6.3, and it builds whole 3D game worlds",
+      "source": "Beehiiv newsletter (uid=1032)",
+      "date": "2026-12-24",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-24-openai-already-has-a-model-beyond-gpt-6-3-and-it-builds-whole-3d-game-worlds.md",
+      "classification": "critical",
+      "reasoning": "Subject claims a next-gen OpenAI model beyond GPT-6.3 capable of generating whole 3D game worlds — a frontier-model capability leap and possible world-model / generative-environment release. Directly on-mission for the LLM/AI wiki: frontier model roadmap, world models, and generative interactive environments are core tracked topics. High signal-to-noise for entity updates (OpenAI, GPT-6.x series) and possibly a new concept page (world models / neural game generation).",
+      "wiki_relevance": "Frontier LLM roadmap, OpenAI model releases, world models, generative 3D/game environments, multimodal generation",
+      "suggested_actions": [
+        "Resolve the 20 beehiiv redirect URLs (currently 403 bot-blocked via curl — needs UA rotation / headless scrape or the raw HTML anchor hrefs which contain the real targets) to identify the primary source article",
+        "Confirm the model name and capabilities; if verified, update/create OpenAI entity page and GPT-6.x series event page under wiki/events/",
+        "Consider a concept page for 'world models / neural game generation' if the capability is substantive and corroborated by a second source",
+        "Cross-check against official OpenAI announcements before elevating claims (headline may be speculative/rumor)"
+      ],
+      "url_resolution_status": "blocked — beehiiv v2 redirects return HTTP 403 to curl (bot protection); real target URLs live in the original HTML anchor hrefs, not the digest",
+      "article_count": 20
+    },
+    {
+      "message_id": "<20261224222025.3.602458c833f92d16@mg-d1.substack.com>",
+      "subject": "True Positive Weekly #190",
+      "source": "AI Weekly / True Positive (Substack, publication_id=61455, post_id=230815185)",
+      "date": "2026-12-24",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-24-true-positive-weekly-190.md",
+      "classification": "low",
+      "reasoning": "Recurring general AI weekly roundup (issue #190). Consistent with prior triage of this series (#160 classified low): broad digest aggregation rather than in-depth primary analysis. Lower signal-to-noise for the wiki. Contains the post at open.substack.com/pub/aiweekly/p/true-positive-weekly-190 which may hold curated links worth a background scan, but no standout title to justify proactive entity work.",
+      "wiki_relevance": "General AI news aggregation — background awareness only",
+      "suggested_actions": [
+        "Optional: resolve substack redirect URLs to scan for any standout technical article this issue",
+        "Skip wiki updates unless a specific link warrants entity/concept creation",
+        "Log as background awareness — no immediate action needed"
+      ],
+      "url_resolution_status": "not attempted — substack.com/redirect tokens truncated in digest; low priority",
+      "article_count": 20
+    }
+  ],
+  "summary": {
+    "total": 2,
+    "critical": 1,
+    "high": 0,
+    "low": 1,
+    "actionable_next_stage": "newsletter-wiki-ingest should prioritize the OpenAI beyond-GPT-6.3 / 3D game worlds item; URL resolution is blocked at digest layer and requires the original email HTML hrefs or a headless scrape.",
+    "notes": "Both newsletters were stored as wrapper digests with fully redirect-wrapped, non-resolvable URLs. Beehiiv v2 click-tracking redirects reject curl with 403 (bot protection); Substack redirect tokens are truncated in the stored digest. Downstream ingestion must recover real URLs from the original email HTML."
+  }
+}
