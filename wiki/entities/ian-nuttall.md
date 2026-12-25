@@ -3,7 +3,7 @@ title: "Ian Nuttall"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-12-17
+updated: 2026-12-25
 type: entity
 ---
 
@@ -213,8 +213,53 @@ agent lints. Note the same self-reported-outcome pattern as the teardown series:
 revenue/impression figures are Nuttall's own claims, not independently verified.
 Raw: [[raw/articles/seoskill.dev--reverse-engineer-seo-tool--c9d4a1e7]]
 
-### Keep iOS app launch (Nov 9, 2026)
+## X Activity Log (December 2026)
 
+### Simple Analytics AI-answer teardown — "how I'd grow it" (Dec 23)
+
+Nuttall published a teardown-style growth plan for **Simple Analytics**, framed as a
+competitor-vs-leader gap analysis on **AI answer engines rather than Google**:
+*"ChatGPT mentions them on 8 of 30 analytics buying questions · Plausible is mentioned in 28
+of the 30 · 0 links across 4 key buyer questions (tried 3x per AI search engine) · 97% less
+Google traffic than Plausible."* [tweet](https://x.com/iannuttall/status/2135757933589790989)
+· https://seoskill.dev/blog/how-id-grow-simple-analytics
+Raw: [[raw/articles/seoskill.dev--how-i-d-grow-simple-analytics-with-seo--cf61b05d]]
+
+The interesting shift is the **unit of measurement**. He is no longer counting rankings but
+**mention rates per buying question across AI search engines**, sampled repeatedly (3× per
+engine), and treating "0 links across 4 key buyer questions" as the actionable defect. This
+is the clearest instance yet of the AEO side of SEO Skill: the diagnosis is not "you rank
+badly" but **"the model does not cite you at all"**, which is a citation/grounding problem,
+not a positioning problem. The Plausible-vs-Simple-Analytics 28/30 vs 8/30 split is
+self-collected by Nuttall (competitor's own consultant) — directionally useful, not
+independently verified.
+
+### SEO Skill Shopify integration — MCP + Search Console (Dec 23)
+
+Added to SEO Skill as part of a Shopify/ecommerce improvement batch:
+*"If you're doing SEO/AEO on Shopify let me know what else would be useful"*
+[tweet](https://x.com/iannuttall/status/2135786338783727885) ·
+https://seoskill.dev/integrations/shopify
+Raw: [[raw/articles/seoskill.dev--shopify-mcp-for-seo-with-search-console-data--3c9f4ec3]]
+
+Architecturally notable because it **splits diagnosis from mutation across two connectors**:
+SEO Skill's MCP finds the fixes using Search Console data, then the changes are applied
+through **Shopify's own connector or CLI**, with each change shown to the user first. That is
+a deliberate read/write separation — the agent never owns the store-mutating path — and it is
+the pattern to watch for other commerce/CMS targets. Consistent with
+[[concepts/model-context-protocol-mcp]] as a product surface and with his
+*"Go Slower with AI Agents"* principle above.
+
+### inference.sh referral (Dec 23)
+
+Minor but a signal about where agent infrastructure is heading: in a reply about
+**inference.sh** he notes *"most customers on https://inference.sh are agents"*
+([tweet](https://x.com/iannuttall/status/2135663338227118129), tagging @okaris).
+*"Most of the traffic is agents"* is now a claim being made about model-serving platforms,
+not only about SEO traffic — worth tracking as an **agent-as-primary-customer** metric across
+infra vendors. Raw: [[raw/articles/inference.sh--run-any-ai-model-with-one-api--f9f03095]]
+
+### Keep iOS app launch (Nov 9, 2026)
 After ~2 months in App Store review, **Keep** ([keep.md](https://keep.md)) shipped an iOS
 app — his Markdown capture layer for later agent use (SEO/AEO/ASO tips, design
 inspiration, competitor research, product ideas, viral tweets). Full page:

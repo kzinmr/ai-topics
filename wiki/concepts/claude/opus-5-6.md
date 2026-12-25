@@ -62,6 +62,24 @@ The release's framing ("provided Anthropic will let them work for you" — Willi
 
 Anthropic's Dec 21 changelog (updated Dec 22) makes **30-day data retention a requirement for self-serve Claude Platform customers** using Opus 5.6 (consumer plans unchanged; enterprise retains ZDR; self-serve users must apply via a Verification Portal). Safety rationale: cross-session attack detection. Escape hatch: **Enterprise Frontier Safeguards (EFS)** — customer-side encryption with automated abuse monitoring. HN 652 pts (item 51009951); became one of the triggers of the same-week defection wave. Full analysis: [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]].
 
+## Same-task A/B vs Fable 5 (Ethan Mollick, Dec 25, 2026)
+
+Within four days of release, **Ethan Mollick** re-ran an existing project on Opus 5.6 that he
+had originally built on **Claude Fable 5** — a walkable 3D reconstruction of **Umberto Eco**'s
+Milan library from surviving images, videos and records (~5,000 books named, fourteen guided
+tours in Eco's own words) — and posted the two builds side by side, noting the turnaround was
+**under three months** between generations ([tweet](https://x.com/emollick/status/2136522121220120739);
+old https://eco-library-map.netlify.app, new https://umberto-eco-library-3d.netlify.app).
+Raw: `raw/articles/umberto-eco-library-3d.netlify.app--umberto-eco-s-library-a-3d-map--2c0c26b3.md`.
+
+Value and caveat: this is the **right experimental shape** — same prompt, same corpus, same
+deliverable, different model generation — which is rarer than the usual fresh-demo evidence,
+and it lands on a **taste/visual-reconstruction** task rather than a coding benchmark, the axis
+where the *"great code, terrible taste"* practitioner review above says the model is weakest.
+But Mollick published **no comparative verdict**: he shows both builds without stating which
+is better, so this is an availability datapoint, **not** a capability claim. Treat as a lead
+for a controlled re-run, not as evidence of an Opus 5.6 > Fable 5 gap.
+
 ## Related Pages
 
 - [[concepts/claude/sonnet-5-6]] — Sibling mid-tier release, same day

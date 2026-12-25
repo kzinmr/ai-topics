@@ -1,6 +1,30 @@
 # Wiki Log
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-25] x-accounts-scan | 6 new posts from 3 accounts → 5 raw articles + 3 page updates
+
+### Source
+`x-accounts-scan` cron run 2026-12-25T22:30Z — 11/83 accounts scanned (budget), 6 substantive candidates, 6 new, 0 errors.
+
+### Raw (new, `wiki/raw/articles/`)
+- `umberto-eco-library-3d.netlify.app--umberto-eco-s-library-a-3d-map--2c0c26b3.md` (3.7k, Opus 5.6 build)
+- `eco-library-map.netlify.app--umberto-eco-s-library-a-3d-map--c1279bb0.md` (2.4k, Fable 5 build)
+- `seoskill.dev--how-i-d-grow-simple-analytics-with-seo--cf61b05d.md` (37k)
+- `seoskill.dev--shopify-mcp-for-seo-with-search-console-data--3c9f4ec3.md` (22k)
+- `inference.sh--run-any-ai-model-with-one-api--f9f03095.md` (1.5k)
+
+### Dedup
+- @clefourrier ×2 → `CybelHF/AI-attacks-timeline` HF Space — already on file as `huggingface.co--spaces-CybelHF-AI-attacks-timeline--2026-12-10.md` (Dec 10 ingest); both tweets are replies re-sharing the same artifact, readability returns a 0-length body (SPA Space). No new page; no re-ingest.
+
+### Updated
+- `entities/ethan-mollick.md` — Dec 25 Eco-library Fable 5 → Opus 5.6 re-run (same-task A/B).
+- `entities/ian-nuttall.md` — new "X Activity Log (December 2026)" section: Simple Analytics AI-answer mention-rate teardown, SEO Skill Shopify MCP integration, inference.sh "most customers are agents".
+- `concepts/claude/opus-5-6.md` — new "Same-task A/B vs Fable 5" section; explicitly labelled an availability datapoint, not a capability claim (Mollick gave no verdict).
+
+### Skipped
+- No new entity/concept pages (no Page-Threshold-worthy standalone subject; inference.sh noted in prose only — 1.5k body, one tweet of context).
+- `index.md` unchanged (0 new pages).
+
 ## [2026-12-25] watchdog | Register orphan concept in index.md
 
 ### Changes
