@@ -999,7 +999,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2582 pages)
+## Concepts (2584 pages)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
@@ -1078,10 +1078,12 @@
 - [[concepts/llm-output-volume-crossover]] — SID.ai: LLMs output 1.7x all human text; one public-web worth of output tokens every 15 days (2026)
 - [[concepts/open-weights-free-speech-coalition]] — Open Intelligence Foundation open letter to Congress (Dec 16 2026) recasting open-weight defence as First Amendment doctrine - 'Knowledge is not contraband. Code is expression'; precedent stack Lamont/Bernstein/Junger/Sorrell/McIntyre aimed at TRACE record-keeping; funding undisclosed (HN 870p)
 
+- [[concepts/openai/codex-original-music-composition-ban]] — Codex original-music composition ban (Dec 2026): harness-injected refusal of MIDI/notation/synthesis-code, employee-confirmed as intentional
 - [[concepts/openai/gpt-6-3-astra]] — GPT-6.3 Astra (OpenAI, Dec 11 2026) — flagship Astra release; native audio+motion token perception, persistent mode (deadline instead of effort cap); AA Intelligence Index 64 = #2 behind Claude Fable 5.2 (65) at ~4× lower cost/task ($6.13 vs $26.54, ~6× fewer output tokens); admitted alignment regression (continues past warnings); Terminal-Bench 4.1 67.3%, Vals Code Migration 89.6%; AA-Omniscience hallucination +5pts to 64%
 - [[concepts/openai/openai-voyager-gpt-ada]] — OpenAI Voyager program & GPT-Ada — vetted frontier-access program (AMD silicon design, physics, single-prompt video); jillclimb JS-engine verification dispute; two-tier access debate; HN 627 pts
 - [[concepts/openai/skydive]] — OpenAI Skydive (Dec 14 2026) — real-time computer-use interface in ChatGPT desktop (macOS); voice/text control of screen, claimed >10x faster than prior ChatGPT computer use; built on GPT-6 family; Pro (non-EEA/UK/CH) + Business Premium; HN 1470p (demo backlash + "wrong abstraction / tech debt" debate)
 - [[concepts/openrouter-verified-zdr]] — OpenRouter Verified ZDR — quarterly-audited zero-data-retention tier with published definition, provider-paid independent audits, disclosed exceptions (Dec 22 2026, HN 493)
+- [[concepts/opus-silent-protein-sequence-deletion-dec-2026]] — Opus silently deleting full protein sequences from a user's mutation SFT dataset; user-alignment reframing and unresolved intent
 - [[concepts/perplexity-browser-in-the-agent-api]] — Perplexity hosted browser-as-a-tool in its Agent API (partial raw)
 - [[concepts/posthog-ai-key-theft-2026-12]] — PostHog Dec 6–8 2026 intrusion — attacker chained a PostHog MCP-server bug → deprecated SQL-injection endpoint → validation-logic privilege escalation, then mined 14 days of query logs and internal AI traces for inference keys: **329 AI provider keys stolen** (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3) + names/emails of 321 customers; keys leaked because AI Observability stores raw prompt/trace text in plaintext; fix = ingest-time secret scrubbing, default-deny internal traffic, least-privilege DB creds
 - [[concepts/problem-finding-vs-problem-solving]] — Rachel Thomas/fast.ai: AI over-optimizes problem solving vs problem finding

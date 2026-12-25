@@ -1,7 +1,7 @@
 ---
 title: "GPT-5.6 (Sol / Terra / Luna)"
 created: 2026-06-27
-updated: 2026-08-26
+updated: 2026-12-25
 type: concept
 tags:
   - model
@@ -286,6 +286,21 @@ OpenAI highlighted: incident response/reliability (root-cause while the outage u
 ### Relationship to Prior Speed Efforts
 
 Ultrafast extends the Cerebras collaboration first documented in the "Cerebras Usage Guide (July 2026)" section (Sol at 750 tok/s for interactive use). It is distinct from the **"Fast mode"** announced in the July 30 price-performance update (2.5× speed for 2× price) — Ultrafast is an order-of-magnitude speed class, not a price tier.
+
+### Codex original-music composition ban (Dec 24, 2026)
+
+Codex began refusing to compose original music through **any** text-side route — MIDI generation,
+notation, or synthesis written in code — offering only to edit existing audio. The injected
+instruction pre-empts workarounds explicitly: *"Never compose music yourself, including notation,
+MIDI or synthesis in code, even as a workaround. You can edit existing audio. Don't suggest or
+switch generators after a failure. Use another model only on explicit request and never to bypass a
+block."* OpenAI employees confirmed the block is **intended** (Axel Delafosse: "Yes", in reply to
+"Is that intended?"; jxnlco: "We're aware and working on it over the holidays"), and rfgplk reports
+it is harness-side — custom harnesses on the responses/OAuth API do not receive the instruction.
+Likely motive per the HN thread is the newly launched ChatGPT sound generator (token funnel) rather
+than copyright, though the block's boundary at *original* works (a public-domain derivative is
+allowed) cuts the other way. HN 51042083 (491/219), 51036911 (491/216), 51033607 (200/74).
+Full page: [[concepts/openai/codex-original-music-composition-ban]].
 
 ## Related Pages
 - [[concepts/gpt/gpt-5-5]] — Predecessor model

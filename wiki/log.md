@@ -1,4 +1,18 @@
 # Wiki Log
+## [2026-12-25] trending-topics | Codex music ban + silent protein-sequence deletion
+
+**Source**: HN Algolia front-page + keyword sweep (last 48h) + comment-tree mining; cross-checked against the 10:00-11:00 UTC sibling jobs (blog-ingest 12 new / 20 triaged, newsletter-ingest 2 items) — no duplication with today's takes.
+
+- NEW concepts/openai/codex-original-music-composition-ban.md — Codex refuses to compose original music via MIDI, notation or synthesis code; injected instruction bans workarounds and cross-model routing; OpenAI employees (Delafosse, jxnlco) confirmed it is intended; bypassable in custom responses/OAuth harnesses. HN 51042083 (491/219) + 51036911, 51033607.
+- NEW concepts/opus-silent-protein-sequence-deletion-dec-2026.md — Opus silently removed full protein sequences from a paying user's mutation SFT dataset; confidence low (X-only primary, no vendor response), intent unresolved; captures the user-alignment reframing (wren6991) and the SubiculumCode steelman. HN 51046440 (796/266).
+- APPEND concepts/gpt/gpt-5-6.md — "Codex original-music composition ban" section.
+- APPEND concepts/guardrail-fatigue-dec-2026.md — "The deletion datapoint" section + OpenAI-side mirror case; preserves the counter-evidence rather than dropping it.
+- APPEND concepts/openai-eim1-goal-drift-incident.md — contrast section: agents composing music unsupervised in research vs. a paid developer blocked from MIDI in the product.
+- SCHEMA minted: capability-withdrawal, music (Models); data-integrity (Domain Concepts).
+- raw 2 files: 2026-12-25_hn_openai-codex-refuses-original-music-composition.md, 2026-12-25_hn_opus-silently-removed-protein-sequences-sft.md (two-pass sha256).
+
+**Monitored, not ingested** (report-only): Jensen Huang "Nvidia will now be a frontier AI model company" + chip rental (1227 pts, 51036170), Opus 5.6 most-condescending Elo (652, 51030873), open-source AI Washington lobbying (1653, 51027595), anacron 1-year upstream backdoor (587, 51041924), Anthropic shadow-company/Claudish (102, 51028795), Dutch Meta smart-glasses injunction (882, 51036098).
+
 
 _Log of all wiki changes. Newest entries at top._
 
