@@ -687,3 +687,4 @@ First-party dogfood datapoint: ElevenLabs' own two-person support engineering te
 - [[entities/openai]] — Competitor via GPT-4o voice and TTS capabilities
 - [[entities/anthropic]] — Competitor in enterprise AI agent space
 - [[entities/nvidia]] — Investor and partner; provides GPU infrastructure
+- [[entities/runwayml]] — Fellow AI creative-workflow competitor (Runway Gen-3/Gen-4.5 video models)
