@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-21
 
-## Entities (993 pages)
+## Entities (995 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -709,6 +709,7 @@
 - [[entities/philipp-schmid]] — Philipp Schmid; Google DeepMind AI DevRel — Gemini Android Computer Use guide (screenshot→model→function_call→ADB loop, ADBBridge), gemini-api-cli agent skill, Nov 12 Gemini 4 Hydrogen hands-on endorsement (Terminal-Bench 4.0 57%, 4 thinking levels, $1.50/$7.50)
 - [[entities/pi]] — Pi (pi-coding-agent); Zach Mueller's "Model Memo" deep research pipeline migration from Claude Code to Pi with GLM-5.2 + Kimi K2.7 Code (July 13)
 - [[entities/pi-serini]] — PI-SERINI
+- [[entities/physical-intelligence]] — Physical Intelligence (Pi, π) — π0/π0.5/π0.7 VLA models; Modal QUIC-over-UDP remote inference for robot fleets, Volumes checkpoint mount <30s, region pinning (Dec 2026)
 - [[entities/piero-kauffmann]] — Piero Kauffmann
 - [[entities/pinecone]] — Pinecone
 - [[entities/pioneer-ai]] — Pioneer AI ([[entities/fastino-labs]]) — SLM fine-tuning & inference agent; Agent Mode (10 min), Research Mode (autonomous exploration), Adaptive Inference (production auto-improvement); AdaptFT-Bench proposed; Intent 99.3%, Entity F1 0.810 (July 2🆕)
@@ -771,6 +772,7 @@
 - [[entities/ronin-deronin]] — 19-year-old AI entrepreneur, CEO of CloseAI_hq, Advisor at MindoAI. Creator of the Skill Graph architecture for AI-po...
 - [[entities/roocode]] — RooCode
 - [[entities/rowboat]] — Rowboat — open-source, local-first AI coworker desktop alternative to Claude Desktop
+- [[entities/runwayml]] — Runway (RunwayML) — Gen-3/4.5 video models, GWM-1 real-time video agents (Runway Characters on Modal: RDMA multi-node, global GPU pool) (Dec 2026)
 - [[entities/russ-cox]] — Russ Cox — Go tech lead 2012-2023; research.swtch.com essays (code search trigram index, Zip Files All The Way Down, Running the Reflections on Trusting Trust compiler — Ken Thompson's actual nih.a backdoor code)
 - [[entities/ryan-carson]] — Ryan Carson
 - [[entities/ryan-dahl]] — Ryan Dahl

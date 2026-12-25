@@ -1,4 +1,20 @@
 # Wiki Log
+_Log of all wiki changes. Newest entries at top._
+
+## [2026-12-25] watchdog | auto-fix — blog chain REAL ingest failure recovered; log.md subtitle re-burial repaired
+
+**Pipeline alerts** (context 2026-12-25_12-00-48, age 5.6h):
+- `newsletter` `ingest_ok_but_triage_failed` = FALSE POSITIVE (known self-recovery class, watchdog-session-2026-12-02 ref): triage died on "Response truncated due to output length limit", ingest rebuilt triage_latest.json (rebuilt_by field present), wiki landed in commit ce49c3172 (4 takes + 2 references). No action.
+- `blog` `triage_ok_but_wiki_ingest_failed` = REAL FAILURE (not the stale-status FP class): triage run 20261225T100046Z produced 5 take verdicts but blog-wiki-ingest never ran — no commit, no log entry, no index entries.
+
+**Recovered (auto-fix)**: committed 5 orphaned untracked files created ~10:45 by the died ingest job — entities/physical-intelligence.md (64 L, Modal PI case study), entities/runwayml.md (52 L, Runway Characters/GWM-1), raw/newsletters x2. Registered both entities in index.md (alphabetical), Entities 993->995. Verified frontmatter complete, all tags pass SCHEMA grep, reciprocal inbound links exist (elevenlabs->runwayml; vla-models->physical-intelligence).
+
+**Fixed**: log.md subtitle re-burial (H1-burial family, watchdog-session-2026-12-23 ref) — trending-topics prepend left the italic subtitle line stranded mid-file while the H1 stayed at line 1. Restored subtitle directly under H1.
+
+**Needs-human**: entities/applied-compute.md and Legora 2000-parallel-agent-eval were take verdicts with NO page ever created — authoring work, outside watchdog scope. Repo-root scratch junk untracked since Dec 18 (README_mn.md, anom files, bhg.json, brave.html) — suggest cleanup.
+
+---
+
 ## [2026-12-25] trending-topics | Codex music ban + silent protein-sequence deletion
 
 **Source**: HN Algolia front-page + keyword sweep (last 48h) + comment-tree mining; cross-checked against the 10:00-11:00 UTC sibling jobs (blog-ingest 12 new / 20 triaged, newsletter-ingest 2 items) — no duplication with today's takes.
@@ -14,7 +30,6 @@
 **Monitored, not ingested** (report-only): Jensen Huang "Nvidia will now be a frontier AI model company" + chip rental (1227 pts, 51036170), Opus 5.6 most-condescending Elo (652, 51030873), open-source AI Washington lobbying (1653, 51027595), anacron 1-year upstream backdoor (587, 51041924), Anthropic shadow-company/Claudish (102, 51028795), Dutch Meta smart-glasses injunction (882, 51036098).
 
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-25] ingest | newsletter-wiki-ingest: Superintel+ Dec 24 (GPT-Ada 3D worlds, TM rule-breaking, Altman agency, Enveda ENV-096)
 
