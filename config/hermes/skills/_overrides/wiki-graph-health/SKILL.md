@@ -1095,7 +1095,7 @@ See `references/log-prepend-header-burial-and-cron-tool-blocks-2026-11-02.md` (*
 - `references/tag-audit-session-2026-08-17.md` — stale-chain fix (VALUE non-SCHEMA); bump `updated:` on tag-only patches
 - `references/watchdog-session-2026-09-28.md` — orphan `??` in git ⇒ upstream skipped commit; `training-data`→`datasets`
 - `references/watchdog-session-2026-11-06.md` — cron bulk literal-replace (write_file→python3), 503 cascade triage
-`references/watchdog-session-2026-12-01.md` — orphan query-page registration + inbound-link req; queries header recount. `references/watchdog-session-2026-12-04-clean-run-orphan-registration.md` · `-12-21.md` ghost-other-ns⇒delete; H1 fix post-prepend · `-12-23-git-only-duplicate-and-h1-reburial.md` git-only phantom dup (`git rm --cached`+disk `rm` BOTH); H1 reorder
+`references/watchdog-session-2026-12-01.md` — orphan query-page reg; queries header recount. `-12-25-real-blog-ingest-failure.md` = `triage_ok_but_wiki_ingest_failed` REAL class (4-step FP discrimination); subtitle-strand H1-burial. `-12-04` clean-run reg · `-12-21` ghost-other-ns⇒delete · `-12-23` git-only phantom dup (`git rm --cached`+disk `rm` BOTH); H1 reorder
 ---
 
 ## Section H: Index.md Corruption Recovery (wiki-index-corruption)
