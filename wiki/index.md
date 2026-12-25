@@ -1001,7 +1001,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2584 pages)
+## Concepts (2585 pages)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
@@ -1872,6 +1872,7 @@
 - [[concepts/claude/opus-5-6]] — Claude Opus 5.6 (Dec 21, 2026) — same-price major upgrade, 2x usage limit + holiday reset; five effort levels; How I AI review: Shopfloor/Homeroom built, 967→1,235 tests overnight, 27-course unauthorized rewrite; budgeted overnight runs
 - [[concepts/claude/perfect-memory]] — Claude Perfect Memory
 - [[concepts/claude/perfect-memory-entity]] — Claude Perfect Memory
+- [[concepts/claude/structured-output-rollback-dec-2026]] — Claude 5.6 structured-output rollback & failure billing (Dec 2026)
 - [[concepts/claude/sonnet-4-6]] — Claude Sonnet 4.6
 - [[concepts/claude/sonnet-5]] — Claude Sonnet 5 (Jul 2026). Most agentic Sonnet yet; new tokenizer, adaptive thinking, 1M context, $3/$15M pricing; near-Opus 4.8 performance (Jul 1)
 - [[concepts/claude/sonnet-5-6]] — Claude Sonnet 5.6 (Dec 21, 2026) — same-day sibling at ~half Opus cost; new consumer free tier, 'likely the new best free model' (Willison); tactical-work winner (bug fixes, analytics, 5→74 outreach pages)

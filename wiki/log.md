@@ -1,6 +1,16 @@
 # Wiki Log
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-25] watchdog | Register orphan concept in index.md
+
+### Changes
+- Registered concepts/claude/structured-output-rollback-dec-2026 (Dec 24 ingest, was not indexed) in index.md Concepts section, alphabetical position between perfect-memory-entity and sonnet-4-6.
+- Corrected Concepts header count 2584 -> 2585 (matches section entry count).
+- Live verification: index corruption 0 (pipe/line-number/triple-bracket), validate_index.py clean, log.md healthy (header at line 1, 0 pipe corruption). No other auto-fixable issues.
+
+---
+
+
 ## [2026-12-25] watchdog | auto-fix — blog chain REAL ingest failure recovered; log.md subtitle re-burial repaired
 
 **Pipeline alerts** (context 2026-12-25_12-00-48, age 5.6h):
