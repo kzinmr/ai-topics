@@ -1,5 +1,23 @@
 # Wiki Log
 
+## [2026-12-26] health-fix | wiki health auto-fix pass — clean, no corruption found
+
+### Checks (all passed)
+- index.md: pipe_prefix=0, double-pipe=0, line_number_prefix=0, triple_bracket=0, space_prefix=0
+- validate_index.py: clean (3805 lines, exit 0)
+- Ghost entries: 0 (recursive os.walk scan, 3780 index links vs filesystem)
+- Orphans: 0 per digest; all digest Layer-2 pages indexed
+
+### Actions
+- Committed 3 pending dirty entity enrichments (evan-conrad, malika-aubakirova, marcus-moretti) — 12-25 skeleton-enrich output, pre-commit tag validation passed
+- Checkpointed untracked raw newsletter digest 2026-12-25-claude-removed-scientists-data-and-told-nobody-a-researcher-says.md (orphan raw in git; ingest never committed it)
+- No index.md changes required; no auto-fixes applied
+
+### Notes
+- 8106 unprocessed raw articles + 3094 stale pages: backlog items, out of auto-fix scope (watchdog-healthy-baseline)
+
+---
+
 ## [2026-12-26] watchdog | triage pipeline health check
 
 ### Pipeline alert triaged: newsletter chain (GENUINE failure, NOT self-recovery FP)
