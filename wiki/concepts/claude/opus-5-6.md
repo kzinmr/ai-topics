@@ -2,7 +2,7 @@
 title: "Claude Opus 5.6"
 type: concept
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-26
 tags:
   - anthropic
   - model
@@ -79,6 +79,10 @@ where the *"great code, terrible taste"* practitioner review above says the mode
 But Mollick published **no comparative verdict**: he shows both builds without stating which
 is better, so this is an availability datapoint, **not** a capability claim. Treat as a lead
 for a controlled re-run, not as evidence of an Opus 5.6 > Fable 5 gap.
+
+## Independent benchmark publication (Artificial Analysis, Dec 26, 2026)
+
+Artificial Analysis published its own release-day evaluation article (HN 89 pts, item 51056347), which corroborates the Willison-quoted headline (Opus 5.6 (max) = 65, #1, <½ Cost per Task vs Fable 5.2) and adds granular detail: Opus 5.6 (xhigh) is level with Fable 5.2 (max) at ~10% of its Cost per Task ($3.35 vs $32.63); coding highs on Terminal-Bench 4.1 (73%), FrontierCode-AA 2.0 (51%), AutomationBench-AA (92%); AA-Omniscience hallucination down 19 pts (50%→31%). It also flags **regressions** the release-day framing omitted — both Opus 5.6 and Sonnet 5.6 score *below* their predecessors on AA-Briefcase and mixed on GDP.pdf. The HN thread is dominated by the **intelligence-vs-usefulness index** debate given the model's refusal problem. Full analysis: [[concepts/artificial-analysis-intelligence-index-v5-1]].
 
 ## Related Pages
 

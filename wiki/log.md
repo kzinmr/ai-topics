@@ -1,4 +1,9 @@
 # Wiki Log
+
+## [2026-12-26] trending-topics
+- Created concepts/artificial-analysis-intelligence-index-v5-1 (AA independent Opus 5.6 eval, HN 89p) + concepts/bash-only-coding-agents (ytimesy bash-only experiment, HN 104p)
+- Added AA benchmark section to concepts/claude/opus-5-6; minted SCHEMA tag artificial-analysis; 2 raws (artificialanalysis.ai, ytimesy.com)
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-26] active-crawl | 4-topic crawl (3 new pages + 1 enrich)

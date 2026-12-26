@@ -1002,7 +1002,9 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2589 pages)
+## Concepts (2591 pages)
+- [[concepts/bash-only-coding-agents]] — Bash-only coding agents — ytimesy experiment: dropping read/write/edit for bash alone keeps 240/240 passes, cuts input tokens 20-38%, read never used; tools as a token/hand-holding tax offset by sandboxing/permissions (HN 104p, Dec 25 2026)
+- [[concepts/artificial-analysis-intelligence-index-v5-1]] — Artificial Analysis Intelligence Index v5.1 (Opus 5.6) — independent Dec 26 eval: Opus 5.6 (max) 65 = #1, xhigh = Fable 5.2 at ~10% Cost/Task; coding highs Terminal-Bench 73%/AutomationBench 92%; hallucination 50%->31%; AA-Briefcase/GDP.pdf regressions; intelligence-vs-usefulness index debate (HN 89p)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
