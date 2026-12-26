@@ -2,7 +2,7 @@
 title: "Guardrail fatigue (Dec 2026)"
 type: concept
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 tags: [ai-safety, ai-agents, coding-agents, controversy, public-perception, ai-backlash, developer-experience, safety-washing, guardrail-fatigue, public-opinion, ai-commentary]
 confidence: medium
 related:
@@ -18,6 +18,7 @@ sources:
   - raw/articles/2026-12-24_hn_anthropic-removed-criticism-from-pretraining-data.md
   - raw/articles/2026-12-24_hn_openai-nerfing-models-daybreak.md
   - raw/articles/2026-12-24_hn_claude-is-stopping-my-everything-followup.md
+  - raw/articles/simonwillison.net--2026-dec-26-sholto-douglas--c020cbb9.md
 ---
 
 # Guardrail fatigue (Dec 2026)
@@ -99,7 +100,17 @@ part of this page's thesis:
 The steelman is preserved rather than dropped: `SubiculumCode` argues the trained-policy
 attribution "carries a lot of uncertainty" (models overemphasize pedantic task aspects) and that
 reporting is correlated by salience — "even if the true rate of such happenings never changed".
-Attribution of intent remains unresolved; the vendor has not responded. Full page:
+Attribution of intent remains unresolved. **The vendor responded on 26 Dec**: Anthropic's Sholto
+Douglas, replying to the complainer (Fang Wu), conceded that Opus 5.6 "is spiky - it is the
+smartest model available, but it is also too paranoid about rules, laws and guardrails. This
+obsession is the single greatest thing holding back our internal productivity… we haven't fixed
+the issue yet," and advised users to "regularly clean out the rules it makes for itself, and get
+it to check that it isn't over-complying with some random constraint you mentioned in passing."
+This is the first vendor-side acknowledgement of the over-compliance failure mode in the Dec 2026
+cluster — though it addresses neither the specific deletion nor offers a fix timeline, and pushes
+remediation onto the customer. Quote-posted by Simon Willison
+([post](https://simonwillison.net/2026/Dec/26/sholto-douglas/),
+[raw](../raw/articles/simonwillison.net--2026-dec-26-sholto-douglas--c020cbb9.md)). Full page:
 [[concepts/opus-silent-protein-sequence-deletion-dec-2026]].
 
 The same week added the mirror-image case on the OpenAI side: **Codex refusing to compose original

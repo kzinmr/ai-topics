@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-21
 
-## Entities (995 pages)
+## Entities (996 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -317,7 +317,7 @@
 - [[entities/evanhahn-com]] — Evan Hahn
 - [[entities/eve-legal-ai]] — Eve (Legal AI) — Legal-tech AI company; $103M Series B at $1B+ valuation, EveOS platform, multi-agent (Atlas/Jenny/Auditor/Analyst), 1,400+ plaintiff firms (Aug 10)
 - [[entities/eventual]] — Eventual
-- [[entities/evan-conrad]] — Evan Conrad — founder of [[entities/sf-compute]] (GPU capacity spot+forwards order book, physical-settlement thesis); ex-Junark; Latent Space "The Programmable Data Center" (Oct 2026)
+- [[entities/evan-conrad]] — Evan Conrad — co-founder/CEO of [[entities/sf-compute]] (GPU capacity spot+forwards order book, physical-settlement thesis); ex-derivatives trader, ex-Junark; AIE NYC 2026 "How Compute Markets Work"; Latent Space "The Programmable Data Center" (Oct 2026)
 - [[entities/every-inc]] — Every (company)
 - [[entities/evis-drenova]] — Evis Drenova
 - [[entities/exa]] — Exa
@@ -327,6 +327,7 @@
 - [[entities/factory-ai]] — Factory.ai
 - [[entities/faire]] — Faire
 - [[entities/farhan-thawar]] — Farhan Thawar
+- [[entities/fangrui-song-maskray]] — Fangrui Song (MaskRay) — LLD/LLVM area lead; agent-written ClangIR-without-MLIR experiment (CTMark geomean 2.8×→1.05×, build 619s→131s, Claude Code wrote it under direction); "LLVM and Dune" maintainer-scarcity thesis 🆕
 - [[entities/fastino-labs]] — Fastino Labs — SLM applied research lab; Pioneer platform (automated fine-tuning & adaptive inference), GLiNER model family (NER, safety, PII detection); 3M+ monthly downloads (July 2🆕)
 - [[entities/fastmcp]] — FastMCP
 - [[entities/fei-fei-li]] — Fei-Fei Li — Stanford professor; co-director of HAI; pioneer of ImageNet and computer vision; World Labs founder
@@ -1001,7 +1002,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2585 pages)
+## Concepts (2586 pages)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
@@ -1125,6 +1126,7 @@
 - [[concepts/agweb-browser-for-agents]] — Agweb: WebKit-based macOS browser for coding agents (never-steals-focus window, per-agent workspaces, shared login profiles, secret-safe fill, HN 100pts Nov 14 2026)
 - [[concepts/ai-engineering-dekilling]] — AI engineering de-skilling — the erosion of code comprehension and debugging skill from 100% AI-mandate orgs and 'brain fry': r/ClaudeCode one-year retrospective (HN 129pts), Kuhne's manual-coding regimen (HN 306pts), Goldman's engineer-only Claude Code restriction; distinct from cognitive-deskilling (knowledge work) and agent model drift (infra)
 - [[concepts/agent-selected-hardware]] — Agent-Selected Hardware (Geoff Stearns, HN 75): when agents install device firmware, hackability/open firmware become competitive product features; M-Vave FM-1 GPLv3 case; recoverable installs as agent-safety infra
+- [[concepts/agent-written-code-review-scarcity]] — Agent-written code & the scarcity of review judgment (MaskRay's "LLVM and Dune", Dec 2026): cheap code makes judgment the expensive input; agent review = synthetic spice that stops maintainer regeneration; Scattering risk; prescription = move shared semantics into contracts/specs/verifiers 🆕
 - [[concepts/ai-generated-code-open-source]] — AI-generated code should be open source — Jankiewicz's license-laundering + uncopyrightability argument (Monkey Selfie / CC0), 1174p HN thread and its 'licenses need copyright' / 'OSS = human-validated code' rebuttals (Nov 2026)
 - [[concepts/ai-gateway-production-index]] — AI Gateway Production Index — Vercel's monthly 100T-token/production-traffic report: decision models 26% of requests for 0.53% of spend (Jev/TypeSafe AI dominance), Anthropic wins new teams 2:1, voice 2.6x since July, >50% of LM requests to models <2 months old (Nov 2026)
 - [[concepts/anthropic-metr-regulatory-capture]] — Anthropic-METR regulatory-capture allegations (kevinnbass, HN 140p): evaluator funding entanglement debate, contested
