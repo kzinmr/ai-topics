@@ -1,0 +1,104 @@
+{
+  "archived_at": "2026-12-26T10:28:02.126410+00:00",
+  "triage_run_id": "20261226T100016Z",
+  "source": "blog",
+  "summary_ja": "blog-ingest 11件＋unsaved 1件をトリアージ。take 4件。最重要は Anthropic の Sholto Douglas が Opus 5.6 のガードレール過剰準拠（『5.6はspiky、最も賢いが規則・法律に過剰にparanoidで社内生産性を阻む最大要因』）を認めた引用で、concepts/opus-silent-protein-sequence-deletion-dec-2026 の『vendor 未反応』という最大のギャップを埋める。次に OpenAI Cookbook の Codex Prompting Guide 全面改稿（対象が gpt-6.3-astra になり、apply_patch と insert_button カスタムツール比較・AGENTS.md 規約分離・指示インジェクション防御が新規追加）を既存 concepts/codex/codex-prompting.md の更新として扱う。MaskRay の2本はコーディングエージェント時代の中核論考で、maskray 人物エンティティ自体が未作成（raw 35本未処理）のため新規作成。LLVM and Dune は『コードが安くなると高くなるのは判断』とエージェントレビューによるメンテナ再生産危機を論じる緑地トピック。skip 7件は LWN のセキュリティ一覧・Ruby 4.1・Debian anacron バックドア（非AI）、shkspr 書評、dfarq 1982年テックノスタルジー、AI動画論説（具体的データ欠如）、unsaved 1件。",
+  "decisions": [
+    {
+      "item_id": "blog-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-25-pelican-brass-band--ee56aca7.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Willison の恒例のホリデー・プロンプト遊び（587B, 本文3行）で、Opus 5.6 に「口笛を吹くアシカの聴衆の前でクリスマスキャロルを演奏するペリカンブラスバンド」のアニメーションシーンを作らせた、という報告。単体では概念化価値は低く skip 相当だが、entities/simon-willison.md の December 2026 Recent Notes が 21-22 Dec で止まっており（12/23-26 の記載なし）、1行の定点観測として追記価値がある。また既存 concepts/claude/opus-5-6.md の「Observed Behavior」節は5段階 effort レベルの pelican-on-bicycle テストを記録しており、同一系列の model-behavior 記録として相互参照できる。単独ページは作らず simon-willison エンティティへの1行追加のみ。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# Pelican brass band Christmas carols\nSource: https://simonwillison.net/2026/Dec/25/pelican-brass-band/\n25th December 2026\nFor Christmas Day, I had Claude (Opus 5.6) create this\nanimated scene\nof a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\nDo"
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "shkspr.mobi",
+      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/shkspr.mobi--blog-2026-12-book-review-the-serviceberry-abundance-and-reci--55f69c31.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 全29行読了。Robin Wall Kimmerer の Serviceberry の書評で、_gift economy_（サービスツリーが鳥に果実を与え、鳥が種を散布する互恵）とオープンソース文化の類似に触れる程度。AI/LLM/エージェント技術とは無関係の読書エッセイ。過去サイクルでも shkspr の書評群は同様に skip 判定済みで、wiki 対象外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer\nSource: https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/\nMy friend\nSal Kimmich\nrecently handed me this delightfu"
+    },
+    {
+      "item_id": "blog-11",
+      "source": "blog",
+      "source_name": "dfarq.homeip.net",
+      "title": "Time names the computer its person of the year, 1982",
+      "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/dfarq.homeip.net--time-names-the-computer-its-person-of-the-year-1982--5e9185a8.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 全66行読了。1982年12月26日に Time が「コンピュータ」を Person of the Year に選出した（1927年開始以来初の非人間受賞、次は1988年の地球）というテックノスタルジー記事で、1982年当時の記事の引用（「近未来には家庭用コンピュータがテレビや食洗機ほど普及すると米国人の80%が期待」）や modem/telecommunications の話、過去受賞者の解説が中心。現代の AI/LLM 技術に関する内容は含まれない。過去サイクルでも dfarq 群（玩具列車、HPデスクトップ）は同様に skip 判定済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Time names the computer its person of the year, 1982\nSource: https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982\nOn December 26, 1982,\nTime\nmagazine selected the computer as its"
+    },
+    {
+      "item_id": "blog-6",
+      "source": "blog",
+      "source_name": "LWN.net",
+      "title": "Ruby 4.1 released",
+      "url": "https://lwn.net/Articles/1116502/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/lwn.net--articles-1116502--c8faf7c8.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 全25行読了。Ruby 恒例のクリスマスリリース 4.1.0 で、変更点はメモリ使用量削減、post-quantum cryptography サポート、並列実行改善、ZJIT（Ruby 4.0 で YJIT の後継として導入された JIT）の性能向上のみ。言語ランタイムの通常リリースで AI/エージェント関連の要素はゼロ。wiki 対象外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Ruby 4.1 released\nSource: https://lwn.net/Articles/1116502/\nRuby 4.1 released\n[Posted December 25, 2026 by jzb]\nAs is customary, the\nRuby project\nhas made its annual Christmas release.\nVersion 4.1.0\nof Ruby is now available. Notable changes in this release include reduced memory\nusage, post-quantu"
+    },
+    {
+      "item_id": "blog-7",
+      "source": "blog",
+      "source_name": "LWN.net",
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1116495/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/lwn.net--articles-1116495--e514ff44.md",
+      "recommended_action": "skip",
+      "reason_ja": "* 全34行読了した結果、実体は Debian 1件（DLA-5010-1, c-ares）、Fedora 18件、Mageia 1件、SUSE 36件、Ubuntu 1件という DSA/アラート番号のテーブルだけで、本文ナラティブが存在しない定型のセキュリティアップデート一覧。AI 関連も個別分析価値もなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Security updates for Friday\nSource: https://lwn.net/Articles/1116495/\nSecurity updates for Friday\nAlerts for Debian (1)\nID\nRelease\nPackage\nDate\nDLA-5010-1\nLTS\nc-ares\n2026-12-24\nAlerts for Fedora (18)\nAlerts for Mageia (1)\nAlerts for SUSE (36)\nAlerts for Ubuntu (1)\nID\nRelease\nPackage\nDate\nUSN-9925-"
+    },
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "LWN.net",
+      "title": "Anacron backdoor discovered in Debian",
+      "url": "https://lwn.net/Articles/1116500/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/lwn.net--articles-1116500--781f56ca.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 本文を全35行読了。Charlie Schaezlein が報告した Debian の anacron パッケージ（2.3-46〜2.3-53）バックドア、2025年12月に bug fix として混入、Ubuntu 側は更新済みだが Debian の DSA は未発行、という内容で、供給網セキュリティとしては有意義だが AI/LLM/エージェント技術との関連は本文に一切ない。wiki の SCHEMA 対象領域（LLM, エージェント, 開発ツール, 推論/学習基盤, プロンプト設計, AI安全）を外れるため skip。2025年12月混入の既存インシデントの後追い報道であり新規性も低い。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Anacron backdoor discovered in Debian\nSource: https://lwn.net/Articles/1116500/\nAnacron backdoor discovered in Debian\n[Posted December 25, 2026 by jzb]\nCharlie Schaezlein\nreported\na backdoor in\nanacron\nin Debian packages, affecting versions 2.3-46\nthrough 2.3-53, that was\nadded\nin December 2025 as"
+    },
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "idiallo.com",
+      "title": "AI Videos are just like Six Seven",
+      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/idiallo.com--blog-ai-videos-are-six-seven--6ce9424b.md",
+      "recommended_action": "skip",
+      "reason_ja": "** AI生成動画の質は向上したが「元から愛着のあるキャラクター（Goku vs Cell）だから見えており、独立した新規IPにすると中身のない“six seven”になる」という個人のエッセイ。本文を全27行読了した結果、AI生成動画の技術・評価・ベンチマークに関する具体的データは皆無で、論旨はキャラクター造形と物語への着地（「プロンプターに想像力が足りない」）。AIによる創造性／芸術の価値という一般教養レベルの論点であり、wiki の既存の ai-art/生成メディア系の記述に対して検証可能な新情報を追加しない。非技術論説として skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# AI Videos are just like Six Seven\nSource: https://idiallo.com/blog/ai-videos-are-six-seven\nWhen people my age first heard kids say “six seven” and then burst out laughing, we assumed it was a reference to something. We googled it to find no answers. We scoured social media only to see more videos "
+    },
+    {
+      "item_id": "blog-unsaved-1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "** unsaved_articles 由来（本文抽出不可・raw_path なし）のため BODY-READING MANDATE を満たせず take 判定不可。Datasette Advent Day 25 のプラグイン開発・リリース手順の実演記事と推定され、既に entities/simon-willison.md と entities/datasette-agent は Day 2 から Day 18 までの Advent シリーズ（1.0a47, Charts, JSON API, datasette-llama-server, Fly Sprites sandbox, import-from-url 等）を詳細に記録済み。動画/外部メディア由来の unsaved 記事は原則 skip という既存方針に従う。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可）Datasette Advent Day 25 と題されたプラグイン開発・リリース手順の実演記事と推定。本文は blogwatcher で抽出できなかったため内容検証不能。"
+    }
+  ]
+}
