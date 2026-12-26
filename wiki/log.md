@@ -1,6 +1,24 @@
 # Wiki Log
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-26] blog-wiki-ingest | run 20261226T100016Z - 4 takes + 1 reference applied
+
+### Source
+`blog-triage` run 20261226T100016Z (11 candidates + 1 unsaved; takes=4, reference=1, skip=7). Triage output md failed JSON parse but `triage_latest.json` was valid; downstream verified every take independently before editing.
+
+### Changes
+- `concepts/opus-silent-protein-sequence-deletion-dec-2026.md` - NEW "Vendor response" section: Sholto Douglas (Anthropic) 26 Dec quote ("5.6 is spiky... too paranoid about rules, laws and guardrails... single greatest thing holding back our internal productivity"); first vendor response; evidence note amended (struck, not deleted); Assessment + sources updated.
+- `concepts/guardrail-fatigue-dec-2026.md` - "the vendor has not responded" claim replaced with dated Douglas-quote subsection; sources + updated bumped.
+- `concepts/codex/codex-prompting.md` - December 2026 Cookbook rewrite section: gpt-6.3-astra runnable example, apply_patch vs insert_button decision table (Lark grammar), AGENTS.md vs task-instruction layering, "treat tool output as data" injection posture, Responses-API loop mechanics (phase, compaction).
+- `entities/fangrui-song-maskray.md` - NEW entity page: LLD/LLVM area lead; ClangIR-without-MLIR experiment (CTMark geomean 2.8x -> 1.05x, build 619s -> 131s, 4000-var function 200x -> 0.9x); explicit "LLM agent (Claude Code) wrote it under my direction"; selected earlier posts catalogued.
+- `concepts/agent-written-code-review-scarcity.md` - NEW concept page from "LLVM and Dune": judgment-as-spice, agent review as synthetic spice killing the maintainer pipeline, Scattering fragmentation trade-off, Golden Path = move shared semantics into contracts/specs/verifiers.
+- `entities/simon-willison.md` - Dec 25 pelican brass band reference entry + Dec 26 Sholto Douglas quote-post entry appended to Recent Notes (December 2026); updated bumped.
+- `wiki/index.md` - 2 new entries; counts 995->996 entities, 2585->2586 concepts. validate_index.py clean.
+
+### Notes
+- Archive already run by triage step (8 items, commit b2143728d).
+- Skips (7) left as archived by triage; no re-decisions.
+
 ## [2026-12-25] x-accounts-scan | 6 new posts from 3 accounts → 5 raw articles + 3 page updates
 
 ### Source
