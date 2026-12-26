@@ -1,7 +1,7 @@
 ---
 title: "Gemini 4 Neon"
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-26
 type: concept
 tags: [google, deepmind, google-deepmind, model, multimodal, model-release, coding-agent, reasoning-model]
 related:
@@ -10,6 +10,7 @@ related:
   - concepts/frontier-models-comparison-april-2026
 sources:
   - raw/articles/2026-11-18_blog.google_gemini-4-neon.md
+  - raw/articles/2026-12-17_devin-ai_neon-vs-opus-benchmark-gap.md
   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
   - https://news.ycombinator.com/item?id=50552424
 confidence: medium
@@ -78,6 +79,12 @@ git commit + auto-revert), the same harness-safety pattern as
 [[concepts/dev-state-sandbox-snapshots-for-coding-agents]]. Schmid also linked Chrome's
 [modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) repo — keeping a coding
 agent current on web best practices — as the guardrail that kept the refactor "modern."
+
+## Production A/B in Devin (Cognition, Dec 2026): the benchmark-experience gap
+
+Cognition (Devin's team) published a production A/B (17 Dec 2026, HN 566p) showing Neon **matching Opus 5.5 on coding benchmarks but beating it on lived session quality**, and now routes many Devin sessions from Opus 5.5 to Neon. Randomly assigned non-enterprise sessions; quality scored from metadata (PR merged, session length) plus an LLM-judge aggregate (completed, user-correction count, scope-overreach, blocked-externally). Relative change Opus 5.5 → Neon: frustration −9.4%, user corrections −7.5%, **scope-overreach complaints −22.1%**, under-delivery −17.3%, completed +4.8%, blocked-externally −10.3%, merged-PR sessions +4.4%.
+
+The interpretive point is a [[concepts/benchmark-ceiling|benchmark-vs-experience]] divergence: **Neon isn't writing better code** — more sessions reach an opened PR, but merge rate and outright-failure share are identical. The felt win is entirely *agentic*: staying in scope (Opus treats a request as "everything a thorough maintainer might also do"; Neon treats it as a boundary), working through blockers, and narrating progress. Vendor-reported on own traffic (confidence: medium), but a concrete case that coding benchmarks under-measure the steerability/instrumentation dimension users actually experience. Raw: `raw/articles/2026-12-17_devin-ai_neon-vs-opus-benchmark-gap.md`. See [[entities/devin]], [[concepts/benchmark-ceiling]], [[concepts/benchmarking-crisis]].
 
 ## Related
 
