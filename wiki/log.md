@@ -1,5 +1,20 @@
 # Wiki Log
 
+## [2026-12-26] watchdog | triage pipeline health check
+
+### Pipeline alert triaged: newsletter chain (GENUINE failure, NOT self-recovery FP)
+- Alert `newsletter chain broken: ingest_ok_but_triage_failed` (report 2026-12-26_12-00-10.md, age 5.6h).
+- Root cause: `newsletter-wiki-ingest` errored 10:54 UTC with `HTTP 503: Local LLM server is busy`. Unlike 2026-12-02/12-05 self-recovery FPs, there is NO `recovered_by`/`rebuilt_by` marker and NO ingest commit — triage output `wiki/raw/inbox/newsletter-ingest/20261226T101058Z-triage.json` was last written 10:14 by triage, never rebuilt by ingest.
+- Affected work: 1 critical newsletter (Superintelligence 2026-12-25, run_id 20261226T101058Z) — Claude silent protein-sequence removal (agent auditability), Claude Opus 5.6/Sonnet 5.6 crypto over-refusal (MathArena 45/96), DeepMind ask-vs-assume study, Epoch AI election survey, Claude/OpenAI Riemann proofs.
+- Decision: NO force-rerun this late (job window 10:50 UTC passed 6.8h ago; local LLM was busy; 3 dirty entity files from an active sibling writer make a concurrent ingest commit unsafe). Needs tomorrow 10:50 UTC auto-retry or manual `hermes cron run newsletter-wiki-ingest`. Flagged so the alert is NOT dismissed as a stale FP tomorrow.
+
+### Wiki health (verified live, no changes needed)
+- index.md: 0 pipe-prefix, 0 line-number-prefix, 0 triple-bracket corruption.
+- Weekly graph report 2026-12-25 adjudicated clean: 0 genuine orphans, 0 duplicate forks, 0 tag violations. Remaining HIGH items (link-form normalization ~600 refs, 6 same-namespace forks, 485 orphan hub-linking) are >10-file judgment work → out of watchdog auto-fix scope (human/dedicated job).
+- log.md header intact (1x `# Wiki Log`, line 1).
+
+---
+
 ## [2026-12-26] trending-topics
 - Created concepts/artificial-analysis-intelligence-index-v5-1 (AA independent Opus 5.6 eval, HN 89p) + concepts/bash-only-coding-agents (ytimesy bash-only experiment, HN 104p)
 - Added AA benchmark section to concepts/claude/opus-5-6; minted SCHEMA tag artificial-analysis; 2 raws (artificialanalysis.ai, ytimesy.com)
