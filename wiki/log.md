@@ -2,6 +2,12 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-27] skeleton-enrich-daily | yoshua-bengio stub → full profile; writing-effective-tools-for-ai-agents → redirect
+
+- **`concepts/yoshua-bengio`** (25-line stub, no git-history richer version) → ~95-line full profile. Sources: Wikipedia via Jina Reader (web_search unavailable), recent research co-authorship from existing raw corpus. Content: Turing Award 2018 (with [[entities/geoffrey-hinton]], [[entities/yann-lecun]]), neural probabilistic LM / word embeddings, Mila founder (scientific director until 2025), LawZero + Scientist AI (Jun 2025, funded by FLI/Schmidt/Gates/Canada), International AI Safety Report chair, UN Scientific Panel Co-Chair (2026, with Maria Ressa), 1M Google Scholar citations milestone (Nov 2025), safety positions (deception/reward hacking/situational awareness, anti AI-rights "pull the plug", SB 1047). Cross-refs: [[concepts/fli-ai-safety-index]] (FLI funds LawZero), [[concepts/agi-declaration-controversy-2026]], [[entities/pluralistic-net]] (LawZero common-ground note). `status: stub` removed.
+- **`concepts/writing-effective-tools-for-ai-agents`** (25-line stub) → `type: redirect` to [[concepts/writing-tools-for-agents]] / harness-engineering sub-page. Duplicate-title artifact of the 2026-04-25 bulk import; 4 inbound links preserved via retained redirect page. index.md descriptions updated for both.
+- Stub backlog: ~304 remaining, all non-AI blog-derived per prior runs.
+
 ## [2026-12-27] dreaming group | Pattern E absence-list triage — Takes=0, 5 references, 4 skips (9 decisions archived)
 
 - Checkpoint `20261227T180003Z`: total_articles=0, recent_raw_articles=176. Ran `check_archive_index_absence.py` (4,050 URLs indexed) → 19 never-triaged recent raws; all 19 read/verified.

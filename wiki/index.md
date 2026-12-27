@@ -3567,7 +3567,7 @@
 - [[concepts/world-model-taxonomy]] — Functional Taxonomy of World Models
 - [[concepts/world-models-for-agents]] — World Models for AI Agents
 - [[concepts/world-models-science]] — World Models for Scientific Discovery
-- [[concepts/writing-effective-tools-for-ai-agents]] — Writing Effective Tools for AI Agents
+- [[concepts/writing-effective-tools-for-ai-agents]] — Redirect to [[concepts/writing-tools-for-agents]] (duplicate-title stub)
 - [[concepts/writing-tools-for-agents]] — Writing Effective Tools for Agents
 - [[concepts/x-agentred-multi-service-red-teaming]] — X-AgentRed (arXiv:2610.13886) — self-evolving red-teaming that discovers harmful cross-service tool-call paths via a tool effects/preconditions dependency graph refined by execution feedback; 1.77× STAC harmful-path rate, 2.99× tool coverage across 4 frontier models
 - [[concepts/xai-anthropic-colossus-deal]] — xAI-Anthropic Colossus Data Center Deal
@@ -3713,7 +3713,7 @@
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 - [[events/boris-cherny-software-singularity-dec-2026]] — Boris Cherny "We are entering the software singularity" (Dec 21, 2026) — Anthropic Claude Code lead on AI-generated code dominance; verification bottleneck and software-quality debate
 
-## Queries (88 pages)
+## Queries (89 pages)
 - [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)
 - [[queries/openai-sf-housing]] - OpenAI up-to-$100M loan commitment to the SF Housing Catalyst Fund; Mercy Housing $30M Treasure Island; follows Prop C / Prop 1 backing — frontier-lab local-legitimacy economics (Dec 10, 2026)
 
@@ -3724,6 +3724,7 @@
 - [[queries/2026-12-17-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-17: speedrun identity resolutions via xurl+GitHub API — brendanh0gan = Brendan Hogan (Prime Intellect), bozavlado = Vlado Boza (PMcardio, Bratislava)
 - [[queries/2026-12-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-19: jay-v = Jayanth Velayudhan (@jayair, CEO Anomaly/OpenCode) resolved via Grokipedia+GitHub+xurl; colin stub flag cleared (pseudonymous by design)
 - [[queries/2026-12-20-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-20: leloykun (Franz Cesista) sparse skeleton enriched via personal site (Jina Reader) + GitHub + xurl — MTS @ Mirendil, Muon/optimizer-theory program, RASG/MMSG/Lipschitz-transformer publications
+- [[queries/2026-12-27-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-27: yoshua-bengio stub → full profile (Turing laureate, LawZero, Intl AI Safety Report chair); writing-effective-tools-for-ai-agents stub → redirect
 - [[queries/2026-12-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-18: alex-hall = alexmojaki (Pydantic; snoop/birdseye/futurecoder author) resolved via GitHub API; colin/jay-v still blocked
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist
