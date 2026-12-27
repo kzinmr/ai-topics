@@ -1,0 +1,56 @@
+{
+  "archived_at": "2026-12-27T10:26:36.697601+00:00",
+  "triage_run_id": "20261227T100023Z",
+  "source": "blog",
+  "summary_ja": "2026-12-27 blog checkpoint (10 candidates + 2 unsaved_articles) の triage。take 3件: (1) Sean Goedecke 「Managers, here's why you should still hire human engineers」は centaur age 論のマネージャー向け発展形で、entity page が 12-03 で止まっているため 12月セクションとして追記 (2) Andrew Nesbitt 「This Week in Package Management: 26 December 2026」は Debian anacron バックドア (CVE-2026-159651)、Node.js 署名鍵失効、Go checksum DB の ML-DSA-44 併記、Homebrew Sigstore attestation 検証、Nokogiri の semver 放棄、agent skill の署名不能論 (OWASP Agentic Skills Top 10 の限界) など AI/サプライチェーン新データが濃い (3) AI Engineer の「Eight Claude Code Sessions, One Conversation」は agent セッション統合テーマの空白埋めとして限定 take。reference 2件は datasette-sparklines 0.1 (436B のリリースリンクのみ) と Terence Eden のソーラーパネルレビュー。skip 7件は数学小話2本・環境設定ノート・Textism 復刻追悼文・Construction Physics 年間ベスト・PS/2→USB 自作・観察のみ Shorts。クリスマス翌日バッチらしく AI 密度は低めだが、Nesbitt の 12月分欠落を埋める価値が高い。",
+  "decisions": [
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-25-datasette-sparklines--bd8aab83.md",
+      "recommended_action": "reference",
+      "reason_ja": "** raw は436バイトのリリースリンク1行のみ (recovered_by_agent: true) で本文なし。内容は datasette/datasette-sparklines 0.1 リリース = JSON の数値配列を小さなチャートにする Datasette プラグイン。wiki 内に datasette-sparklines / sparkline への言及はゼロ、entities/datasette-agent.md (175行) や concepts/datasette-llm.md も存在するが本プラグインは未記載。本体がないため新規ページは作れず、Datasette プラグイン一覧を持つページ (entities/datasette-agent.md もしくわは entities/simon-willison.md のリリース記録) へ1行追記する reference に留める。下流は GitHub release ページを再取得して十分かを判断できる。",
+      "candidate_wiki_path": "entities/datasette-agent.md",
+      "body_excerpt": "25th December 2026\n [Release](/elsewhere/release/)\n [datasette-sparklines 0.1](https://github.com/datasette/datasette-sparklines/releases/tag/0.1)\n — Turn JSON arrays of numbers into little charts"
+    },
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "shkspr.mobi",
+      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/shkspr.mobi--blog-2026-12-gadget-review-portable-and-flexible-10w-solar-p--6edad683.md",
+      "recommended_action": "reference",
+      "reason_ja": "** 非AIのガジェットレビュー (10W表記の可搬・可撓ソーラーパネル) で、wiki の AI/LLM 領域には直接該当しない。ただし shkspr.mobi (Terence Eden) は追跡ブログであり entities ページへの年次ログ対象として保持価値がある。本文は実測瓦数への疑義 (10W(?)) と可搬性の所感程度で、AI/エネルギー計算論 (data center 電力など) とは無関係のため、新規ページ不要、作者 entity ページの1行記録に留める。",
+      "candidate_wiki_path": "entities/terence-eden.md",
+      "body_excerpt": "# Gadget Review: Portable and Flexible 10W(?) Solar Panel\nSource: https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/\nI love my home's solar panels. But they only work when the electricity grid is up. So how do I charge my gadgets come a disaster? Time to spend four"
+    },
+    {
+      "item_id": "batch-skip-nonai",
+      "source": "blog",
+      "source_name": "mixed (johndcook / daringfireball / construction-physics / dfarq)",
+      "title": "Batch skip: 6 non-AI items (math x2, hardware config, web-archive elegy, civil engineering, retro hardware)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* 6件は AI/LLM と無関係のためバッチスキップ。johndcook.com \"Widest possible Möbius strip\" (1186B) と \"Good Integers\" (1149B) は純粋な数学小話。johndcook.com \"Fixing miscellaneous monitor, keyboard, and terminal issues\" (5643B) は显示器・キーボード・emacs -nw / iTerm の Esc+ 設定という私的ノートで、Grok にデバッグを相談する記述 (\"AI makes it so much easier to debug obscure problems\", Logitech キーボードの既知問題を Grok が指摘) が唯一の AI 要素だが LLM 技術知識としては無価値。daringfireball.net \"Textism, Retooled and Rejoiced\" (5854B) は Dean Allen の Textism を Joel Dueck が textism.org で復刻 (各記事を公開時デザインで表示、トップページは25年前の姿で live 更新) した web アーカイヴ追悼文で Grugq 由来の技術論ではなく非AI、wiki 内に Dean Allen / Textism の既存ページもなし。construction-physics.com \"Top Construction Physics Posts of 2026\" (2725B) はヘリウム・レーザー・Raptor エンジン・TV価格・製油所の年間ベスト5再掲+ポスト案募集。dfarq.homeip.net \"The Silicon Underground\" (6451B) は PS/2 を USB に変換する自作記事 (URLも convert-ps-2-to-usb)。いずれも SCHEMA の AI 領域外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（バッチスキップ: 6件。johndcook 数学2本 (Möbius strip / Good Integers) + johndcook 環境設定ノート (emacs -nw alias 修正、iTerm Esc+) + Grugq の Textism 復刻追悼文 + Construction Physics 2026 ベスト5再掲 + dfarq の PS/2→USB 変換自作）"
+    },
+    {
+      "item_id": "unsaved-1",
+      "source": "blog",
+      "source_name": "AI Engineer",
+      "title": "When Coding Agents Became an Everyday Tool",
+      "url": "https://www.youtube.com/shorts/DMhL3UD7x5I",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles の YouTube Shorts で本文抽出不可。coding agent が日常化したという観察テーマは concepts/coding-agents/index に既に包括的にカバー済み (2026年の agent 日常化は wiki の中心テーマ)。トランスク립トなしの Shorts 1本で追加できる具体的知見 (評価手法、プロトコル、料金など) が読み取れないため、スキル規約どおり skip とし transcripts/ 処理候補としても記録しない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可。YouTube Shorts 動画のため本文なし。タイトル: When Coding Agents Became an Everyday Tool / チャンネル: AI Engineer）"
+    }
+  ]
+}
