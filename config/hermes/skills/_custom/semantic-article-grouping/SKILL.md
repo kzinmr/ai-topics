@@ -538,7 +538,7 @@ This succeeds even when the triage JSON was recovered from checkpoint rather tha
 
 > 📖 `references/triage-builder-path-and-quote-pitfalls.md` — `raw()` helper + `RAW + name` path doubling (FileNotFoundError at import time); ASCII double-quote inside CJK `reason_ja` raising `invalid syntax. Perhaps you forgot a comma?`; stale lint after `patch`.
 
-`references/blog-triage-2026-12-26-patterns.md` (quote-post that IS the vendor response — grep the event page for its own "no acknowledgement / has not responded" claim = take; cookbook URL REWRITE: same URL+title, grep the NEW coined ids (`insert_button`/`Lark`/model name) in the existing page, not the title; "non-AI" prolific author — `find -iname` the entity page before batch-skipping, MaskRay had 35 raws and NO entity page; Christmas batch = mostly non-AI filler, don't force a take). `references/blog-triage-2026-12-25-patterns.md` (Modal-Blog batch: official case-study set, Sakana Namazu already in `entities/modal-labs.md`→reference not take; red-link `entities/physical-intelligence`/`entities/runwayml` = greenfield take signal; Gary Marcus thin 837B raw = skip when body lacks substantive claims). `references/blog-triage-2026-12-06-patterns.md` (cron `execute_code` blocked even w/o subprocess → parallel `read_file`+`terminal`; see ref for page routing map; zero-hits model page = greenfield). `newsletter-triage-2026-12-06-patterns.md` (0-hits topic + 1-line intro → reference+active-crawl note; `<article>` hrefs = curated-link map). `newsletter-triage-2026-12-09-patterns.md` (builder `d(...)` trailing `"),` → `unmatched ')'`; never sed/heredoc-fix CJK payloads; Ben's Bites / Lenny's main post = curl the custom domain; inbox high + fabricated URL can be a Substack RE-SEND → downgrade to reference). (12-25) `newsletter-wiki-ingest-2026-12-25-truncation-rebuild-and-ua-rotation.md` — truncation-crash rebuild, beehiiv UA-rotation 200, archive dedup signal.
+`references/find-vs-searchfiles-hidden-entity-pages.md` — `search_files` never descends into dot-directories (`.githooks/`, `.hermes/`, `.agents/`) and has TWO false-negative modes (stub pages, display-name slugs): it can prove PRESENCE, never ABSENCE. Always corroborate a greenfield `take` with terminal `find -maxdepth 1 -iname` + content grep + `grep -c ""` line count. `references/post-triage-verification-and-json-checks.md` — canonical cron-safe verify one-liner, the field-completeness check to run on every batch, and builder `stars=None`/`null`/dup-decision root causes. `references/blog-triage-2026-12-26-patterns.md` (quote-post that IS the vendor response — grep the event page for its own "no acknowledgement / has not responded" claim = take; cookbook URL REWRITE: same URL+title, grep the NEW coined ids (`insert_button`/`Lark`/model name) in the existing page, not the title; "non-AI" prolific author — `find -iname` the entity page before batch-skipping, MaskRay had 35 raws and NO entity page; Christmas batch = mostly non-AI filler, don't force a take). `references/blog-triage-2026-12-27-patterns.md` (Boxing-Day batch: author-entity novelty = newest DATED section heading vs today's title again — Goedecke 106KB page last dated Dec 3 → Dec 26 manager-hiring essay is a take; Nesbitt weekly digest with a 4-week series gap = take, index CVE-2026-159651 anacron backdoor / Node.js key revocation / Go ML-DSA-44 / "Semantic Versioning is Dead"; 436B `recovered_by_agent` release-link raw → reference not take; unsaved Shorts = take only if the title names a mechanism, not a saturated theme). `references/blog-triage-2026-12-25-patterns.md` (Modal-Blog batch: official case-study set, Sakana Namazu already in `entities/modal-labs.md`→reference not take; red-link `entities/physical-intelligence`/`entities/runwayml` = greenfield take signal; Gary Marcus thin 837B raw = skip when body lacks substantive claims). `references/blog-triage-2026-12-06-patterns.md` (cron `execute_code` blocked even w/o subprocess → parallel `read_file`+`terminal`; see ref for page routing map; zero-hits model page = greenfield). `newsletter-triage-2026-12-06-patterns.md` (0-hits topic + 1-line intro → reference+active-crawl note; `<article>` hrefs = curated-link map). `newsletter-triage-2026-12-09-patterns.md` (builder `d(...)` trailing `"),` → `unmatched ')'`; never sed/heredoc-fix CJK payloads; Ben's Bites / Lenny's main post = curl the custom domain; inbox high + fabricated URL can be a Substack RE-SEND → downgrade to reference). (12-25) `newsletter-wiki-ingest-2026-12-25-truncation-rebuild-and-ua-rotation.md` — truncation-crash rebuild, beehiiv UA-rotation 200, archive dedup signal.
   - Do NOT skip it silently — the blog article provides the author's personal perspective (model size corrections, training data analysis, skepticism) that the newsletter-sourced concept page lacks
   - Add a reference entry to the author's entity page with the article's unique framing
   - Cross-wikilink to the concept page: `See [[concepts/microsoft-mai-models]]`
@@ -704,28 +704,12 @@ When running as a scheduled cron job:
 
 ### Post-Triage Verification
 
-After saving the triage JSON, verify it by re-reading and printing a summary.
-
-**Interactive sessions (execute_code available):**
-```python
-import json
-path = "/opt/data/.hermes/cron/data/newsletter/triage_latest.json"
-with open(path) as f:
-    data = json.load(f)
-takes = sum(1 for d in data['decisions'] if d['recommended_action']=='take')
-refs = sum(1 for d in data['decisions'] if d['recommended_action']=='reference')
-skips = sum(1 for d in data['decisions'] if d['recommended_action']=='skip')
-print(f"Verified: {len(data['decisions'])} decisions | Takes={takes} Ref={refs} Skip={skips}")
-```
-
-**Cron mode (execute_code blocked):** Use `python3 -c` directly with hardcoded path — no pipes, no stdin redirection:
-```bash
-python3 -c "import json; d=json.load(open('/opt/data/.hermes/cron/data/dreaming/triage_latest.json')); print(f'Verified: {len(d[\"decisions\"])} decisions | Takes={sum(1 for x in d[\"decisions\"] if x[\"recommended_action\"]==\"take\")} Ref={sum(1 for x in d[\"decisions\"] if x[\"recommended_action\"]==\"reference\")} Skip={sum(1 for x in d[\"decisions\"] if x[\"recommended_action\"]==\"skip\")}')"
-```
-
-This catches `null`/`None` errors and ensures the downstream pipeline won't hit a parse failure.
-
-> 📖 **Field completeness**: Verify every decision has `body_excerpt` and `reason_ja`. If missing, enrich before downstream consumption. See `references/triage-json-field-completeness.md` for detection scripts and enrichment patterns. Do NOT use `cat file | python3` or `python3 -c "..." < file` — the security scanner blocks pipe-to-interpreter patterns. Use the hardcoded path directly as the `open()` argument (no shell expansion needed).
+After saving the triage JSON, re-read it and print `len(decisions)` plus per-action counts.
+Interactive: `execute_code` with the hardcoded `open(path)`. Cron: `python3 -c` with the hardcoded
+path — NEVER `cat file | python3` or `python3 -c ... < file` (`tirith:pipe_to_interpreter` blocks
+pipes). Field completeness (`body_excerpt` + `reason_ja` on every decision) and the
+`null`→`None` / `stars=None` / duplicate-decision builder pitfalls:
+`references/post-triage-verification-and-json-checks.md`.
 
 ## HTML Fallback for External Link Extraction
 
