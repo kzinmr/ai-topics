@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-27T18:17:21.774713+00:00",
+  "triage_run_id": "20261227T180003Z",
+  "source": "dreaming",
+  "summary_ja": "2026-12-27 dreaming グループ (checkpoint total_articles=0, recent_raw=176 -> archive-index absence 19 件を決定論的プローブで抽出、そのうち 62 件は直近 3 日 raw)。同一日の blog-triage/trending-topics/newsletter-wiki-ingest が既処理分をカバー済みのため saturation 確認の上、本日の全パイプラインが見落とした genuine gap を 5 reference (seangoedecke 12-26 エッセイ、nesbitt Dec 版 package-management digest、Modal 企業事例 x4 クラスタ、stapelberg vibe-coded WiFi supplicant、ian-nuttall Shopify MCP ケース) としてトリアージ。take は 0 — Codex Prompting Guide は同日 trending-topics が codex-prompting.md へ適用済み、MaskRay ClangIR は entity に線レベルで収録済み、Applied Compute はページ起案が人手スコープ。non-AI 12 件を batch skip。",
+  "decisions": [
+    {
+      "item_id": "dreaming-seangoedecke-hire-human-engineers",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "raw_path": "raw/articles/seangoedecke.com--managers-heres-why-you-should-still-hire-human-engineers--52a9b4fb.md",
+      "recommended_action": "reference",
+      "reason_ja": "**** 2026-12-26 エッセイ。entity の最新 dated section は 12-07 (Relentless positivity) と 12月 You Have to Be Disagreeable で、本文の具体的論点は未収録: (1) Riemann 証明できる LLM が为何 senior SE を代替できないか (architectural mistake 検知/model 再整合/steering)、(2) LLM は新規アイデア生成を信頼できない=専門家でないと bad idea を見抜けず暴走、(3) vibecoded 製品の数年メンテナンス可能性は未知、Chrome/JIRA 級長期維持は人間チームのみ実証済み、(4) 最も AI-pilled な Anthropic/OpenAI 自身が human engineer を活発採用=centaur age 論の証拠。author entity へ dated section 追加が正しい。",
+      "candidate_wiki_path": "entities/seangoedecke-com.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-nesbitt-package-mgmt-dec26",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "This Week in Package Management: 26 December 2026",
+      "url": "https://nesbitt.io/2026-12-26/this-week-in-package-management.html",
+      "raw_path": "raw/articles/nesbitt.io--2026-12-26-this-week-in-package-management-html--943c593b.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entity の digest catalog は Nov 28 版で途切れ (11-28 版は過去 cycle で enrichment 済み)、Dec 版は 1 か月超のギャップ。目玉は Debian anacron root-backdoor (CVE-2026-159651、Google セキュリティチーム発見、/tmp の 4KB ファイルを SHA-256 一致時に root 実行、hash チェック fix を装い 2025-12 コミットで混入、12-24 に 2.3-53.1 で revert)、Node.js リリース署名鍵 revocation と mise/pnpm の対応、Bundler ダブルインデックス checksum 乗っ取り (GHSA-f5cg-m332-p2w3)。supply-chain 文脈は coding agent 消費層として wiki 関連性高。",
+      "candidate_wiki_path": "entities/andrew-nesbitt.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-modal-case-studies-dec25",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Modal customer case studies x4 (Runway Characters, Physical Intelligence, Legora, Applied Compute)",
+      "url": "https://modal.com/customers",
+      "raw_path": "raw/articles/modal.com--customers-runway-chooses-modal-to-power-real-time-inference---06976a16.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Modal sitemap 4 件は実質 1 クラスタ (serverless GPU 上リアルタイム推論/並列 eval のリファレンス事例群)。entities/modal-labs.md (339 行) に Runway/Physical Intelligence/Legora/Applied Compute の記載ゼロ=純粋なギャップ。高価値データ点: Runway Characters = GWM-1 ベース realtime video agent API、PoC->prod 30 日、1 行のコードで multi-node GPU RDMA クラスタ化。Pi = VLA remote inference の network overhead 10-15ms、Modal Tunnels 代わりの control-loop 設計。Legora = 2000 並列 agent eval を Sandbox 全アプリ復元で実行。Applied Compute = Codex/o1 出身チームの Specific Intelligence 論 (frontier commoditize 後は reward/eval/continual learning が競争層)。runwayml/physical-intelligence entity への相互リンク追加も含む。",
+      "candidate_wiki_path": "entities/modal-labs.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-stapelberg-vibe-supplicant",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "raw_path": "raw/articles/michael.stapelberg.ch--posts-2026-12-25-gokrazy-wifi-vibe-supplicant--5dd49986.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** entities/michael-stapelberg.md (gokrazy/router7 作者) に vibe-coding / supplicant の記載ゼロ (grep 0 ヒット)。802.1X WiFi supplicant を LLM で vibe-code して gokrazy で本番オンライン化という、エージェント支援開発の実生産物事例。author entity への dated note + raw source 追加相当。",
+      "candidate_wiki_path": "entities/michael-stapelberg.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-iannuttall-shopify-mcp",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Shopify MCP for SEO, with Search Console data",
+      "url": "https://seoskill.dev/integrations/shopify",
+      "raw_path": "raw/articles/seoskill.dev--shopify-mcp-for-seo-with-search-console-data--3c9f4ec3.md",
+      "recommended_action": "reference",
+      "reason_ja": "** entities/ian-nuttall.md は SEO Skill 本体 (MCP+CLI) を 2026-11 に catalog 済みだが、本ケーススタディ固有の agent 実行設計 — seo_report/seo_page で修正対象を特定し Shopify connector/CLI が保存前に変更提示、SEO Skill 自体は書込みしない read/write 分離 — は未収録。margin 値のため reference 下限。",
+      "candidate_wiki_path": "entities/ian-nuttall.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-codex-prompting-guide",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Codex Prompting Guide (OpenAI Cookbook)",
+      "url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
+      "raw_path": "raw/articles/developers.openai.com--cookbook-examples-codex-codex-prompting-guide--3608d3b6.md",
+      "recommended_action": "skip",
+      "reason_ja": "★ 今日 (2026-12-27) の trending-topics コミットが concepts/codex/codex-prompting.md へ December 2026 Cookbook rewrite セクションを適用済み (log.md L120: gpt-6.3-astra runnable example, apply_patch vs tool-line, AGENTS.md layering, treat tool output as data)。同一 raw の再処理は不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-maskray-llvm-clangir",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "ClangIR without MLIR / LLVM and Dune (MaskRay)",
+      "url": "https://maskray.me/blog/clangir-without-mlir",
+      "raw_path": "raw/articles/maskray.me--blog-clangir-without-mlir--a7832c69.md",
+      "recommended_action": "skip",
+      "reason_ja": "* ClangIR without MLIR は entities/fangrui-song-maskray.md L36-40 に本記事の具体的数値 (~3x work at -O0、native IR 分岐は classic CodeGen +5%、build 2 分) まで収録済み (sources L15)。LLVM and Dune はビルドシステム個人実験で AI 関連性なし。",
+      "candidate_wiki_path": "entities/fangrui-song-maskray.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-batchskip-nonai-dec26-27",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Batch skip: non-AI raws 12 件 (johndcook x3, dfarq x2, construction-physics, daringfireball, shkspr, maskray-llvm-dune 以外分, lwn x3 等)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* johndcook (good integers/Mobius strip/configuration issue) = 数学エッセイ、dfarq (PS/2-USB 変換/1982 Person of the Year/first web server) = レトロコンピューティング、construction-physics = 年間 top posts 一覧、daringfireball = Textism 书评、shkspr = ソーラー充電器书评、lwn x3 = link stub、idiallo = AI video 6-7 分論は単発所感で entity 蓄積不要。AI/LLM/agent 中核関連なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "(batch skip — no body read required beyond frontmatter/title confirmation)"
+    },
+    {
+      "item_id": "dreaming-skip-modal-applied-compute",
+      "source": "dreaming",
+      "source_name": "dreaming-filesystem-scan",
+      "title": "Scaling reinforcement learning at Applied Compute (Modal)",
+      "url": "https://modal.com/customers/applied-compute-reinforcement-learning",
+      "raw_path": "raw/articles/modal.com--customers-applied-compute-reinforcement-learning--605b5709.md",
+      "recommended_action": "skip",
+      "reason_ja": "* watchdog が本日 recorded: entities/applied-compute.md は take verdict だったがページ未作成 (needs-human、著述作業)。dreaming グループ段階で新ページ作成はスコープ外 — 次サイクル/人手へ引継ぎ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    }
+  ]
+}

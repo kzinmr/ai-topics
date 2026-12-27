@@ -1,5 +1,20 @@
 # Wiki Log
 
+_Log of all wiki changes. Newest entries at top._
+
+## [2026-12-27] dreaming group | Pattern E absence-list triage — Takes=0, 5 references, 4 skips (9 decisions archived)
+
+- Checkpoint `20261227T180003Z`: total_articles=0, recent_raw_articles=176. Ran `check_archive_index_absence.py` (4,050 URLs indexed) → 19 never-triaged recent raws; all 19 read/verified.
+- Duplicate check: same-day blog-triage (3 takes, 2 refs), trending-topics (3 pages + 5 appends incl. Codex Prompting Guide → `concepts/codex/codex-prompting.md`), newsletter-wiki-ingest (Superintel RSI + Vanishing Gradients), hot-post, watchdog — all consumed, no re-processing.
+- **References (genuine gaps for downstream wiki-ingest)**:
+  - `entities/seangoedecke-com.md` ← "Managers, here's why you should still hire human engineers" (Dec 26) — entity's latest dated sections stop at Dec 7/Dec; Riemann-vs-senior-SE thesis, bad-idea-identification requires expertise, vibecoded long-term maintainability unknown, labs-hire-humans centaur-age evidence all absent.
+  - `entities/andrew-nesbitt.md` ← "This Week in Package Management: 26 Dec 2026" — digest catalog stops at Nov 28; Debian anacron root backdoor CVE-2026-159651 (Google audit, hidden-hash /tmp exec), Node.js signing-key revocation, Bundler GHSA-f5cg-m332-p2w3.
+  - `entities/modal-labs.md` ← Modal customer case studies ×4 (Runway Characters/GWM-1 real-time video, PoC→prod 30 days, RDMA multi-node one-liner; Physical Intelligence VLA remote inference +10-15ms; Legora 2,000 parallel agent evals on Sandboxes; Applied Compute Specific Intelligence) — zero coverage in the 339-line page. Cross-link runwayml/physical-intelligence.
+  - `entities/michael-stapelberg.md` ← vibe-coded Go WiFi supplicant for gokrazy (Dec 25) — no vibe-coding coverage on page.
+  - `entities/ian-nuttall.md` ← Shopify MCP SEO Skill case study — read/write separation design (seo_report/seo_page + connector preview) absent from Nov catalog entry.
+- **Skips**: Codex Prompting Guide (applied today by trending-topics, log L120); MaskRay ClangIR-without-MLIR (covered line-level at fangrui-song-maskray.md L36-40); Applied Compute Modal page (needs-human page authoring per watchdog); 12 non-AI raws batch-skipped (johndcook math, dfarq retro, construction-physics, daringfireball, shkspr, LWN stubs, idiallo).
+- Archive: 9 candidates, 9 newly archived, dedup 0, total_archive_urls 4,058. Triage JSON at `cron/data/dreaming/triage_latest.json`. 0 pages created/updated by this grouping stage.
+
 ## [2026-12-27] watchdog | wiki-health-fix: index clean, Queries header recount 86->88
 
 wiki-health-fix run (~17:50 UTC). Independent live verification of digest claims:
@@ -98,7 +113,6 @@ Processed newsletter triage 20261227T101057Z (2 newsletters, 40 candidates: 7 ta
 - Created concepts/artificial-analysis-intelligence-index-v5-1 (AA independent Opus 5.6 eval, HN 89p) + concepts/bash-only-coding-agents (ytimesy bash-only experiment, HN 104p)
 - Added AA benchmark section to concepts/claude/opus-5-6; minted SCHEMA tag artificial-analysis; 2 raws (artificialanalysis.ai, ytimesy.com)
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-26] active-crawl | 4-topic crawl (3 new pages + 1 enrich)
 Discovery: HN Algolia `search_by_date` (last 4 days, ≥40p); all 4 confirmed FULL gaps after `ls`/index/log dedup. All primaries captured.

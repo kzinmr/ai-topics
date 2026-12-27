@@ -462,6 +462,7 @@
     "https://developer.apple.com/private-cloud-compute/",
     "https://developers.openai.com/api/docs/guides/latency-optimization",
     "https://developers.openai.com/api/docs/guides/prompt-guidance-gpt-5p6",
+    "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
     "https://developers.openai.com/cookbook/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems",
     "https://devin.ai/blog/windsurf-is-now-devin-desktop",
     "https://dexhorthy.com/pragmatic-leverage-software-factory",
@@ -1523,6 +1524,7 @@
     "https://maskray.me/blog/2026-06-07-recent-llvm-hash-table-improvements",
     "https://maskray.me/blog/2026-06-28-optimizing-llvm-bump-allocator",
     "https://maskray.me/blog/2026-07-12-irreducible-loops",
+    "https://maskray.me/blog/clangir-without-mlir",
     "https://mastodon.social/@danielpunkass/116639318125898071",
     "https://mastodon.social/@marcoarment/117804529493248057",
     "https://mastodon.social/@quicheindustries/116918456229212087",
@@ -1567,6 +1569,7 @@
     "https://michael.stapelberg.ch/posts/2026-04-05-stamp-it-all-programs-must-report-their-version/",
     "https://michael.stapelberg.ch/posts/2026-05-24-minimal-memory-safe-go-rsync-vulns/",
     "https://michael.stapelberg.ch/posts/2026-08-09-zsh-history-truncation-bug/",
+    "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
     "https://michaellivs.com/blog/reverse-engineering-claude-generative-ui",
     "https://micro.mu/tools-for-agents",
     "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/",
@@ -1601,6 +1604,8 @@
     "https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents",
     "https://modal.com/blog/unpacking-sandbox-startup-latency",
     "https://modal.com/blog/windows-sandboxes-available-beta",
+    "https://modal.com/customers",
+    "https://modal.com/customers/applied-compute-reinforcement-learning",
     "https://modal.com/customers/botika-case-study",
     "https://modal.com/customers/markov-case-study",
     "https://modal.com/customers/sakana-case-study",
@@ -1621,6 +1626,7 @@
     "https://nesbitt.io/2026-12-09/this-week-in-source-control.html",
     "https://nesbitt.io/2026-12-19/this-week-in-package-management.html",
     "https://nesbitt.io/2026-12-23-this-week-in-source-control.html",
+    "https://nesbitt.io/2026-12-26/this-week-in-package-management.html",
     "https://nesbitt.io/2026/05/19/dumb-ways-for-an-open-source-project-to-die.html",
     "https://nesbitt.io/2026/05/21/rfc-artificial-contributors-to-open-source.html",
     "https://nesbitt.io/2026/05/22/dependency-pruning.html",
@@ -2141,6 +2147,7 @@
     "https://seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
     "https://seangoedecke.com/llms-reward-expertise/",
     "https://seangoedecke.com/local-models-will-not-win/",
+    "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
     "https://seangoedecke.com/notes-on-openais-perplexity-reveal/",
     "https://seangoedecke.com/overtraining-as-the-path-to-human-like-ai/",
     "https://seangoedecke.com/playing-politics/",
@@ -2162,6 +2169,7 @@
     "https://semianalysis.com/2026-12-17/ingot-we-trust-musks-moves-towards/",
     "https://senior-swe-bench.snorkel.ai/",
     "https://sentinelone.com/fast16",
+    "https://seoskill.dev/integrations/shopify",
     "https://serpapi.com/blog/google-v-serpapi-the-court-granted-our-motion-to-dismiss/",
     "https://shawnsmucker.substack.com/p/please-use-ai",
     "https://shkspr.mobi/blog/",
@@ -4051,5 +4059,5 @@
     "unresolved://beehiiv-links-403",
     "various"
   ],
-  "updated": "2026-12-27T10:38:20.274464+00:00"
+  "updated": "2026-12-27T18:17:21.775590+00:00"
 }
