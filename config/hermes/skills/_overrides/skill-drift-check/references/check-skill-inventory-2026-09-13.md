@@ -45,6 +45,11 @@ Non-promotable by design: `yuanbao` (gateway messaging plumbing), `apple-*`/`ime
 (no macOS host), creative/media/gaming builtins, `himalaya` (AGENTS.md explicitly forbids using
 it for this mailbox).
 
+**Re-verified 2026-12-27**: same steady state — the only unmanaged skill is `yuanbao`, which is
+disabled in the config.yaml skills list; the local copy at `~/.hermes/skills/yuanbao/SKILL.md`
+differs from the `/opt/hermes/skills/yuanbao/` builtin only by the missing
+`platforms: [linux, macos, windows]` frontmatter line. No action needed; do not promote or delete.
+
 ## Actions taken
 - Patched `skill-drift-check`: inventory verification snippet against the authoritative
   `skills_baseline.json`, plus a promotion health-check that buckets unmanaged skills into
