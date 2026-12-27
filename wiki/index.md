@@ -3713,7 +3713,7 @@
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 - [[events/boris-cherny-software-singularity-dec-2026]] — Boris Cherny "We are entering the software singularity" (Dec 21, 2026) — Anthropic Claude Code lead on AI-generated code dominance; verification bottleneck and software-quality debate
 
-## Queries (86 pages)
+## Queries (88 pages)
 - [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)
 - [[queries/openai-sf-housing]] - OpenAI up-to-$100M loan commitment to the SF Housing Catalyst Fund; Mercy Housing $30M Treasure Island; follows Prop C / Prop 1 backing — frontier-lab local-legitimacy economics (Dec 10, 2026)
 

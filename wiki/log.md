@@ -1,5 +1,19 @@
 # Wiki Log
 
+## [2026-12-27] watchdog | wiki-health-fix: index clean, Queries header recount 86->88
+
+wiki-health-fix run (~17:50 UTC). Independent live verification of digest claims:
+
+- index.md corruption: pipe_prefix 0, line_number 0, triple_bracket 0, space_prefix 0, double-pipe 0 (validate_index.py exit 0, 3809 lines)
+- Ghost entries: 0 (3778 unique wikilink entries, recursive existence check incl. dir hubs + `_index`)
+- Top-level orphans (entities/concepts not in index): 0
+- Header recount: Entities 996=996, Concepts 2595=2595, Comparisons 35=35, Events 64=64; **Queries header 86 vs actual 88 -> corrected to 88** (88 = 86 flat `queries/` + 2 `queries/moltbook-*` subdir pages; digest's "86" counted flat files only)
+- log.md H1 intact (1x), no `### ` orphan timestamps at head
+
+No auto-fixes required beyond the single header count. Sibling dirty-tree (trending-topics/newsletter-wiki-ingest wiki edits + skill files) left untouched per sibling-work policy; scope-staged only index.md.
+
+---
+
 ## [2026-12-27] watchdog | both chain alerts = real 503 ingest failures; sibling work uncommitted; wiki clean
 
 Watchdog run 17:35 UTC. Pipeline alerts from `2026-12-27_12-00-10.md` (age 5.6h) adjudicated via the 12-26 discrimination recipe:
