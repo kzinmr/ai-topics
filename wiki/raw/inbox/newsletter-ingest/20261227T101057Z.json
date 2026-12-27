@@ -1,0 +1,101 @@
+{
+  "schema_version": "newsletter-triage-v1",
+  "run_id": "20261227T101057Z",
+  "triaged_at": "2026-12-27T10:10:57+00:00",
+  "triage_status": "ok",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/latest.json",
+  "processed_count": 2,
+  "resolution_method": "IMAP re-fetch (Section 0 escape hatch) — raw .md contained only opaque beehiiv/substack redirect URLs with title:'Link N' and no anchor text. Fetched original text/html parts via IMAP and extracted anchor-text/URL pairs + body slices.",
+  "classification_summary": {
+    "critical": 1,
+    "high": 1,
+    "low": 0,
+    "unprocessed": 0
+  },
+  "newsletters": [
+    {
+      "message_id": "<20261226.192143.a273b29e@mta23>",
+      "subject": "OpenAI says it isn't pursuing \"full RSI\", AI that builds its successors on its own. How close are we?",
+      "date": "2026-12-26",
+      "source_label": "uid=1035",
+      "publisher": "Superintel",
+      "author": "Kim Isenberg",
+      "format": "single-essay Saturday DeepDive (22 min read, 7 chapters, 40 cited sources)",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md",
+      "canonical_url": "https://www.getsuperintel.com/p/openai-says-it-isnt-pursuing-full-rsi (web version carries all 40 sources; opaque beehiiv tracker URLs in email not client-decodable)",
+      "importance": "critical",
+      "relevance": "Core wiki topic: recursive self-improvement / AGI-ASI definitional debate. Directly advances existing concept pages with dated, citable 2026 primary-source material (OpenAI statements, US legislation).",
+      "paywalled": false,
+      "key_claims": [
+        "OpenAI Sep 6 2026 (Jakub Pachocki): 'we focus OpenAI research towards RSI'. Dec 14 2026: 'We are not pursuing full recursive self-improvement.' RSI being renamed 'Research Intelligence' due to name confusion.",
+        "'Full RSI' defined by OpenAI as a closed loop where AI designs/trains/uses successive model generations with no human deciding what to adopt/scale.",
+        "AGI yardstick disagreement: DeepMind bar = median human on most cognitive tasks; Dan Hendrycks = 'well-educated adult' across 10 abilities; OpenAI 2018 Charter = outperform humans at most economically valuable work. On a DeepMind ladder many common definitions sit at level 2; OpenAI's bar closer to level 4.",
+        "Greg Brockman (Sep 2026) personally believes OpenAI reached AGI; defers to users on whether GPT-6 Astra qualifies. Sam Altman (Jan 2025) 'confident we know how to build AGI', later called the term 'not super useful'.",
+        "'Superintelligence' in White House order covers all AI as defined by US law (S.5493 pg 5); DeepMind reserves ASI for systems beating tens of thousands of specialists on virtually all tasks.",
+        "Anthropic: ~2x previous pace on its own improvement index since ~Oct 2025. Google Oct 2026 report: no significant acceleration on a different index. 4 of 26 papers claiming a better improver test old-vs-new from same start with same budget.",
+        "Three-question test for self-improvement claims: did AI help make the system better, does the gain last, does the improver itself get better?",
+        "California draft AB 1: whether the same experiment counts as RSI depends on whether a person actively supervises throughout.",
+        "Jack Clark (Anthropic co-founder): full RSI could become possible in 2027. Heidy Khlaaf (AI Now Institute): RSI promoters keep the term vague on purpose."
+      ],
+      "suggested_wiki_actions": [
+        "UPDATE concepts/recursive-self-improvement.md — add OpenAI 'full RSI' definition + Sep 6 / Dec 14 2026 statements, RSI→Research Intelligence rename, three-question test, Anthropic vs Google pace divergence, 4-of-26 methodology critique.",
+        "UPDATE concepts/superintelligence.md — add definitional table: US-law 'superintelligence' (S.5493) vs DeepMind ASI bar vs OpenAI charter; AGI-vs-ASI-vs-RSI distinction.",
+        "UPDATE concepts/agi-declaration-controversy-2026.md — Brockman Sep 2026 AGI claim, Altman arc, Microsoft revenue-share AGI-trigger terms (Oct 2025 → Apr 2026 rewrite).",
+        "UPDATE concepts/human-oversight-of-agent-mediated-ai-research.md — California AB 1 human-supervision clause as a legal trigger for RSI classification.",
+        "CREATE/UPDATE concepts/regulation-of-rsi.md (or fold into above) — S.5493, CA AB 1, presidential order, stock prospectus usage of 'superintelligence'.",
+        "UPDATE entities/recursive-superintelligence.md and entities/jack-clark.md — 2027 full-RSI timeline claim.",
+        "Consider new concept: agi-ladder-levels or fold level-2/level-4 ladder into superintelligence.md."
+      ]
+    },
+    {
+      "message_id": "<20261227022901.3.a1363602649d785e@mg-d0.substack.com>",
+      "subject": "The State of AI in 2026: What Mattered Most and What It Means for 2027",
+      "date": "2026-12-27",
+      "source_label": "uid=1036",
+      "publisher": "Vanishing Gradients",
+      "author": "Hugo Bowne-Anderson",
+      "format": "annual year-in-review — top 11 podcast episodes/workshops of 2026 + 2027 predictions + January workshop promo",
+      "canonical_url": "https://www.vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered",
+      "canonical_post": "publication_id=2632531&post_id=231055139 (substack.com/app-link/post; substack.com/api/v1/post returns HTML challenge, use rendered post)",
+      "importance": "high",
+      "relevance": "Ecosystem year-in-review that names and summarizes many people/projects already tracked as wiki entities. Best used to enrich cross-references and update 'latest thinking' on existing entity pages rather than to create new pages. 2027 predictions section (agentic UX, agentic science, multiplayer AI orgs, agentic search, local/secure AI, multimodal/voice) is trend material.",
+      "paywalled": false,
+      "recurring_themes": [
+        "'2025 was the year of agents; in 2026 we handed them the work' — agents now produce output, human job shifts to evaluation.",
+        "Eval as the new core skill: Wes McKinney's agent-reviews-agents, Doug Turnbull hides the real test from his agent, Hamel Husain 'this is what data scientists trained for'.",
+        "Agentic software factory / continual learning / living documentation (Hugo + Eleanor Berger, Isaac Flath).",
+        "Agent skills tension: Nicolay Gerold deleted Amp's plan mode; 'Fuck Your Agent Skills' + Hamel 'ended up hating his own agent skills'.",
+        "Multiplayer AI workspaces/organisations (27 people + 23 agents at AI Engineer Sydney)."
+      ],
+      "named_people_projects": [
+        "Sebastian Raschka — LLM Architecture Gallery; reasoning models, hybrid architectures, Kimi K3 open-weights; 'build one from scratch to find what you missed'.",
+        "Ivan Leo (Google DeepMind, ex-Manus) — Build Your Own Deep Research Agent (~1,500 lines Python harness: tool calling, planner, subagents, to-do list); Building Your Own OpenClaw From Scratch.",
+        "Wes McKinney — ~1M lines code / 6 months, reads almost none; agent-reviews-agents.",
+        "Thomas Wiecki — agents run same analysis 10 ways side by side.",
+        "Hamel Husain — 'It's Hard to Eval' Is a Product Smell; The Industrial Benchmark Complex (w/ Shreya Shankar, Chris Albon).",
+        "Chip Huyen — Used 1,409 Agents on One Project.",
+        "Doug Turnbull & John Berryman — agentic search episode.",
+        "Nicolay Gerold — deleted Amp's plan mode; what Claude Fable means for coding agents.",
+        "Nico (marimo) — marimo-pair skill, widget library, agent harness notebook.",
+        "Sebastian / Kumar (Google DeepMind) — most-liked post re open-weight models.",
+        "Gaël / Shipra / Luca — State of Agentic Data Science; Agentic Data Science Research Lab/Playbook.",
+        "Eleanor Berger & Isaac Flath — living documentation, multiplayer AI organisation.",
+        "Katharine Jarmul — privacy questions for local AI builders.",
+        "Brad Morris — AI Engineer Sydney multiplayer workspace.",
+        "Vincent (marimo) — three live demos."
+      ],
+      "suggested_wiki_actions": [
+        "UPDATE entities/sebastian-raschka.md — LLM Architecture Gallery, Kimi K3, reasoning/hybrid architectures, supervising self-supervising agents.",
+        "UPDATE entities/ivan-leo.md — Deep Research Agent harness (tool calling/planner/subagents/to-do, ~1500 LOC), OpenClaw from scratch.",
+        "UPDATE entities/hamel-husain.md — 'It's Hard to Eval', Industrial Benchmark Complex, hating own agent skills.",
+        "UPDATE entities/chip-huyen.md — 1,409 agents on one project.",
+        "UPDATE entities/hugo-bowne-anderson.md — 2026 recap + 2027 predictions (agentic UX, agentic science, multiplayer orgs).",
+        "UPDATE concepts/agent-skills.md and concepts/agent-skill-ecosystem-missing-package-manager.md — the anti-'agent skills' turn (Fuck Your Agent Skills, Hamel's reversal).",
+        "UPDATE concepts/context-engineering.md — 'Context Engineering in 2027: Own Your Context, Rent Your Intelligence'.",
+        "Consider CREATE entities/wes-mckinney.md, thomas-wiecki.md, doug-turnbull.md, nicolay-gerold.md if not present; CREATE concepts/multiplayer-ai-workspace.md and concepts/agentic-software-factory.md.",
+        "Consider CREATE concepts/2027-predictions-ai-agents.md as a trend synthesis page citing both newsletters."
+      ]
+    }
+  ],
+  "notes": "Both are beehiiv/substack digests whose raw .md stored only opaque click-tracker URLs (title:'Link N'). Resolved via IMAP re-fetch. Superintel is a single paywall-free DeepDive essay — full visible body recovered, all 40 footnoted sources live only on the web version (record as partially-linked, not paywalled). Superintel = critical (advances RSI/AGI concept cluster with dated primary sources). Vanishing Gradients = high (year-in-review, primarily enriches existing entity pages; many subjects already tracked). Recommend downstream newsletter-wiki-ingest prioritize the Superintel RSI updates."
+}
