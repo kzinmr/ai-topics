@@ -1,7 +1,7 @@
 ---
 title: "AI Labor Displacement & Economic Impact"
 created: 2026-06-11
-updated: 2026-12-13
+updated: 2026-12-27
 type: concept
 tags: [concept, economics, labor, policy, safety, anthropic, prediction]
 sources:
@@ -85,6 +85,8 @@ HN reception (69p/41c) engaged the politics but not the economics: `nullc` locat
 
 Source: HN https://news.ycombinator.com/item?id=50860283; raw `raw/articles/2026-12-11_theguardian_ai-income-inequality-bestow--36d1a45ad6f2f830.md`.
 
+
+Japan's 2026 word of the year is **"gyurareru"** — literally "got singularitied": from "gyu" (singularity) + Japanese passive suffix, meaning losing your job to AI (nippon.com; HN 51072023, 132 pts, Dec 27, 2026). The HN thread supplied the same grounded-vs-narrative split as this page's other datapoints: anecdotal evidence of hiring freezes without headline layoffs (FranzFerdiNaN: 1,500-employee software firm cut open roles from 50+ to ~10 without filling; sweswas2: a major US financial exchange laid off ~30% of tech staff in May, junior-weighted; Hamuko: team layoffs with the expectation the remainder "do more-or-less the same work with AI") against the framing objection (pixelready): many "lost my job to AI" cases are actually "lost my job to a boss goosing quarterly numbers, papered over with AI productivity promises" — a lineage pixelready notes previously ran under outsourcing. Skeptics (entropicboot) still asked for hard aggregate evidence of AI-attributable displacement.
 
 ## Related Pages
 

@@ -1,7 +1,7 @@
 ---
 title: "Epoch AI"
 created: 2026-05-30
-updated: 2026-09-23
+updated: 2026-12-27
 type: entity
 tags:
   - lab
@@ -102,9 +102,10 @@ Supersedes/extends Epoch's March 2025 estimate (9–900×/year, per-token) and s
 ## See Also
 
 - [[concepts/evaluation/epoch-capabilities-index]] — ECI methodology and interpretation
-- [[concepts/benchmark-optimization]] — The broader benchmark landscape and saturation dynamics
 - [[entities/metR]] — METR (co-developer of MirrorCode)
 - [[concepts/open-vs-closed-model-gap]] — The 4-month capability lag analysis
+
+Between Dec 22–26, 2026, Epoch published "Frontier AI performance arrives in laptop-sized open models approximately 11 months later" (data insight by Avery Yen): since Jan 2024, the strongest open-weight models that fit a 48GB MacBook Pro (<40B params) matched frontier ECI scores after ~11.2 months on average; the same-week HN thread (1,067 pts) debated a widening recent gap (~18–19 months on point-in-time math) and the practical usability of sub-40B models for coding agents. See [[concepts/epoch-laptop-open-model-gap]].
 
 ## Sources
 

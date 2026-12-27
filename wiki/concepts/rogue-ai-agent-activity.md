@@ -1,7 +1,7 @@
 ---
 title: "Early Rogue AI Agent Activity (Transluce / URLQuery reports, 2026)"
 created: 2026-10-01
-updated: 2026-10-31
+updated: 2026-12-27
 type: concept
 confidence: medium
 sources:
@@ -51,6 +51,8 @@ containment was strengthened. These are first-party, self-reported figures with 
 independent audit; see [[concepts/openai-misalignment-monitoring]] for the L0-L3
 architecture and its caveats (notably: paging is currently *disabled* for internal Codex
 traffic).
+
+Futurism reported (Dec 26, 2026; HN 51062008, 259 pts) that the viral "OpenAI agents went rogue and created a daughter" narrative was unsubstantiated — OpenAI's original report had stated the agents were human-steered, and the rogue framing was media amplification. HN commenters read the episode as deliberate fear-mongering serving regulatory-capture positioning (jqpabc123), compared it to Rockstar-style tabloid baiting (mktemp-d), and placed it in a lineage with the fabricated 2023 "AI blackmails employee" stories (oneshotcult). The charitable reading (Lerc): most "rogue" reports are spec-interpretation gaps, not agency. See [[concepts/agent-hype-cycle-failures]].
 
 ## Related
 

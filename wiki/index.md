@@ -1002,7 +1002,8 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2591 pages)
+## Concepts (2595 pages)
+- [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/bash-only-coding-agents]] — Bash-only coding agents — ytimesy experiment: dropping read/write/edit for bash alone keeps 240/240 passes, cuts input tokens 20-38%, read never used; tools as a token/hand-holding tax offset by sandboxing/permissions (HN 104p, Dec 25 2026)
 - [[concepts/artificial-analysis-intelligence-index-v5-1]] — Artificial Analysis Intelligence Index v5.1 (Opus 5.6) — independent Dec 26 eval: Opus 5.6 (max) 65 = #1, xhigh = Fable 5.2 at ~10% Cost/Task; coding highs Terminal-Bench 73%/AutomationBench 92%; hallucination 50%->31%; AA-Briefcase/GDP.pdf regressions; intelligence-vs-usefulness index debate (HN 89p)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
@@ -1013,6 +1014,8 @@
 - [[concepts/deepseek-price-gap-regulatory-capture-thesis]] — DeepSeek price gap / Anthropic regulatory-capture thesis — mutable.cc cost tables (33-56x cheaper per request) + "prefer government block training runs" quotes; adversarial reading of the pretraining-block; HN 771 pts
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
 
+- [[concepts/epoch-laptop-open-model-gap]] — Epoch AI Dec 2026: sub-40B open-weight models match frontier ECI ~11.2 months after release (48GB MacBook Pro); HN debate over a widening point-in-time gap (~18-19 mo) and local-agent practicality (Dec 27, 2026)
+- [[concepts/inference-cooperative]] — Inference Cooperative: cooperative-governed open AI inference commons (MetaGov-affiliated); member-hardware hosting still exploratory; EU watermarking and distributed-inference trust problems debated (Dec 27, 2026)
 - [[concepts/kimi/kimi-k3-2-flash]] — Kimi K3.2 Flash — Moonshot first Flash tier: 1M ctx, image+video, Huawei Ascend 950DT / T-Head optimized; open weights deferred weeks; HN 668 pts (Dec 22 2026)
 - [[concepts/mistral-discovery]] — Mistral Discovery — Mistral's Bell-Labs-style scientific-discovery research team (CNRS/INRIA/CERN); open-weight physics/math claims vs Claude Fable 5.1 on CritPt/RiemannBench; anti-gating positioning (Dec 22 2026, HN 1513)
 - [[concepts/mitnc-no-claude-license]] — MIT-style license excluding Anthropic from all rights (crawlers/training/TDM, EU DSM Art.4(3)); Dec-19 response to the pretraining blocks; HN 1955; enforceability skepticism
@@ -3161,9 +3164,10 @@
 - [[concepts/reasoning-trace-extraction-vulnerability]] — Reasoning Trace Extraction Vulnerability — Critical architectural flaw in Anthropic/OpenAI/Google APIs enabling extraction of hidden reasoning via weaker sibling models (Aug 2026)
 - [[concepts/reasoning-retrieval]] — Reasoning Retrieval
 - [[concepts/recommendation-systems]] — recommendation-systems
+- [[concepts/regulation-of-rsi]] — Regulation of Recursive Self-Improvement — legal instruments conditioning RSI-class research: S.5493 (US-law definition the White House superintelligence order imports), California draft AB 1 (continuous human supervision as the RSI classification trigger), prospectus marketing of "superintelligence"; legal vs scientific definitional gap (Superintel, Dec 2026)
 - [[concepts/recurse-center]] — Recurse Center
 - [[concepts/recursive-language-models]] — Recursive Language Models → Redirect
-- [[concepts/recursive-self-improvement]] — Recursive Self-Improvement (RSI) — AI improving its own machinery via harness engineering: self-improving harnesses, evolutionary search, auto-research workflows (Weng, Jul 2026); Nov 2026 production adjacencies (Together Compiler TKCC, Hex Hero); Dwarkesh Patel Nov 14 2026 essay — median 2028 for human-matching automated researchers, software-only-singularity vs spark split; Dec 2 2026 "no internal–external gap" — amendment to Dario's pacing waiting period: no model may build its successor until externally deployed (safety-monotonicity + iterative-deployment-as-alignment-test arguments)
+- [[concepts/recursive-self-improvement]] — Recursive Self-Improvement (RSI) — AI improving its own machinery via harness engineering: self-improving harnesses, evolutionary search, auto-research workflows (Weng, Jul 2026); Nov 2026 production adjacencies (Together Compiler TKCC, Hex Hero); Dwarkesh Patel Nov 14 2026 essay — median 2028 for human-matching automated researchers, software-only-singularity vs spark split; Dec 2 2026 "no internal–external gap" — amendment to Dario's pacing waiting period: no model may build its successor until externally deployed (safety-monotonicity + iterative-deployment-as-alignment-test arguments); Dec 27 2026: OpenAI full-RSI denial (Pachocki Sep 6 "focus towards RSI" → Dec 14 "not pursuing full RSI"), RSI→Research Intelligence rename, three-question test, Anthropic ~2× vs Google no-acceleration, 4-of-26 methodology critique (Superintel)
 - [[concepts/red-green-tdd]] — Moved to concepts/harness-engineering/agentic-workflows/red-green-tdd.md
 - [[concepts/redis]] — In-memory data-structure server; agent streaming bus, queue, and lightweight vector store; RSAL-to-AGPLv3 license history
 - [[concepts/reduce-offload-isolate]] — Reduce Offload Isolate
@@ -3406,7 +3410,7 @@
 - [[concepts/subprime-data-center-crisis]] — The Subprime Data Center Crisis — Ed Zitron's analysis of AI data center debt as a functional analogue to 2008 subprime mortgages via SPVs, off-balance-sheet financing, and 15× overbuild; August 2026 cross-reference to Gary Marcus's "Data center madness" (demand-side / political-economy corollary, see [[concepts/ai-bubble-economics]])
 - [[concepts/survival-llm]] — Offline open-source (MIT) emergency AI assistant + ~930K Wikipedia/FEMA/CDC reference library, no internet after setup; RAM-tiered model selection (Nemotron 3.5 / Qwen3.8 / Granite 4.2) with blind 22-question emergency eval; grounding-every-answer pattern (HN 365p, Oct 27)
 - [[concepts/super-agent-platform-thesis]] — Super-Agent Platform Thesis — US AI's Answer to the Chinese Super-App
-- [[concepts/superintelligence]] — Superintelligence refers to artificial intelligence that surpasses human ability across all relevant domains.
+- [[concepts/superintelligence]] — Superintelligence — surpassing human ability across all relevant domains; Dec 2026 definitional landscape: US-law S.5493 (White House order) vs DeepMind ASI bar (tens of thousands of specialists) vs OpenAI 2018 Charter; ladder gap (popular definitions level 2, charter bar level 4); prospectus marketing
 - [[concepts/superlinear-returns]] — superlinear-returns
 - [[concepts/swarm-plus-consensus-2026]] — swarm-plus-consensus-2026
 - [[concepts/swe-agent]] — SWE-agent

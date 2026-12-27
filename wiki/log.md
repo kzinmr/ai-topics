@@ -1,5 +1,40 @@
 # Wiki Log
 
+## [2026-12-27] trending-topics | 3 new pages (inference-cooperative, epoch-laptop-open-model-gap, agent-hype-cycle-failures), 5 appends, 6 raws, 3 SCHEMA mints
+
+Weekend trending run (HN front page + keyword + points>120 sweep). New: concepts/inference-cooperative (MetaGov-affiliated inference commons, HN 426p), concepts/epoch-laptop-open-model-gap (Epoch ECI 11.2-month laptop gap, HN 1067p), concepts/agent-hype-cycle-failures (Tell HN 1700p glut + Futurism rogue-daughter debunk). Appends: entities/epoch-ai, concepts/rogue-ai-agent-activity, concepts/ai-labor-displacement (gyurareru word-of-year), concepts/regulation-of-rsi (identity-check download bill), concepts/guardrail-fatigue-dec-2026 (cross-provider verification norm + employee paranoia confirmation). 6 raws saved. SCHEMA mints: ai-progress, decentralized-inference, capability-tracking (Meta line). Already covered by sibling jobs today (evil-attractor, medical-advice-abandonment, opus-5-6, bash-only, RSI newsletters) — not duplicated.
+
+
+## [2026-12-27] newsletter-wiki-ingest | run 20261227T101057Z (Superintel full-RSI DeepDive + Vanishing Gradients State of AI 2026)
+
+Processed newsletter triage 20261227T101057Z (2 newsletters, 40 candidates: 7 take / 7 reference / 26 skip). Upstream newsletter-triage output failed JSON parse in the wrapper, but triage_latest.json checkpoint was valid and consumed directly. Raw .md files contained only opaque beehiiv/Substack tracker URLs; article bodies came from the IMAP re-fetch inbox summary (raw/inbox/newsletter-ingest/20261227T101057Z.json), with per-page coverage verified by reading existing pages.
+
+### Takes applied (7)
+1. concepts/recursive-self-improvement.md — new section: OpenAI full-RSI denial (Pachocki 2026-09-06 "focus towards RSI" vs 2026-12-14 "not pursuing full RSI"), RSI-to-Research-Intelligence rename, full-RSI closed-loop definition, three-question test, Anthropic ~2x vs Google no-acceleration divergence, 4-of-26 same-budget methodology critique, Clark 2027 timeline, Khlaaf strategic-vagueness critique.
+2. concepts/regulation-of-rsi.md — NEW PAGE: S.5493 (White House order imports US-law AI definition), California draft AB 1 human-supervision trigger, prospectus marketing of "superintelligence", legal-vs-scientific definitional table.
+3. concepts/superintelligence.md — stub (20 lines) expanded: definitional landscape table (S.5493 / DeepMind ASI bar / OpenAI 2018 Charter), ladder gap (level 2 vs level 4), marketing drift, Related section.
+4. concepts/agi-declaration-controversy-2026.md — new section "the yardstick fight": Hendrycks well-educated-adult bar, DeepMind ladder gap, Brockman Sep 2026 private AGI belief, Altman terminology-skepticism arc, Microsoft revenue-share AGI trigger clause (Oct 2025 -> Apr 2026 rewrite).
+5. entities/jack-clark.md — new subsection: 2027 full-RSI timeline claim + Khlaaf vague-terminology critique pairing.
+6. concepts/agent-skills.md — new section "The skills-fatigue reversal (late 2026)": Fuck Your Agent Skills, Nico Gerold deleting Amp plan mode, Hamel Husain hating his own skills; level-disagreement analysis vs Uber fleet case; See Also additions.
+7. entities/ivan-leo.md — new section: VG top-11 2026 features; Deep Research Agent harness anatomy (~1,500-line Python: tool calling, planner, subagents, to-do list); OpenClaw from scratch; Sources entry.
+
+### References applied (7)
+- entities/chip-huyen.md — 1,409 agents on one project (VG episode).
+- entities/sebastian-raschka.md — LLM Architecture Gallery section (reasoning/hybrid architectures, Kimi K3 reference, build-from-scratch method).
+- entities/hamel-husain.md — VG year-in-review subsection (It's Hard to Eval / Industrial Benchmark Complex titles, skills reversal pointer).
+- entities/wes-mckinney.md — Log entry: ~1M agent-written lines / 6 months, agent-reviews-agents.
+- entities/hugo-bowne-anderson.md — Log entry: State of AI in 2026 post with top-11 roster + 2027 predictions.
+- concepts/context-engineering.md — redirect page watch-item: "Own Your Context, Rent Your Intelligence" (body pending).
+- concepts/dark-factory-software-factory.md — new section: multiplayer extension (27 people + 23 agents AI Engineer Sydney, living documentation, agent-reviews-agents). Note: triage candidate_wiki_path was concepts/agentic-software-factory.md (page absent); content routed to the existing software-factory page.
+
+### Skips: 26 (already archived by triage run; archive commit 0ed4f9aa7)
+
+### Notes
+- All 40/40 triage decisions had complete body_excerpt/reason_ja.
+- Index updated: +1 concepts entry (regulation-of-rsi), refreshed blurbs for recursive-self-improvement and superintelligence, section count 2591 -> 2592.
+- No same-day wiki-ingest duplication (log.md had only the blog-ingest entry for 2026-12-27).
+
+
 ## [2026-12-26] health-fix | wiki health auto-fix pass — clean, no corruption found
 
 ### Checks (all passed)
