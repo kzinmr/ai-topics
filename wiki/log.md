@@ -4452,3 +4452,11 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - Index: stale entries 29→7 real (all rotated weekly reports — **restored** via `git checkout -- wiki/queries/`); not-indexed 20→1 real (`entities/physical-intelligence`, created today by sibling pipeline → **deferred**).
 - Wrote `queries/wiki-graph-analysis-weekly-2026-12-25-annotations.md` (verdict table, action queue, WoW trend). Added 12-25 report + annotations to index.md.
 - WoW: pages 3,697→3,768 (+71); genuine orphans 0→1→0(fixed); dup forks 0; broken refs 2,377→3,282 (+905, sibling WIP churn — monitor); stale 2,521→2,534 (flat); tag violations 0.
+
+## 2026-12-27 blog-ingest (run 20261227T100023Z)
+
+- Raw ingest only: 12 scanned / 9 saved by script / 1 recovered by agent / 2 left unsaved (YouTube shorts → youtube-content scope).
+- Recovered: `simonwillison.net--2026-dec-25-datasette-sparklines--bd8aab83.md` (datasette-sparklines 0.1 release beat, entry-content fallback).
+- Scan report: `inbox/scan-reports/blog-ingest-2026-12-27.md`.
+- Checkpoint saved_articles=10, unsaved_articles=2.
+- Top candidates for blog-triage (07:30) / blog-wiki-ingest (07:50): seangoedecke "Managers, here's why you should still hire human engineers" (high AI relevance); datasette-sparklines → enrich entities/datasette; nesbitt package-management roundup (conditional).
