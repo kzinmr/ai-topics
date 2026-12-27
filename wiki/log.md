@@ -1,5 +1,17 @@
 # Wiki Log
 
+## [2026-12-27] watchdog | both chain alerts = real 503 ingest failures; sibling work uncommitted; wiki clean
+
+Watchdog run 17:35 UTC. Pipeline alerts from `2026-12-27_12-00-10.md` (age 5.6h) adjudicated via the 12-26 discrimination recipe:
+
+- **blog chain `triage_ok_but_wiki_ingest_failed`** — REAL failure (not self-recovery FP): blog-triage ok (10:20, 3 takes), `blog-wiki-ingest` last_status=error `RuntimeError: HTTP 503: Local LLM server is busy` (10:40). No `blog-wiki-ingest` commit today. 9 raws landed via script commit `f22e91019`; take work (Sean Goedecke / Nesbitt / datasette-sparklines) pending.
+- **newsletter chain `triage_ok_but_wiki_ingest_failed`** — REAL failure: newsletter-triage ok (7 takes, 7 refs), `newsletter-wiki-ingest` last_status=error (11:09, run 20261227T101057Z). No ingest commit today, no `rebuilt_by`/`recovered_by` in `triage_latest.json`.
+- **However**: both ingest runs wrote substantial completed work to the working tree *before* crashing — 13 dirty wiki files (concepts: superintelligence, agi-declaration-controversy-2026, recursive-self-improvement, context-engineering, agent-skills, dark-factory-software-factory; entities: jack-clark, ivan-leo, chip-huyen, hamel-husain, hugo-bowne-anderson, sebastian-raschka, wes-mckinney) whose targets match the newsletter triage decision file exactly, and whose diffs are well-formed (proper sources, wikilinks, dated sections). Watchdog did NOT commit or revert (out of scope for sibling-job content). Recommend: next scheduled 10:40/10:50 UTC runs re-apply/complete, or manual `hermes cron run blog-wiki-ingest` / `newsletter-wiki-ingest` once the local LLM is free; the dirty tree should then resolve or be committed by those jobs.
+
+Wiki health (verified live): index.md 0 pipe / 0 line-number / 0 triple-bracket corruption; `validate_index.py` clean (3809 lines); log.md H1 intact (1x line 1), 0 orphan `###` lines. Weekly graph report (2026-12-25, 50.5h old) adjudicated: 0 genuine orphans, 0 dup forks, 0 tag violations; HIGH items (link-form normalization ~600 refs, 6 namespace forks, 485 orphan hub-linking) remain >10-file judgment work — out of watchdog auto-fix scope. `wiki_health` null in pre-run context — independent greps used. 0 wiki content changes by watchdog; 1 log entry.
+
+---
+
 ## [2026-12-27] trending-topics | 3 new pages (inference-cooperative, epoch-laptop-open-model-gap, agent-hype-cycle-failures), 5 appends, 6 raws, 3 SCHEMA mints
 
 Weekend trending run (HN front page + keyword + points>120 sweep). New: concepts/inference-cooperative (MetaGov-affiliated inference commons, HN 426p), concepts/epoch-laptop-open-model-gap (Epoch ECI 11.2-month laptop gap, HN 1067p), concepts/agent-hype-cycle-failures (Tell HN 1700p glut + Futurism rogue-daughter debunk). Appends: entities/epoch-ai, concepts/rogue-ai-agent-activity, concepts/ai-labor-displacement (gyurareru word-of-year), concepts/regulation-of-rsi (identity-check download bill), concepts/guardrail-fatigue-dec-2026 (cross-provider verification norm + employee paranoia confirmation). 6 raws saved. SCHEMA mints: ai-progress, decentralized-inference, capability-tracking (Meta line). Already covered by sibling jobs today (evil-attractor, medical-advice-abandonment, opus-5-6, bash-only, RSI newsletters) — not duplicated.
