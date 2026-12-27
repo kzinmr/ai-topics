@@ -3,7 +3,7 @@ title: "Chip Huyen (@chipro)"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-06-03
+updated: 2026-12-27
 type: entity
 ---
 
@@ -165,6 +165,8 @@ In a widely-discussed LinkedIn post (referenced in Lenny's Podcast), Huyen ident
 ---
 
 ## Recent Themes (2024–2026)
+
+- **"Used 1,409 Agents on One Project"** (Vanishing Gradients, 2026) — among the year's top-11 podcast episodes per the "State of AI in 2026" year-in-review: Chip reports running **1,409 agents on a single project**, the largest single-project agent-count figure publicly reported by a named practitioner in 2026 and a counterpoint to both subagent-swarm economics and the H2-2026 skills-fatigue turn ([[concepts/agent-skills]] §The skills-fatigue reversal). Podcast-level mention only as of 2026-12-27; no per-agent breakdown in the wiki corpus. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 
 - **AI Engineering as a discipline:** Defining the practice of building applications with foundation models; less training, more adaptation
 - **Agents architecture:** Tools, planning, reflection, and evaluation for multi-step autonomous systems

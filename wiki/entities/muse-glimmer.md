@@ -2,7 +2,7 @@
 title: Muse Glimmer
 type: entity
 created: 2026-08-10
-updated: 2026-08-12
+updated: 2026-12-27
 tags:
   - model
   - ai-agents
@@ -21,6 +21,8 @@ sources:
   - raw/newsletters/2026-08-11-meta-s-big-open-source-comeback.md
   - raw/articles/2026-08-12_fireworks-ai_meta-muse-glimmer.md
   - raw/articles/2026-08-11_rasbt_meta-muse-glimmer-gemma-like.md
+  - https://unsloth.ai/docs/models/muse-glimmer#int4-nvfp4-qat-analysis
+  - https://x.com/danielhanchen/status/2136383212045939163
 ---
 
 # Muse Glimmer
@@ -124,6 +126,8 @@ Also leads its class on **CharXiv Reasoning (78.8)** and **SciCode (43.6)**. Ben
 ### Quantization
 
 Full precision requires 55GB+ memory. Uses ~4-bit quantization to compress the LM to under 20GB, fitting within 24-32GB envelope with room for KV cache, perception encoder, and speculative decoding drafter. Minimal to no degradation on agentic tasks.
+
+**Unsloth quant tiers for Glimmer 1.5** (per [Unsloth's INT4/NVFP4 QAT analysis](https://unsloth.ai/docs/models/muse-glimmer#int4-nvfp4-qat-analysis), clarified by Daniel Han on X, Dec 25, 2026): `UD-Q4_K_XL` is the **lossless INT4 GGUF**, while `UD-IQ4_XS` is **UD3.1 derived from BF16**. Han framed the methodological split as **QAD minimizing KLD(BF16, Q)** vs **QAT maximizing benchmarks**, admitted the "INT4" definition is confusing, and said he is *inclined to swap* the two labels — so which tier carries the "lossless INT4" name may change. See [[entities/daniel-han]] § UD-Q4_K_XL vs UD-IQ4_XS.
 
 ### Speculative Decoding (DFlash)
 

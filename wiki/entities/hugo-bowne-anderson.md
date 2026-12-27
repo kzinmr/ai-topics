@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-24
+updated: 2026-12-27
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -517,6 +517,7 @@ Raw: `raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md
 
 ## Log
 
+- **2026-12-27**: Published **"The State of AI in 2026: What Mattered Most and What It Means for 2027"** (vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered) — annual year-in-review. Framing: *"2025 was the year of agents; in 2026 we handed them the work"* — agent output is now the default, and the human job shifts to **evaluation**. Top-11 episodes of 2026 include [[entities/sebastian-raschka]] (LLM Architecture Gallery), [[entities/ivan-leo]] (Deep Research Agent / OpenClaw from scratch), [[entities/wes-mckinney]] (~1M agent-written lines), [[entities/chip-huyen]] (1,409 agents), [[entities/hamel-husain]] (evals), Thomas Wiecki (same analysis 10 ways side by side), Doug Turnbull & John Berryman (agentic search), [[entities/nico-gerold]] (deleted Amp's plan mode; what Claude Fable means for coding agents), marimo team, Eleanor Berger & Isaac Flath (living documentation), Katharine Jarmul (local-AI privacy), Brad Morris (AI Engineer Sydney multiplayer workspace). **2027 predictions**: agentic UX, agentic science, **multiplayer AI organisations**, agentic search, local & secure AI, multimodal voice. Predictions are trend-level claims without verification data as of 2026-12-27. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 - **2026-12-24**: Added "Attention Surfaces, Not Decision Inboxes" (Dec 24, 2026, w/ Eleanor Berger) — decision-inbox critique (Savannah Feder Dream wave), attention-surface framing, VIVO controller workflow, Opus 5.6 37-apps island, UBIK Doc Studio headless Google Docs replacement (1-hour build), Dot→Grokbot→Claude Duet portability, mixed-reality Incarna/ismail, Maven workshop Jan 21 2027. New concept page [[concepts/attention-surfaces-vs-decision-inboxes]] created from the same pack.
 - **2026-12-18**: Added "We Gave 27 People and 23 AI Agents an Organisation to Run" — full AI Engineer Sydney write-up (curl `<article>` extraction, 70 paras). Concrete data beyond the Dec-15 teaser: 23 personal agents / 10 tools (Claude Code→local Qwen4-35B), UBIK on DeepSeek v4.1 Flash; 519/522 answered, 62 silent tests, first agent introduced 46s before first human; 342 msgs / 70 commits; #member-profiles 7-human-msgs → live dir of 23 people+10 agents; #a-team peer-to-peer; two-layer "UBIK Junior" subagents (~20s median); failure modes (Telegram 20MB drop, hallucinate past 70k tokens); accountability / digital-twin-sandbox / Supreme-Court-calls / judge-results-not-process theses.
 - **2026-12-15**: Added "What happens when everyone can talk to the company?" — AI Engineer Sydney multiplayer-org experiment with Brad Morris; org built its own tools by mid-morning; 74%-vs-five-100% model teaser; UBIK shared-agent observations.

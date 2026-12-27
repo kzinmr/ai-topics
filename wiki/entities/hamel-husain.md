@@ -11,7 +11,7 @@ tags:
 sources:
   - raw/newsletters/2026-12-22-the-industrial-benchmark-complex-and-data-science-for-ai.md
 created: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-27
 type: entity
 ---
 
@@ -187,6 +187,10 @@ Hamel appeared as a guest on the Season 1 finale of [[entities/hugo-bowne-anders
 - **Two agents at 70% are not equal**: a reliably-partial agent beats an agent that can fail on any task, because the latter forces checking every output.
 
 Consolidated into [[concepts/agentic-eval-engineering]]; episode also featured [[entities/chris-albon]] and [[entities/shreya-shankar]].
+
+### Vanishing Gradients "State of AI in 2026" (Dec 27, 2026)
+
+The year-in-review named Hamel's eval work among the top 11 episodes of 2026 under two titles: **"It's Hard to Eval" Is a Product Smell** (the thesis now on [[concepts/its-hard-to-eval-is-a-product-smell]]) and **The Industrial Benchmark Complex** (the Shreya Shankar / Chris Albon episode above). The review also records his **full reversal on his own agent skills** — having "ended up hating his own agent skills" — documented as the flagship practitioner turn in [[concepts/agent-skills]] §The skills-fatigue reversal. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 
 ## Related Entities
 

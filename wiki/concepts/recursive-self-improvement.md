@@ -4,7 +4,7 @@ aliases:
   - intelligence explosion
   - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-12-13
+updated: 2026-12-27
 type: concept
 tags:
   - concept
@@ -577,6 +577,38 @@ The HN thread is unusually balanced and is worth citing as a snapshot of where e
 
 Read against this page's production evidence (DeepMind agents controlling part of Gemini compute, Horizon Labs' open-model org agent, GPT-5.6 Sol self-optimization), the critique does not contradict any observed result — it targets the **extrapolation** from those results to a runaway. The correct posture it implies for this page: keep the observed-harness-improvement evidence and the exponential-extrapolation claim in separate ledgers, which is the discipline already applied to the SemiAnalysis and Anthropic Institute sections above.
 
+
+## OpenAI's "full RSI" denial and the Research Intelligence rename (Sep–Dec 2026)
+
+Superintel's 26 Dec 2026 DeepDive assembles OpenAI's shifting public posture on RSI, with dated primary statements absent from this page until now:
+
+- **6 Sep 2026** — Chief Scientist [[entities/jakub-pachocki|Jakub Pachocki]]: *"we focus OpenAI research towards RSI."* Same-day companion: his "An Alien Mind" note framing GPT-6 Astra (see [[concepts/agi-declaration-controversy-2026]]).
+- **14 Dec 2026** — OpenAI reverses course publicly: *"We are not pursuing full recursive self-improvement."* Alongside the denial, OpenAI is **renaming "RSI" to "Research Intelligence"**, citing name confusion — itself an instance of the terminology-drift problem Khlaaf criticizes (below).
+- **OpenAI's own definition of "full RSI"**: a closed loop in which AI designs, trains, and *uses* successive model generations **with no human deciding what to adopt or scale**. The denial is therefore narrow — it targets the closed-loop end state, not AI-assisted research broadly, which the Sep statement embraced. The gap between the two statements is bridged almost entirely by definitional work, not new capability facts.
+
+### Three-question test for self-improvement claims
+
+Isenberg proposes a filter for any "AI improved itself" claim, applicable to most of the literature indexed on this page:
+
+1. Did AI actually help make the system better (vs. humans using AI as a tool)?
+2. Does the gain persist (vs. a one-run result)?
+3. **Does the improver itself get better** — i.e. is improvement recursive, not just instrumental?
+
+Most published "self-improvement" results pass 1 and fail 2–3.
+
+### Pace divergence: Anthropic vs Google, and a methodology critique
+
+- **Anthropic** reports ~**2× its previous pace** on its own internal improvement index since ~Oct 2025 (cf. the independent METR read above, [[#Industry Evidence: METR Independent Assessment of Anthropic R&D Acceleration (Nov 5, 2026)|METR ~1.9×]]).
+- **Google** (Oct 2026 report): **no significant acceleration** on a *different* index. The two claims are not directly comparable — different indices, different operationalizations of "improvement."
+- **Methodology critique**: of **26 papers** claiming a "better improver," only **4** compare old-vs-new systems from the **same starting conditions with the same budget**. Cross-condition comparisons are the norm in the RSI-acceleration literature, which is precisely the failure mode the three-question test targets.
+
+### Timeline and terminology critiques
+
+- **Jack Clark** (Anthropic co-founder): full RSI **could become possible in 2027** — the most aggressive on-record frontier-lab timeline (see [[entities/jack-clark]]).
+- **Heidy Khlaaf** (AI Now Institute): RSI promoters **keep the term deliberately vague** — strategic ambiguity serves marketing, fundraising, and regulatory avoidance simultaneously. The RSI→"Research Intelligence" rename is a live example: dropping the loaded term while (per the Sep statement) keeping the direction of travel.
+- Legal definitions are now starting to force precision — see [[concepts/regulation-of-rsi]] (S.5493, CA AB 1 supervision trigger).
+
+Source: Kim Isenberg, "OpenAI says it isn't pursuing 'full RSI'", Superintel, 26 Dec 2026. Raw: `raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md` (opaque beehiiv trackers; body via IMAP-fetched email).
 
 ## Sources
 

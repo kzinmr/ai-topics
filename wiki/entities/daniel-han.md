@@ -2,7 +2,7 @@
 title: Daniel Han
 type: entity
 created: 2026-04-10
-updated: 2026-12-19
+updated: 2026-12-27
 source: "x-account"
 tags:
   - person
@@ -11,6 +11,8 @@ tags:
   - infrastructure
   - fine-tuning
 sources:
+  - https://x.com/danielhanchen/status/2136129345462911311
+  - https://x.com/danielhanchen/status/2136383212045939163
   - raw/articles/2026-07-15_danielhanchen_inkling-1bit-gguf-quants.md
   - raw/articles/2026-12-04_danielhanchen_qwen4-engram-kld.md
   - raw/articles/2026-07-15_danielhanchen_inkling-unsloth-studio.md
@@ -207,3 +209,13 @@ His posting style is **technical, data-driven, and education-focused** — he sh
 ### Support routing (Dec 19, 2026)
 
 A support-style reply in which Han directed a user to file a bug as a GitHub issue at `github.com/unslothai/unsloth/issues` ([tweet](https://x.com/danielhanchen/status/2134246232461893934)). Logged as a recurring support-handling pattern (route bug reports to the public issue tracker), not a new product fact.
+
+### NemoChonk "overthinking" was a harness artifact, not a quant defect (Dec 24, 2026)
+
+Han publicly debugged third-party results showing his lossless **UD-Q8_K_XL / UD-Q4_K_XL NemoChonk GGUFs "overthinking" 3–4x versus vLLM**: llama.cpp had been run with `preserve_thinking = False` while vLLM ran with `preserve_thinking = True`, so the GGUF runs had to rethink from scratch on every turn ([tweet](https://x.com/danielhanchen/status/2136129345462911311)). The offending template was pinpointed to `nemochonk_tools.jinja#L18` in NielsRogge's `harbor-hf-jobs` (Harbor on HF Jobs). Full writeup: [[queries/nemochonk-preserve-thinking-benchmarking-artifact]].
+
+### UD-Q4_K_XL vs UD-IQ4_XS naming under review (Dec 25, 2026)
+
+Replying to @bnjmn_marie, Han clarified the two quantization schemes referenced in the [[entities/muse-glimmer|Muse Glimmer]] INT4/NVFP4 QAT analysis ([Unsloth docs](https://unsloth.ai/docs/models/muse-glimmer#int4-nvfp4-qat-analysis)): **`UD-Q4_K_XL` = lossless INT4 GGUF**, whereas **`UD-IQ4_XS` = UD3.1 derived from BF16**. He noted the INT4 definition itself is confusing and offered to check with the Meta team, and drew a methodological distinction — **QAD minimizes KLD(BF16, Q)** while **QAT maximizes benchmark scores**. He said he is "inclined to swap `UD-Q4_K_XL` with `UD-IQ4_XS`", i.e. potentially relabel/re-promote the BF16-derived quant as the flagship lossless INT4 tier ([tweet](https://x.com/danielhanchen/status/2136383212045939163)).
+
+Durable value: this is Han's own statement of Unsloth's **quant-tier naming semantics** (what "lossless" attaches to, and whether the reference is BF16 or the original checkpoint) and of the QAD-vs-QAT criterion the team uses to choose which quant to ship as flagship. The rename was *proposed, not announced* as of Dec 25, 2026 — treat the current labels as still authoritative until the docs change.

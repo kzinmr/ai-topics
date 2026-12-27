@@ -2,7 +2,7 @@
 title: "Agent Skills"
 type: concept
 created: 2026-04-25
-updated: 2026-10-23
+updated: 2026-12-27
 tags:
   - architecture
   - mcp
@@ -180,6 +180,9 @@ The skill behind Claude's document editing capabilities:
 ## See Also
 
 - [[entities/browse-sh]] — Browse.sh: 100+ curated browser skills catalog by Browserbase
+- [[concepts/enterprise-skill-fleet-operations]] — Uber's measured-fleet counter-case to skill fatigue
+- [[entities/hamel-husain]] — `superpowers` author; the anti-skills turn
+- [[entities/nico-gerold]] — Amp; plan-mode deletion, instruction-budget discipline
 - [[concepts/harness-engineering/agent-skills-overview]] — Agent Skills concept cluster map (parent page)
 - [[concepts/building-effective-agents]] — Building effective agents
 - [[concepts/effective-harnesses-for-long-running-agents]] — Long-running agent harnesses
@@ -238,3 +241,15 @@ Source: [[raw/articles/simonwillison.net--2026-oct-22-donating-agent-skills--4b2
 ## Enterprise Fleet Case: Uber (November 2026)
 
 Uber Engineering's "How Uber Evals 1 Million Agent Skill Invocations a Month" (X Article, 2026-11-23) is the most complete public account of running skills as an enterprise fleet: 5,000+ skills in one Git marketplace (1 → 5,000 in a year), three tiers (Domain → Core → Always-on ~100), a cross-agent installer CLI (`aifx`) so the same skill works in Claude Code, Codex, and OpenCode, OpenTelemetry-based per-skill telemetry, spec-first authoring with a compiled SKILL.md, a 5/80/15 golden/trajectory/author eval split, blind-judge ablation (warehouse-query skill: 6× fewer tool errors, won 87% of comparisons), and agents self-reporting friction via an always-on `log-papercut` skill (thousands of reports in 3 months). Details: [[concepts/enterprise-skill-fleet-operations]].
+
+## The skills-fatigue reversal (late 2026)
+
+Vanishing Gradients' "State of AI in 2026" year-in-review (Hugo Bowne-Anderson, 27 Dec 2026) records a counter-current to the enterprise-fleet enthusiasm above — **skill fatigue became a named phenomenon in H2 2026**:
+
+- **"Fuck Your Agent Skills"** — a deliberately provocative essay crystallizing practitioner backlash: skills proliferate, decay into the one-commit abandonware Hamel already flagged, and add maintenance surface rather than capability.
+- **[[entities/nico-gerold]] deleted Amp's plan mode** — the most visible *product-level* instance: a shipping coding-agent vendor removing a much-imitated agent-behavior feature, consistent with his documented instruction-budget discipline ("default in skills: remove instructions, not add them") escalated from skill hygiene to feature deletion.
+- **[[entities/hamel-husain]]'s full turn** — the creator of `superpowers` reports having **"ended up hating his own agent skills"**, extending his Ep. 4 "Fuck Your Skills" skepticism (above) from *audit your skills* to *the skill layer itself may be the wrong abstraction* — echoing his earlier kill of his own eval skill in favor of MCP, and [[entities/vincent-warmerdam]]'s composable-libraries argument.
+
+Read against the page's trajectory (SKILL.md standard → Linux Foundation governance → Uber's 5,000-skill fleet), the reversal is a **level disagreement, not a contradiction**: enterprises with large fleets and telemetry report skills paying off, while practitioner-builder sentiment shifted toward fewer, smaller, audited skills — or substituting MCP tools and composable libraries for the skill layer. The 2026 lesson mirrors the skills-vs-libraries section: skills earn their keep where invocations are measured; unmeasured skill libraries converge on abandonware.
+
+Source: Vanishing Gradients, "The State of AI in 2026" (vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered). Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`.

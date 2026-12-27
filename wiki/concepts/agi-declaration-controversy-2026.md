@@ -1,7 +1,7 @@
 ---
 title: "The AGI Declaration Controversy (September 2026)"
 created: 2026-09-07
-updated: 2026-11-03
+updated: 2026-12-27
 type: concept
 confidence: medium
 tags:
@@ -17,6 +17,7 @@ sources:
   - raw/articles/garymarcus.substack.com--p-sad-to-see-jensen-huang-claim-that--b118a709.md
   - raw/articles/2026-09-07_openai-an-alien-mind-research-note.md
   - raw/newsletters/2026-09-08-chip-huyen-used-1-409-agents-on-one-project.md
+  - raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md
 related: [agi-economics, agi-scarcity, recursive-self-improvement, ai-agent-safety-incidents, arc-agi-3, jan-leike, anthropic]
 ---
 
@@ -93,6 +94,18 @@ Note: Leike's remarks come from a newsletter summary of the Dwarkesh interview; 
 ## Follow-up: Weight-Space Programming (November 2, 2026)
 
 Six weeks after Huang's "race to AGI is over" declaration, the strongest single capability datapoint in that direction appeared: MIT CSAIL's "Sparks of Weight-Space Programming" showed GPT-6 Astra natively reading, writing and repairing small neural network weights without tools or gradients (MATH-500 7.9%→48.1% on Qwen3.5-0.8B via 0.016% weight edits). HN ~2,750 pts. Unlike the September declarations, this one ships reproducible artifacts — but it remains small-scale and its emergent-vs-trained provenance is unknown. See [[concepts/weight-space-programming]].
+
+## Follow-up: the yardstick fight behind the declarations (Dec 2026)
+
+Kim Isenberg's Superintel DeepDive (26 Dec 2026) reframes the September controversy as a downstream effect of an unresolved **definitional-bargaining problem**: every declaration is an argument about which yardstick applies.
+
+- **Competing bars**: DeepMind's = median human on most cognitive tasks; **Dan Hendrycks** = a *"well-educated adult"* across 10 abilities (the agidefinition.AI line, above); OpenAI's 2018 Charter = outperforming humans at most economically valuable work. Full table: [[concepts/superintelligence]] §Definitional landscape.
+- **The ladder gap**: on a DeepMind-style capability ladder, **many of the definitions actually in use sit at level 2, while OpenAI's charter bar sits closer to level 4** — the same "AGI" words name systems roughly two ladder-rungs apart. Huang's "race is over" and Marcus's "still falls short" are compatible statements about different rungs.
+- **Greg Brockman (Sep 2026)**: says he **personally believes OpenAI reached AGI**, while explicitly deferring to users on whether **GPT-6 Astra** qualifies — a delegation of the verdict that makes the declaration unfalsifiable at the corporate level.
+- **Sam Altman's arc**: Jan 2025 "confident we know how to build AGI" → later calls the term **"not super useful"** — the strategic-retreat pattern (own the claim while the term is hot, discard it when it becomes a liability) that the page's Open Questions anticipated.
+- **Contractual stakes**: Microsoft's **revenue-share agreement contains an AGI trigger clause** (original Oct 2025 terms, rewritten Apr 2026) — i.e. a private contract makes an AGI declaration *economically operative*. Whether a lab declares AGI is not just PR: it can move money between the two largest AI commercial counterparties.
+
+Source: Kim Isenberg, Superintel, 26 Dec 2026. Raw: `raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md` (claims via IMAP-fetched body; original carries 40 cited sources).
 
 ## Related
 

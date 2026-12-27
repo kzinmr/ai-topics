@@ -1,7 +1,7 @@
 ---
 title: "Jack Clark"
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-27
 type: entity
 tags: [person, company, anthropic, safety, prediction, governance]
 sources:
@@ -12,6 +12,7 @@ sources:
   - raw/newsletters/2026-08-10-import-ai-468-23-rsi-ideas-posttrainbench-and-how-trust-and-transparency-interpl.md
   - raw/newsletters/2026-10-19-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun.md
   - raw/newsletters/2026-12-07-import-ai-484-FULL.md
+  - raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md
 ---
 
 # Jack Clark
@@ -137,6 +138,14 @@ Issue 484 (shorter than usual, family illness) covers three research stories plu
 - **"Love letters chiselled into the godmind"** — a fiction piece (inspired by *This Is How You Lose the Time War*) about lovers smuggling letters into a frontier model's pre-training corpus to make it empathize with them — an illustration of how small amounts of pre-training data can steer model behavior.
 
 Raw: `raw/newsletters/2026-12-07-import-ai-484-FULL.md` (post: importai.substack.com/p/import-ai-484-semi-autonomous-ai).
+
+### 2027 full-RSI timeline claim (Dec 2026)
+
+In Kim Isenberg's Superintel DeepDive on OpenAI's "full RSI" denial (26 Dec 2026), Clark is the named frontier-lab figure giving **the most aggressive on-record timeline: full RSI could become possible in 2027** — consistent with his Import AI 477 "the Singularity has already begun" framing and his recurring willingness to attach dates to contested capabilities ([[concepts/recursive-self-improvement]] §Timeline and terminology critiques).
+
+The same piece pairs the claim with **Heidy Khlaaf**'s (AI Now Institute) critique that **RSI promoters keep the term deliberately vague** — an epistemic criticism that lands on narrators as much as builders, and that Clark's own narrator/agent/translator self-positioning (IMF speech, above) makes him a first-order target of. No direct Clark response to Khlaaf is recorded in the wiki corpus as of 2026-12-27.
+
+Raw: `raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md` (body via IMAP-fetched email; 40 cited sources on the web version).
 
 ## Writing Style
 Clark writes with a distinctive combination of technical precision and literary flair. His newsletter intros often set context through historical analogies or science fiction references before diving into data. He is notably willing to make concrete, falsifiable predictions with explicit probability estimates.

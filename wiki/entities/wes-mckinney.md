@@ -3,7 +3,7 @@ title: Wes McKinney
 type: entity
 aliases: [wesm, wesmckinn]
 created: 2026-05-14
-updated: 2026-06-05
+updated: 2026-12-27
 status: L2
 tags:
   - person
@@ -263,5 +263,6 @@ This aligns with McKinney's broader philosophy: the **harness** should be minima
 
 ## Log
 
+- **2026-12-27**: Vanishing Gradients "State of AI in 2026" year-in-review (27 Dec 2026) names his episode in the top 11 of 2026: **~1M lines of agent-written code over ~6 months, which he reads almost none of**, and the **agent-reviews-agents** pattern (one agent audits another agent's output as the practical review layer when human review doesn't scale at that volume). Reiteration of the Kata/AutoFormat material above with the two headline numbers; no new specifics beyond them. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 - **2026-06-05**: Enriched with details from "The Agentic Software Factory" article. Updated Kata description, added "Automated Software Factory" section with quotes, added See Also links for new entities/concepts.
 - **2026-05-14**: Initial entity page creation (L2 depth).

@@ -4541,3 +4541,11 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - Scan report: `inbox/scan-reports/blog-ingest-2026-12-27.md`.
 - Checkpoint saved_articles=10, unsaved_articles=2.
 - Top candidates for blog-triage (07:30) / blog-wiki-ingest (07:50): seangoedecke "Managers, here's why you should still hire human engineers" (high AI relevance); datasette-sparklines → enrich entities/datasette; nesbitt package-management roundup (conditional).
+
+## 2026-12-27 x-accounts-scan (run 20261227T223000Z)
+
+- 11/83 accounts scanned (budget rotation, cursor 72→0), 3 new posts, 0 errors.
+- `queries/nemochonk-preserve-thinking-benchmarking-artifact.md` (NEW): Daniel Han Dec 24 — NemoChonk UD-Q8_K_XL/UD-Q4_K_XL GGUF "3–4x overthinking" vs vLLM was a `preserve_thinking` asymmetry (llama.cpp False vs vLLM True), template traced to harbor-hf-jobs nemochonk_tools.jinja#L18. Index updated (Queries 89→90).
+- `entities/daniel-han.md`: +2 X Activity sections — preserve_thinking artifact; UD-Q4_K_XL (lossless INT4 GGUF) vs UD-IQ4_XS (UD3.1 from BF16) naming swap proposal, QAD=min KLD vs QAT=max benchmarks. Sources +2.
+- `entities/prime-intellect.md` § Compute + `entities/vincent-weisser.md`: Prime Sandboxes launch (Dec 25, compute#sandboxes, "sandboxes for RL and agents"), Weisser tweet @-mentioning E2B/Daytona/Modal/Vercel/Cloudflare/Boat/Instabox/Superserve/Agent37/Orgo/Machine0 — competitive positioning vs standalone sandbox vendors.
+- `entities/muse-glimmer.md` § Quantization: Unsloth quant-tier semantics per Han clarification (contested label; rename proposed not shipped).

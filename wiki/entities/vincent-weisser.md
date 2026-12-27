@@ -12,6 +12,7 @@ tags:
 sources:
   - https://www.vincentweisser.com/
   - https://x.com/vincentweisser
+  - https://x.com/vincentweisser/status/2136562763338273211
   - https://agentalois.com/
   - raw/articles/2026-10-11_agentalois_alzheimer-agent-notebook.md
 ---
@@ -31,6 +32,16 @@ Co-founder & CEO of [[entities/prime-intellect|Prime Intellect]] — building th
 
 ## Recent X Activity
 
+- **2026-12-25** — Announced **Prime Sandboxes** ("Prime Sandboxes" + link to
+  https://www.primeintellect.ai/compute#sandboxes) in a reply that @-mentioned the
+  full standalone agent-sandbox vendor field: @e2b, @daytonaio, @modal, @vercel,
+  @Cloudflare, @boatdotdev, @instabox_sh, @superserve_ai, @Agent37HQ, @orgo,
+  @machine__0 ([tweet](https://x.com/vincentweisser/status/2136562763338273211)).
+  The product page sells dedicated clusters / on-demand GPUs with managed
+  orchestration "and sandboxes for RL and agents" — i.e. Prime is extending its
+  RL stack (environments, rollouts) into the execution-sandbox layer that E2B &
+  co. occupy, bundling it with compute. See
+  [[entities/prime-intellect]] § Compute.
 - **2026-10-10** — Publicly endorsed **alois** (https://agentalois.com/), a public
   Alzheimer's-research agent (proposes experiments from six public data sources, validates
   against the SEA-AD brain atlas on held-out donors, publishes failure "receipts"). Weisser

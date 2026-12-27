@@ -2,7 +2,7 @@
 title: "Dark Factory Software Factory"
 type: concept
 created: 2026-04-13
-updated: 2026-12-12
+updated: 2026-12-27
 tags:
   - concept
   - multi-agent
@@ -419,6 +419,10 @@ Supporting arguments:
 The essay lands as a direct rebuttal to the same-week **Warp Open Factory Spec** announcement ([[entities/warp-terminal]], raw 2026-12-11), whose premise is factory standardization and throughput. It also tempers the acceptance-bar framing in Composio's Anti-Slop Factory above: Goedecke moves the factory's KPI from throughput to diff quality.
 
 Source: raw/articles/seangoedecke.com--software-factories-should-have-a-low-output-volume--f7107bb1.md
+
+## Multiplayer extension: humans + agents in one workspace (Dec 2026)
+
+Vanishing Gradients' "State of AI in 2026" year-in-review (27 Dec 2026) folds the software-factory thread into a **multiplayer** frame: the factory is no longer one operator plus agents but a shared workspace — **AI Engineer Sydney's experiment ran 27 people + 23 agents on one organisation** (full write-up in [[entities/hugo-bowne-anderson]] §Log, Dec 18 entry), and "multiplayer AI organisations" is one of Hugo's named **2027 predictions**. Related factory-adjacent material in the same review: Eleanor Berger & Isaac Flath's **living documentation** (docs that the factory keeps current itself) and Wes McKinney's ~1M-agent-written-lines agent-reviews-agents loop. This extends the factory concept from automation topology to **organizational topology** — the intake, review, and memory layers above become human-agent shared surfaces rather than agent-internal machinery. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 
 ## Related
 

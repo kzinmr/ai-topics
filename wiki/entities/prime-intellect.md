@@ -1,7 +1,7 @@
 ---
 title: "Prime Intellect"
 created: 2026-05-13
-updated: 2026-08-07
+updated: 2026-12-27
 type: entity
 tags:
   - company
@@ -21,6 +21,8 @@ sources:
   - https://www.primeintellect.ai/blog/our-approach-to-decentralized-training
   - raw/articles/2026-08-07_primeintellect_prime-agent-launch.md
   - https://arxiv.org/abs/2607.20064v2
+  - https://www.primeintellect.ai/compute#sandboxes
+  - https://x.com/vincentweisser/status/2136562763338273211
 ---
 
 # Prime Intellect
@@ -50,6 +52,8 @@ Notable third-party environments: [[entities/sriraam-27upon2|Sriraam (@27upon2)]
 
 ### Compute
 Decentralized GPU compute marketplace enabling distributed training across global resources. Supports pipeline-parallel decentralized inference.
+
+**Prime Sandboxes (Dec 2026)** — dedicated sandbox tier at [primeintellect.ai/compute#sandboxes](https://www.primeintellect.ai/compute#sandboxes): "Run training and inference on dedicated clusters or on-demand GPUs. Managed orchestration and support, **with sandboxes for RL and agents**." Announced by CEO Vincent Weisser as "Prime Sandboxes" in a Dec 25, 2026 reply that @-mentioned essentially the whole agent-sandbox vendor set — E2B (@e2b), Daytona (@daytonaio), Modal (@modal), Vercel (@vercel), Cloudflare (@Cloudflare), Boat (@boatdotdev), Instabox (@instabox_sh), Superserve (@superserve_ai), Agent37 (@Agent37HQ), Orgo (@orgo) and Machine 0 (@machine__0) ([tweet](https://x.com/vincentweisser/status/2136562763338273211)). Positioning is therefore explicitly competitive with the standalone sandbox infra category rather than complementary to it, and the sandboxes are aimed at *both* RL rollouts and agent serving. See [[entities/vincent-weisser]].
 
 ## Open-Source Stack
 

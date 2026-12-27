@@ -1,7 +1,7 @@
 ---
 title: "Ivan Leo"
 created: 2026-05-13
-updated: 2026-09-05
+updated: 2026-12-27
 type: entity
 status: L3
 tags:
@@ -17,6 +17,7 @@ sources:
   - raw/articles/2026-09-05_ivanleo_blog-scrape.md
   - transcripts/2026-02-28_youtube_openclaw-from-scratch-workshop.md
   - transcripts/2026-03-28_youtube_deep-research-agent-workshop.md
+  - raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md
 ---
 
 # Ivan Leo
@@ -137,6 +138,17 @@ GitHub ([@ivanleomk](https://github.com/ivanleomk), Singapore-based, 212 public 
 - **`agent-search`** — corpus/code for the grep-vs-FTS benchmark; **`harbor`** — port of the agent-evals/RL-environments framework; **`building-an-agent`** — Claude-based coding agent tutorial
 
 
+## Vanishing Gradients 2026 features (Dec 2026)
+
+Hugo Bowne-Anderson's "State of AI in 2026" year-in-review (27 Dec 2026) placed two of Leo's build-from-scratch series installments among the podcast's **top 11 episodes/workshops of 2026**:
+
+- **"Build Your Own Deep Research Agent"** — the harness is disclosed at the architectural level: **~1,500 lines of Python** composed of **tool calling, a planner, subagents, and a to-do list**. The four-component decomposition is the page's clearest published statement of what a minimal production-shaped research agent actually needs — notably, no framework and no retrieval-specific machinery beyond tool calling, consistent with his primitives-over-frameworks philosophy.
+- **"Building Your Own OpenClaw From Scratch"** — companion installment continuing the from-scratch OpenClaw line (cf. the Feb 2026 workshop above).
+
+The year-in-review placement signals these two are the 2026 exemplars of the "teach agents by rebuilding them" genre against which 2027's harness-tutorial wave will likely be compared (see [[entities/hugo-bowne-anderson]] §Log, and the skills-fatigue context in [[concepts/agent-skills]] — Leo's from-scratch approach is the pedagogical opposite of the skill-file layer practitioners were abandoning in H2 2026).
+
+Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md` (post: vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered).
+
 ## Design Philosophy
 
 - **Composability over monoliths**: Hooks and factory patterns enable the agent to grow organically rather than being designed upfront
@@ -160,3 +172,4 @@ GitHub ([@ivanleomk](https://github.com/ivanleomk), Singapore-based, 212 public 
 - [[raw/articles/2026-09-05_ivanleo_blog-scrape]] — Full blog essay inventory + "Three Lessons I've Learned at Manus" (scraped 2026-09-05)
 - [X: @ivanleomk](https://x.com/ivanleomk) — Bio, DeepMind joining post (2026-03-25), Manus/launch posts
 - [GitHub: @ivanleomk](https://github.com/ivanleomk) — 212 repos incl. instructor/Kura contributions, `gil`, `agent-search`, `science-skills`
+- Vanishing Gradients, ["The State of AI in 2026"](https://www.vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered) (27 Dec 2026) — top-11 placement of both from-scratch agent builds; raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
