@@ -1,3 +1,29 @@
+## [2026-12-28] watchdog | blog chain triage_ok_but_wiki_ingest_failed — Class 2c APPLY (3 takes + 2 refs)
+
+Watchdog run 17:35 UTC. Pipeline alert from `2026-12-28_12-00-13.md` (age 5.6h): `blog` chain `triage_ok_but_wiki_ingest_failed`. Adjudicated via the Class 2c discrimination recipe (watchdog-session-2026-11-13):
+
+- blog-ingest ok (10:14), blog-triage ok (10:27, run 20261228T101249Z, 3 takes / 2 refs / 10 skips), `blog-wiki-ingest` (9a7d1e3c4b20) last_status=error 10:46 with `RuntimeError: Response truncated due to output length limit` (not a 503 — truncation on the 42KB anyscale raw).
+- `triage_latest.json` fresh, `recovered_by`/`rebuilt_by` absent, raws committed (de38e4fe5), triage report committed (f1065004f) — but 0 wiki coverage for any of the 3 takes (verified by raw-hash-suffix grep). Stranded work => watchdog applies takes itself (Class 2c precedent, per 12-08 session).
+
+### Takes applied (3)
+1. entities/armin-ronacher.md — new dated section: "Endings and Beginnings" Dec-27 year-end reversal essay (models-peaked self-reversal, verification-loop new bottleneck, Blood 1.5M lines / not slop, agent-only languages exclude humans, Rust-vs-Blood governance contrast, token millionaire asymmetry, vibecoded-abundance signaling collapse, Margin Call framing, next-generation close). sources + updated bumped.
+2. entities/anyscale.md — new section: Made With ML (Terry Tang, 40K+ GitHub community / 1M monthly visitors) joins Anyscale + ML for Developers course; three-obstacle diagnosis (Scale/Integrations/Dev-to-Prod). sources + updated bumped.
+3. concepts/ray.md — new section: End-to-end LLM Workflows guide (preprocess -> LoRA/full-param fine-tune -> batch-inference eval -> autoscaling serving w/ LoRA adapter swap) as the textbook Ray fine-tune pipeline reference. sources + updated bumped.
+
+### References applied (2)
+4. entities/simon-willison.md — Recent Notes Dec 27 x2: Ronacher "Endings and Beginnings" link blog + Colin Percival interview HN quote-post. sources + updated bumped.
+5. concepts/prompts-as-technical-debt.md — new section "Agent-cheapened repayment: the counter-thesis" (anonymous HN commenter via Willison; review-capacity-as-binding-constraint analysis, tension w/ cognitive debt + Ronacher impenetrability). Sources entry + updated bumped.
+
+### Other checks (all clean, no action)
+- index.md: 0 pipe / 0 line-number / 0 triple-bracket; validate_index.py exit 0 (3819 lines); top-level orphan scan (filesystem vs index) = 0.
+- YAML frontmatter full-wiki scan: 0 parse failures. Tag audit: 0 non-SCHEMA, 0 composite.
+- wiki_health null in pre-run context (independent greps used); weekly graph report 74.5h old, 12-25 run already routed its queue (0 genuine orphans/dups at that time) — no duplication.
+- blog-wiki-ingest failure mode NOTE for human: today's error is output-length truncation (likely the 42KB raw echoed in context), distinct from the chronic 503 class. Next scheduled 10:40 run re-feeds the same checkpoint (idempotent, no consumption marker), but the same truncation may recur — consider a max-raw-size guard or chunked ingest in the job prompt. NEEDS-HUMAN if it repeats tomorrow.
+
+5 pages edited, all existing-page appends; no new pages, no index changes needed (all pages already indexed).
+
+---
+
 # Wiki Log
 ## [2026-12-28] Trending topics (trending-topics agent)
 - Created 4 pages: concepts/claude-desktop-telemetry-module (Claude Desktop trojan telemetry, HN 1645pts), concepts/anthropic-lethal-authority-controversy (kill-authority employee cluster), concepts/pulling-up-the-ladder (Josh Strange essay, HN 1524pts), concepts/superintelligence-1 (72.9M reasoning model).

@@ -1,7 +1,7 @@
 ---
 title: Prompts as Technical Debt
 created: 2026-05-21
-updated: 2026-06-23
+updated: 2026-12-28
 type: concept
 tags:
   - prompting
@@ -141,6 +141,12 @@ Breunig draws a historical analogy: every mature engineering discipline eventual
 | Fix strategy | Refactor, delete dead code | Keep minimal, piggyback | Replace prompts with eval-driven search |
 | End state | Maintainable code | Thin prompt layer | Portable, model-agnostic systems |
 
+## Agent-cheapened repayment: the counter-thesis (December 2026)
+
+Via a Simon Willison HN quote-post (Dec 27, 2026), an anonymous commenter reports the *inverse* effect of agents on technical debt: "Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down." The classic trade-off — accept debt now for a short-term advantage, pay it down later — presumed repayment was expensive; agents collapse that cost: "telling an agent to 'restructure that method into a new class, then update the tests and docs and all points that use it' is a prompt, it can run as a side quest and I can review the resulting work a few minutes later."
+
+This is directionally opposite to Willison's own "cognitive debt" concern (agents atrophying understanding) and complicates the Goedecke/Breunig prompt-debt frame: if *both* code and prompt debt become cheap to service, the rational posture shifts from debt-avoidance to debt-tolerance — the binding constraint moves from repayment cost to *review capacity* (you can only merge as many side-quest refactors as you can meaningfully audit). It also sits in tension with Ronacher's Dec 27 observation that agent-built projects can become impenetrable to their own authors — cheap repayment only holds while someone can still verify the debt was actually retired. Source: [[raw/articles/simonwillison.net--2026-dec-27-hn-51072289--97e87e4d.md]] (via [Willison's post](https://simonwillison.net/2026/Dec/27/hn-51072289/)); see also [[entities/simon-willison]] (Recent Notes, Dec 27).
+
 ## Related Concepts
 - [[entities/drew-breunig]] — Author of "The Problem is Prompt Debt," introduced fighting-the-weights and algorithmic prompt search
 - [[concepts/dspy|DSPy]] — Framework for algorithmic prompt optimization cited as a prompt-debt solution
@@ -156,3 +162,4 @@ Breunig draws a historical analogy: every mature engineering discipline eventual
 
 - **Sean Goedecke**, "Prompts are technical debt too" (May 2026) — Original framing. See [[seangoedecke.com--prompts-are-technical-debt-too--2bd50f80]]
 - **Drew Breunig**, "The Problem is Prompt Debt" (June 2026) — Extended framework with three-stage spiral, fighting the weights, and algorithmic prompt search. See [[raw/articles/2026-06-23_drew-breunig-prompt-debt]]
+- **Anonymous HN commenter** (via Simon Willison, Dec 2026) — agent-cheapened repayment counter-thesis. See [[raw/articles/simonwillison.net--2026-dec-27-hn-51072289--97e87e4d.md]]

@@ -1,7 +1,7 @@
 ---
 title: "Anyscale"
 created: 2026-07-19
-updated: 2026-12-12
+updated: 2026-12-28
 type: entity
 tags:
   - company
@@ -17,6 +17,8 @@ sources:
   - raw/articles/anyscale.com--blog-introducing-the-anyscale-physical-ai-skill--46582823.md
   - raw/articles/anyscale-com-blog-migrating-claude-code-traffic--c5507b61.md
   - raw/articles/anyscale-com-blog-building-a-multi-cloud-full-stack-ai-platf--85c5ccd7.md
+  - raw/articles/anyscale.com--blog-machine-learning-for-developers--0229e13a.md
+  - raw/articles/anyscale.com--blog-end-to-end-llm-workflows-guide--80bcda55.md
 related:
   - concepts/ray
   - entities/ant-group
@@ -120,6 +122,20 @@ The post doubles as a proof-point ledger: **Ray is the RL substrate for Microsof
 The reversal — neocloud acquisition → independent GPU-owning full-stack platform — is a live instance of the platform-thickness question in [[concepts/inference-provider-wrapper-problem]].
 
 Source: raw/articles/anyscale-com-blog-building-a-multi-cloud-full-stack-ai-platf--85c5ccd7.md
+
+## Made With ML joins Anyscale (Dec 2026)
+
+On Dec 27, 2026, **Terry Tang** announced that **Made With ML** — his ML-education platform, one of the most popular ML GitHub repositories with **40K+ community members and 1M+ monthly visitors** across industry and academia — and its author have joined **Anyscale**, launching a new **"ML for Developers" course** built on 8+ years of helping F500 companies and startups productionize ML.
+
+The post is structured as a diagnosis of the recurring obstacles every ML team hits regardless of context — obstacles that motivated the joining rather than founding another tooling company:
+
+- **Scale**: data size, model size, or serving volume eventually bottlenecks every team; "far more pervasive today with the explosion of LLMs and generative AI workloads."
+- **Integrations**: end-to-end ML systems require stitching data ingestion → training → tuning → serving with MLOps components (tracking, testing, monitoring, CI/CD); the alternative is either painful bespoke assembly or lock-in to a "catch-all platform that couldn't leverage best of breed tools."
+- **Dev to Prod**: what works on a laptop breaks on a cloud cluster; inefficient team handoffs and forcing ML practitioners into Kubernetes/Terraform slow iteration and raise maintenance burden.
+
+Tang's prior work had centered on moving early teams from ad-hoc training/serving to MLOps + CI/CD maturity, and mature teams off rigid platforms (Kubeflow, SageMaker, Spark ML, Vertex) toward scalable, open, developer-friendly workflows. Strategically, the acquisition extends Anyscale's Ray developer-education funnel (cf. [[concepts/ray]] end-to-end LLM workflows below) — Made With ML is content-side top-of-funnel for the Ray/Anyscale platform.
+
+Source: [[raw/articles/anyscale.com--blog-machine-learning-for-developers--0229e13a.md]] (anyscale.com, Dec 27 2026)
 
 ## Why Ray Matters for AI
 

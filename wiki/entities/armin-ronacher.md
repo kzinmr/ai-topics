@@ -6,9 +6,9 @@ tags:
   - developer-tooling
   - web-framework
 created: 2026-04-24
-updated: 2026-11-30
+updated: 2026-12-28
 type: entity
-sources: [raw/articles/2026-06-10_pocoo_gaslighting-openness.md, raw/articles/lucumr.pocoo.org--2026-6-13-americans-only--3fd240e6.md, raw/articles/lucumr.pocoo.org--2026-6-23-the-coming-loop--5fc36909.md, raw/articles/lucumr.pocoo.org--2026-7-4-better-models-worse-tools--5d8627e5.md, raw/articles/lucumr.pocoo.org--2026-7-13-the-tower-keeps-rising--5c6ef777.md, raw/articles/2026-07-16_armin-ronacher_reactive-agents-are-proactive.md, raw/articles/lucumr.pocoo.org--2026-8-24-anger-anxiety-agency--be7ca2d9.md, raw/articles/lucumr.pocoo.org--2026-9-5-latent-powers--6e8dcc87.md, raw/articles/lucumr.pocoo.org--2026-9-7-astra-why--f41d7a13.md, raw/articles/lucumr.pocoo.org--2026-11-9-irontown--c49a7987.md, raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md]
+sources: [raw/articles/2026-06-10_pocoo_gaslighting-openness.md, raw/articles/lucumr.pocoo.org--2026-6-13-americans-only--3fd240e6.md, raw/articles/lucumr.pocoo.org--2026-6-23-the-coming-loop--5fc36909.md, raw/articles/lucumr.pocoo.org--2026-7-4-better-models-worse-tools--5d8627e5.md, raw/articles/lucumr.pocoo.org--2026-7-13-the-tower-keeps-rising--5c6ef777.md, raw/articles/2026-07-16_armin-ronacher_reactive-agents-are-proactive.md, raw/articles/lucumr.pocoo.org--2026-8-24-anger-anxiety-agency--be7ca2d9.md, raw/articles/lucumr.pocoo.org--2026-9-5-latent-powers--6e8dcc87.md, raw/articles/lucumr.pocoo.org--2026-9-7-astra-why--f41d7a13.md, raw/articles/lucumr.pocoo.org--2026-11-9-irontown--c49a7987.md, raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md, raw/articles/lucumr.pocoo.org--2026-12-27-endings-and-beginnings--001e78f9.md]
 ---
 
 
@@ -306,12 +306,25 @@ The turn: "In the last nine months he progressively got obsessed with **Claude a
 
 The genuinely new analytical claim versus the Irontown piece is this **niche-implicit-knowledge point**: the models already hold the domain tacit knowledge that constituted Bob's moat, so a 27-year accumulated niche position confers no protection. The 13 laid-off engineers are the human cost of a moat that turned out to be a model-coverage artifact rather than a defensible asset. Ronacher closes by generalizing — "How many Bobs exist I cannot say, but I would be majorly surprised if there weren't any" — which is what makes the parable a claim about a class of business rather than one man.
 
-Source: [[raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md]] (lucumr.pocoo.org, Nov 28 2026)
+Source: [[raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md, raw/articles/lucumr.pocoo.org--2026-12-27-endings-and-beginnings--001e78f9.md]] (lucumr.pocoo.org, Nov 28 2026)
 
 > **Reception (Dec 1, 2026):** Ronacher noted on X that he does not normally link Hacker News
 > comments about his posts, but was *"quite entertained by people's takes on Bob in my lunch break"*
 > ([HN thread](https://news.ycombinator.com/item?id=50712373)). Indicates the parable struck a nerve
 > in the HN developer audience; logged as reception context, thread not ingested.
+
+**"Endings and Beginnings" — the year-end reversal essay (December 2026):** In his Dec 27, 2026 year-end essay, Ronacher opens with a stark self-reversal: in January he was "convinced that models had peaked"; by December "profound changes are happening to our industry." The essay's analytical core inverts his own early-2026 "humans are the bottleneck" thesis — we are "increasingly leaving the loop," and **the new bottleneck is inefficient verification systems**: minutes-to-verify on spinning-fan MacBooks (or ephemeral cloud boxes) versus the milliseconds the loop wants. Hence the push not just toward agent-consumable languages but fundamentally faster-to-iterate environments.
+
+Key claims worth recording:
+
+- **Blood as proof-of-scale**: 1.5 million lines written in two months, and "it makes no sense to dismiss it as slop" — "shockingly impressive for something produced this quickly," and "it won't be the last programming language shipped this way." Direct counterpoint to his own Astra reward-shape critique (Sep) and [[concepts/ai-slop]].
+- **Agent-only languages exclude humans by necessity**: compiler output "minimal and largely human unreadable but perfect for an agent"; documentation "hill climbed to be efficient for agents rather than people — terse and unreadable," shutting out anyone not using agents. Languages "do away with syntax and source code entirely" with formal verification inside runtimes.
+- **Event horizon / impenetrable projects**: agent-built projects whose own developers "don't even know how to contribute to their own code bases without the help of agents" — script runners, makefiles and build setups unmaintained or nonexistent. Explicit contrast with the **Rust project**, which "cannot and does not want to be run the way Blood is run" (RFC consensus, extensive review) yet "won't be able to avoid dealing with what's happening to it forever."
+- **Token millionaire asymmetry**: the technology is "heavily skewed towards rich westerners who can dish out 200 USD a month to get access to this token millionaire game"; the prescription — open-weight models, driving token prices down, laws protecting the commons. LLMs trained on open information "but the doors are being closed behind the companies that came first" — Open Source/Free Software "won" its fight, into a dramatically different environment.
+- **Vibecoded abundance collapses signaling value**: personal ledger of 2026 output built largely with agents alongside Earendil work (Python + JavaScript implementations, several language designs, custom router firmware, 3D games with his kids, platform-independent AirPlay for Jackbox-style games, Linux on an old iPhone, a hobby OS, a CarPlay-adapter agent, vibecoded Photoshop/Premiere replacements) — yet "most of what I made I did not even put on GitHub anymore," because when everyone can build an impressive 3D game in a weekend, "it hardly impresses" and human creative energy can no longer be judged from output (the Tiny Glade clone flood). What moved the needle, by his own account, remains Pi and Roam.
+- **Margin Call framing + opt-in invitation**: "the music has stopped" — mourn the old ways but steer the transition; a two-futures argument (Open Source dying under low-quality-code avalanches vs. far more ambitious projects). He asks dissenting friends to spend the holidays considering "whether this technology deserves genuine engagement," warns against leaving decision-making to "private corporations domiciled in two countries," and closes on the next generation growing up with "a search engine that programs for them" — the missing voices for shaping what comes next are exactly the experienced community people opting out.
+
+Source: [[raw/articles/lucumr.pocoo.org--2026-12-27-endings-and-beginnings--001e78f9.md]] (lucumr.pocoo.org, Dec 27 2026)
 
 ## Qwen3-TTS: voice embeddings as a manipulable medium (Oct 2026)
 

@@ -1,7 +1,7 @@
 ---
 title: "Ray (distributed computing framework)"
 created: 2026-07-19
-updated: 2026-08-09
+updated: 2026-12-28
 type: concept
 tags:
   - architecture
@@ -10,6 +10,7 @@ tags:
 sources:
   - raw/articles/anyscale.com--blog-building-highly-available-and-scalable-online-applicati--7faef8c2.md
   - raw/articles/anyscale.com--blog-online-resource-allocation-with-ray-at-ant-group--487de159.md
+  - raw/articles/anyscale.com--blog-end-to-end-llm-workflows-guide--80bcda55.md
   - raw/articles/anyscale.com--blog-ray-1-13-large-scale-dataset-shuffle-ray-serve-deployme--5e0d09c3.md
   - raw/articles/anyscale.com--blog-multi-model-composition-with-ray-serve-deployment-graph--ed7cae4f.md
 related:
@@ -100,6 +101,19 @@ The Deployment Graph API (alpha) allows developers to build scalable inference s
 - **Heterogeneous**: CPU, GPU, mixed workloads on same cluster
 - **Fault tolerance**: Automatic task retry, actor reconstruction
 - **Ecosystem**: Deep integration with PyTorch, HuggingFace, scikit-learn
+
+## End-to-end LLM Workflows on Ray (Dec 2026)
+
+Anyscale's 1,464-line practical guide (Dec 2026) is a code-complete recipe for running the full LLM lifecycle on Ray + Anyscale: **data preprocessing → fine-tuning → evaluation → serving**, executed entirely on free Anyscale credits (~90 min total). The four-workload pipeline:
+
+- **Data preprocessing**: load a dataset (e.g. a celebrity corpus) as a **Ray Dataset**, map a prompt-formatting function across partitions for **distributed preprocessing**, write train/val splits to cloud storage for reuse downstream.
+- **Fine-tuning**: **LoRA or full-parameter** tuning with distributed-training optimizations via a Ray Foundation config (model, train/val paths, context length, GPU count, epochs; `max_length` padding for worst-case profiling), submitted as a Ray Job with a compute config YAML. Anyscale Endpoints offers an OpenAI-compatible finetuning API path as well.
+- **Evaluation**: **batch inference** with the tuned adapters to generate outputs for eval — the same Ray Dataset map pattern reused for offline scoring.
+- **Serving**: production serving with **autoscaling and hot LoRA-adapter swapping** — multiple fine-tuned variants behind one deployment.
+
+The guide's value for this wiki is as the **textbook reference for Ray-based fine-tuning pipelines** — the previously documented Ray material here covers distributed APIs, RL substrate, and production deployments (Ant Group, Coinbase, Grab) but not the fine-tune lifecycle as a composable workflow. Companion: [[entities/anyscale]] (Made With ML course, same-day launch).
+
+Source: [[raw/articles/anyscale.com--blog-end-to-end-llm-workflows-guide--80bcda55.md]] (anyscale.com, Dec 2026)
 
 ## Sources
 
