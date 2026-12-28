@@ -69,6 +69,10 @@ Two and a half weeks after the RH claim, a beehiiv newsletter in the same **Gary
 - **Pattern reading**: if taken at face value, the sequence RH → abc suggests Alpöge is using Claude as a standing collaborator across number-theory conjectures rather than for one isolated problem; if taken skeptically (the newsletter's own lane), the speed of successive "cracked it" claims — the first still unverified — is itself the story, echoing the Deep Blue analogy above.
 - Raw: `raw/newsletters/2026-12-08-after-riemann-now-abc-alp-ge-says-claude-helped-crack-it.md`
 
+## Downstream artifact: Riemann-8K (Dec 19, 2026)
+
+The first concrete use of the proof's **>17M-line Lean library** as training-data infrastructure: arXiv:2612.32252 (Lai Wei et al., Dec 19, 2026; HN 120 pts) replays proofs to arbitrary steps, converts intermediate theorems into problems, has four teacher models solve them, verifies all solutions in Lean, and fine-tunes three open-weight models on the resulting **8,058 demonstrations / 4,139 theorems** ("Riemann-8K"). Qwen3.8-27B: miniF2F pass@4 39.34%→70.49%, ProofNet 8.60%→22.04%; in all 12 comparisons, post-training pass@1 beats pre-training pass@4. Whatever the epistemic status of the theorem itself, the library is now a verified-reasoning data mine. See [[concepts/riemann-8k]].
+
 ## Related Pages
 
 - [[concepts/ai-mathematics-theorem-proving]] — broader AI-for-math concept page

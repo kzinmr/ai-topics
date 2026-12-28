@@ -64,6 +64,7 @@ A technique to control model behavior by manipulating the activation strength of
 | 2024.10 | Entropix (XJDR, explained by Thariq Shihipar) | Uncertainty detection via entropy/varentropy |
 | 2024.11 | Goodfire.ai | Feature manipulation tool for Llama models |
 | 2025 | Abliteration (mlabonne) | "Uncensoring" models by deleting RLHF refusal feature directions |
+| 2026.12 | bweights (LessWrong) | 56-neuron cluster causally carries buffer-overflow detection in Qwen3-32B; canary neuron announces verdict; weight-editing steers defensive coding — see [[concepts/buffer-overflow-neuron-cluster]] |
 
 ## Significance for Developers
 

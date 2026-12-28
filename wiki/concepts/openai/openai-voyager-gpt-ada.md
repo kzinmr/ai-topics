@@ -56,6 +56,10 @@ Superintel+ (Kim Isenberg, Dec 24 2026) reports the concrete artifacts behind th
 
 Corroborating lab-productivity numbers from the same OpenAI disclosure: **per-researcher experiment volume in November was nearly 3× all of 2025** (1.68× as of October), and OpenAI's own capabilities index rose 9 points in 2025. Same-day context: Sam Altman called for a new federal frontier-AI agency and said OpenAI had slowed its models for safety — see [[events/altman-federal-ai-agency-dec-2026]].
 
+## ECI frontier record (Epoch, Dec 21, 2026 refit)
+
+Epoch's Capabilities Index (Dec 21, 2026 refit, as reported in the Dec 22 "laptop-sized open models" data insight) puts **GPT-Ada at ECI 177.4**, the highest score on record and the current frontier anchor — above GPT-6.3 Astra's 174.8 (Dec 11). Because GPT-Ada is a limited-access model, Epoch notes excluding it changes the open-vs-frontier lag estimate only from 11.2 to 11.1 months. See [[concepts/epoch-laptop-open-model-gap]].
+
 ## Assessment
 
 `confidence: medium` overall: program existence, quotes, and HN reaction are directly observed; the AMD silicon-design and physicist-progress claims are single-source vendor/partner statements with no third-party reproduction yet.

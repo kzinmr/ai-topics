@@ -185,3 +185,15 @@ self-managed memory for hours-long sessions. Deployment cookbooks add ExecuTorch
 alongside vLLM, llama.cpp, quantization, and speculative decoding. Launched in the same release wave as
 [[concepts/muse-video-2|Muse Video 2]]. See [[concepts/trajectory-distillation-for-small-model-cost]] for
 the related "small model on a narrow task" theme and the broader distillation lineage back to Muse Spark.
+
+### ECI record: strongest laptop-sized model ever (Epoch, Dec 22, 2026)
+
+Epoch AI's data insight "Frontier AI performance arrives in laptop-sized open models approximately 11 months
+later" (Avery Yen; HN 1,183 pts) recorded **Muse Glimmer 1.5 (30B) as the all-time record-setter for
+open-weight models under 40B parameters on the Epoch Capabilities Index: ECI 156.3** — near Claude Opus 4.6 /
+Gemini 3.1 Pro (Feb 2026) — the first under-40B model to beat Qwen's six-month stranglehold on the category
+alongside Inkling 2 Mini. Point-in-time benchmark lags: **6.4 months** on Terminal-Bench 4.1 (matched Claude
+Opus 4.8), **5.0 months** on FrontierCode 2.0 (matched GPT-5.6 Terra); as of Dec 22 it also leads Qwen4
+35B-A3B on CritPt v2 (62.0%) with no comparable frontier score to anchor. Epoch ran coding-agent tasks with
+it (plus Inkling 2 Mini and Qwen4 35B-A3B) on a 48GB MacBook Pro at ≥256K-token context to confirm practical
+usability. See [[concepts/epoch-laptop-open-model-gap]].

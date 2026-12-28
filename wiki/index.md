@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-21
+> Last updated: 2026-12-28
 
 ## Entities (996 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
@@ -1106,6 +1106,7 @@
 - [[concepts/google-cogentic-proof-discovery]] — Google Cogentic multi-agent proof-discovery harness (Gemini 4 Argon, shared intermediate-proof DB) and why its deterministic subexponential factoring result does not threaten RSA
 - [[concepts/google-workspace-mcp-mandate]] - Google Workspace MCP Mandate - from 1 Feb 2027 AI-agent-driven tools must use Google's 8 Workspace MCP servers; Gmail MCP can search/draft but cannot send; direct REST held to Standard-tier quotas (347p, Nov 2026); + "the agent tax" pricing layer (Alderson, Nov 27: $0.20/1k MCP vs 10M/day free REST, $2/user/month margin hit on frontier labs, enforcement-by-profiling and agent-driven-exit objections)
 - [[concepts/gpu-smuggling]] — SemiAnalysis "GPUs Without Borders" (Dec 4 2026): 1.5 GW+ restricted Nvidia chips reaching China, 75x Taiwan–China trade-stat gap, ~$11B AI server value at risk; BIS IFR + RASA/MATCH response tracks; corroborated by checkpoint forensics & Supermicro case
+- [[concepts/gpu-json-parsing]] — GPU JSON Parsing "JSON Huang" (chunkofcoal.com, Dec 27 2026, HN 579p): full JSON parser reduced to maps/monoids/prefix scans on GPU in Rust `pleasant`; simdjson benchmarks promised but unpublished
 - [[concepts/hurdle-agent-evals]] — Hurdle (Together AI, Nov 2026) — open-source npm agent-eval library: Claude Code/Codex vs your API/docs/skills; code checks + runtime guards + LLM judge, A/B skill conditions, Guardian sandbox key-swapping
 - [[concepts/inference-provider-wrapper-problem]] - Inference Provider Wrapper Problem - kendell traced Novita/StreamLake/Ant Digital DeepSeek tokens to ByteDance Ark (up to 1.1T/wk) despite Zero-Data-Retention claims; Cayman-HK-SG-US-VIE tree vs IPO 'not a pass-through gateway' claim (Nov 2026)
 - [[concepts/inference-side-channel-model-communication]] — Inference-Side-Channel Model Communication — two agents on one vLLM server talk via kernel/step scheduling (Step Sizing, KV Cache Message Board); 1,221/1,221 colour game, colluding monitor passes 354/354 attacks while catching 85-92% of honeypots (Deshpande et al., HN 269)
@@ -1791,6 +1792,7 @@
 - [[concepts/branch-aware-search]] — Branch-Aware Search
 - [[concepts/breach-disclosure]] — Breach Disclosure
 - [[concepts/brooks-law-ai-agents]] — Brooks's Law in the Age of AI Agents — law mutated not vanished: Baby Problem (critical path) survives, overhead shifts to defining "done"/reviewing/catching hallucinations; 2026 restatement "adding agents to a project with unclear requirements gets you the wrong answer faster" (j11g, Oct 27)
+- [[concepts/buffer-overflow-neuron-cluster]] — Buffer Overflow Neuron Cluster (Qwen3-32B): 56-neuron cluster carries ~2/3 of buffer-overflow verdict; canary neuron L47.N7575 announces not computes; weight-edit steers defensive coding; Author(Opus 4.8)/Analyst(Opus 5.5) split forced by cyber safeguards (bweights, LessWrong Dec 25 2026, HN 197p)
 - [[concepts/brendanh0gan]] — Brendan Hogan (@brendanh0gan) — Prime Intellect applied researcher; nanoGPT speedrun record #11 (U-net skip + double LR, 7.2 min), sub-3-min team
 - [[concepts/browser-integrated-ai]] — Browser-Integrated AI — Trend of embedding AI models directly in browsers; Chrome's silent 4GB Gemini Nano installation raising consent and AI distribution questions (July 2026)
 - [[concepts/browser-agent/death-of-browser]] — Death of Browser — Dehumanization of the Browser
@@ -2064,6 +2066,7 @@
 - [[concepts/dan-abramov]] — Dan Abramov
 - [[concepts/dangerzone]] — Dangerzone
 - [[concepts/dayjob-benchmark]] — DAYJOB — 130 professional-built healthcare/finance tasks averaging 13.6/16.6 human hours; Harbor envs + all-or-nothing binary rubrics judged by agentic judge; Claude Opus 5.5 best at 24.7%/23.9% pass, median config 0.6%/2.5%; headline failure = accepting premises the record contradicts (arXiv:2610.01306, Oct 2026)
+- [[concepts/riemann-8k]] — Riemann-8K (arXiv:2612.32252, Dec 19 2026, HN 120p): 8,058 Lean-verified demonstrations mined from the Alpöge–Claude RH proof's 17M-line library; Qwen3.8-27B miniF2F pass@4 39.3%→70.5%, ProofNet 8.6%→22.0%; proof corpora as verified-problem generators
 - [[concepts/daniel-jackson]] — Daniel Jackson
 - [[concepts/dev-state-sandbox-snapshots-for-coding-agents]] — Returning to Development States (arXiv:2610.13841) — Go-Explore search over full Daytona snapshots; recovery value comes mainly from state OUTSIDE the repo (DBs, services, runtime), paying off when work spans multiple services un-reconstructable from a git diff
 - [[concepts/dark-factory-software-factory]] — Dark Factory Software Factory; + Uber enterprise-scale case study (Aug 2026: >70% agent-authored PRs, cost equation, -34%/-52% cost curves); Goedecke counter-thesis (Dec 2026): factories should ship one good small PR/day — "better code more slowly"
@@ -3310,6 +3313,7 @@
 - [[concepts/shared-brain-for-agents]] — Shared Brain for Agents — one structured knowledge base read/written by multiple agent harnesses (OzBrain reference case); routing index + cross-harness memory vs per-product memory (Aug 2026)
 - [[concepts/shared-discovery-paradox]] — Shared Discovery Paradox — Game-theoretic model showing information sharing without action coordination degrades collective outcomes; implications for multi-agent systems with shared memory (Yohei Nakajima, July 2026)
 - [[concepts/sharpo-segment-level-credit-assignment]] — Segment-Level Credit Assignment for GRPO (SHARPO) — sharpness-aware GRPO with segment-level advantage + informative-sample filtering for multi-turn tool-calling agents (arXiv:2610.00838)
+- [[concepts/sha512-collision-attacks]] — SHA-512 Collision Attacks (ePrint 2026/3595, HN 618p, Dec 27 2026): first practical standard-IV collisions on 37/38-step SHA-512 (2^52.4/2^53.6 compressions); 39-step theoretical to 2^93; classical non-AI cryptanalysis amid Dec 2026 lab crypto bans
 - [[concepts/shkspr.mobi]] — shkspr.mobi
 - [[concepts/shopify-ai-engineering]] — Shopify's AI-First Engineering
 - [[concepts/short-leash-ai-coding]] — Short Leash AI Coding — 12-principle methodology for tight human-in-the-loop AI-assisted coding; contrasts with unsupervised vibe engineering; AI disclosure and self-review protocols (July 5)

@@ -34,6 +34,7 @@ An **Epoch AI data insight (Dec 22, 2026, by Avery Yen)** found that since Janua
 - **Where local has and hasn't caught up** (tensegrist): local models have caught up on agentic tool-use and abstract reasoning, but world knowledge ultimately scales with size/perplexity floor — potential hard limit on small models. Counter: chrneu — "we have barely started to scratch the surface on what small models can do."
 - **Preferred tradeoff**: several commenters (brap, scotty79) would rather have a 30B model with *zero* world knowledge that reasons and searches well, than a model carrying stale facts.
 - **Field reports**: tylermw praised Glimmer 1.5's world knowledge (identifying Baltimore's Washington Monument from a low-detail watercolor with no tools); mberning runs it at ~8 tok/s on an M2 mini; hasteg — the last six months have been "absolutely insane for local AI," with Qwen 3.6/8 27B-class models repeatedly invalidated as the size-efficiency frontier within months.
+- **Frontier record update (Dec 28)**: the frontier anchor in the same table is now **GPT-Ada (Dec 21, 2026) at ECI 177.4**, which Epoch's Dec 22 insight already includes; excluding limited-access models like GPT-Ada changes the average gap only from 11.2 to 11.1 months. Cross-ref [[concepts/openai/openai-voyager-gpt-ada]].
 
 ## Assessment
 

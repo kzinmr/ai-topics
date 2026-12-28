@@ -2,12 +2,13 @@
 title: "Cryptanalysis Research Restrictions (Anthropic cyber safeguards)"
 type: concept
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-28
 tags: [cryptography, ai-safety, ai-regulation, nsa, policy, ai-research, controversy, frontier-model-monitoring, safety-washing]
 sources:
   - raw/articles/2026-12-09_anthropic-cyber-safeguards-cryptanalysis.md
   - raw/articles/2026-12-09_paulgrub-crypto-essay.md
   - raw/articles/2026-12-09_hn-cryptanalysis-restrictions.md
+  - raw/articles/2026-12-27_deepmind_dedicated-cryptanalysis-safeguards-gemini.md
 related:
   - "[[concepts/nsa-post-quantum-migration-advisory]]"
   - "[[concepts/cryptographic-capability-concealment]]"
@@ -43,6 +44,14 @@ Grubbs documents the escalation: internal frontier-lab restrictions → governme
 
 In the companion thread on Anthropic's own changelog post (item 50811208), commenters noted the restriction is largely unenforceable against motivated users: *"Essentially every open weight model has uncensored/heretic/abliterated versions"* — citing a fresh **Cyber-Frost-35B** (a Qwen4-35B-A3B abliteration) on Hugging Face within hours ([nfriedly]). The counterpoint is that *generic* refusal removal breaks legitimate safety (prompt-injection defense), so targeted abliteration is the real technique, not blanket de-refusal ([Onavo]). One thread observed the empirical record: *"Open weight [frontier] hasn't led to the end of the world, only to a modest uptick in cybercrime — exactly what people who didn't have a vested interest in closed AI predicted"* ([ls612]), undercutting the closure case that underpins the safeguard.
 
+## Google DeepMind follows suit (Dec 27, 2026)
+
+Nine days after Anthropic, Google DeepMind announced **"Dedicated cryptanalysis safeguards for Gemini"** (official blog, Dec 27, 2026; HN 176 pts): the Generative AI Prohibited Use Policy is updated to make explicit that reducing the security of widely used cryptography is prohibited, and safeguards are rolling out on the latest Gemini models (**presently Carbon and Neon**). This makes the cryptanalysis ban a **de facto frontier-lab industry norm** — two of the big three labs, unilaterally and within three weeks of the Dec 2 NSA/CISA/ONCD advisory (which DeepMind cites, noting it joined "seven other AI labs and internet companies" in pledging support for PQC migration).
+
+DeepMind's formulation is *broader in theoretical scope* than Anthropic's: blocked uses include breaking widely used schemes, weakening hardness assumptions, **or "reducing the gap between computational complexity classes in ways that impact cryptography"** (i.e., P-vs-NP-style results with crypto consequences). Carve-outs explicitly preserved: PQC code migration, crypto-library usage, defensive security reviews, textbook study of cryptography/cryptanalysis, and generating/checking mathematical proofs (cites the AlphaProof Code formal verification of the Signal protocol). DeepMind acknowledges false positives ("unnecessary refusals"), promises refinement, and points to its **Fairwind Program** for defender engagement.
+
+Differences worth tracking: DeepMind names affected models (Carbon, Neon) but publishes no impact estimate (Anthropic: <0.006% of Opus sessions); DeepMind frames engagement "with the U.S. government" openly. Whether OpenAI follows (its model-spec/cyber guardrails currently lack an explicit cryptanalysis clause) is the next checkpoint. Meanwhile classical, non-AI cryptanalysis continues openly — see [[concepts/sha512-collision-attacks]] (ePrint 2026/3595, same week).
+
 ## Assessment
 
 - **Confidence: high** on Anthropic's policy text (official changelog) and Grubbs' essay (author's own page).
@@ -60,3 +69,4 @@ In the companion thread on Anthropic's own changelog post (item 50811208), comme
 - [Paul Grubbs, "Un cri de Cœur chiffré"](https://web.eecs.umich.edu/~paulgrub/essay.html)
 - [HN discussion (item 50813672, 376 pts)](https://news.ycombinator.com/item?id=50813672)
 - [HN discussion of the changelog (item 50811208, 190 pts)](https://news.ycombinator.com/item?id=50811208)
+- [Google DeepMind: Dedicated cryptanalysis safeguards for Gemini (Dec 27, 2026)](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — raw: `raw/articles/2026-12-27_deepmind_dedicated-cryptanalysis-safeguards-gemini.md`

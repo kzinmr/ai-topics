@@ -4549,3 +4549,23 @@ Run: 11 accounts scanned, 7 substantive candidates, 7 new posts (detail: `cron/d
 - `entities/daniel-han.md`: +2 X Activity sections — preserve_thinking artifact; UD-Q4_K_XL (lossless INT4 GGUF) vs UD-IQ4_XS (UD3.1 from BF16) naming swap proposal, QAD=min KLD vs QAT=max benchmarks. Sources +2.
 - `entities/prime-intellect.md` § Compute + `entities/vincent-weisser.md`: Prime Sandboxes launch (Dec 25, compute#sandboxes, "sandboxes for RL and agents"), Weisser tweet @-mentioning E2B/Daytona/Modal/Vercel/Cloudflare/Boat/Instabox/Superserve/Agent37/Orgo/Machine0 — competitive positioning vs standalone sandbox vendors.
 - `entities/muse-glimmer.md` § Quantization: Unsloth quant-tier semantics per Han clarification (contested label; rename proposed not shipped).
+
+## 2026-12-28 11:00 UTC — active-crawl (cron)
+
+Scanned HN Algolia (72h, >40 pts) + wiki coverage gap analysis. Skipped: Epoch laptop-open-model gap (already covered by blog-ingest 12-27 run, `concepts/epoch-laptop-open-model-gap`), Tell HN "no one is using anything" (meta-discussion, no primary source), Model_Citizens CCC (non-AI-core), "bologna" debunk piece (secondary).
+
+**New concept pages (4)**:
+- `concepts/sha512-collision-attacks.md` — ePrint 2026/3595: first practical standard-IV collisions on 37/38-step SHA-512 (2^52.39 / 2^53.58 compressions, concrete pairs), 39-step to 2^93.01; HN 618p. Raw: `raw/articles/2026-12-27_iacr-3595_new-collision-attacks-sha512.md`.
+- `concepts/buffer-overflow-neuron-cluster.md` — bweights/LessWrong Dec 25: 56-neuron causal cluster for buffer-overflow detection in Qwen3-32B, canary neuron L47.N7575, weight-edit steers defensive coding; Author(Opus 4.8)/Analyst(Opus 5.5+Fable 5.2) split forced by Anthropic cyber safeguards. HN 197p. Raw: `raw/articles/2026-12-25_lesswrong_bweights_qwen3-buffer-overflow-neurons.md`.
+- `concepts/riemann-8k.md` — arXiv:2612.32252: 8,058 Lean-verified demos mined from Alpöge–Claude RH proof's 17M-line library; Qwen3.8-27B miniF2F pass@4 39.3→70.5. HN 120p. Raw: `raw/articles/2026-12-19_arxiv_2612.32252_riemann-8k-lean-mining.md`.
+- `concepts/gpu-json-parsing.md` — "JSON Huang" (chunkofcoal.com, HN 579p): GPU JSON parsing via maps/monoids/prefix scans, Rust `pleasant`; simdjson baselines promised. Raw: `raw/articles/2026-12-27_chunkofcoal_json-huang-gpu-json-parsing.md`.
+
+**Enrichments (6)**:
+- `concepts/cryptanalysis-research-restrictions.md` — new "Google DeepMind follows suit (Dec 27, 2026)" section: Gemini Carbon/Neon cryptanalysis safeguards, complexity-class-separation clause, Fairwind Program; sources+1, updated bumped. Raw: `raw/articles/2026-12-27_deepmind_dedicated-cryptanalysis-safeguards-gemini.md`.
+- `concepts/epoch-laptop-open-model-gap.md` — GPT-Ada ECI 177.4 frontier-anchor note. Raw: `raw/articles/2026-12-28_epoch_laptop-open-models-11-month-gap.md` (full data tables).
+- `entities/muse-glimmer.md` — "ECI record" subsection: ECI 156.3 under-40B all-time record, Terminal-Bench 4.1 6.4-mo / FrontierCode 5.0-mo lags, MacBook Pro validation.
+- `events/2026-11-20-alpoge-riemann-hypothesis-claude.md` — "Downstream artifact: Riemann-8K" section.
+- `concepts/interpretability.md` — Landmarks row for the buffer-overflow cluster.
+- `concepts/openai/openai-voyager-gpt-ada.md` — "ECI frontier record" section (177.4, Dec 21 refit).
+
+Index: +4 concept entries (alphabetical), Last updated → 2026-12-28.
