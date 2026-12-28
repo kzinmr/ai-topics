@@ -3,7 +3,7 @@ title: Geoffrey Litt
 type: entity
 handle: "@geoffreylitt"
 created: 2026-04-10
-updated: 2026-10-29
+updated: 2026-12-28
 tags:
   - person
   - model
@@ -199,3 +199,7 @@ Geoffrey's X activity (@geoffreylitt) centers on:
 5. **Developer Tooling Philosophy** — Essays and threads on how AI should augment rather than replace existing developer workflows.
 6. **Ink & Switch Research** — Sharing prototypes, findings, and essays from the lab's research into the future of computing.
 7. **Notion & Productivity Software** — Discussing ideas around making productivity tools more flexible and user-adaptable.
+
+### Recent X Activity
+
+- **2026-12-27** — In a reply to @ciaomack, recommended an agent prompting technique for writing tasks: *"Another writing one: tell the agent to follow this video"* linking Larry McEnerney's "Writing Beyond the Academy" lecture ([YouTube](https://www.youtube.com/watch?v=aFwVf5a3pZM), University of Chicago Writing Program, 2015). Consistent with his recurring interest in teaching agents to *follow a process/example* rather than just produce output (cf. "Code like a surgeon", understanding-as-bottleneck). Third-party lecture — logged as activity only, not scraped.

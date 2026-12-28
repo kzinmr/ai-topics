@@ -4641,3 +4641,7 @@ Scanned HN Algolia (72h, >40 pts) + wiki coverage gap analysis. Skipped: Epoch l
 - `concepts/openai/openai-voyager-gpt-ada.md` — "ECI frontier record" section (177.4, Dec 21 refit).
 
 Index: +4 concept entries (alphabetical), Last updated → 2026-12-28.
+
+## 2026-12-28 — x-accounts scan
+
+- `entities/geoffrey-litt.md` — added `### Recent X Activity` entry for 2026-12-27 reply recommending an agent-follow-the-video writing technique (Larry McEnerney "Writing Beyond the Academy" lecture). Activity-log only, third-party lecture not scraped.
