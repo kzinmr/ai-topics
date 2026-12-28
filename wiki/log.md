@@ -1,3 +1,24 @@
+# Wiki Log
+
+## [2026-12-28] watchdog | wiki-health-fix log.md H1 burial fix
+
+Health-fix run (17:50 UTC). Digest-reported metrics all verified clean live:
+- index.md: 0 pipe/line-number/triple-bracket/space-prefix issues; validate_index.py exit 0 (3819 lines)
+- Ghost entries: 0 (recursive scan incl. dir-hubs); top-level orphans: 0
+- Section header counts match actual entries (996/2603/35/64/90)
+- No-frontmatter pages: 0; missing-sources top-level: 0; skeleton entities: 0
+
+### Fixed
+- wiki/log.md H1 burial: `# Wiki Log` header was at line 27 (buried by sibling preps). Restored to line 1, removed mid-file duplicate H1 (now exactly 1 occurrence). Matches log-header-burial fix-sequencing recipe (fix LAST, after sibling prep settles).
+
+### Report-only (no action)
+- Concepts header 2603 vs digest 2608: digest counts filesystem files incl. unindexed subdir/nested pages served by _index hubs — not an index gap (0 top-level orphans confirmed).
+- 3115 stale pages, 8131 unprocessed raw articles: pipeline backlog, out of auto-fix scope.
+- Repo working tree has unrelated dirty files (skills refs, stray root tmp files anom*.md/bhg.json/brave.html) from sibling jobs — not staged, left untouched.
+
+---
+
+
 ## [2026-12-28] watchdog | blog chain triage_ok_but_wiki_ingest_failed — Class 2c APPLY (3 takes + 2 refs)
 
 Watchdog run 17:35 UTC. Pipeline alert from `2026-12-28_12-00-13.md` (age 5.6h): `blog` chain `triage_ok_but_wiki_ingest_failed`. Adjudicated via the Class 2c discrimination recipe (watchdog-session-2026-11-13):
@@ -24,7 +45,6 @@ Watchdog run 17:35 UTC. Pipeline alert from `2026-12-28_12-00-13.md` (age 5.6h):
 
 ---
 
-# Wiki Log
 ## [2026-12-28] Trending topics (trending-topics agent)
 - Created 4 pages: concepts/claude-desktop-telemetry-module (Claude Desktop trojan telemetry, HN 1645pts), concepts/anthropic-lethal-authority-controversy (kill-authority employee cluster), concepts/pulling-up-the-ladder (Josh Strange essay, HN 1524pts), concepts/superintelligence-1 (72.9M reasoning model).
 - Appended sections: concepts/ai-bubble-economics (AI debt CDS record, FT/HN 51077249), concepts/compute-scaling-bottlenecks (Epoch EUV 6-9%, HN 51073598), entities/addy-osmani (trojan disclosure), entities/george-hotz (ladder convergence).
@@ -241,7 +261,6 @@ Discovery: HN Algolia `search_by_date` (last 4 days, ≥40p); all 4 confirmed FU
 **Monitored, not ingested** (report-only): Jensen Huang "Nvidia will now be a frontier AI model company" + chip rental (1227 pts, 51036170), Opus 5.6 most-condescending Elo (652, 51030873), open-source AI Washington lobbying (1653, 51027595), anacron 1-year upstream backdoor (587, 51041924), Anthropic shadow-company/Claudish (102, 51028795), Dutch Meta smart-glasses injunction (882, 51036098).
 
 
-
 ## [2026-12-25] ingest | newsletter-wiki-ingest: Superintel+ Dec 24 (GPT-Ada 3D worlds, TM rule-breaking, Altman agency, Enveda ENV-096)
 
 **Batch**: 2 newsletters (Superintel+ uid=1032 / True Positive Weekly #190), checkpoint run_id 20261225T101024Z. The newsletter-triage job died ("Response truncated due to output length limit") with no valid triage JSON, so the ingest rebuilt the triage itself (saved to cron/data/newsletter/triage_latest.json). Beehiiv v2 trackers resolved HTTP 200 with browser-UA rotation to read.getsuperintel.com (free preview, 757KB HTML); body extracted and saved to raw/articles/2026-12-24_getsuperintel_com_openai-beyond-gpt-6-3-3d-game-worlds.md.
@@ -297,8 +316,6 @@ Checkpoint `20261224T180037Z`: `total_articles: 0`, `recent_raw_articles: 233` �
 **Archive:** `scripts/archive_triage.py dreaming --keep-reference` → candidates 5, newly archived 5, dedup-skipped 0, `total_archive_urls` 3,983 → 3,988. Fresh `triage_latest.json` written for run `20261224T180037Z` (7 decisions: 2 take / 5 skip) so the downstream cycle sees the consumed state.
 
 **Gaps filled from adjacent jobs:** none missed — the watchdog's 07:00-style lost-commit recovery had already indexed 7 untracked pages from upstream jobs, and today's hot-post covered attention surfaces. No new pages created; no SCHEMA tags added. Both pre-commit hooks (index validator + tag validator, plus the language policy check) run clean — 0 CJK characters introduced.
-
-
 
 
 ## [2026-12-24] watchdog | auto-fix — log header repair, tag one-off cleanup, lost-commit page recovery
@@ -536,7 +553,6 @@ Index updated (Entities 992 to 993, Concepts 2557 to 2561). Skips (52, incl. all
 **No wiki content changes** (no new pages, no enrichments — 0 new bookmarks). Only the two dedup stores were reconciled.
 
 
-
 ## [2026-12-22] skeleton-enrich-daily | enriched 3 thin entity pages (hazy-research, vannevar-labs, traversal)
 
 - **[[entities/hazy-research]]** — full rewrite of 36-line stub into comprehensive lab page from live scrape of hazyresearch.stanford.edu + cs.stanford.edu/people/chrismre: Ré's lab mission (12+ alumni professorships, MLSys Podcast), four project lines (Snorkel→DSPy, ThunderKittens/ParallelKittens/HipKittens, Intelligence per Watt / Minions / OpenJarvis, Evo/Evo 2 with Arc Institute), 2025–26 blog catalog (Hebbian MLPs, Next-Concept Modeling, Retire the Abstractions, agentic information theory), notable-people roster (Jerry Liu, Stuart Sul, Jon Saad-Falcon, Avanika Narayan, Hermann Kumbong, Simran Arora, Omar Khattab alumnus).
@@ -576,7 +592,6 @@ Archive: 22 candidates, 20 newly archived, 2 deduped, total_archive_urls 3863 �
 - No-frontmatter scan: 0
 
 ---
-
 
 
 ## [2026-12-21] watchdog | auto-fix clean run — Queries header recount; newsletter 503 real-failure (deferred to scheduled replay)
