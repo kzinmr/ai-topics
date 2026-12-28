@@ -1,0 +1,152 @@
+{
+  "archived_at": "2026-12-28T10:26:51.940647+00:00",
+  "triage_run_id": "20261228T101249Z",
+  "source": "blog",
+  "summary_ja": "2026-12-28 blog-triage（run_id 20261228T101249Z、12 candidates + 3 unsaved）。take 3件: Armin Ronacher の年末総括 Endings and Beginnings（entities/armin-ronacher.md が Nov 28 止めで、検証ループが新ボトルネック／Blood 150万行を slop と片付けられない／エージェント消費向け言語が人間を排除/vibecoded 成果のインフレ／token millionaire 非対称という新規論点が未収録）、Anyscale の Made With ML 合流（wiki 全体で terry-tang・made-with-ml が 0 ヒット）、Anyscale の End-to-end LLM Workflows Guide（42KB・fine-tune〜serving 実践手順が concepts/ray.md に不在）。reference 2件は Simon Willison の Dec 27 link blog と技術的負債 quote-post。skip 7件＋unsaved 3件は tmux／キャリア／政治評論／随筆／動画ショート等で AI 技術価値なし。同日前半パイプライン（blog-ingest commit de38e4fe5 は raw 保存のみ、log.md に 2026-12-28 の triage/ingest エントリ 0 件）と重複なし。",
+  "decisions": [
+    {
+      "item_id": "blog-3",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Endings and Beginnings (link blog)",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-27-endings-and-beginnings--05a4a383.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 同一記事（blog-1）の Simon Willison による link blog 版。本文は Willison 自身の一言コメント（「この新しい世界から降りた人々が、正しい方向へ導くために最も必要とされる声と経験を持つ人々である」という懸念）＋ Ronacher 本文からの長め抜粋（Open Source/Free Software の勝利、LLM はオープンな情報で学習されるが先に来た企業の後ろの扉が閉められる、会話から離脱する人々を招きたい）のみ。実体コンテンツは blog-1 が持つため take にはしない。entities/simon-willison.md の Recent Notes (December 2026) は Dec 26 止まりなので、Dec 27 エントリとして1行追記する価値あり。",
+      "candidate_wiki_path": "entities/simon-willison.md",
+      "body_excerpt": "# Endings and Beginnings\nSource: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/\n27th December 2026 - Link Blog\nEndings and Beginnings\n. Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one"
+    },
+    {
+      "item_id": "blog-2",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/simonwillison.net--2026-dec-27-hn-51072289--97e87e4d.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** 825バイトの quote-post。匿名 HN ユーザーの「コーディングエージェントに強く傾注して以来、技術的負債への耐性が大きく下がった。以前は技術的負債は短期優位と後払りのトレードオフだったが、今は『あのメソッドを新クラスへ再構成し、テストとドキュメントと全使用箇所を更新して』は1プロンプトで、side quest として走らせて数分後にレビューできる」という発言を引用。wiki 側の既存 concepts/prompts-as-technical-debt.md と Willison の「cognitive debt」論とは論点が逆方向（エージェントが負債返済を安価にしたことで負債容忍度が下がった）で、concepts/prompts-as-technical-debt.md に反論的補足として追記可能。Willison 本人の論評は本文に無く、単独 take にはならない。",
+      "candidate_wiki_path": "concepts/prompts-as-technical-debt.md",
+      "body_excerpt": "# An Interview with Colin Percival\nSource: https://simonwillison.net/2026/Dec/27/hn-51072289/\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whol"
+    },
+    {
+      "item_id": "blog-4",
+      "source": "blog",
+      "source_name": "garymarcus.substack.com",
+      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+      "url": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/articles/garymarcus.substack.com--p-breaking-anthropic-has-already-fallen--b81b3376.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 902バイトの実質 tweet 埋め込みだけで、Marcus の論評本文が抽出できていない（RSS 起因の薄い raw）。内容も Anthropic の ARR $1B(2025/1) → $30B(2026/4) と $1兆バリュエーション検討という既知の事実で、entities/anthropic.md の ARR 表（2026-04-06 ARR $30B 行あり、$44B/$45B、Q3 $16.96B の contested datapoint まで）と concepts/ai-bubble-economics.md、entities/gary-marcus.md（640行、Dec 20 の 2027年予測と TAPM まで収録）が重複カバー済み。新規の固有データなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting\nSource: https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen\nAnthropic is reportedly weighing a new funding round that would value the company at nearly $1 trillion, driven by an unprecedented"
+    },
+    {
+      "item_id": "blog-5",
+      "source": "blog",
+      "source_name": "blog.jim-nielsen.com",
+      "title": "Making Things vs. Saying Things",
+      "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+      "raw_path": "blog.jim-nielsen.com--2026-making-vs-saying--fb818d9b.md",
+      "recommended_action": "skip",
+      "reason_ja": "** Sean Voisen の Now ページを引用し「making（コード）より saying（文章）の方が満たされるようになってきた。LLM は computer に望むことをさせるコードは得意だが、自分が言いたいことを言う散文は得意ではない」と書く随筆。LLM への言及はあるが新方法論・データ・ツールではなく、執筆 vs コーディングの動機づけ論。同著者の past post Writing vs. Coding の自己引用に留まる。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-6",
+      "source": "blog",
+      "source_name": "it-notes.dragas.net",
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026-12-28/i-already-had-tmux/",
+      "raw_path": "it-notes.dragas.net--2026-12-28-i-already-had-tmux--8f5e8bc8.md",
+      "recommended_action": "skip",
+      "reason_ja": "** tmux の detached session で make を走らせ、capture-pane / pane_dead / pipe-pane で結果を確認・保存する手順解説。LLM・エージェントとの関連は一切なく、純粋なシェル運用テクニック記事。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-7",
+      "source": "blog",
+      "source_name": "idiallo.com",
+      "title": "Nobody Complains About Freedom of Speech",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "raw_path": "idiallo.com--byte-size-free-speech-violation--f2bcb26a.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 政府による呼称強制（AI を SI と呼ばせる等）を言論の自由の観点から論じる政治評論。AI 技術内容ゼロで、wiki の AI 安全・規制ページ群（concepts/ai-regulation-2026.md 等）の射程外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-8",
+      "source": "blog",
+      "source_name": "susam.net",
+      "title": "Feed Club - Susam Pal",
+      "url": "https://susam.net/fc.html",
+      "raw_path": "susam.net--fc-html--42716bcf.md",
+      "recommended_action": "skip",
+      "reason_ja": "** フィード専用ポスト（Feed Club）のルール説明ページで、Dave Rupert の RSS Club  ideas の Atom 版。技術的に恒常的な資産価値はなく AI とも無関係。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-9",
+      "source": "blog",
+      "source_name": "shkspr.mobi",
+      "title": "“Goodbye, World!” A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "raw_path": "shkspr.mobi--blog-2026-12-goodbye-world-a-funeral-for-coding--a92a4fc6.md",
+      "recommended_action": "skip",
+      "reason_ja": "** AI を背景動機にした「コーディングの葬儀」という参加型パフォーマンス（FuneralForCoding.com）の追体験記。本文は儀式の文学的描写で、手法・データ・ツールは含まない。結論も「coding は死なない、funerals は生きている者のため」という随筆的まとめ。AI 言及は動機づけのみで wiki ページを作れる具体的内容がない。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-10",
+      "source": "blog",
+      "source_name": "dfarq.homeip.net",
+      "title": "Should I take a pay cut for a new job?",
+      "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/",
+      "raw_path": "dfarq.homeip.net--should-i-take-a-pay-cut-for-a-new-job--192f873f.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 職歴上の給与ダウンテイク経験談（敵対的職場回避・WFH 計算・従業員モニタリング）。キャリア advice で AI 内容は皆無。past run でも dfarq は non-AI batch-skip 対象。",
+      "candidate_wiki_path": null,
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "blog-u1",
+      "source": "blog",
+      "source_name": "simonwillison.net",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles（RSS 検出・本文抽出不可）。タイトルから Git リポジトリ公開の static site generator 手順と推測されるが、BODY-READING MANDATE を満たす本文が取得できていないため take 不可。simon-willison ページの追記候補として記録のみ。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可）"
+    },
+    {
+      "item_id": "blog-u2",
+      "source": "blog",
+      "source_name": "AI Engineer",
+      "title": "Who Reviews Hundreds of Pull Requests a Day?",
+      "url": "https://www.youtube.com/shorts/EBOcP1_LBjQ",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles（AI Engineer YouTube Shorts）。文字起こしなき動画ショートは take 対象外。テーマ（大量 PR のレビュー）は concepts/code-review-agent-scaling 系で飽和済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可）"
+    },
+    {
+      "item_id": "blog-u3",
+      "source": "blog",
+      "source_name": "AI Engineer",
+      "title": "One Bash Tool Can Replace a Stack of Agent Tools",
+      "url": "https://www.youtube.com/shorts/jz0tnXM9a0I",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* unsaved_articles（AI Engineer YouTube Shorts）。タイトルに仕組み（bash 1本でエージェントツール群を代替）が示されるが動画のみに依存するため take 不可。エージェントツール設計テーマは concepts/agent-tool-design 系で既存。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（unsaved_articles — 抽出不可）"
+    }
+  ]
+}
