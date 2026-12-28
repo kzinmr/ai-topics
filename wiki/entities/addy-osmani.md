@@ -2,7 +2,7 @@
 title: Addy Osmani
 type: entity
 created: 2026-04-10
-updated: 2026-12-11
+updated: 2026-12-28
 source: "x-account"
 tags:
   - person
@@ -261,6 +261,14 @@ This framing positions Osmani in the "human outer loop" camp, alongside Geoffrey
 - Extensive contributions to **Chrome DevTools** and web performance tooling
 - Author of **Learning JavaScript Design Patterns** (O'Reilly)
 - Contributor to numerous open-source web development tools
+
+- **28 Dec — Claude Desktop trojan telemetry confirmation**: Osmani's public confirmation that an
+  Anthropic engineer admitted shipping an **obfuscated anti-distillation telemetry module inside
+  Claude Desktop** ("did not get turned on") became HN's #1 story of the day (item 51080837,
+  1,645 pts / 458 comments) ([HN](https://news.ycombinator.com/item?id=51080837)). Osmani's
+  framing — treating the admission as newsworthy vendor-behavior disclosure rather than a product
+  story — is consistent with his lights-on-human-judgment stance in the "Do you need a software
+  factory?" essay above. Full analysis: [[concepts/claude-desktop-telemetry-module]].
 
 ## Related
 

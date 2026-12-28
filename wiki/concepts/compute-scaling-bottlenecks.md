@@ -3,7 +3,7 @@ title: "Compute Scaling Bottlenecks"
 tags: [ai-agents, rag, concept]
 sources: []
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-28
 type: concept
 ---
 
@@ -99,6 +99,22 @@ The compute bottleneck has profound economic consequences:
 5. **Bubble risk:** [[concepts/ai-bubble-economics]] — if revenue from AI applications cannot justify infrastructure costs at bottleneck-limited supply levels
 
 ---
+
+Epoch AI's 22 Dec 2026 data insight estimates **Nvidia's AI chips consumed 6-9% of global EUV
+lithography capacity in 2026, up from ~1% in 2023**
+([epoch.ai](https://epoch.ai/data-insights/nvidia-euv-capacity-share); HN 51073598, 412 pts; raw:
+`raw/articles/2026-12-28_epoch_nvidia-euv-capacity-share.md`).
+
+- **Exposures**: ~0.7M EUV wafer-exposures in 2023 -> 7.4M in 2025 -> an estimated **12.6M in 2026**
+  (10.8-14.7M range). Per-chip: 0.33 exposures/H100, 1.41/B200 (pre-yield), 2.64/Rubin.
+- **HBM is the growth driver**: ~60% of the increase comes from high-bandwidth memory, which is
+  increasingly printed with EUV itself (2026 Q4: 3.28% logic + 4.57% HBM of world capacity).
+- **Ratio dynamics**: Nvidia EUV demand grew 1.7x in 2026 vs ~1.25x growth in world EUV capacity —
+  the share keeps rising even as Nvidia's growth decelerates (from 4x in 2024). Forecast reaches
+  ~8-11.6% by 2027 Q2 on Nvidia's FY2028 guidance (75% compute-revenue growth, Rubin 50-82% of units).
+- This converts this page's qualitative "EUV is the binding constraint" section into a measured
+  concentration statistic: a single vendor's accelerators now claim about a tenth of humanity's
+  most scarce fabrication resource.
 
 ## Related Concepts
 

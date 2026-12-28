@@ -1,4 +1,9 @@
 # Wiki Log
+## [2026-12-28] Trending topics (trending-topics agent)
+- Created 4 pages: concepts/claude-desktop-telemetry-module (Claude Desktop trojan telemetry, HN 1645pts), concepts/anthropic-lethal-authority-controversy (kill-authority employee cluster), concepts/pulling-up-the-ladder (Josh Strange essay, HN 1524pts), concepts/superintelligence-1 (72.9M reasoning model).
+- Appended sections: concepts/ai-bubble-economics (AI debt CDS record, FT/HN 51077249), concepts/compute-scaling-bottlenecks (Epoch EUV 6-9%, HN 51073598), entities/addy-osmani (trojan disclosure), entities/george-hotz (ladder convergence).
+- Raw saved: 6 files (joshstrange ladder, FT debt-insurance HN reconstruction, epoch EUV, superintelligence-1 README, trojan HN thread, kill-authority HN thread). SCHEMA minted: euv-lithography, lethal-autonomy.
+
 
 _Log of all wiki changes. Newest entries at top._
 

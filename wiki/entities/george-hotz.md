@@ -6,7 +6,7 @@ aliases:
   - geohot
   - tomcr00se
 created: 2026-04-25
-updated: 2026-12-21
+updated: 2026-12-28
 tags:
   - entity
   - person
@@ -485,6 +485,13 @@ Coda to the November "singularity is nearer" arc (First Strike → My Empire of 
 Reads as applied [[concepts/moloch-multipolar-trap]]: plural power centres held in place not by goodwill but by mutual usefulness. Raw: `raw/articles/geohot.github.io--blog-jekyll-update-2026-12-15-technofeudalism-html--b7df979b.md`
 
 ---
+
+- Hotz's December 20 "Anthropic doom propaganda / pulling up the ladder" framing (above) was
+  independently amplified by **Josh Strange's essay "Pulling up the ladder, locking down the
+  future"** (27 Dec 2026, HN 51074546, 1,524 pts / 632 comments), which reaches the same
+  access-control reading of frontier-lab safety rhetoric from a policy rather than
+  open-source-absolutist position. The shared "ladder" metaphor marks the critique's move from
+  geohot-ism to mainstream HN consensus. See [[concepts/pulling-up-the-ladder]].
 
 ## Related People
 

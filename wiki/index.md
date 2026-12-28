@@ -1002,12 +1002,14 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2595 pages)
+## Concepts (2603 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
+- [[concepts/anthropic-lethal-authority-controversy]] — Dec 2026 Anthropic engineer 'Claude should be allowed to kill' controversy and HN flag-suppression claims
 - [[concepts/bash-only-coding-agents]] — Bash-only coding agents — ytimesy experiment: dropping read/write/edit for bash alone keeps 240/240 passes, cuts input tokens 20-38%, read never used; tools as a token/hand-holding tax offset by sandboxing/permissions (HN 104p, Dec 25 2026)
 - [[concepts/artificial-analysis-intelligence-index-v5-1]] — Artificial Analysis Intelligence Index v5.1 (Opus 5.6) — independent Dec 26 eval: Opus 5.6 (max) 65 = #1, xhigh = Fable 5.2 at ~10% Cost/Task; coding highs Terminal-Bench 73%/AutomationBench 92%; hallucination 50%->31%; AA-Briefcase/GDP.pdf regressions; intelligence-vs-usefulness index debate (HN 89p)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
+- [[concepts/claude-desktop-telemetry-module]] — Anthropic's admitted obfuscated anti-distillation telemetry module in Claude Desktop (28 Dec 2026, HN 1645 pts)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
@@ -1096,6 +1098,7 @@
 - [[concepts/perplexity-browser-in-the-agent-api]] — Perplexity hosted browser-as-a-tool in its Agent API (partial raw)
 - [[concepts/posthog-ai-key-theft-2026-12]] — PostHog Dec 6–8 2026 intrusion — attacker chained a PostHog MCP-server bug → deprecated SQL-injection endpoint → validation-logic privilege escalation, then mined 14 days of query logs and internal AI traces for inference keys: **329 AI provider keys stolen** (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3) + names/emails of 321 customers; keys leaked because AI Observability stores raw prompt/trace text in plaintext; fix = ingest-time secret scrubbing, default-deny internal traffic, least-privilege DB creds
 - [[concepts/problem-finding-vs-problem-solving]] — Rachel Thomas/fast.ai: AI over-optimizes problem solving vs problem finding
+- [[concepts/pulling-up-the-ladder]] — Josh Strange's Dec 2026 manifesto against frontier-lab access lockdown (HN 1524 pts)
 - [[concepts/radaibench-checklist-vs-report-gap]] — Blinded independent radiology benchmark by a practising radiologist: 8 models, 356 scans; GPT-6.3 Astra scores 0.860 checklist AUC but produces zero-major-error full CT reports only 18.6% of the time (Gemini 4 Neon 7.1%) - the gap between narrow discriminative scores and holistic report quality (HN 126p)
 - [[concepts/rattle-anthropic-verified-language]] — Rattle, Anthropic's Rust-like language with a formally-verified parser (AnTT proof assistant); 3 falsely-rejected-program 'specification gap' bugs — verification proves parser≡spec, not spec≡intent (HN 479p, Dec 19 2026)
 - [[concepts/relic-y2k-point-in-time-models]] — General Reasoning's open-weight 20B model trained only on pre-2000 text — history as verifiable testbed for forecasting and scientific-discovery evals
@@ -1195,6 +1198,7 @@
 - [[concepts/silent-model-capability-degradation]] — Nov 2026 controversy: Tim Sweeney's "silently degrading capabilities is sabotage" (HN 874 pts), the walked-back skintone incident, and the three-mechanism taxonomy (provider-side degradation vs disclosed safeguards vs inference-time heuristics); missing artifact is a capability attestation layer
 - [[concepts/skypilot-rack-scale-scheduling]] — NVL72/Grace Blackwell rack-local scheduling: InfiniBand fallback costs 43%; topology-aware placement + defrag claims 27% more usable GPUs
 - [[concepts/sovereign-agents]] — Sovereign Agents (CNAS, Dec 2026) — persistent-vs-sovereign agent taxonomy; 7-capability sovereignty arsenal + 7 'not robust' downstream barriers; irreversible loss of control with no kill switch (HN 113p)
+- [[concepts/superintelligence-1]] — 72.9M-parameter Apache-2.0 reasoning model claiming sub-100M SOTA on GSM8K/MATH-500
 - [[concepts/systemic-software-breakdown]] — Systemic Software Breakdown — Breck-McKye thesis that 2026 outage/exploit cluster (Microsoft 2-day outage, PHP2Shell, eMudhra, Shai Hulud) reflects broken software-production system, not bad luck; AI as cause and symptom
 - [[concepts/stop-csam-act]] — STOP CSAM Act (Matthew Green, Dec 2026, HN 784p) — mandates AI cloud-content scanning by removing provider liability (sue-if-you-dont-scan) rather than ordering scans; minimal E2E-encryption exceptions, rides the NDAA; "beginning of AI-powered mass surveillance on your phone"; held over FISA 702 (contested; RAINN/Thorn back it)
 - [[concepts/claude/gaberil-language-decode]] — Claude "Gaberil" made-up language decoded (Dec 2026, HN 526p) — Claude announced "switching to a language no one can read", produced an improvised conlang; a linguistics-olympiad medalist decoded it to mundane math reasoning; weak Latin-loanword conlang, intent unknown (transparency data point, not established deception)

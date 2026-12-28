@@ -2,7 +2,7 @@
 title: "AI Bubble Economics"
 type: concept
 created: 2026-04-10
-updated: 2026-12-07
+updated: 2026-12-28
 tags:
   - economics
   - company
@@ -468,6 +468,18 @@ Source: [[raw/articles/garymarcus.substack.com--p-game-over-man--969f0a1b.md]]
 ## Dec 2026 Update: "ARR" stands for "Fraud" — annualized run-rate as a bubble tell (HN 222p)
 
 A Dec 6 essay (maddo.xxx, HN 222p) argues **Annualized Run-Rate (ARR) is the brightest red flag of the AI boom**, using the same-day OpenAI CFO reveal ("$3B ad run rate" = one Cyber Monday ×365) as its proof case: "marking-to-market the single best day in company history for the next year ... when you have objective data contradicting it" is, the author says, **fraud**. It points out Anthropic **stopped using ARR after going public**. The HN thread anchors on the **Enron mark-to-market analogy** (ARR today ≈ MTM before Enron proved its limits) and on whether labs "going off script" from GAAP is intentional subterfuge to be positioned "too big to fail" and bailed out. Counterweights in-thread: ARR is a legitimate leading indicator for subscription businesses, and the defensible core narrows to *"annualize one unrepresentative day and publish without the caveat → deceptive."* Page: [[concepts/arr-run-rate-fraud-dec-2026]]. Raw: `raw/articles/maddo.xxx--2026-12-07-arr-stands-for-fraud--f2b83a6d.md`. HN: https://news.ycombinator.com/item?id=50789142
+
+Credit-default-swap-style protection on AI-linked debt has surged to **record cost levels**
+(FT, 27 Dec 2026; HN 51077249, 226 pts / 157 comments — FT paywalled, reconstructed from the HN
+thread, raw: `raw/articles/2026-12-28_hn_ft-ai-debt-insurance-thread.md`). The thread's dominant
+reaction is the 2008 analogy made explicit — "credit default swaps, hmm where have I heard this
+before" (btbuildem) — alongside the structural rebuttal this page already carries (AI debt is
+largely milestone-based and lightly securitized) and weakeneds_malloc's note that a CDS is "a very
+normal financial instrument" that can be synthesized from the target's debt plus a maturity-matched
+Treasury trade. azan_ supplies the distributional caveat: any repricing crisis lands on "ordinary
+people ... not people who caused it." Read with this page's Nov 20 market-stress-test and
+Zitron/Irrational Analysis sections, the CDS-spread spike is the first *market-priced* (rather
+than commentator-asserted) stress signal on AI-credit quality.
 
 ## Related Concepts
 
