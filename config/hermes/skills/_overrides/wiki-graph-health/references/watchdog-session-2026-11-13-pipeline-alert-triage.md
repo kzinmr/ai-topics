@@ -89,6 +89,8 @@ Session 2026-12-08. The blog analogue of Class 2/2b, with a twist that makes it 
 
 **Title-collision trap hit this run**: two DIFFERENT "Born Against" essays (Fernando Borretti vs Michael Fogus) — a title grep matched the wrong page and nearly produced a false "already covered" verdict. Disambiguate by raw-file hash suffix or URL domain, not title alone; add a NOTE cross-link when titles collide.
 
+**Class 2c variant (2026-12-28 re-run of this class)**: blog-wiki-ingest `last_error` was `RuntimeError: Response truncated due to output length limit` (NOT a 503) — likely the agent echoing a 42KB raw (anyscale end-to-end LLM workflows guide) into context. The APPLY decision path is identical (fresh triage_latest.json, no recovery markers, 0 coverage by hash-suffix grep → watchdog applies takes). Report-only for the failure mode itself: flag to the human that a max-raw-size guard / chunked ingest in the job prompt would prevent recurrence; do NOT edit job config watchdog-side.
+
 **Transient grep false negatives**: immediately after `patch` succeeded, a follow-up `grep -c` on the same file returned 0 for the just-written string (a sibling subagent was writing the same file — the patch tool's `_warning` names it). Re-run the grep a few seconds later; if the content appears, the edit landed. Don't re-apply on the first zero — you'd duplicate.
 
 **503 fallback still not engaging (re-confirmed)**: a second same-day 503 (newsletter-triage 10:10 + blog-triage 10:20) with the error text promising external-provider fallback that never fires. Two classes of evidence now; keep flagging to the human as NEEDS-HUMAN (provider health or explicit model/provider on the jobs) rather than fixing watchdog-side.
