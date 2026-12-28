@@ -1,5 +1,31 @@
 # Wiki Log
 
+
+## [2026-12-28] dreaming group | Pattern E absence-list triage — Takes=0, 5 references carried, 20 skips (25 decisions archived)
+
+Dreaming group run 18:10 UTC. Checkpoint `20261228T180038Z`: total_articles=0 (RSS/newsletter empty), recent_raw_articles=184 → Pattern E filesystem scan via `check_archive_index_absence.py` (20 never-archived recent raws, umbrella index 4,070 URLs).
+
+### Duplicate check / same-day saturation
+- Prior triage `20261227T180003Z` (9 decisions) was consumed by yesterday's dreaming wiki-ingest log entry; its 5 references verified as **pending** (all 5 target pages exist; bodies still lack article-specific content) → carried forward for downstream dreaming-wiki-ingest.
+- Watchdog Class 2c commit `6bba93bf9` (17:43 UTC) already applied the day's blog batch: anyscale ×2 → `entities/anyscale.md` L126 (Made With ML joins Anyscale, Terry Tang) + `concepts/ray.md` L105 (End-to-end LLM Workflows on Ray); lucumr "Endings and Beginnings" → `entities/armin-ronacher.md` Dec-27 year-end reversal section (Blood 1.5M lines, verification-loop bottleneck). All re-verified in page bodies → skip, no re-enrichment.
+- MaskRay "LLVM and Dune" — already skip-decided in prior triage; Simon Willison Sholto Douglas quote-post — quote-post, theme covered.
+
+### Skips (20)
+- **Glean JP marketing ×5** (12-28 06:00 sitemap batch): nav-chrome-dominant JP marketing/SEO guides (webhooks explainer, support prompting, CS integrations, NGP Engineering launch, context-data-platform). Context-graph theme already in `entities/glean.md` L192 + `concepts/context-graph` → batch skip.
+- **Non-AI ×9**: dfarq ×3 (retro computing), johndcook ×3 (math diversions), construction-physics year-top roundup, dragas tmux note, daring fireball textism link-post.
+- **Already-covered ×3**: anyscale ×2 + lucumr ×1 (watchdog-applied, above).
+- **Prior-triage carry ×1**: MaskRay LLVM/Dune.
+
+### References carried forward (5, pending downstream apply)
+- `entities/seangoedecke-com.md` — Dec-26 manager-hiring essay (author entity last dated section Dec 3 → genuine gap)
+- `entities/andrew-nesbitt.md` — This Week in Package Management Dec-26 digest
+- `entities/modal-labs.md` — customer case studies ×4 (Runway Characters, Physical Intelligence, ...)
+- `entities/michael-stapelberg.md` — vibe-coded Go WiFi supplicant
+- `entities/ian-nuttall.md` — Shopify MCP for SEO + Search Console
+
+### Archive
+`archive_triage.py dreaming --keep-reference`: 25 candidates, 3 dedup-skipped (carry-forward reference URLs already indexed), `total_archive_urls` 4070 → 4086. Takes=0 → downstream dreaming-wiki-ingest applies the 5 carried references.
+
 ## [2026-12-28] watchdog | wiki-health-fix log.md H1 burial fix
 
 Health-fix run (17:50 UTC). Digest-reported metrics all verified clean live:
