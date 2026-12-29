@@ -1,7 +1,7 @@
 ---
 title: "Legacy Behavioral Parity"
 created: 2026-10-13
-updated: 2026-10-14
+updated: 2026-12-29
 type: concept
 tags: [concept, software-engineering, testing, verification, regression, reliability, business-process]
 sources:
@@ -11,6 +11,7 @@ sources:
   - https://learn.chatgpt.com/use-cases/code-migrations
   - https://aws.amazon.com/blogs/migration-and-modernization/from-mainframes-to-microservices-specification-driven-mainframe-modernization-with-ai-agents/
   - raw/articles/2026-09-27_arxiv_2609.30217_instrumental-monitor-evasion.md
+  - raw/articles/developers.openai.com--cookbook-examples-codex-reporting-parity-readme--69565c70.md
 ---
 
 # Legacy Behavioral Parity
@@ -118,6 +119,17 @@ The intentional mismatches confirm that this small comparator notices the tested
 6. Verify state/effects and the retirement objective as well as outputs. Repeat required failure and recovery cases before cutover.
 
 **Check your understanding:** Both programs return 49 but the candidate writes the result to account B. Is there parity? No. The retained obligation includes identity and state, not only a numeric result.
+
+## Codex reporting-parity walkthrough (COBOL migration)
+
+OpenAI's Cookbook [Modernizing your Codebase with Codex](https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme/) instantiates this page's parity thesis as a guided Codex walkthrough. It opens on the canonical near-miss failure: *"A reporting job has been rewritten. It runs successfully, the grand total looks plausible, and individual accounts are off by a cent. How do you find the rule that changed?"* — the grand total reconciling while per-line values drift is exactly why a single aggregate check is insufficient and the [[#Follow a difference to a decision|rule-level trace]] above is required.
+
+Two operational details from the guide not covered elsewhere on this page:
+
+- **Reviewed-snapshot baseline.** When you *cannot run the legacy implementation locally* (no mainframe, DB, or production), start from a reviewed snapshot of its output and keep that reference **separate** from the new implementation — rather than treating the rewrite's own output as ground truth. This is the page's "not demonstrated unless the legacy is runnable" rule made concrete: the snapshot is a reviewed artifact, not a re-run.
+- **Portable procedure.** The same parity method used to diagnose the one-cent reporting discrepancy is reused verbatim to *plan a migration in a COBOL repository*, and the executable example runs on synthetic data — a fixed 5-row input plus a 4-account frozen reference — so it executes with no mainframe/database/production dependency.
+
+The guide is a worked application of the differential-run + golden-fixture pattern already described here (see [[concepts/specification-by-example]], [[concepts/property-based-testing]]); it adds procedure detail, not a new parity concept.
 
 ## Related
 

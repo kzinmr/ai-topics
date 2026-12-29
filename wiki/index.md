@@ -2965,6 +2965,7 @@
 - [[concepts/openai/responses-api]] — OpenAI Responses API
 - [[concepts/openai/symphony]] — OpenAI Symphony
 - [[concepts/openai/tanstack-supply-chain-2026]] — OpenAI TanStack npm Supply Chain Attack Response (May 2026)
+- [[concepts/openai/usage-and-costs-admin-api]] — OpenAI Usage & Costs Admin API — two-endpoint model (usage=activity vs costs=charges/credits incl. non-completions), separate cursors + read-all-pages-before-reporting, Decimal money parsing, synthetic no-key fixture, org Admin key handling
 - [[concepts/openai/webrtc-audio-session]] — OpenAI WebRTC Audio Session with Document Context
 - [[concepts/openai/whisper-asr]] — Whisper ASR (redirect → speech/whisper)
 - [[concepts/openai/workspace-agents]] — OpenAI Workspace Agents

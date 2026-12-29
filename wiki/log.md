@@ -1,6 +1,17 @@
 # Wiki Log
 
 
+## [2026-12-29] blog-wiki-ingest | OpenAI Cookbook cluster — usage/costs Admin API + gpt-oss multilingual SFT
+
+Blog-wiki-ingest 10:4x UTC. Checkpoint `20261229T100028Z` (13 candidates + 7 unsaved). Pre-run script reported `ok:false` (markdown-wrapper JSON parse failure); recovered by reading `cron/data/blog_ingest/triage_latest.json` directly (fresh, run_id matches latest.json). Morning commit `f520cb511` was raws-only (25 raws + 5 page touches) — tooks not yet applied.
+
+Decisions executed after independent coverage verification:
+- **TAKE (new)** `concepts/openai/usage-and-costs-admin-api.md` — greenfield: `completions_usage_api` / "usage and costs" grep 0 hits across wiki; `concepts/openai/` had agents-api/decisions-api/realtime-api but no billing/usage page. Documents the two-endpoint model (usage=activity vs costs=charges+credits incl. non-completions), separate per-endpoint cursors, read-all-pages-before-reporting validation, Decimal money parsing, no-key synthetic fixture (2 models + 1 credit, $0.355 total), org Admin key handling.
+- **TAKE (enrich)** `entities/gpt-oss.md` — L68 was a 1-line stub (sources-registered-but-not-captured false-positive coverage). Added "Multilingual reasoning SFT (gpt-oss-20b)" subsection: reasoning-language-vs-question-language failure mode, `reasoning language:` system instruction, Harmony channels, TRL/LoRA (r=8, alpha=16) targeting MoE expert params 7/15/23, MXFP4 dequant, plan->pilot->train->evaluate workflow (Beeching/Gallouedec/Tunstall).
+- **REFERENCE** `concepts/legacy-behavioral-parity.md` — Codex reporting-parity/COBOL migration guide: page already held the parity thesis; added dated subsection with the reviewed-snapshot baseline (no-runnable-legacy fallback) + portable-procedure detail. Frontmatter updated + raw source added.
+
+17 skips + 7 unsaved already archived by triage (commit `f776fd5f7`). Index updated (alphabetical, concepts/openai section). Tags all pre-existing in SCHEMA taxonomy.
+
 ## [2026-12-28] dreaming group | Pattern E absence-list triage — Takes=0, 5 references carried, 20 skips (25 decisions archived)
 
 Dreaming group run 18:10 UTC. Checkpoint `20261228T180038Z`: total_articles=0 (RSS/newsletter empty), recent_raw_articles=184 → Pattern E filesystem scan via `check_archive_index_absence.py` (20 never-archived recent raws, umbrella index 4,070 URLs).
