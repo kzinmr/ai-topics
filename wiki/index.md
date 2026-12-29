@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-29
 
-## Entities (996 pages)
+## Entities (998 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -441,6 +441,7 @@
 - [[entities/ivan-burazin]] — Ivan Burazin
 - [[entities/ivan-leo]] — Ivan Leo (@ivanleomk) — Google DeepMind DevRel (SF, since Mar 2026); ex-Manus founding engineer ($75M→$100M ARR); builds agents from scratch series, instructor/Kura contributor
 - [[entities/jack-clark]] — Jack Clark; Import AI 477 "Inside the Event Horizon" IMF Bangkok speech (Oct 17, 2026): "the Singularity has already begun," Anthropic researchers produce ~10× the code vs the lab's first four years, coding→science→robotics diffusion, AI-designed drugs/viruses, autonomous lab equipment (Oct 2026)
+- [[entities/jacob-andreou]] — Jacob Andreou — Microsoft EVP of Copilot; How I AI (Dec 2026): Work IQ "work chart", earn-the-right-to-innovate evals-first recovery, Copilot Code cloud tenancy for non-developers
 - [[entities/jacob-xiaochen-li]] — Jacob Xiaochen Li — MIT CSAIL researcher; Machine Studying framework, StudyBench benchmark
 - [[entities/jakub-pachocki]] — Jakub Pachocki — OpenAI Chief Scientist; IMO medalist; author of "An Alien Mind" (6 Sep 2026) framing GPT-6 Astra as alien superintelligence rather than AGI
 - [[entities/jarred-sumner]] — Jarred Sumner
@@ -533,6 +534,7 @@
 - [[entities/lm-studio]] — LM Studio — Local LLM desktop app + Bionic agent for open models (Element Labs)
 - [[entities/lmsys-org]] — LMSYS Org
 - [[entities/lora-fine-tuning]] — LoRA (Low-Rank Adaptation) — efficient fine-tuning method for LLMs, and the Doc-to-LoRA / Text-to-LoRA paradigm from ...
+- [[entities/loom]] — Loom — screen-recording co.; 3-person Codex+Cursor rebuild of 8-year-old Electron Mac app in 6 weeks (How I AI, Dec 2026); Record for Agents, debug-panel prompting, PR-merge agent workflows
 - [[entities/lovable]] — Lovable — Swedish vibe-coding startup; $200M Series A ($100M ARR fastest, Jul 2025) -> $400M Series B @ $6.6B (Feb 2026) -> $400M @ $13.3B (Aug 2026); Lovable 2.0 + Lovable Agents (Sep 2026)
 - [[entities/lucas-atkins]] — Lucas Atkins
 - [[entities/lucebox]] — Lucebox

@@ -1,0 +1,116 @@
+{
+  "archived_at": "2026-12-29T11:10:10.567205+00:00",
+  "triage_run_id": "20261229T101045Z",
+  "source": "newsletter",
+  "summary_ja": "2026-12-28受信の2通（Lenny's How I AI / beehiiv Claude spyware）を再トリアージ。How I AIは本文をcurl抽出（HTTP200）し、Jacob Andreou（Microsoft Copilot EVP）のWork IQ・企業evals論とLoomの3人AIネイティブ・リビルド（Zach Waugh/Rick Messer）の2本をtake（既存カバレッジゼロ）。beehiiv uid=1038は全tracking URLが403期限切れ＋IMAP再取得不能のため件名レベルskip（事件はconcepts/claude-desktop-telemetry-module.mdで既cover）。take 2、skip 31。",
+  "decisions": [
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-1",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 1",
+      "url": "https://substack.com/redirect/2/eyJlIj...1s84?",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-2",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 2",
+      "url": "https://substack.com/redirect/2/eyJlIj...a2To?&gift=true",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-5",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 5",
+      "url": "submitLike",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-6",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 6",
+      "url": "comments",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-7",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 7",
+      "url": "share",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-8",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 8",
+      "url": "restack-comment",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228160103.3.9bf462a30a5b2d59@mg-d1.substack.com>-9",
+      "source": "newsletter",
+      "source_name": "How I AI (Lenny's Podcast Network)",
+      "title": "Link 9",
+      "url": "read-in-app",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-how-i-ai-inside-microsoft-s-bet-on-ai-coworkers-loom-s-ai-playbook.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Substack UI/トラッキングリンク（OAuthリダイレクト、著者プロフィール、いいね/共有/コメントボタン、read-in-app誘導）。本文から curated content は抽出済みで、これらに固有コンテンツなし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook\n**Collected:** 2026-12-29T10:10:41.688478+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cubGVubnlzbmV3c2xldHRlci5jb20vc3V"
+    },
+    {
+      "item_id": "<20261228.193223.c09a7d10@mta13>-1",
+      "source": "newsletter",
+      "source_name": "Claude secretly checked some users' computers. A security expert calls it spyware (beehiiv uid=1038)",
+      "title": "Link 1 (main article)",
+      "url": "https://link.mail.beehiiv.com/v2/c/4e794689...f2782ef48b16c55f",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-claude-secretly-checked-some-users-computers-a-security-expert-calls-it-spyware.md",
+      "recommended_action": "skip",
+      "reason_ja": "** 全20本のbeehiiv tracking URLがHTTP 403（期限切れトークン、2026-12-28送信分、No redirect chain）。IMAP再取得も不可（INBOX/Processed/lucy-*いずれにも該当Message-IDなし）。件名レベル評価：Claude Desktopのtrojan telemetry事件（Addy Osmani暴露、HN 1645pts）へのセキュリティ専門家による『spyware』批判と推定されるが、concepts/claude-desktop-telemetry-module.md（2026-12-28作成、community reaction/regulatory framing/analysisセクション付き）が既に同事件を詳細カバー済み。本文到達不能のため新規主張は検証不可。degraded pathの原則に従いtake禁止・skip。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** Claude secretly checked some users' computers. A security expert calls it\tspyware\n**Collected:** 2026-12-29T10:10:43.428351+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/4e7946897a948904eabcdedc8572475ce08f1b99ba5"
+    },
+    {
+      "item_id": "<20261228.193223.c09a7d10@mta13>-batch-2-20",
+      "source": "newsletter",
+      "source_name": "Claude secretly checked some users' computers. A security expert calls it spyware (beehiiv uid=1038)",
+      "title": "Links 2-20 (batch skip)",
+      "url": "https://link.mail.beehiiv.com/v2/c/*",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-28-claude-secretly-checked-some-users-computers-a-security-expert-calls-it-spyware.md",
+      "recommended_action": "skip",
+      "reason_ja": "* Links 2-20は同一beehiivメール内の共有/いいね/リファラル/プロフィール系tracking URLが主（Superintel系で確認済みの約30%重複パターン）。サンプルしたL1-L3すべてが403でトークン期限切れウィンドウを共有しており、個別解決は不能。件名から推定されるトピック（Claude telemetry = spyware批判）は concepts/claude-desktop-telemetry-module.md と entities/anthropic の同週trust clusterでカバー済み。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2026-12-28\n**Subject:** Claude secretly checked some users' computers. A security expert calls it\tspyware\n**Collected:** 2026-12-29T10:10:43.428351+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/4e7946897a948904eabcdedc8572475ce08f1b99ba5"
+    }
+  ]
+}

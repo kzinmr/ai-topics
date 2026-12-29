@@ -1,6 +1,18 @@
 # Wiki Log
 
 
+## [2026-12-29] ingest | newsletter-wiki-ingest 20261229T101045Z — How I AI Microsoft/Loom rebuild (rebuilt triage after 503 crash)
+
+Pre-run reported `ok:false` (JSON parse failure on newsletter-triage output). Confirmed CRASH not false alarm: triage output file is a prompt echo ending `RuntimeError: HTTP 503: Local LLM server is busy` with no `recommended_action`, and `triage_latest.json` was stale (run_id 20261227T101057Z vs checkpoint 20261229T101045Z). Ingest rebuilt the triage itself (2 takes, 21 skips) per the 2026-12-10 503-rebuild recipe.
+
+- Batch: 2 newsletters, Dec 28 send. (1) Lenny's How I AI (pub 10845, uid=1037) — body resolved via `open.substack.com` redirect stub to canonical `lennysnewsletter.com` (curl + `<article>/<p>` extraction, 219KB HTTP 200). (2) beehiiv uid=1038 "Claude secretly checked some users' computers. A security expert calls it spyware" — ALL 20 `link.mail.beehiiv.com/v2/c/` links return HTTP 403 with no redirect chain (expired tracking-token window); IMAP read-only re-fetch impossible (Message-ID absent from INBOX/Processed/lucy-newsletters; full folder scan timed out). Degraded subject-level skip: the event is the Claude Desktop trojan-telemetry disclosure already covered in depth by `concepts/claude-desktop-telemetry-module.md` (created 2026-12-28) + the Dec Anthropic trust cluster — no new verifiable claims reachable, so no take forced.
+- NEW `entities/jacob-andreou.md` — Microsoft EVP of Copilot; How I AI Dec 28: Work IQ maps the "work chart" not the org chart; "earn the right to innovate" (evals/quality/function-level workflows before new form factors); Copilot Code runs in the cloud inside the secure tenant so non-developers can build; OpenClaw home-camera anecdote vs workplace-autonomy skepticism; agent personality/Clippy-nod design.
+- NEW `entities/loom.md` — 3-person (Zach Waugh, Rick Messer + PM) Codex+Cursor rebuild of the 8-year-old Electron Mac app in 6 weeks (first build ~6 days); debug-panel-first ("secret third thing" between prototype and production), screenshot-of-dials prompting, Figma-as-spec (macOS 26 design system), designers/PMs opening PRs, Codex-handled merge conflicts (none manual in a year), Datadog/Sentry runbooks as reusable agent skills, Record for Agents.
+- Raw saved: `raw/articles/2026-12-28_lennys-how-i-ai-microsoft-copilot-loom.md` (full body, both episodes).
+- Archive: skip+reference items archived via `archive_triage.py newsletter --keep-reference`.
+- Skips: 9 Lenny Substack UI links (OAuth redirects, like/share/comment, read-in-app) + 11 UUID tracking links (email-session auth, all curated content already extracted; chatprd.ai workflow pages below Page Thresholds) + 1 beehiiv main article (403, covered) + 1 beehiiv batch (Links 2-20 share/referral variants, 403).
+- Same-day cross-check: blog-ingest today covered OpenAI usage/costs Admin API, gpt-oss SFT, codex prompting — no overlap. Hot-post commit 8d75db42a is inbox/trending-reports only (no wiki pages), so the telemetry concept page was not double-touched.
+
 ## [2026-12-29] blog-wiki-ingest | OpenAI Cookbook cluster — usage/costs Admin API + gpt-oss multilingual SFT
 
 Blog-wiki-ingest 10:4x UTC. Checkpoint `20261229T100028Z` (13 candidates + 7 unsaved). Pre-run script reported `ok:false` (markdown-wrapper JSON parse failure); recovered by reading `cron/data/blog_ingest/triage_latest.json` directly (fresh, run_id matches latest.json). Morning commit `f520cb511` was raws-only (25 raws + 5 page touches) — tooks not yet applied.

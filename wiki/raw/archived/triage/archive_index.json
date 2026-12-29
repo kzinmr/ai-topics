@@ -12,6 +12,7 @@
     "N/A — 20 beehiiv tracking URLs all return 403 expired token",
     "See raw newsletter file for individual URLs",
     "beehiiv tracker-wrapped URL (IMAP re-fetch anchor text recovered at /tmp/nl_beehiiv.txt)",
+    "comments",
     "http://Z.ai",
     "http://antirez.com/news/171",
     "http://karpathy.github.io/2020/06/11/biohacking-lite/",
@@ -1315,6 +1316,7 @@
     "https://link.mail.beehiiv.com/v1/c/x31sHNGZjrXa6hnVnX3sGoDtkZ0q39XXQdBXAIXo5QYyKI8eaGutK5uLtbgS%0AFy0DuS4Ee2hEnlpuOPqyYFBPi7aXElxc9WdBrPjEJIZrjNL7Tpu7mres2Ghl%0A7xfKYoF23z6N78xvmpBuhvd44JPvCiLRJtPfdJ%2BKoC12%2F6rLjggCXbl63gP9%0AzLCEgN1K1p5HOJmVqUiyYUeDES2NRJRTAw%3D%3D%0A/b5323fbac54c2307",
     "https://link.mail.beehiiv.com/v1/c/zoNWi2fPAw%2B3jk%2F5jmKFZ34gSyeWWYpzBcd5TYYiLX6vX%2Fczwio133G8haXV%0AmNrJ1R%2Fp%2FyYOB%2Bfigtyif79CF9shSC8tk3rQrFXKOQ0L%2BCwdyUyLVSV%2BG7rQ%0AEQRmpUyhEEMJmzuL3MSsvdAicnudXmn1fPZewdD7NuT36awtVr33nbQbi17x%0A9a8woMrwjWKWoQmUOWhGB3G2o%2BXgKBWbKg%3D%3D%0A/e059055f47a3bef4",
     "https://link.mail.beehiiv.com/v2/c/",
+    "https://link.mail.beehiiv.com/v2/c/*",
     "https://link.mail.beehiiv.com/v2/c/...",
     "https://link.mail.beehiiv.com/v2/c/... (20 tracking URLs)",
     "https://link.mail.beehiiv.com/v2/c/... (expired/Cloudflare challenge)",
@@ -1396,6 +1398,7 @@
     "https://link.mail.beehiiv.com/v2/c/46cb66a5.../eb8f92438558a834",
     "https://link.mail.beehiiv.com/v2/c/4a61553dd0f60df36050f2615a3b6718/3d3fa59c93c7d168",
     "https://link.mail.beehiiv.com/v2/c/4c2a9d817521a041f23c6afbfd6ae89d6ac0a1f5da3249c8df5ac43f4291a8b2da6432f17cc196b9c132edf56d40e29a59a8308bf8dd0d800b59898289f3263afd66b51035e9723d4417c6ac3d2f39a432d6ee825ac2b5e891be3f0032ae7dd24f2cb8735b33e837689192c7a858e57acee25fe19e00544c73369c013eba54059bc170ed0a8212f4ab73d91ee367f6ec9d248931aeaab5581d236e1d1c2286d1/e385b5b88363dbee",
+    "https://link.mail.beehiiv.com/v2/c/4e794689...f2782ef48b16c55f",
     "https://link.mail.beehiiv.com/v2/c/574c96997ab0f2bf5c351675d71aca7c/4b9c69fe62b9fca8",
     "https://link.mail.beehiiv.com/v2/c/5767f3258ddc87aa01bfb050cc5095f6.../c08d3224253ff045",
     "https://link.mail.beehiiv.com/v2/c/57e903b8cda9ac4b22334c1c209cfdf8...531902d47b55dc9c",
@@ -2975,6 +2978,7 @@
     "https://substack.com/redirect/2/eyJlIj...",
     "https://substack.com/redirect/2/eyJlIj... (Simon Willison)",
     "https://substack.com/redirect/2/eyJlIj...1-IE?",
+    "https://substack.com/redirect/2/eyJlIj...1s84?",
     "https://substack.com/redirect/2/eyJlIj...24sk?",
     "https://substack.com/redirect/2/eyJlIj...566E?simple=true&utm_source=paywall&utm_medium=email&utm_content=202440777",
     "https://substack.com/redirect/2/eyJlIj...5pcY?",
@@ -2997,6 +3001,7 @@
     "https://substack.com/redirect/2/eyJlIj...X4pE?&utm_source=substack&utm_medium=email",
     "https://substack.com/redirect/2/eyJlIj...Z4wM?&utm_medium=email&utm_source=subscribe-widget",
     "https://substack.com/redirect/2/eyJlIj..._psc?",
+    "https://substack.com/redirect/2/eyJlIj...a2To?&gift=true",
     "https://substack.com/redirect/2/eyJlIj...gG-o?",
     "https://substack.com/redirect/2/eyJlIj...gIZM",
     "https://substack.com/redirect/2/eyJlIj...hHyI?",
@@ -4092,6 +4097,10 @@
     "https://youtu.be/keqwPfcIDgU",
     "https://youtu.be/zBROTIiHusc",
     "multiple",
+    "read-in-app",
+    "restack-comment",
+    "share",
+    "submitLike",
     "substack app-link / redirect / profile links",
     "substack.com/ui-wrapper (Link 1)",
     "substack.com/ui-wrapper (Link 10)",
@@ -4105,5 +4114,5 @@
     "unresolved://beehiiv-links-403",
     "various"
   ],
-  "updated": "2026-12-29T10:26:15.657910+00:00"
+  "updated": "2026-12-29T11:10:10.568119+00:00"
 }
