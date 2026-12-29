@@ -1,3 +1,11 @@
+## [2026-12-29] trending-topics 2026-12-29 (12:00 UTC)
+
+- **New concept pages (5)**: `concepts/ansible-galaxy-registry-compromise` (Ansible Galaxy registry zero-day compromise, Galaxy offline, Dec 7 exposure window, contested AI-attribution; HN 593p), `concepts/declaude-community-tracker` (de-claude.net accountability feed; HN 1794p), `concepts/claude-desktop-fraud-prevention-device-test` (official Help Center removal of the Claude Desktop device test + Umber-Finch-check; HN 766p/998p), `concepts/somebodygpt-nisemono-human-ai` (counterfeit human AI; HN 392p, confidence low), `concepts/anthropic-researcher-account-ban-controversy` (HN 1994p, confidence low, allegations unverified).
+- **Raw (5)**: `2026-12-28_lava_ansible-galaxy-registry-compromise`, `2026-12-28_declaude-community-tracker`, `2026-12-28_somebodygpt_nisemono-ai`, `2026-12-29_anthropic-support_claude-fraud-prevention-test`, `2026-12-28_hn_anthropic-researcher-account-bans` (HN-thread reconstruction; X primary login-walled).
+- **Appends (4)**: `claude-desktop-telemetry-module` (Dec 29 official removal + fraud framing), `dumpclaude-cancel-claude-campaign` (DeClaude successor wave + researcher-ban story), `uncensored-abliterated-model-hosting-economy` (OpenUncensored aggregator, HN 408p), `fastapi` (native MCP support via FastMCP).
+- **Report**: `inbox/rss-scans/daily-scan-2026-12-29-trending.md`. Blog/newsletter pipelines quiet (13 saved, mostly OpenAI cookbook docs + non-AI; Lenny's How I AI Microsoft/Loom handled by newsletter-wiki-ingest).
+- Index Concepts count updated to 2612.
+
 # Wiki Log
 
 

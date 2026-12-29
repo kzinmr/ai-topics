@@ -1,7 +1,7 @@
 ---
 title: "Uncensored (Abliterated) Model Hosting Economy"
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-29
 type: concept
 tags: [abliteration, model-censorship, open-weight, deepseek, model-routing, cost, ai-agents, controversy]
 sources: ["[[raw/articles/2026-12-20_compute-cheap-deepseek-v4-1-flash-uncensored]]"]
@@ -44,6 +44,29 @@ This is the **market/commercial manifestation of abliteration**, complementing t
 ## Dec 20 update: backlash tailwind + provider trust caveats
 
 The DeepSeek V4.1 Flash 1214 listing re-hit the HN front page on Dec 20 (450 pts) two days after its first spike, riding the Anthropic backlash wave ([[concepts/dumpclaude-cancel-claude-campaign]]) — refusal fatigue and API-price resentment are both visible demand drivers in the thread. Two trust caveats surfaced in comments: (1) compute.cheap **does not run inference itself** — it routes to sub-processor partners whose retention behavior it does not guarantee ("zero data retention at the gateway" only), per reissbaker reading the privacy fine print; (2) commenters warn cheap uncensored providers are a known vector for data trawling and leaked API-key harvesting. Privacy-maximalist alternatives mentioned: nano-gpt.com (Monero, .onion endpoint, passkey signup). The market's growth is therefore coupled to an unresolved trust problem the tier itself has not solved. Source: raw/articles/2026-12-20_computecheap-deepseek-v41-flash-uncensored-market.md; HN https://news.ycombinator.com/item?id=50972876.
+
+## Dec 29 update: OpenUncensored — an "OpenRouter for uncensored models"
+
+**openuncensored.com** hit the HN front page on Dec 29 with 408 pts / 144 c
+([item 51097527](https://news.ycombinator.com/item?id=51097527)), positioning explicitly as "OpenRouter for
+Uncensored Models": one OpenAI-compatible API over 83 abliterated models, no sign-up, desktop apps, and an
+`agents.md` file for agent onboarding.
+
+Two things it adds to the picture:
+- **A ranking layer over refusals.** Models are scored on intelligence, agentic performance, **non-refusal**,
+  and drift, with published per-model measurement methodology ("36 edgy requests measured", "Answered 75%,
+  Hard-line refused 0%", "5 multi-turn tool tasks", "Looped 0%"). Refusal behaviour is becoming a
+  first-class, benchmarked routing dimension alongside price and throughput — the mirror image of lab-side
+  capability concealment.
+- **Its own advertised numbers expose the quality tax.** The top-ranked DeepSeek-RSI variant scores 62.4
+  overall (Agentic 66, Non-refusal 75, **Low drift 43**), and a quoted vendor figure admits a **20% agentic
+  loop rate** on Venice Uncensored. The tier is still selling "no refusals" while losing reliability on
+  long-horizon tool use — the open question above ("Quality vs. refusal tradeoff") now has vendor-published,
+  unaudited numbers attached.
+
+Base models are the same open weights the rest of the tier resells (DeepSeek V4.1 Flash 1214), and the site
+cites **7,970 abliterated models on Hugging Face as of Sep 2026** as its market size. Provider-trust and
+provenance caveats from the Dec 20 update apply unchanged (`confidence: low` on vendor metrics).
 
 ## Sources
 

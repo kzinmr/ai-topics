@@ -1,7 +1,7 @@
 ---
 title: "Dump Claude / Cancel Claude campaign"
 created: 2026-12-20
-updated: 2026-12-23
+updated: 2026-12-29
 type: concept
 tags:
   - anthropic
@@ -58,6 +58,23 @@ Treat the campaign's ledger as **self-reported advocacy**, not audited data (the
 ## Dec 21-23, 2026 defection wave
 
 The campaign's ambient discontent became a measurable wave over Dec 21-23: five HN threads above 300 pts — "I'm canceling my Anthropic Max subscription" (1282, item 51002983), "Ask HN: Where did you move to from Claude Code" (1328, item 51002896), "Ask HN: Are you going to stop using Claude at work?" (509, item 51010756), "Anthropic is speedrunning the 'trust' problem" (325, item 51010557), "Tell HN: Claude Is Stopping My Everything" (393, item 51019938). Destinations: Codex, Gemini 4 Neon, Mistral (values-driven), $20-OpenAI + open-model hybrids, and local where hardware allows. Counter-signals: non-programmer usage rising, enterprise/government pivot thesis, guardrail-equilibrium skepticism. Detail: [[concepts/anthropic-consumer-defection-wave-dec-2026]].
+
+## Dec 28-29: DeClaude successor wave
+
+**de-claude.net** ("Time to DeClaude") emerged as the successor format: an accountability feed with
+provenance-labelled changelog tracking, an alternatives directory, self-serve **Developer checks** for
+Anthropic client-side checks, and a "check in" mechanism for leavers. It took 1,794 pts / 428 comments on
+Dec 28 ([HN 51093837](https://news.ycombinator.com/item?id=51093837)) — roughly 7x the predecessor's
+reach. It is now the aggregator for the Claude Desktop telemetry and fraud-prevention-test disclosures.
+
+The thread's dominant reaction was that the site itself reads as Claude-generated ("The smell of Claude
+house style is pungent"), which commenters treated as evidence of the homogenization being protested; the
+substantive minority thread concerned frontier-model data-access deals enabling large incumbents to
+front-run individuals and SMEs. See [[concepts/declaude-community-tracker]].
+
+Also in this window: an X post alleging Anthropic accessed researchers' work and banned their accounts
+reached 1,994 pts / 574 c ([HN 51086611](https://news.ycombinator.com/item?id=51086611)) — see
+[[concepts/anthropic-researcher-account-ban-controversy]] (allegation-level, confidence low).
 
 ## Related
 

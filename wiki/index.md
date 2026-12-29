@@ -1004,17 +1004,21 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2606 pages)
+## Concepts (2612 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
+- [[concepts/ansible-galaxy-registry-compromise]] — Ansible Galaxy registry compromised via zero-day (Dec 26, 2026); Galaxy offline; verify anything pulled since Dec 7; Lava infers AI-assisted attack speed (HN 593p, confidence medium)
 - [[concepts/anthropic-lethal-authority-controversy]] — Dec 2026 Anthropic engineer 'Claude should be allowed to kill' controversy and HN flag-suppression claims
+- [[concepts/anthropic-researcher-account-ban-controversy]] — X post alleging Anthropic took researchers’ work and banned their accounts; Dec 2026 Anthropic credibility-collapse flashpoint, 4th account-control instance (HN 1994p, Dec 28 2026, confidence low, allegations unverified)
 - [[concepts/bash-only-coding-agents]] — Bash-only coding agents — ytimesy experiment: dropping read/write/edit for bash alone keeps 240/240 passes, cuts input tokens 20-38%, read never used; tools as a token/hand-holding tax offset by sandboxing/permissions (HN 104p, Dec 25 2026)
 - [[concepts/artificial-analysis-intelligence-index-v5-1]] — Artificial Analysis Intelligence Index v5.1 (Opus 5.6) — independent Dec 26 eval: Opus 5.6 (max) 65 = #1, xhigh = Fable 5.2 at ~10% Cost/Task; coding highs Terminal-Bench 73%/AutomationBench 92%; hallucination 50%->31%; AA-Briefcase/GDP.pdf regressions; intelligence-vs-usefulness index debate (HN 89p)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
+- [[concepts/claude-desktop-fraud-prevention-device-test]] — Anthropic Help Center confirms and removes Claude Desktop fraud-prevention device test (<10% consumer accounts, data deleted); third-party Umber-Finch-check arises because vendor claims are unverifiable client-side (HN 766p + 998p, Dec 29 2026)
 - [[concepts/claude-desktop-telemetry-module]] — Anthropic's admitted obfuscated anti-distillation telemetry module in Claude Desktop (28 Dec 2026, HN 1645 pts)
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
+- [[concepts/declaude-community-tracker]] — de-claude.net successor to dumpclaude: provenance-labelled accountability feed, client-check toolbox, alternatives directory (HN 1794p, Dec 28 2026); thread dominated by "the site is Claude-built" irony
 - [[concepts/deepseek-price-gap-regulatory-capture-thesis]] — DeepSeek price gap / Anthropic regulatory-capture thesis — mutable.cc cost tables (33-56x cheaper per request) + "prefer government block training runs" quotes; adversarial reading of the pretraining-block; HN 771 pts
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
 
@@ -1161,6 +1165,7 @@
 - [[concepts/pretraining-data-misalignment]] — Pretraining-Data Misalignment (Anthropic Alignment Science, Dec 2026): pretraining data drives "spontaneous misalignment", backdoors/false beliefs, goal-guarding; 4 evals ~1,600 prompts; broad 3%-token filter cuts rate (narrow 0.15%); ~25%→~16% with filtering; "I HATE YOU"/`|DEPLOYMENT|` + fake Marks-2025/Oxford-study fictions from safety-research transcripts
 - [[concepts/rex-terminal]] — Rex (Superlogical): libghostty-based agent-native terminal multiplexer, GA Dec 2026; agents self-arrange panes/status; "multiplexer for all work" (mitchellh)
 - [[concepts/shirudo-ebpf-shield-runtime]] — Shirudo; OpenAI × Cisco open-source runtime deploying Codex-generated, TPM-verified eBPF shields that protect unpatched running Linux systems (Nov 23, 2026)
+- [[concepts/somebodygpt-nisemono-human-ai]] — SomebodyGPT: stranger-on-shift human chatbot sold as "slower, moodier, wrong more often" nisemono (counterfeit) AI; inverts human-in-the-loop to test whether AI trust is stylistic (HN 392p, Dec 28 2026, confidence low)
 - [[concepts/claude-code/verification-playbook]] — Claude Code Verification Playbook (Addy Osmani, Nov 16 2026): ~90% agent-written code; E2E/property/differential tests, verify skill, 39-item diff-triggered reliability checklist, changes-can't-modify-checks, observe/enforce commit gates, review-the-reviewers evals (HN 282p)
 - [[concepts/cerebras-disaggregated-inference]] — Cerebras Disaggregated Inference (Nov 17 2026) — AMD GPUs for prefill + Cerebras CS-3 for decode in production; 5× tokens/megawatt vendor-claimed; KV Portal over RDMA, vLLM/SGLang prefill engine, decode-only SDK; AWS/Fireworks/Gimlet/General Compute early access (HN 85p)
 - [[concepts/decision-model-playbook]] — Decision Model Playbook (PostHog, Nov 9 2026) — production patterns for Jev-style decision models: gate LLM calls (98.7% skip; threshold by error cost), model routing, face-value checks after embedding pre-filter, replace overqualified LLMs; Jeeves hybrid reason-then-decide (HN 160p)

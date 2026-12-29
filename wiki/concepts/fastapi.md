@@ -2,7 +2,7 @@
 title: "FastAPI"
 type: concept
 created: 2026-04-25
-updated: 2026-11-13
+updated: 2026-12-29
 tags:
   - concept
   - api
@@ -52,6 +52,28 @@ async def generate(p: Prompt):
 | Eval harnesses | FastAPI-fronted judges and human-eval UIs |
 
 FastAPI is also a frequent subject in "LLM writes boilerplate well" discussions — its tutorial-driven, convention-heavy surface is exactly what code-generation models handle reliably, which accelerated its adoption among ML teams without web backgrounds.
+
+## FastAPI as an MCP host (Dec 2026)
+
+FastAPI now supports **Model Context Protocol** servers natively, powered by **FastMCP**
+([tutorial](https://fastapi.tiangolo.com/tutorial/mcp/), [HN 51094636](https://news.ycombinator.com/item?id=51094636)).
+This collapses the last reason to run a separate MCP shim in front of an existing Python API: ordinary
+path operations and Pydantic models become agent-visible tools, sharing the app's dependency injection, auth,
+validation, and OpenAPI surface.
+
+Why it matters for agents specifically:
+- **One contract, two consumers.** The same Pydantic schema that validates a web request becomes the tool
+  input schema an agent must satisfy, so structured-output validation and tool-schema generation stop
+  drifting apart ([[concepts/structured-outputs]], [[concepts/pydantic]]).
+- **The boring path wins.** MCP adoption has largely been decided by whichever layer agents already find
+  themselves in; embedding into the default Python serving layer ([[concepts/vllm]] wrappers, RAG backends,
+  eval judges) is a bigger distribution win than any standalone MCP server framework.
+- **Agent-visible auth/quotas.** Rate limiting, API-key auth, and tenant scoping are already solved at the
+  ASGI layer, which is exactly where agent tool-call governance needs to sit
+  ([[concepts/agent-tooling]], [[concepts/agent-security]]).
+
+Treat this as the production default for Python agent tool servers; the FastMCP standalone pattern remains
+for cases with no existing FastAPI app.
 
 ## Related
 

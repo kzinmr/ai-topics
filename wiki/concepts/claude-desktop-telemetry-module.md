@@ -1,7 +1,7 @@
 ---
 title: "Claude Desktop Trojan Telemetry Module (Dec 2026)"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 type: concept
 confidence: medium
 tags: [anthropic, claude, model-telemetry, model-supply-chain, distillation, privacy, cybersecurity, ai-backlash, open-weight]
@@ -56,6 +56,24 @@ accused of itself in the OpenAI/HF espionage disputes — making it an asymmetri
 mechanism. The episode landed the same week as the [[concepts/trace-act]] KYC debate and the
 [[concepts/open-weight-bill-push-dec-2026]], i.e. while open-weight advocates were already
 mobilizing against frontier-lab control of model access.
+
+## Dec 29: official removal + fraud-prevention framing
+
+The next day Anthropic published an official Help Center article confirming and removing the mechanism,
+reframing it as a **fraud-prevention test** run on "fewer than 10% of Free, Pro, Max, and Ultra accounts",
+excluding Team/Enterprise, that "did not read your chats, documents, or anything you typed", with collected
+data deleted and the inactive code removed in the latest version ([Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), [HN 51097445](https://news.ycombinator.com/item?id=51097445) 766 pts / 563 c). Stated motive: bulk fake-account creation and resale to banned users and users in unsupported regions.
+
+Two independent artifacts appeared alongside it: **Umber-Finch-check**
+([GitHub](https://github.com/LayoutXML/Umber-Finch-check), [HN 51093851](https://news.ycombinator.com/item?id=51093851) 998 pts), a
+public checker for whether the hidden device check ran on a given machine, and The Verge's "Anthropic
+removes Claude feature that silently scanned your devices". The existence of the checker is the durable
+outcome — users cannot verify the vendor's "turned off for all users" claim from the client alone. The
+vendor statement narrows the privacy claim but not the client-integrity claim: [skeaker] on HN dated the
+difference from ordinary telemetry to "the keylogger, encrypted binary, and silent, no-opt-out rollout with
+an automatic update. Not even Google has pushed anything this malicious."
+
+See [[concepts/claude-desktop-fraud-prevention-device-test]] for the full vendor statement and analysis.
 
 ## Related
 
