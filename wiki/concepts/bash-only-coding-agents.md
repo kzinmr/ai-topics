@@ -2,7 +2,7 @@
 title: "Bash-only coding agents"
 type: concept
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [coding-agents, tool-calling, tool-use, agent-harness, agent-tooling, token-efficiency, cost-optimization, agentic-coding]
 confidence: medium
 related:
@@ -12,7 +12,8 @@ related:
   - "[[concepts/token-economics]]"
   - "[[entities/anthropic]]"
 sources:
-  - raw/articles/2026-12-26_ytimesy_bash-only-coding-agent.md
+  - "raw/articles/2026-12-26_ytimesy_bash-only-coding-agent.md"
+  - https://news.ycombinator.com/item?id=51055600
 ---
 
 # Bash-only coding agents
@@ -45,9 +46,17 @@ The thread largely accepted the token findings but pushed back on **permissions 
 
 Single-author, single-machine, ten synthetic tasks — `confidence: medium`. But the direction of the result (tools as a **cost/hand-holding tax** that frontier models increasingly don't need, offset by **sandboxing** as the actual reason to keep them) is a live harness-engineering question and consistent with the wider Dec 2026 push toward minimal, code-mode-driven agents.
 
+Two qualifications worth carrying forward:
+
+- **The savings are a bound, not an expectation.** The bash-only arm replaced four tool descriptions with a single line, so the reported −20% to −38% is close to the *maximum* achievable from removing tool schemas. A production harness keeps a multi-line bash description and gains less on schema tokens — but compounds more from the step-count drop (GPT-6 Astra 5.6 → 4.0 steps), since tool descriptions are re-sent every step.
+- **The counter-reading: tools are permission apparatus, not capability apparatus.** The HN thread accepted the token findings and objected uniformly on permission granularity, blast radius and pre-execution blocking (Gigachad, 542458, r_lin89) — including the case of building a separate `git` tool that lives *outside* the sandbox. On this reading the four-tool split survives as an ACL/capability boundary, so [[concepts/harness-engineering]] / [[concepts/outer-harness]] inherit a new obligation: parse what a bash string will touch, or isolate the process. That moves the problem to [[concepts/sandbox]] and [[concepts/capability-based-security]] rather than to model capability.
+- **Where bash-only is actually safe.** Same limitation as the verification oracle in [[concepts/agent-written-code-review-scarcity]]: this experiment passed because every task had a hidden automated check. Tasks without such an oracle — the majority of real codebases — do not license tool removal, because neither a leaner toolset nor an unread patch converges without an external checker.
+
 ## Related
 
 - [[concepts/how-coding-agents-work]] — tool-loop architecture
 - [[concepts/coding-agents/coding-agents]] — hub
 - [[concepts/outer-harness]] — harness design
 - [[concepts/token-economics]] — why tool count costs tokens
+- [[concepts/sandbox]] / [[concepts/capability-based-security]] — the surviving reason for per-tool grants
+- [[concepts/agent-written-code-review-scarcity]] — verification oracle as the precondition

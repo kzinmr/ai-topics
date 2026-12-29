@@ -2,7 +2,7 @@
 title: "You Jiacheng (YouJiacheng)"
 type: entity
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-28
 tags:
   - person
   - nanogpt-speedrun

@@ -4702,3 +4702,9 @@ Index: +4 concept entries (alphabetical), Last updated → 2026-12-28.
 Index lines updated for all 4 pages; Last updated → 2026-12-29.
 
 **Skipped (non-AI-core):** shkspr.mobi AA-battery review, susam.net Nerd Quiz, dfarq Cheifet obituary, daringfireball Larry David golf / JerryRigEverything Tesla / Cuba strikes / Copilot sponsor, johndcook top-10, LWN man-pages pause, LWN fd-strings (paywalled). OpenAI "Keep costs low" & "Reasoning best practices" & Admin-API items are anchor links to existing doc guides, not new articles.
+
+## 2026-12-29 21:30 JST — hot-post (night slot)
+
+- `concepts/bash-only-coding-agents.md` — updated 2026-12-26→2026-12-29; added HN 51055600 to sources; appended three qualifications to Assessment (savings-as-bound vs expectation; tools-as-permission-apparatus counter-reading; verification-oracle precondition) and 3 Related links (sandbox, capability-based-security, agent-written-code-review-scarcity).
+- Report archived: `inbox/trending-reports/hot-post-2026-12-29-2130.md` — night/contrarian angle on the bash-only harness experiment (240/240 pass, 20-38% input-token cut, `read` 0/120 uses, per-model token/step/cost tables, permission-granularity counter-reading). No new wiki pages.
+
