@@ -70,7 +70,7 @@ Why it matters for agents specifically:
   eval judges) is a bigger distribution win than any standalone MCP server framework.
 - **Agent-visible auth/quotas.** Rate limiting, API-key auth, and tenant scoping are already solved at the
   ASGI layer, which is exactly where agent tool-call governance needs to sit
-  ([[concepts/agent-tooling]], [[concepts/agent-security]]).
+  ([[concepts/agent-security-patterns]], [[concepts/security-and-governance/agent-security-landscape-2026]]).
 
 Treat this as the production default for Python agent tool servers; the FastMCP standalone pattern remains
 for cases with no existing FastAPI app.

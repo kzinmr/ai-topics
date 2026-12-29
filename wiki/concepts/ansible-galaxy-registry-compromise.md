@@ -83,7 +83,7 @@ model host's tenancy isolation on one side, your automation package registry on 
 - [[concepts/ai-supply-chain-security]] — the threat model this instance instantiates
 - [[concepts/software-supply-chain-security]] — package-registry compromise patterns
 - [[concepts/mistral-vibe-sandbox-breach]] — same-week, opposite-shape AI-infrastructure breach
-- [[concepts/ai-security]] — security research and incident coverage
+- [[concepts/autonomous-security-agents]] — the agent-driven attack framing the thread contested
 - [[concepts/autonomous-security-agents]] — the agent-driven attack framing the thread contested
 - [[concepts/ansible]] — the automation tool whose registry was breached
 

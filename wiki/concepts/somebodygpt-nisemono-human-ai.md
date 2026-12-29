@@ -67,7 +67,7 @@ noted in-thread, removes the paid precedent for this kind of human-answer market
 - [[concepts/ai-slop]] — the homogenization critique this parodies
 - [[concepts/human-in-the-loop]] — the arrangement it inverts
 - [[concepts/declaude-community-tracker]] — same-week anti-lab backlash artifacts
-- [[concepts/ai-backlash]] — the broader December 2026 backlash cluster
+- [[concepts/guardrail-fatigue-dec-2026]] — the broader December 2026 backlash cluster
 
 ## Sources
 

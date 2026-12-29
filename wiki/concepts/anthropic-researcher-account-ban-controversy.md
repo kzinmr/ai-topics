@@ -57,12 +57,11 @@ of ordinary rent-seeking.
 Three of the December 2026 Anthropic controversies are about the same underlying capability: **a frontier
 lab's unilateral power over accounts and access** — suspending a paying startup at peak season
 ([[concepts/anthropic-api-account-suspension-risk]]), blocking pretraining research
-([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]],
-[[concepts/ai-rd-safeguards-pretraining-blocks]]), and, if this allegation holds, banning the researchers
+([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]]), and, if this allegation holds, banning the researchers
 who object. That cluster is what turned a diffuse grievance into an organized exit movement
 ([[concepts/dumpclaude-cancel-claude-campaign]], [[concepts/declaude-community-tracker]],
 [[concepts/anthropic-consumer-defection-wave-dec-2026]]) and into the "scientific freedom" framing
-([[concepts/scientific-freedom]] if present, else the Mark K. thread referenced there).
+(the Mark K. "threat to scientific freedom" thread referenced in [[concepts/dumpclaude-cancel-claude-campaign]]).
 
 ## What to verify if this resurfaces
 

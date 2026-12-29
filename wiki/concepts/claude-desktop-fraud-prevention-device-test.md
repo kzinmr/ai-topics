@@ -59,14 +59,14 @@ answers the *privacy-of-conversation* question. The HN thread is arguing about *
 Two properties make this non-analogous to normal telemetry, and they are the same two that made the Dec 28
 disclosure explosive: the module was **deliberately obfuscated against its own user base** and it **shipped
 with no opt-out**, distributed through the auto-updater. Those are supply-chain properties of a client, not
-privacy properties of a log ([[concepts/model-supply-chain]], [[concepts/software-supply-chain-security]]).
+privacy properties of a log (supply-chain integrity, [[concepts/software-supply-chain-security]]).
 
 ## Why fraud prevention is the hard part to argue with
 
 The stated motive is real and the mechanism is legible: bulk fake-account creation and resale of accounts
 to banned users and users in unsupported regions is a known 2026 abuse pattern, and device attestation is
-the standard industry response (see also [[concepts/browser-fingerprinting]] and
-[[concepts/anti-bot]]). The objection is not to attestation as a technique — it is to attestation that is
+the standard industry response (see also the wider [[concepts/latency-fingerprint-model-provenance]] and
+fingerprinting literature). The objection is not to attestation as a technique — it is to attestation that is
 undisclosed, uninspectable, self-deleting and enforced by the vendor's own updater. A disclosed, opt-out
 attestation would have produced a much smaller story.
 
