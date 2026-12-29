@@ -4734,3 +4734,8 @@ Index lines updated for all 4 pages; Last updated → 2026-12-29.
 - Report archived: `inbox/trending-reports/hot-post-2026-12-29-2130.md` — night/contrarian angle on the bash-only harness experiment (240/240 pass, 20-38% input-token cut, `read` 0/120 uses, per-model token/step/cost tables, permission-granularity counter-reading). No new wiki pages.
 
 
+
+## 2026-12-29 (x-accounts-scan)
+- Scanned 11/83 tracked X accounts (budget cursor 11→22). 2 new substantive posts.
+- NEW raw metadata stub `raw/articles/2026-12-26_primeintellect_measuring-autonomous-research.md` — Prime Intellect "Measuring Autonomous AI Research" (153 autonomous runs / 18 frontier models on nanoGPT optimizer speedrun), surfaced via @eliebakouch. Full scrape pending.
+- @johnowhitaker: shared zamadatix/square-map-foldings (9x9 map folding count, Lean proofs + C enumerator) — off-topic trivia, no wiki change.
