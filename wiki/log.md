@@ -1,3 +1,16 @@
+# Wiki Log
+
+## [2026-12-29] watchdog | wiki-health-fix clean run (17:50 UTC)
+
+- All Phase 1 checks clean: index.md pipe_prefix=0, line_number_prefix=0, triple_bracket=0, space_prefix=0; `validate_index.py` exit 0 (3830 lines).
+- Ghost entries (recursive scan incl. dir-hubs): 0. Orphan pages: 0. Top-level unindexed: 0 (only SCHEMA/index/log meta files, by design).
+- Section header counts verified against actual section lines: Entities 998, Concepts 2612, Comparisons 35, Events 64, Queries 90 — all match. Duplicate index slugs (29 concepts / 12 entities) all have on-disk redirect stub files → legitimate per 2026-08-19 rule.
+- Tag audit (`tag_audit.py`): 0 non-SCHEMA tags, 0 composite kebab tags, coverage 107.8%. log.md H1 count = 1.
+- Digest-reported items left as-is (no action): 3128 stale pages (>30d), 8136 unreferenced raw articles, 3 page-name length warnings (warn-only).
+- No changes to wiki files; no commit needed.
+
+---
+
 ## [2026-12-29] trending-topics 2026-12-29 (12:00 UTC)
 
 - **New concept pages (5)**: `concepts/ansible-galaxy-registry-compromise` (Ansible Galaxy registry zero-day compromise, Galaxy offline, Dec 7 exposure window, contested AI-attribution; HN 593p), `concepts/declaude-community-tracker` (de-claude.net accountability feed; HN 1794p), `concepts/claude-desktop-fraud-prevention-device-test` (official Help Center removal of the Claude Desktop device test + Umber-Finch-check; HN 766p/998p), `concepts/somebodygpt-nisemono-human-ai` (counterfeit human AI; HN 392p, confidence low), `concepts/anthropic-researcher-account-ban-controversy` (HN 1994p, confidence low, allegations unverified).
@@ -6,7 +19,6 @@
 - **Report**: `inbox/rss-scans/daily-scan-2026-12-29-trending.md`. Blog/newsletter pipelines quiet (13 saved, mostly OpenAI cookbook docs + non-AI; Lenny's How I AI Microsoft/Loom handled by newsletter-wiki-ingest).
 - Index Concepts count updated to 2612.
 
-# Wiki Log
 
 
 ## [2026-12-29] crawl | active-crawl 2026-12-29 — 5 topics (3 new pages, 4 enrichments)
@@ -4707,4 +4719,5 @@ Index lines updated for all 4 pages; Last updated → 2026-12-29.
 
 - `concepts/bash-only-coding-agents.md` — updated 2026-12-26→2026-12-29; added HN 51055600 to sources; appended three qualifications to Assessment (savings-as-bound vs expectation; tools-as-permission-apparatus counter-reading; verification-oracle precondition) and 3 Related links (sandbox, capability-based-security, agent-written-code-review-scarcity).
 - Report archived: `inbox/trending-reports/hot-post-2026-12-29-2130.md` — night/contrarian angle on the bash-only harness experiment (240/240 pass, 20-38% input-token cut, `read` 0/120 uses, per-model token/step/cost tables, permission-granularity counter-reading). No new wiki pages.
+
 
