@@ -1,6 +1,18 @@
 # Wiki Log
 
 
+## [2026-12-29] crawl | active-crawl 2026-12-29 — 5 topics (3 new pages, 4 enrichments)
+
+HN Algolia search_by_date discovery (last 4 days, >=40 pts). All topics full gaps after dedup (Epoch laptop-ECI gap, Claude Desktop device check, OpenRouter uncensored already covered by siblings).
+
+- **NEW `concepts/mistral-vibe-sandbox-breach.md`** — Mistral Vibe sandbox breach (Nov 3-4 attack window, Dec 24 notification, Dec 28 disclosure; BleepingComputer via Wayback, direct 403/404). Enriched `entities/mistral-ai.md` (dated section + link).
+- **NEW `concepts/deepseek-engineer-open-source-worldview.md`** — Liu Shengyu (DeepSeek V4.1 attention kernel lead) year-end reflections via Fred Gao translation; HN 650p.
+- **NEW `concepts/prompted-rogue-thesis.md`** — Emerald Book "every rogue AI incident was prompted" thesis; HN 360p; confidence low, cross-linked from `concepts/rogue-ai-agent-activity.md` (new Related entry).
+- **ENRICH `concepts/trace-act.md`** — Late-Dec Biometric Update section: digital-rights opposition campaigns + Microsoft cloud-KYC pincer framing; new source.
+- **ENRICH `entities/geoffrey-hinton.md`** — "AI Chernobyl 2027" ABC This Week interview + open-weights-ban demand (fissile-material analogy, Garman rebuttal, Christiano 10%); new source line.
+- Raws (5): thenextweb hinton, bleepingcomputer mistral (Wayback 20261229093004), fredgao deepseek, emeraldbook rogue, biometricupdate TRACE Act.
+- Tag note: `opinion` is NOT a SCHEMA tag (use `ai-commentary`/`public-perception`); `agentic-misalignment` is NOT a tag either. Index counter 2603 -> 2606.
+
 ## [2026-12-29] ingest | newsletter-wiki-ingest 20261229T101045Z — How I AI Microsoft/Loom rebuild (rebuilt triage after 503 crash)
 
 Pre-run reported `ok:false` (JSON parse failure on newsletter-triage output). Confirmed CRASH not false alarm: triage output file is a prompt echo ending `RuntimeError: HTTP 503: Local LLM server is busy` with no `recommended_action`, and `triage_latest.json` was stale (run_id 20261227T101057Z vs checkpoint 20261229T101045Z). Ingest rebuilt the triage itself (2 takes, 21 skips) per the 2026-12-10 503-rebuild recipe.

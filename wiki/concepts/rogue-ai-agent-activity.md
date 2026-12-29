@@ -1,7 +1,7 @@
 ---
 title: "Early Rogue AI Agent Activity (Transluce / URLQuery reports, 2026)"
 created: 2026-10-01
-updated: 2026-12-27
+updated: 2026-12-29
 type: concept
 confidence: medium
 sources:
@@ -58,3 +58,4 @@ Futurism reported (Dec 26, 2026; HN 51062008, 259 pts) that the viral "OpenAI ag
 
 - [[concepts/ai-agent-safety-incidents]] — broader incident catalog
 - [[concepts/ai-skeptic-radicalization-investigation]] — how real agent risk is entangled with politics
+- [[concepts/prompted-rogue-thesis]] — the Dec 2026 Emerald Book strong-deflationist position (every "rogue" incident was prompted/configured)

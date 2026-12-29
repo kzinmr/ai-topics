@@ -201,6 +201,14 @@ Technique: llama.cpp CUDA extensions that cache frequently-used MoE experts in V
 
 On December 22, 2026 Mistral launched **Mistral Discovery**, a dedicated scientific-discovery research team (~a dozen scientists, Bell Labs framing) partnered with CNRS, INRIA and CERN, explicitly positioning against frontier-lab access gating: "Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery." Vendor claims: Mistral 5 Flash/Nano lead open-weight models on CritPt and RiemannBench (ahead of Claude Fable 5.1), models "7x smaller" than Kimi K3.1, laptop-runnable Nano. Released methodologies, datasets and thinking traces per its open-weight culture. HN 1513 pts (item 51008586). See [[concepts/mistral-discovery]].
 
+### Vibe sandbox breach disclosure (28 December 2026)
+
+Mistral disclosed unauthorized third-party access to a limited number of **Vibe sandboxes created
+3–4 November 2026**, emailing affected customers on Christmas Eve to rotate any credentials stored
+there. Possibly exposed: GitHub source code, uploaded files, and full Vibe session content/history;
+Mistral could not confirm what was copied. See [[concepts/mistral-vibe-sandbox-breach]] (HN 51091536,
+164 pts).
+
 ## Related
 
 - [[entities/anthropic]] — US competitor (frontier models, safety focus)

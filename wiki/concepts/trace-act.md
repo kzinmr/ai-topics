@@ -2,11 +2,12 @@
 title: "TRACE Act (H.R.11301) — Foreign-Origin Open-Weight Registration Bill"
 type: concept
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-29
 tags: [trace-act, open-weight, ai-regulation, regulation, policy, geopolitics, ai-governance, open-source, industry, controversy, anthropic, lobbying]
 sources:
   - raw/articles/2026-12-12_impidev_dario-amodei-trace-act.md
   - raw/articles/2026-12-12_neilmacintyre_notes-on-the-trace-act.md
+  - raw/articles/2026-12-28_biometricupdate_trace-act-identity-checks-download-ai-models.md
   - https://news.ycombinator.com/item?id=50852005
   - https://news.ycombinator.com/item?id=50847856
   - https://news.ycombinator.com/item?id=50842509
@@ -57,6 +58,28 @@ The impidev Substack piece (the viral HN submission) assembles a **conflict-of-i
 | Bans/registration are unenforceable against proliferation | medium — archival economics, GigaChat precedent (see sibling page) |
 
 TRACE is the **registration/KYC** arm of the December 2026 open-weight legislative wave; the **weight-release bans** and the **Jacobs frontier-oversight bill** are the sibling instruments in [[concepts/open-weight-bill-push-dec-2026]].
+
+## Late-December coverage (Biometric Update, 27–28 Dec 2026)
+
+Biometric Update's long-form analysis (HN 51068225, 137 pts) reframes TRACE as the extension of a
+broader **identity-verification wave** pushing KYC into model *distribution*, not just deployment:
+
+- The bill would require platforms such as [[entities/hugging-face]] and GitHub to **collect and
+  retain personal information identifying people who upload or download** certain AI models,
+  autonomous agents, and related tools **originating from foreign entities of concern** —
+  registration before upload/download is permitted.
+- **Two advocacy campaigns** formed specifically to oppose it, arguing the regime (a) creates
+  repositories of sensitive personal information, (b) undermines **anonymous research**, and
+  (c) gives commercial AI providers a **competitive advantage** over publicly available
+  alternatives — the capture thesis restated in digital-rights terms.
+- **Microsoft's parallel KYC push**: Microsoft is urging governments to establish
+  know-your-customer requirements for **cloud computing providers** that sell frontier-scale
+  compute or elevated access to high-risk AI capabilities — verify customer identity, determine
+  who ultimately controls the purchase, and monitor accounts for misuse. TRACE extends the same
+  principle to the one route cloud KYC cannot cover: downloading a model to run locally **without
+  any commercial relationship** to a provider. The pairing matters — critics read the two proposals
+  as complementary pincers (cloud KYC + download KYC) closing off anonymous access to frontier
+  capability entirely.
 
 ## Related
 

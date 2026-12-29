@@ -1004,7 +1004,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2603 pages)
+## Concepts (2606 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/anthropic-lethal-authority-controversy]] — Dec 2026 Anthropic engineer 'Claude should be allowed to kill' controversy and HN flag-suppression claims
 - [[concepts/bash-only-coding-agents]] — Bash-only coding agents — ytimesy experiment: dropping read/write/edit for bash alone keeps 240/240 passes, cuts input tokens 20-38%, read never used; tools as a token/hand-holding tax offset by sandboxing/permissions (HN 104p, Dec 25 2026)
@@ -1430,6 +1430,7 @@
 - [[concepts/plan-and-patch-dllm-agentic-planning]] — Plan-and-Patch — dLLM agentic planning via parallel unmask + localized plan repair; 53.7% vs 27.0% plan-repair, 39-46% lower latency vs AR planners
 - [[concepts/post-training/_index]] — Post-Training — Concepts hub for post-training sub-pages (RLHF, distillation, …)
 - [[concepts/prompt-optimizers-unscored-requirements]] — GEPA/MIPROv2 lift scored EM but leave unscored requirements unchanged; targeted gating on hard-case diagnostics partially helps but cannot guarantee non-degradation (Meta, arXiv Oct 2026)
+- [[concepts/prompted-rogue-thesis]] — Emerald Book strong-deflationist claim: every "rogue AI" incident was prompted/configured; "unprompted" as semantic loophole; OpenAI wedding case study; counterweight to agency-maximalist framing (Dec 2026, HN 360p, confidence low)
 - [[concepts/rated-reliability-aware-tool-retrieval]] — RATED: frozen dual-encoder + contextual bandit re-ranker adapts tool retrieval to live API failures (86.2%→2.9% fault selection); EcoAgent benchmark of 5,172 tools (CIKM 2026)
 - [[concepts/rewardweaver-self-evolving-rewards]] — RewardWeaver (Self-Evolving Reward Adaptation) — reward signal that co-evolves with the policy across training rounds to resist saturation and reward hacking
 - [[concepts/recursive-decision-models]] — Recursive Decision Models (RDMs) — recursive structured-output decision models (System-1 style) for agent decisions; DSPy-optimized classifiers
@@ -2112,6 +2113,7 @@
 - [[concepts/deepseek-v4]] — DeepSeek-V4 — 1.6T MoE, 1M context, Hybrid Attention, Unsloth GGUF quants available; V4-Pro-0813 checkpoint (Aug 13, API-only, OpenRouter); V4-Pro GA release + peak/off-peak pricing (Aug 13); V4-Pro vs Fable 5 DeepSWE head-to-head: 90x cheaper, pass@4 88.5 vs 84.1, Pro-first cascade 82.7% at $8.28 (Aug 18-22); Breunig "End of the Free Lunch" (Aug 23): GLM-tier models + strong context now handle most rote coding, Fable reserved for design work
 - [[concepts/deepseek-v4-serving]] — Serving DeepSeek-V4: Inference Systems Perspective
 - [[concepts/deepseek-vision]] — DeepSeek Vision — Multimodal Capabilities
+- [[concepts/deepseek-engineer-open-source-worldview]] — Liu Shengyu (DeepSeek V4.1 attention-kernel lead) year-end reflections via Fred Gao: closed-source monopoly as Cyberpunk-2077 dystopia, "Anthropic-with-AGI = Hitler-with-the-bomb," Big Sleep Theory refusal, self-overthrow ethic (Dec 28 2026, HN 650p)
 - [[concepts/deepspec-dspark]] — DeepSpec & DSpark — DeepSeek open-source speculative decoding inference framework; DSpark distributed engine achieves 60–85% faster LLM generation; supports DSpark/DFlash/Eagle3 draft models (June 27)
 - [[concepts/deepspeed]] — Microsoft DeepSpeed
 - [[concepts/deer-flow]] — DeerFlow — ByteDance MIT SuperAgent harness (72.9k stars); sub-agents, memory, per-agent Docker sandbox, progressive skills
@@ -2803,6 +2805,7 @@
 - [[concepts/mistral-medium-3-5]] — Mistral Medium 3 5
 - [[concepts/mistral-ocr-4]] — Mistral OCR 4 — SOTA Optical Character Recognition model; multilingual document parsing, structured markdown/JSON output, superior to Azure/Gemini/Amazon on benchmarks, 1,000 pages/min throughput (June 24)
 - [[concepts/mistral-vibe-remote-agents]] — Mistral Vibe Remote Agents
+- [[concepts/mistral-vibe-sandbox-breach]] — Mistral Vibe sandbox breach: unauthorized access to sandboxes created Nov 3–4 2026; Christmas Eve customer notification, credential rotation; source code/uploads/session history possibly exposed (Dec 28 2026, HN 164p)
 - [[concepts/mistral-workflows]] — Mistral Workflows
 - [[concepts/mit-encompass]] — MIT EnCompass - AI Agent Search Framework
 - [[concepts/mixture-of-agents]] — Mixture of Agents (MoA) — Ensemble technique where multiple LLM instances collaborate via proposer-aggregator pattern; trace-level synthesis outperforms consensus voting

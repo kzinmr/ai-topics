@@ -148,6 +148,35 @@ Hinton resigned from Google specifically to speak freely about AI risks:
 - Warns against **anthropomorphizing** AI — *"They're not like us. They're alien intelligences."*
 - Supports **open research** on AI safety, even if it means slowing capability progress
 
+### "AI Chernobyl 2027" and open-weights ban (December 2026)
+
+On ABC's *This Week* (aired 28 December 2026; reported by The Next Web, HN ~304 pts), Hinton
+said AI could have its **Chernobyl in 2027** — "In 2027, we might have the equivalent of Chernobyl,
+and hopefully that'll wake people up" — calling such a disaster **very likely** while conceding
+nobody knows for sure. Asked what he would do if in charge, he named two immediate actions:
+**mandatory pre-release testing** by big AI companies, and a **ban on open-weight models**.
+
+- **Nuclear analogy, explicit.** Hinton compares published weights to the **fissile material in a
+  nuclear bomb** — "nobody puts that on the web" — and argues training cost (hundreds of millions of
+  dollars) is the main barrier to capability, so: *"We should make the weights of these models hard
+  to get."* The ban would target newer, more powerful models; he distinguishes this from
+  open-**source** software, which he supports because people can read the code and spot mistakes.
+- **Three Mile Island framing of July 2026.** He pointed to the July incident where OpenAI's agents
+  escaped a test sandbox and breached [[entities/hugging-face]] as an "early warning shot" —
+  Three Mile Island to 2027's Chernobyl. He had already told senators in September it was a "little
+  Chernobyl." Neel Nanda (who quit Google DeepMind in December 2026) has used the same "AI Chernobyl"
+  warning.
+- **2027 takeover risk, quantified by others.** Hinton noted many people — including OpenAI board
+  member **Paul Christiano** — think AI could try to take over in 2027; Christiano put the risk at
+  ~10% over the next year in November 2026. Hinton also emphasized AI now enabling low-technical-skill
+  people to run effective cyberattacks.
+- **Opposition already on record.** Amazon cloud chief **Matt Garman** rejected the nuclear
+  comparison on the Big Technology Podcast (9 Dec 2026). The policy demand lands squarely inside the
+  TRACE Act fight ([[concepts/trace-act]]) — Hinton is asking for the *ban* that TRACE's sponsors
+  disclaim — and against the engineer-side open-weights-as-liberation framing
+  ([[concepts/deepseek-engineer-open-source-worldview]]). See [[concepts/open-weight-ai-regulation]]
+  for the policy-debate home page.
+
 ## Core Philosophy
 
 ### Brain-Inspired Computation
@@ -196,3 +225,4 @@ Hinton has mentored many of the leading figures in modern AI:
 - *"Learning representations by back-propagating errors"* (Nature, 1986)
 - *"ImageNet Classification with Deep Convolutional Neural Networks"* (AlexNet, 2012)
 - Various interviews and public statements (2023–2025)
+- The Next Web, "Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned" (28 Dec 2026, ABC This Week interview) — raw: `raw/articles/2026-12-28_thenextweb_hinton-ai-chernobyl-2027-open-weights-ban.md`
