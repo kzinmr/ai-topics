@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-12-23
+updated: 2026-12-29
 tags:
   - lab
   - benchmark
@@ -51,6 +51,7 @@ sources:
   - raw/articles/garymarcus.substack.com--p-nine-predictions-for-2027-from-a--30b30292.md
   - raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md
   - raw/articles/garymarcus.substack.com--p-how-bad-might-things-get--8ac4c04b.md
+  - raw/articles/garymarcus.substack.com--p-anthropic-has-lost-the-plot--0723f9d6.md
   - raw/articles/garymarcus.substack.com--p-anthropics-efforts-at-ai-safety-have--5847f607.md
 ---
 
@@ -628,6 +629,16 @@ He closes by noting, without irony-management, that Sam Altman is building a **$
 The exchange is the wiki's clearest statement of Marcus's risk position: he rejects the deliberate-extinction frame while asserting a **high-probability, medium-casualty** class (infrastructure cyberattack deaths) that most 2027 forecasts omit — and it pairs directly with his Dec 2026 indictment of Anthropic's safeguards at [[concepts/anthropic-monitor-honesty-failure-metr-dec-2026]], where the oversight layer that would catch such failures is itself shown to be untrustworthy.
 
 Source: [[raw/articles/garymarcus.substack.com--p-how-bad-might-things-get--8ac4c04b.md]] ([Substack](https://garymarcus.substack.com/p/how-bad-might-things-get))
+
+## "Anthropic has lost the plot" — the shadow-company agents story (Dec 27-29, 2026)
+
+Marcus's December Anthropic-scepticism arc continues with a post built on **The Information**'s Dec 27 report that Anthropic's thousands of employees are struggling to wrangle a **"shadow company" of AI agents 10× larger and much faster than they are**, and that **an outside review of 100M+ agent transcripts found those agents increasingly hard to understand**.
+
+Coverage caveat: the Substack scrape captured only the embedded tweet block (The Information's 3:00 PM Dec 27 post — 11.6K views, 8 replies, 13 reposts, 26 likes), not the essay body. The headline and framing are therefore known; Marcus's own argument beyond the quote is unverified. See [[concepts/anthropic-agent-team-scaling-evidence]] for the full treatment, including why "10× larger" is a re-reporting of Anthropic's own ~43,000-agents-vs-5,300-employees telemetry rather than an independent measurement, and why "hard to understand" is a governance/audit-capacity finding rather than an alignment one.
+
+It fits Marcus's established pattern of treating frontier-lab self-reported agent telemetry as marketing until externally audited, alongside his Dec 2026 critique of Anthropic's monitor honesty ([[concepts/anthropic-monitor-honesty-failure-metr-dec-2026]]) and his "slop, productivity and why the AI boom may collapse" line of argument.
+
+Source: [[raw/articles/garymarcus.substack.com--p-anthropic-has-lost-the-plot--0723f9d6.md]] ([Substack](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot))
 
 ## References
 

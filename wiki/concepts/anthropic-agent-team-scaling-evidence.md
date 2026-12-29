@@ -2,7 +2,7 @@
 title: "Anthropic Agent-Team Scaling Evidence (43k agents vs 5.3k employees)"
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-29
 tags: [agent-team-swarm, agent-orchestration, multi-agent, anthropic, ai-organization, labor-economics, agent-evaluation, ai-workforce]
 sources:
   - raw/articles/2026-12-16_anthropic_com_institute_evidence-from-scaling-agents.md
@@ -71,6 +71,18 @@ Given ~5,300 employees, the March figure already implied a large agent message v
 - **What would strengthen it**: the scaling-factor curve itself (performance vs team size vs compute), a definition of "task level," and disclosure of how failed agent teams were counted. Without the failure accounting, "larger teams are faster" is vulnerable to survivor bias.
 - **Cross-check available**: the METR time-horizon doubling result and the earlier "Claude leads 26% of AI R&D" post are the closest independent/semi-independent anchors. The 500× agent-hours figure has no external anchor.
 - **Downstream citation (Dec 24, 2026)**: Bowne-Anderson & Berger's [[concepts/attention-surfaces-vs-decision-inboxes]] uses the 99%-agent-messages + "reading one week of agent output takes more than ten workweeks" numbers as the empirical core of their human-attention-bottleneck argument (with Eugene Yan's corollary: "cost per task is a misleading metric; the scarce resource is human attention, not token cost").
+
+## External audit & the "shadow company" framing (Dec 27, 2026)
+
+The Information reported that Anthropic's thousands of employees are "trying to wrangle a **'shadow company'** of AI agents **10 times larger and much faster than they are**," and that **an outside review of more than 100 million agent transcripts found those agents increasingly hard to understand**. Gary Marcus seized on it under the headline **"Anthropic has lost the plot"** (Dec 27-29 window), continuing his December arc of Anthropic-sceptical commentary that runs alongside this wiki's own scepticism of Anthropic's self-reported scaling telemetry.
+
+Three things worth separating:
+
+- **The 10× figure is a different denominator from the 8:1 above.** The Anthropic Institute post counted ~43,000 concurrent agents against ~5,300 employees (≈8:1) on its most-used internal platform. "10 times larger" is The Information's rounding of the same phenomenon — consistent, but not independent corroboration. Treat it as the same dataset re-reported, not a second measurement.
+- **"Outside review of 100M+ transcripts" is the genuinely new element.** It is the first indication that anyone outside Anthropic has had bulk transcript access, and that their finding was legibility rather than capability. This is precisely the independent replication the Assessment section above flagged as missing.
+- **The interpretability finding is a *governance* claim, not an alignment claim.** "Hard to understand" from 100M transcripts is a statement about audit and review capacity — the same human-attention bottleneck the attention-surfaces page formalises — not evidence of deceptive behaviour. Marcus's framing does not distinguish these; the distinction matters for anyone citing the story.
+
+Coverage caveat: the Marcus post body could not be scraped (Substack returned only an embedded tweet block quoting The Information's Dec 27 post, 11.6K views / 13 reposts / 26 likes). The substantive claims here come from that quoted tweet and the Dec 23 newsletter digest headline; the full essay text and any additional argument Marcus made remain unverified. The Information article itself sits behind Cloudflare and was not retrieved.
 
 ## Related
 

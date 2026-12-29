@@ -2,7 +2,7 @@
 title: Codex Prompting
 type: concept
 created: 2026-05-12
-updated: 2026-12-26
+updated: 2026-12-29
 tags:
   - prompting
   - coding-agents
@@ -12,6 +12,8 @@ tags:
 sources:
   - raw/articles/2026-01-14_openai-codex-prompting-guide.md
   - raw/articles/developers.openai.com--cookbook-examples-codex-codex-prompting-guide--3608d3b6.md
+  - raw/articles/developers.openai.com--cookbook-examples-codex-prompting-readme--aa45ac45.md
+  - raw/articles/developers.openai.com--cookbook-examples-codex-reporting-parity-readme--69565c70.md
   - https://github.com/openai/codex
 ---
 
@@ -191,6 +193,24 @@ The effectiveness of prompts depends heavily on tool implementation:
 - **apply_patch**: With fuzzy matching implementation, the model can edit without worrying about exact string matches. Prompt accordingly: "Use patch for targeted edits rather than rewriting entire files"
 - **Terminal parallelization**: When background execution + completion notification mechanisms exist, "Parallelize independent terminal calls" becomes effective
 - **Browser tools**: Prompt the model to use them for visual verification of UI work
+
+## Official Cookbook Refresh (Dec 2026): Precise Edits + Verification
+
+The OpenAI Cookbook republished the Codex prompting guidance with a sharper framing aimed at people *building* coding agents on the Responses API (as opposed to using Codex interactively). Core position: **a valid patch can still implement the wrong behavior**, so prompts should be written from the observable outcome backwards.
+
+- **Describe what someone should see and what a test can check**, not the mechanism. "Add a cancel button" is under-specified — navigate back, close a dialog, or log an event are all valid. Start from the visible result and the assertion.
+- **Separate durable conventions from the task.** Repo-wide working agreements belong in `AGENTS.md` (test command for the frontend, where shared components live, which generated files to leave alone). The specific change — button label, click behavior — belongs in the task prompt. Keep only instructions that match the tools and permissions you actually hand the model.
+- **Anchor the edit with existing code.** The canonical example asks for a Cancel button "immediately after Click me," in "the same one-line JSX, indentation, attribute and quoting style," and then *includes the existing button in the prompt*. That gives the model both a style example and a positional anchor, which is what makes a single-line patch reliable.
+- **Seven working agreements** the guide recommends as a minimal standing set: read relevant files and nearby tests before editing; use existing patterns; preserve unrelated changes including work already in the checkout; make the smallest complete change; if a missing decision would change user-visible behavior, **ask before editing**; run the relevant checks and inspect the final diff; report what changed, which checks ran, and anything unverifiable.
+- **Verify with a second call.** The runnable example gives `gpt-6.3-astra` the same small task twice — once letting it propose a patch, once constraining it to supply a single line to a custom tool — so the harness author can inspect the prompt without an API key. Constraining tools is a prompting technique, not just a safety one.
+
+Note the tension with the "Bias for Action" principle above: the Dec 2026 guide reintroduces an explicit **ask-before-editing** escape hatch, but scoped narrowly to *user-visible behavior decisions* rather than general plan-confirmation. The earlier anti-pattern still applies to blanket "confirm each step" instructions.
+
+## Parity Checking as a Codex Workflow
+
+A companion Cookbook walkthrough ("Modernizing your Codebase with Codex") promotes **parity checking** as the prompting frame for rewrites and migrations: feed the same input to the old and new implementations and compare observable results, using a reviewed snapshot of legacy output when the legacy system can't run locally.
+
+The worked example is deliberately adversarial — a reporting job that runs clean and whose grand total looks right, but where individual accounts are off by a cent. The bug is a rounding-order change (round-then-sum vs sum-then-round, plus banker's rounding on exact ties), which cancels out in a sum-level comparison. The lesson for prompt design: **specify the comparison granularity in the task**, otherwise the agent declares success on an aggregate that hides the defect. The same harness is then applied to planning a COBOL migration, positioning Codex for legacy-modernization work rather than greenfield coding.
 
 ## Related Topics
 

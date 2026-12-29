@@ -1,7 +1,7 @@
 ---
 title: GPT-OSS (OpenAI Open Models)
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-12-29
 type: entity
 tags:
   - model
@@ -9,7 +9,11 @@ tags:
   - openai
   - text-generation
   - local-llm
-sources: [raw/articles/2025-08-05_openai-gpt-oss-open-weight-models.md]
+sources:
+  - raw/articles/2025-08-05_openai-gpt-oss-open-weight-models.md
+  - raw/articles/developers.openai.com--cookbook-articles-gpt-oss-verifying-implementations-readme--ff03cd13.md
+  - raw/articles/developers.openai.com--cookbook-articles-gpt-oss-run-locally-ollama-readme--95277d6a.md
+  - raw/articles/developers.openai.com--cookbook-examples-gpt-oss-fine-tuning-readme--d01947d1.md
 ---
 
 # GPT-OSS
@@ -54,6 +58,16 @@ This release marks a significant strategic shift — OpenAI, historically the mo
 - **Windows:** GPU-optimized ONNX Runtime versions
 - **Developer tools:** Harmony Renderer (Python/Rust), Open Model Playground
 - **Prompt format:** Harmony prompt format, open-sourced renderer
+
+## Official Verification & Deployment Guides (Cookbook)
+
+OpenAI publishes three Cookbook guides that function as the de-facto conformance reference for the gpt-oss ecosystem:
+
+- **Verifying implementations** — because gpt-oss was trained on the [[concepts/gpt/gpt-oss-model-card|harmony]] format, non-OpenAI inference stacks must map Chat Completions / Responses inputs back to harmony correctly; mismatches cause cascading generation failures and degraded function calling. Two subtleties that break naive ports: (1) **CoT between tool calls** — the model can emit tool calls *inside* its chain of thought, so the raw CoT must be returned by the API and passed back in with the tool result until a final response is reached (raw CoT hidden from end-users but never dropped); (2) **MoE weights are MXFP4-only**, so inference code written for other open models needs adaptation. OpenAI ships a basic PyTorch reference, an optimized Triton implementation, and a verified vLLM implementation as educational baselines. The Responses API is recommended over Chat Completions because its `reasoning` items carry a `content` array with a `reasoning_text` element for raw CoT — "the most important part for accurate performance is to return the raw CoT as part of the output."
+- **Running locally with Ollama** — quantized local deployment path for consumer hardware.
+- **Fine-tuning with Hugging Face Transformers** — supervised fine-tuning recipe for the open-weight variants.
+
+These sit alongside the [[concepts/gpt/gpt-oss-model-card]] as the primary sources for "is my provider actually correct?" questions — the guide is explicitly written for developers who want to audit a third-party host rather than trust it.
 
 ## Strategic Significance
 

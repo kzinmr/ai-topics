@@ -4645,3 +4645,17 @@ Index: +4 concept entries (alphabetical), Last updated → 2026-12-28.
 ## 2026-12-28 — x-accounts scan
 
 - `entities/geoffrey-litt.md` — added `### Recent X Activity` entry for 2026-12-27 reply recommending an agent-follow-the-video writing technique (Larry McEnerney "Writing Beyond the Academy" lecture). Activity-log only, third-party lecture not scraped.
+
+## 2026-12-29 blog-ingest (run 20261229T100028Z)
+
+25 new articles scanned across tracked feeds; 13 scraped to `raw/articles/`. AI-core triage: 4 pages updated, no new pages (all topics already had canonical homes).
+
+**Enrichments:**
+- `entities/gpt-oss.md` — new "Official Verification & Deployment Guides (Cookbook)" section from 3 gpt-oss Cookbook guides: harmony-format mapping requirements, CoT-must-round-trip-between-tool-calls rule, MXFP4-only MoE weights, PyTorch/Triton/vLLM reference implementations, Responses-API `reasoning_text` content array, Ollama + HF fine-tuning paths. sources +3.
+- `concepts/codex/codex-prompting.md` — 2 new sections: "Official Cookbook Refresh (Dec 2026)" (outcome-first prompts, AGENTS.md-vs-task split, code-anchored patches, 7 working agreements, ask-before-editing tension with Bias-for-Action) and "Parity Checking as a Codex Workflow" (rounding-order bug example, comparison-granularity lesson, COBOL migration framing). sources +2.
+- `concepts/anthropic-agent-team-scaling-evidence.md` — new "External audit & shadow-company framing (Dec 27)" section: The Information report (10x shadow company, outside review of 100M+ agent transcripts), 3-point analysis separating the 10x vs 8:1 denominators and the governance-vs-alignment reading; scrape caveat noted. Paired new section in `entities/gary-marcus.md` for the "Anthropic has lost the plot" post. sources +1 each.
+- `concepts/nsa-post-quantum-migration-advisory.md` — new "OpenSSH 10.7 (Dec 28)" section: project's formal PQC response, FFC/256-bit-prime-field ECDH scoping, deprecation-by-security-margin policy. sources +1.
+
+Index lines updated for all 4 pages; Last updated → 2026-12-29.
+
+**Skipped (non-AI-core):** shkspr.mobi AA-battery review, susam.net Nerd Quiz, dfarq Cheifet obituary, daringfireball Larry David golf / JerryRigEverything Tesla / Cuba strikes / Copilot sponsor, johndcook top-10, LWN man-pages pause, LWN fd-strings (paywalled). OpenAI "Keep costs low" & "Reasoning best practices" & Admin-API items are anchor links to existing doc guides, not new articles.

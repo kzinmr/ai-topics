@@ -2,11 +2,11 @@
 title: "NSA Post-Quantum Migration Advisory (Dec 2026)"
 type: concept
 created: 2026-12-03
-updated: 2026-12-09
+updated: 2026-12-29
 tags: [post-quantum-crypto, cryptography, quantum-computing, ai-discovery, cybersecurity, policy]
 confidence: medium
 related: ["[[concepts/anthropic-lattice-cryptography-result]]", "[[concepts/ai-cryptographic-vulnerability-discovery]]", "[[concepts/cryptographic-capability-concealment]]", "[[concepts/ecc-ai-rediscovery]]"]
-sources: ["[[raw/articles/2026-12-03_hn_nsa-pqc-advisory-discussion.md]]", "[https://news.ycombinator.com/item?id=50730738]", "[[raw/articles/openai.com--index-joint-statement-recent-advances-cryptography--4d8a2c61.md]]"]
+sources: ["[[raw/articles/2026-12-03_hn_nsa-pqc-advisory-discussion.md]]", "[https://news.ycombinator.com/item?id=50730738]", "[[raw/articles/openai.com--index-joint-statement-recent-advances-cryptography--4d8a2c61.md]]", "[[raw/articles/lwn.net--articles-1116736--48232545.md]]"]
 ---
 
 # NSA Post-Quantum Migration Advisory (Dec 2026)
@@ -49,6 +49,20 @@ The advisory is the first major security-policy event whose timing is inseparabl
 
 ## Industry self-restriction: Anthropic cryptanalysis safeguards (Dec 8, 2026)
 Two days after the joint statement, the AI-lab side of the episode moved from endorsing migration to restricting research: on **December 8, 2026 Anthropic updated the Claude Usage Policy** to prohibit using Claude to develop novel or improved methods to break widely used cryptography, with expanded safeguards on Opus 5.5 / Fable 5.2 / Mythos 5.2. Michigan professor **Paul Grubbs** published a direct rebuttal the same day warning this lets "the NSA win the next Crypto War without firing a shot, all in the name of AI safety." This is the industry-restriction counterpart to the government advisory analyzed here. Full treatment: [[concepts/cryptanalysis-research-restrictions]].
+
+## OpenSSH 10.7: the project's formal response (Dec 28, 2026)
+
+Eight days after the advisory, the OpenSSH project shipped **10.7** (LWN, Dec 28, 2026) — the first *infrastructure* response in the cluster, as opposed to policy statements from vendors and governments. The release notes are unusual in that the cryptography rationale is stated as the release's headline purpose rather than buried in a changelog: the release "constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, **especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields**."
+
+That scoping is the most informative detail. It names exactly the two families implicated by the Dec 5 OpenAI/Anthropic disclosure, and it explicitly targets **256-bit prime-field ECDH** — the parameter set that the [[concepts/ecc-ai-rediscovery]] discussion centres on. The project states a three-part strategy:
+
+1. **Facilitate the move to post-quantum cryptography as quickly as possible**;
+2. Where PQ migration isn't immediately practical, **prefer interim classical algorithms with an increased security margin** — i.e. upgrade key sizes rather than stay put;
+3. **Accelerate deprecation of classical algorithms, starting with those with the least security margin.**
+
+Item 3 is the notable policy stance: OpenSSH is ordering deprecation by *margin*, not by age, which means the weakest parameter sets get killed first regardless of how widely deployed they are. Combined with the earlier ML-KEM support ([[openssh.org/pq.html]]), the project has moved from "PQ available if you want it" to "classical crypto is on a clock." The release also ships "an unprecedented number of bug fixes" alongside new algorithms and general security tightening.
+
+This closes a gap the rest of the cluster left open: the NSA advisory told operators to migrate, and the labs committed to migrating their own systems by H1 2027, but SSH is the load-bearing remote-access path for most of the world's servers. OpenSSH 10.7 is the point where the ecosystem's default tooling adopted the same timeline.
 
 ## Open questions
 

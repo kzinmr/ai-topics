@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-28
+> Last updated: 2026-12-29
 
 ## Entities (996 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
@@ -350,7 +350,7 @@
 - [[entities/future-of-humanity-institute]] — Future of Humanity Institute (FHI)
 - [[entities/galileo-eval-engineer]] — Galileo Eval Engineer
 - [[entities/garry-tan]] — Garry Tan — CEO of Y Combinator; investor in AI startups, voice on AI regulation
-- [[entities/gary-marcus]] — Gary Marcus; "Don't Count Google Out" section (Aug 6: seven reasons Google survives DeepMind leadership churn); "Open-Source Is NOT the Same as Open-Weight" (Aug 10: NYT confusion over Muse Glimmer, open-weight vs open-source distinction, Nadella bait-and-switch); "The Hyping of Anthropic's IPO" (Aug 17: leaked revenue projections, SEC quiet period, $2T valuation scrutiny); "Data center madness" (Aug 21: $10T Berezin / $2.5T Williams revenue-requirement estimates, political-economy signal of Republican-aligned opposition to data centers); Bill Gates "coherent AI plan" essay endorsement (Aug 26: alignment with Taming Silicon Valley, civil-society + tax-rebalancing demands, Marcus adds independent scientists)
+- [[entities/gary-marcus]] — Gary Marcus; Dec 27-29 "Anthropic has lost the plot" (shadow-company agents, The Information 100M+ transcript audit); "Don't Count Google Out" section (Aug 6: seven reasons Google survives DeepMind leadership churn); "Open-Source Is NOT the Same as Open-Weight" (Aug 10: NYT confusion over Muse Glimmer, open-weight vs open-source distinction, Nadella bait-and-switch); "The Hyping of Anthropic's IPO" (Aug 17: leaked revenue projections, SEC quiet period, $2T valuation scrutiny); "Data center madness" (Aug 21: $10T Berezin / $2.5T Williams revenue-requirement estimates, political-economy signal of Republican-aligned opposition to data centers); Bill Gates "coherent AI plan" essay endorsement (Aug 26: alignment with Taming Silicon Valley, civil-society + tax-rebalancing demands, Marcus adds independent scientists)
 - [[entities/gemma-4]] — Google Gemma 4
 - [[entities/geoffrey-hinton]] — Geoffrey Hinton — "Godfather of AI"; Nobel Prize in Physics 2024; pioneer of deep learning, backpropagation
 - [[entities/geoffrey-litt]] — Geoffrey Litt
@@ -377,7 +377,7 @@
 - [[entities/heir]] — HEIR (Homomorphic Encryption Intermediate Representation) — Google's open-source MLIR-based FHE compiler for private AI inference; OpenFHE/Lattigo backends, hardware-accelerator partnerships (Aug 2026)
 - [[entities/gpjt]] — Giles Thomas (gpjt)
 - [[entities/gpt-6-1-sol]] — GPT-6.1 Sol — OpenAI Oct 5 2026 upgrade to GPT-6 Sol; near-Astra on agentic coding/computer-use/professional work at ~1/5 Astra price; $0.10/M cached input; DeepSWE/GDP.pdf/AutomationBench/OSWorld 2.0/Terminal-Bench Science gains; factuality errors 11.4%→7.7%; API gpt-6.1-sol $2/$0.10/$10
-- [[entities/gpt-oss]] — GPT-OSS (OpenAI Open Models)
+- [[entities/gpt-oss]] — GPT-OSS (OpenAI Open Models); + Cookbook verification/deployment guides (harmony mapping, CoT-between-tool-calls, MXFP4 MoE, Ollama, HF fine-tuning)
 - [[entities/grad]] — Fares Obeid (@Grad62304977)
 - [[entities/grant-sanderson]] — Grant Sanderson (3Blue1Brown) — mathematics educator, Manim creator, 3Blue1Brown YouTube channel; AI as leading indicator in mathematics, conceptual breakthroughs vs pattern matching, hundred-year verification loops (July 5)
 - [[entities/grant-sanderson-3blue1brown]] — Grant Sanderson (3Blue1Brown)
@@ -1040,7 +1040,7 @@
 - [[concepts/amazon-ergo]] - Amazon Ergo - Amazon's first open-weights model (HN 1539, Dec 2026); $20M-as-a-service licence clause + AWS-inference-moat read; hyperscaler open-washing
 - [[concepts/amazon-ergo-interconnects-podcast-21]] — Amazon Ergo Interconnects Podcast #21 — Nathan Lambert reaction episode: Ergo + US-China gap check-in + 2027 RSI predictions (Dec 2, 2026)
 - [[concepts/anneal]] - Google Lean 4 formal verification for Rust programs (HN front page 2026-12)
-- [[concepts/anthropic-agent-team-scaling-evidence]] — Anthropic Institute internal telemetry (Dec 15 2026): ~43,000 concurrent agents vs ~5,300 employees, 75% of agent work in teams of 10+; workweek-scale tasks grew 4%->70% Mar-Oct; introduces a 'team scaling factor' (bigger teams reach a target many times faster for little extra compute, but smaller teams catch up given time); >99% of public-channel messages now agent-facing
+- [[concepts/anthropic-agent-team-scaling-evidence]] — Anthropic Institute internal telemetry (Dec 15 2026): ~43,000 concurrent agents vs ~5,300 employees, 75% of agent work in teams of 10+; workweek-scale tasks grew 4%->70% Mar-Oct; introduces a 'team scaling factor' (bigger teams reach a target many times faster for little extra compute, but smaller teams catch up given time); >99% of public-channel messages now agent-facing; + Dec 27 "shadow company" external audit (The Information, 100M+ transcript review, via Gary Marcus)
 - [[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]] — Anthropic blocks next-Opus Claude from pretraining/tokenizer/architecture/optimizer/scaling research (all sizes), silent fallback + training-level capability limits; internal models exempt; HN hypocrisy/sabotage controversy
 - [[concepts/anthropic-api-account-suspension-risk]] - Anthropic API Account Suspension Risk - Weli suspended at peak ($1300/day, week of silence); frontier-lab API as utility without utility obligations; keep a 2nd provider
 - [[concepts/anthropic-december-2026-risk-report-updates]] — Anthropic's Dec 12 2026 interim Risk Report updates on internal "Model 7": misalignment "low but increased," automated AI R&D downgraded low → **uncertain**; first disclosure of model-originated improvements used directly in production; January pretraining delay + experimental 14-day internal waiting period + pre-RL RSO sign-off + restricted weight-security clusters
@@ -1141,7 +1141,7 @@
 - [[concepts/ai-generated-code-open-source]] — AI-generated code should be open source — Jankiewicz's license-laundering + uncopyrightability argument (Monkey Selfie / CC0), 1174p HN thread and its 'licenses need copyright' / 'OSS = human-validated code' rebuttals (Nov 2026)
 - [[concepts/ai-gateway-production-index]] — AI Gateway Production Index — Vercel's monthly 100T-token/production-traffic report: decision models 26% of requests for 0.53% of spend (Jev/TypeSafe AI dominance), Anthropic wins new teams 2:1, voice 2.6x since July, >50% of LM requests to models <2 months old (Nov 2026)
 - [[concepts/anthropic-metr-regulatory-capture]] — Anthropic-METR regulatory-capture allegations (kevinnbass, HN 140p): evaluator funding entanglement debate, contested
-- [[concepts/nsa-post-quantum-migration-advisory]] — NSA 2026-12-02 advisory to migrate immediately to NIST PQC (ML-KEM/ML-DSA); 8-lab joint statement, WireGuard v2 + OpenSSH PQC same week, and the NSA-vs-NIST hybrid-deployment fight; first security-policy event whose timing is inseparable from an AI cryptanalysis result
+- [[concepts/nsa-post-quantum-migration-advisory]] — NSA 2026-12-02 advisory to migrate immediately to NIST PQC (ML-KEM/ML-DSA); 8-lab joint statement, WireGuard v2 + OpenSSH PQC same week, and the NSA-vs-NIST hybrid-deployment fight; first security-policy event whose timing is inseparable from an AI cryptanalysis result; + OpenSSH 10.7 (Dec 28) as the project's formal response, deprecating classical FFC/256-bit ECDH by security margin
 - [[concepts/nvdriver-clean-room-reimplementation]] - Nvdriver LLM Clean-Room Driver - Rust Nvidia GPU driver; 'clean-room' invalid once an LLM (trained on possible source) is the author; access+substantial-similarity standard
 - [[concepts/objections-to-ai-essay]] — Eugen Rochko "Objections to AI" (robots-naming essay, Dec 2 2026, HN 497p/719c): objections to "AI" as mostly objections to the word; confidence medium (source fetch failed, HN-thread-derived)
 - [[concepts/open-source-agent-harness-and-gitops]] — Open Source Agent Harness & GitOps — Sierra Unity + Warp Open Factory Spec (Dec 2026): agent defined as a folder of plain files (AGENTS.md, skills, config) mountable by any third-party harness, versioned as a commit in the repo that already holds CI/CD; "configuration as context", MIT-licensed spec, vendor early-access artifacts not yet standards
@@ -1935,7 +1935,7 @@
 - [[concepts/codex/codex-goal]] — Codex /goal — OpenAI's Built-in Ralph Loop
 - [[concepts/codex/codex-goal-meta-prompting]] — Codex /goal Meta-Prompting
 - [[concepts/codex/codex-knowledge-work]] — Codex for Knowledge Work
-- [[concepts/codex/codex-prompting]] — Codex Prompting
+- [[concepts/codex/codex-prompting]] — Codex Prompting; + Dec 2026 Cookbook refresh (outcome-first prompts, AGENTS.md vs task split, code-anchored patches, ask-before-editing) and parity-checking for rewrites/migrations
 - [[concepts/codex/codex-safety]] — Codex Safety at OpenAI
 - [[concepts/codex/codex-superapp]] — OpenAI Codex Superapp
 - [[concepts/coding-agents/agentic-coding]] — Agentic Coding
