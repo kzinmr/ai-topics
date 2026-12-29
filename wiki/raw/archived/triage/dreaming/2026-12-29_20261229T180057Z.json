@@ -1,0 +1,80 @@
+{
+  "archived_at": "2026-12-29T18:20:50.286178+00:00",
+  "triage_run_id": "20261229T180057Z",
+  "source": "dreaming",
+  "summary_ja": "チェックポイント pool は 0 記事（recent_raw_articles=180）→ Pattern E フォールバック。absence list は 11 件（大半は非 AI/低価値）。隣接パイプライン（blog-ingest f520cb511/bc7f4ca59、watchdog 6bba93bf9、active-crawl、trending-topics de745d232）が OpenAI cookbook・Armin Ronacher・12-28 ニュース群を既に適用済み。検証のうえ reference 5 件（seangoedecke 採用論 / Nesbitt 12-26 パッケージ管理週報の anacron バックドア CVE / Modal Runway+Physical Intelligence ケーススタディ / Stapelberg vibe-coded WiFi supplicant / Nuttall Shopify MCP）+ skip 6 件（うち 2 件は absence list 残存だが本文カバー済み確認）を決定。",
+  "decisions": [
+    {
+      "item_id": "dreaming-ref-sean-hire-human",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "raw_path": "raw/articles/seangoedecke.com--managers-heres-why-you-should-still-hire-human-engineers--52a9b4fb.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Seangoedecke 12-25 マネージャー採用論。entities/seangoedecke-com.md を grep したところ 'hire human engineers' 関連の節は存在せず（L660 の hire-the-smartest-humans 引用行のみ）、author entity の最新 dated 節より新規。著者エンティティへの reference 追加が妥当。",
+      "candidate_wiki_path": "entities/seangoedecke-com.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-ref-nuttall-shopify-mcp",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Shopify MCP for SEO, with Search Console data",
+      "url": "https://seoskill.dev/shopify-mcp-for-seo-with-search-console-data",
+      "raw_path": "raw/articles/seoskill.dev--shopify-mcp-for-seo-with-search-console-data--3c9f4ec3.md",
+      "recommended_action": "reference",
+      "reason_ja": "*** Ian Nuttall (seoskill.dev) の Shopify MCP + Search Console 連携の実務記事（12-25, 22KB）。entities/ian-nuttall.md には Nov 2026 の SEO Skill (seoskill.dev) 立ち上げ記載はあるが Shopify MCP 連携は未収録 = author entity の最新成果として reference 妥当。",
+      "candidate_wiki_path": "entities/ian-nuttall.md",
+      "body_excerpt": ""
+    },
+    {
+      "item_id": "dreaming-skip-glean-jp-batch",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: Glean JP marketing blog x5 (12-28 sitemap)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* バッチスキップ — Glean 日本語マーケティングブログ5本（webhooks 解説/NGP 立ち上げ/サポート プロンプト活用/Zendesk-ServiceNow 連携/コンテキスト＝次世代データプラットフォーム）。製品マーケティング寄りで wiki 的技術新知識なし。entities/glean.md は既存充実。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（バッチスキップ — Glean JP マーケティングブログ ×5、個別本文は frontmatter/title から低価値判定済み）"
+    },
+    {
+      "item_id": "dreaming-skip-nonai-batch-1",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "Batch skip: non-AI blogs (dfarq/johndcook/dragas/danielmiessler)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* バッチスキップ — 非 AI 記事群: dfarq（pay cut 相談・PS/2→USB 変換・Stewart Cheifet 計算機紹介/1982 TIME Person of the Year）、johndcook（good integers/Mobius strip/configuration issue の数学小話）、it-notes.dragas.net（tmux 冗談記事）、Daniel Miessler（Textism）。AI/LLM/エージェント関連性なし。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（バッチスキップ — 非 AI: 個人テック/数学/レトロコンピューティング記事）"
+    },
+    {
+      "item_id": "dreaming-skip-already-covered-openai",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "OpenAI cookbook guides ×2 (already ingested by blog pipeline)",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* スキップ（同日パイプライン済み）— developers.openai.com cookbook 2本は absence list に残っていたが内容カバー済み確認: completions usage Admin API → concepts/openai/usage-and-costs-admin-api.md が存在（10:08 blog-ingest commit f520cb511）、gpt-oss multilingual reasoning SFT → entities/gpt-oss.md L72-82 に詳細節あり（commit bc7f4ca59）。アーカイブのみ実施。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "Monitor project usage and costs with the Admin API / Fine-tuning gpt-oss with HF Transformers (reasoning language instruction, Harmony format, LoRA on 6 expert params) — both already in wiki bodies."
+    },
+    {
+      "item_id": "dreaming-skip-maskray-sholto",
+      "source": "dreaming",
+      "source_name": "dreaming",
+      "title": "MaskRay ClangIR/Dune + Simon Willison Sholto quote-post",
+      "url": "",
+      "raw_path": null,
+      "recommended_action": "skip",
+      "reason_ja": "* スキップ — MaskRay の ClangIR without MLIR / Dune ノートは compiler ツールチェーン雑記で entities/fangrui-song-maskray.md の既存技術節に対して増分薄。Simon Willison の Sholto Douglas 引用ポストは引用転載のみで一次内容なし（quote-post dedup パターン）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "（バッチスキップ — 雑記/引用転載、wiki 増分なし）"
+    }
+  ]
+}

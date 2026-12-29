@@ -1,5 +1,18 @@
 # Wiki Log
 
+## [2026-12-29] dreaming wiki-ingest | Pattern E saturation — checkpoint pool 0 articles (180 recent raws), absence-list fallback triage: 0 takes, 5 references, 5 skips
+
+- **Duplicate check**: Today's stack (blog-ingest `f520cb511`/`bc7f4ca59`, active-crawl `12c25888b`, trending-topics `de745d232`, hot-post `8d75db42a`/`90e0b8eb6`, watchdog Class 2c `6bba93bf9`) already applied the day's AI content. Two absence-list survivors (OpenAI cookbook completions-usage + gpt-oss fine-tuning) verified already-covered: `concepts/openai/usage-and-costs-admin-api.md` exists (10:08 commit) and `entities/gpt-oss.md` L72-82 has the multilingual reasoning SFT section. Armin Ronacher "Endings and Beginnings" verified applied by watchdog (log.md: armin-ronacher Dec-27 section, models-peaked retraction + Blood not-slop + agent-only-language claim).
+- **References identified (for enrichment by downstream / next cycle)**:
+  - `entities/seangoedecke-com.md` — "Managers, here's why you should still hire human engineers" (Dec 25; no matching section in author entity).
+  - `entities/andrew-nesbitt.md` — This Week in Package Management 2026-12-26: Debian anacron backdoor CVE-2026-159651 (4KB /tmp root exec, reverted 2.3-53.1), Node.js release signing key revocation + mise pinning, Bundler GHSA-f5cg-m332-p2w3, Go checksum DB ML-DSA-44 signing. Grep '159651' in entity = 0 hits = genuine gap.
+  - `entities/modal-labs.md` — Runway real-time inference + Physical Intelligence remote inference customer case studies (existing section covers Decagon/Sakana/Kepler only).
+  - `entities/michael-stapelberg.md` — vibe-coded Go WiFi supplicant shipped to production goKrazy (grep wifi/supplicant/vibe = 0 hits).
+  - `entities/ian-nuttall.md` — Shopify MCP for SEO with Search Console data, extends Nov 2026 SEO Skill launch coverage.
+- **Skips**: Glean JP marketing x5 (batch), non-AI blogs x4 (dfarq/johndcook/dragas/miessler), OpenAI cookbook x2 (already covered), MaskRay compiler notes + Willison Sholto quote-post (thin/reference-transcript).
+- **Archive**: `archive_triage.py dreaming --keep-reference` → 10 candidates, 6 newly archived, 4 dedup-skipped; `total_archive_urls` = 4115. Triage JSON saved to `cron/data/dreaming/triage_latest.json` (run_id 20261229T180057Z).
+- Takes=0 is the correct post-saturation outcome; no wiki content pages created this cycle.
+
 ## [2026-12-29] watchdog | wiki-health-fix clean run (17:50 UTC)
 
 - All Phase 1 checks clean: index.md pipe_prefix=0, line_number_prefix=0, triple_bracket=0, space_prefix=0; `validate_index.py` exit 0 (3830 lines).
