@@ -4792,3 +4792,12 @@ Index lines updated for all 4 pages; Last updated → 2026-12-29.
 - Scanned 11/83 tracked X accounts (budget cursor 11→22). 2 new substantive posts.
 - NEW raw metadata stub `raw/articles/2026-12-26_primeintellect_measuring-autonomous-research.md` — Prime Intellect "Measuring Autonomous AI Research" (153 autonomous runs / 18 frontier models on nanoGPT optimizer speedrun), surfaced via @eliebakouch. Full scrape pending.
 - @johnowhitaker: shared zamadatix/square-map-foldings (9x9 map folding count, Lean proofs + C enumerator) — off-topic trivia, no wiki change.
+
+## 2026-12-30 (x-accounts-scan)
+- Scanned 11/83 tracked X accounts (budget cursor 22→33). 2 new posts, 1 on-topic.
+- NEW raw `raw/articles/2026-12-30_huggingface_pplx-embed-v2-late-9b.md` — full HF model card for `perplexity-ai/pplx-embed-v2-late-9b` (surfaced via @lateinteraction, 2026-12-26 "strong recent open retriever").
+- NEW `entities/perplexity-pplx-embed.md` — pplx-embed family page: v1 dense 596M BEIR, v2-late 0.6B/9B multimodal ColBERT/MaxSim on bidirectional Qwen3.5, 18B teacher distillation, ViDoRe v3 65.2/64.7 nDCG@10, PyLate Q/D marker gotcha.
+- UPDATED `entities/perplexity.md` — new "Open-Weight Retrievers: pplx-embed (2026)" section + Related link.
+- UPDATED `entities/denseon-lateon.md` — added Competitors line pointing at pplx-embed (dense + ColBERT lanes).
+- Perplexity blog post ("Multimodal embeddings beyond a single vector") is JS-gated → not scraped; arXiv:2610.29523 cited from card.
+- @ryancarson chess.com anecdote — off-topic, no wiki change.

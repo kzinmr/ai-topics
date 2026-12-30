@@ -1,7 +1,7 @@
 ---
 title: "DenseOn & LateOn"
 created: 2026-05-28
-updated: 2026-05-28
+updated: 2026-12-30
 type: entity
 tags:
   - model
@@ -95,4 +95,5 @@ When BEIR evaluation data overlapping with training data is removed:
 - **Framework**: [[concepts/pylate|PyLate]] (CIKM 2025)
 - **Backbone**: ModernBERT, Ettin
 - **Predecessors**: ColBERT-Zero, GTE-ModernColBERT-v1
+- **Competitors**: [[entities/perplexity-pplx-embed|Perplexity pplx-embed]] (pplx-embed-v1 dense 596M beats DenseOn on BEIR; pplx-embed-v2-late competes in the ColBERT lane at 0.6B/9B scale with multimodality)
 - **Related concepts**: [[concepts/colbert|ColBERT]], [[entities/late-interaction|Late Interaction Workshop]], [[entities/embeddings|Embeddings]], [[concepts/embedding-long-context-degradation|Embedding Long-Context Degradation]]

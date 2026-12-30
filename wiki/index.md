@@ -703,6 +703,7 @@
 - [[entities/perplexity]] — Perplexity
 - [[entities/perplexity-comet]] — Perplexity Comet; added Brain self-improving memory system for agents (June 24)
 - [[entities/perplexity-computer]] — Perplexity Computer; general-purpose autonomous digital worker; Realtime-1.5 voice layer (millions of sessions/month), Professional Finance vertical (May 2026), Brain self-improving agent memory (June 2026)
+- [[entities/perplexity-pplx-embed]] — Perplexity pplx-embed — open-weight retriever family; v1 dense 596M BEIR leader, v2-late 0.6B/9B multimodal ColBERT-style MaxSim retrievers on bidirectional Qwen3.5 (MIT, ViDoRe v3 65.2 nDCG@10)
 - [[entities/peter-steinberger]] — Peter Steinberger — Creator of PSPDFKit; iOS developer tools expert; exploring MCP and AI developer tooling (June 27)
 - [[entities/peter-wang]] — Peter Wang
 - [[entities/petra-donka]] — Petra Donka

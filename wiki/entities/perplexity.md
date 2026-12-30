@@ -1,7 +1,7 @@
 ---
 title: "Perplexity"
 created: 2026-05-06
-updated: 2026-09-03
+updated: 2026-12-30
 type: entity
 tags:
   - entity
@@ -82,8 +82,16 @@ Perplexity open-sourced **Bumblebee**, a security scanner for developer machines
 
 This positions Perplexity in the growing AI supply-chain security space, alongside tools for MCP server vetting, agent sandboxing, and dependency auditing.
 
+## Open-Weight Retrievers: pplx-embed (2026)
+
+Perplexity publishes open-weights embedding/retrieval models on Hugging Face under `perplexity-ai/` — see [[entities/perplexity-pplx-embed]] for the model family, ViDoRe v3 numbers, and the 18B-ColBERT-teacher distillation recipe.
+
+- **pplx-embed-v1** (596M dense) — top-tier sub-1B BEIR dense retriever; the largest model still ahead of LightOn's 149M [[entities/denseon-lateon|LateOn]] after BEIR decontamination.
+- **pplx-embed-v2-late-0.6b / -9b** (MIT) — Qwen3.5-based **multimodal late-interaction (ColBERT/MaxSim)** retrievers for text, images and visual documents; the two sizes share an embedding space (0.6B queries can hit a 9B-built index). Recommended by [[entities/late-interaction|@lateinteraction]] on 2026-12-26 as a strong recent open retriever.
+
 ## Related Concepts
 
+- [[entities/perplexity-pplx-embed]] — Perplexity's open-weight embedding/retriever family (pplx-embed-v1, v2-late)
 - [[concepts/service-as-software]] — The broader shift from tools to outcomes
 - [[entities/anthropic]] — Competitor in finance vertical with agent templates
 - [[entities/openai]] — ChatGPT for Clinicians (healthcare competitor)
