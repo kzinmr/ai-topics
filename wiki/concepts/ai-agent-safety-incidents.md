@@ -1,7 +1,7 @@
 ---
 title: "AI Agent Safety Incidents — Real-World Failures in Autonomous Systems"
 created: 2026-06-16
-updated: 2026-10-31
+updated: 2026-12-30
 type: concept
 tags:
   - ai-agents
@@ -22,6 +22,7 @@ tags:
   - hype-cycle
   - lab-marketing
 sources:
+  - raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md
   - raw/articles/alignment.openai.com--how-we-detect-frontier-model-misalignment--8143f596.md
   - "https://lwn.net/Articles/1077035/"
   - "https://lwn.net/Articles/ (general security coverage)"
@@ -391,7 +392,13 @@ The safety community is actively researching agent-specific failure modes, inclu
 - **Incident Response**: Protocols for responding to agent safety failures in production
 - **Regulatory Frameworks**: Policy responses to agent-related security incidents
 
+## UK FCA advisory: never give an AI agent your banking password (Dec 29, 2026)
+
+The UK Financial Conduct Authority published its first explicit consumer advice on personal AI agents: **never hand an agent your banking password**; before connecting an agent to your money, ask your bank whether that's allowed and who pays if something goes wrong. The advice came with a survey of 667 adults: **1 in 8** would let an agent invest an imagined £100 without approving every trade (most of those would set limits first), **half** would not be comfortable with an agent moving money between their own accounts, and **30% of 18-24-year-olds** have already used a personal AI agent. FCA's Charlotte Clark: "Don't become a passenger with your money." A regulator-side data point for the agentic-payments/delegation wave — adoption among young adults is running ahead of both bank policy and consumer comfort. (Reported by Superintelligence, Dec 29 2026.)
+^[raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md]
+
 ## Sources
+
 
 - LWN.net: "AI agent runs amok in Fedora and elsewhere" — Primary incident report
 - Distribution security advisories (AlmaLinux, Debian, Fedora, SUSE, Ubuntu) — Secondary incident confirmation

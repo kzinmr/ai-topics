@@ -6,7 +6,7 @@ aliases:
   - knowledge-distillation
   - teacher-student-distillation
 created: 2026-04-25
-updated: 2026-12-02
+updated: 2026-12-30
 tags:
   - concept
   - training
@@ -176,3 +176,7 @@ The original poster's company was flagged by Anthropic for suspected distillatio
 ## 2026-11-27: distillation slowdown at Chinese labs (AI Weekly)
 
 AI Weekly (26 Nov issue) leads with "The end of distillation? China's AI labs slow down" - a report that Chinese labs are pulling back on distillation as a capability shortcut. Read alongside the same week's counter-evidence, the practice is contested rather than abandoned: Together AI published a $260 Kimi-K3.1-Pro to Qwen3.8-27B distillation reaching 93% of the teacher (see [[entities/together-ai]]), and `concepts/latency-fingerprint-model-provenance` documents provenance forensics aimed at distilled releases. Raw: `raw/newsletters/2026-11-26-the-end-of-distillation-china-s-ai-labs-slow-down.md` (newsletter digest; the 20 stored links are beehiiv click-trackers that return 403 to plain fetch, so article-level attribution is unresolved - treat as directional, not sourced).
+
+## December 2026: model-code exfiltration and "anti-distillation sampling"
+
+Google's Dec 29 disclosure of the Christmas-eve intrusion into a Gemini testing environment (HN 1687p) introduced **"anti-distillation sampling"** as a named public defense alongside automated detection and account enforcement under SAIF — see [[concepts/google-gemini-testing-environment-exfiltration]]. The theft targeted model *code* of Gemini 4 Hydrogen/Carbon rather than weights, widening the distillation-threat surface from API-query harvesting to source-level inference-code theft.

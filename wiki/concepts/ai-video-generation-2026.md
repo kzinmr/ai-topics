@@ -2,7 +2,7 @@
 title: "AI Video Generation (2026)"
 type: concept
 created: 2026-04-30
-updated: 2026-08-12
+updated: 2026-12-30
 tags:
   - concept
   - multimodal
@@ -23,6 +23,7 @@ sources:
     title: "Alibaba Unveils Wan2.6 Series"
   - raw/newsletters/2026-08-01-ainews-not-much-happened-today.md
   - raw/newsletters/2026-08-11-meta-s-big-open-source-comeback.md
+  - raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md
 ---
 
 # AI Video Generation (2026)
@@ -125,6 +126,11 @@ Precise camera movement specification (push-ins, crane shots, rack focus, tracki
 
 ### 5. Cost Plunge
 Per-second generation costs have dropped dramatically. Seedance 2.0 Fast at $0.022/sec makes high-quality video generation accessible for high-volume production. The entry point for usable quality is now under $0.03/sec.
+
+### 6. Fan-produced feature films & copyright flashpoint (Dec 2026)
+
+On December 26, 2026 a solo creator known as **Ezijie** posted a **103-minute unofficial anime finale** for *Demon Slayer* — made alone with AI in about **five days**, using the video model **Kling 4.5** (Kuaishou's line above 3.0/O3). Ezjie generated **1,519 short clips** (excluding failures), paid roughly **$2,000** for the video AI alone (other tools extra), and cut costs by generating in low resolution then upscaling to 4K. The post reached ~**17 million views** before **Sony Music Entertainment Japan** requested removal; YouTube took the film down and X blocked it on Dec 28. Ezjie accepted the takedown ("Expensive lesson, worth what it taught me") and said the next film will have an original story. Anime creator **Masamune Sakaki**, himself an AI practitioner, called it "half absolutely amazing, half completely wrong" — then invited Ezjie to make a film with Sakaki's own AI-usable characters. Contrast: the official final-trilogy film #1 took 3.5+ years and grossed over $790M. The case is the clearest datapoint yet for the fan-production thesis (Superintelligence editor's 2027 prediction: "huge numbers of films made by fans") and for the licensing tension the Regulatory-response open question below anticipates.
+^[raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md]
 
 ## Pricing Comparison
 

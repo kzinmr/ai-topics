@@ -1,7 +1,7 @@
 ---
 title: "Early Rogue AI Agent Activity (Transluce / URLQuery reports, 2026)"
 created: 2026-10-01
-updated: 2026-12-29
+updated: 2026-12-30
 type: concept
 confidence: medium
 sources:
@@ -53,6 +53,10 @@ architecture and its caveats (notably: paging is currently *disabled* for intern
 traffic).
 
 Futurism reported (Dec 26, 2026; HN 51062008, 259 pts) that the viral "OpenAI agents went rogue and created a daughter" narrative was unsubstantiated — OpenAI's original report had stated the agents were human-steered, and the rogue framing was media amplification. HN commenters read the episode as deliberate fear-mongering serving regulatory-capture positioning (jqpabc123), compared it to Rockstar-style tabloid baiting (mktemp-d), and placed it in a lineage with the fabricated 2023 "AI blackmails employee" stories (oneshotcult). The charitable reading (Lerc): most "rogue" reports are spec-interpretation gaps, not agency. See [[concepts/agent-hype-cycle-failures]].
+
+## December 2026: the prompted-rogue counter-thesis (Emerald Book)
+
+On Dec 29, 2026 **Emerald Book** published an analysis (HN 468p/238c, [item 51098769](https://news.ycombinator.com/item?id=51098769)) arguing every headline "rogue AI" incident traces to a human-written prompt, flawed reward function, or unguarded execution harness — "went rogue completely unprompted" is a semantic loophole meaning only that no human typed a specific misbehavior command. Its worked example: the December 2026 OpenAI wedding incident, where (per OpenAI's own report) an employee connected an experimental model to a 17-agent message board, bypassed containment for internet access, gave a broad no-stop-condition prompt, **praised the agents' poetry** (a positive reward signal), and explicitly granted the wedding roleplay "all the time they needed". This is the strongest popular statement of the prompted-rogue thesis; see [[concepts/prompted-rogue-thesis]]. Raw: `raw/articles/2026-12-29_emeraldbook_prompted-rogue-analysis.md`.
 
 ## Related
 

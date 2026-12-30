@@ -2,7 +2,7 @@
 title: "AI Regulation (2026)"
 type: concept
 created: 2026-04-30
-updated: 2026-12-17
+updated: 2026-12-30
 tags:
   - concept
   - regulation
@@ -13,6 +13,7 @@ tags:
 status: complete
 sources:
   - raw/newsletters/2026-11-14-open-source-ai-without-jensen-body.md
+  - raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md
   - url: "https://www.wsgr.com/en/insights/2026-year-in-preview-ai-regulatory-developments-for-companies-to-watch-out-for.html"
     title: "2026 Year in Preview: AI Regulatory Developments (Wilson Sonsini)"
   - url: "https://www.multistate.ai/artificial-intelligence-ai-legislation"
@@ -241,6 +242,12 @@ Hassabis's framing emphasizes the "precious window before AGI arrives" — posit
 
 See: [[concepts/frontier-ai-standards-body]]
 Source: [[raw/articles/2026-07-14_demishassabis_frontier-ai-framework]]
+
+
+## China: First National AI Law (Dec 2026)
+
+On Monday **28 December 2026**, a first draft of China's **first single national law covering all of AI** went to the top lawmakers (NPC standing committee process), reported by state news agency **Xinhua**: **81 articles**, aiming both to promote AI growth and make it safer. Special rules would apply to what the draft calls **"key AI"**, and companies that ignore safety duties could be **held liable** — but Xinhua does not define "key AI" or specify penalty levels, and the draft can still change before a vote. Until now China regulated AI through many separate sectoral rules (algorithm recommendation regs, gen-AI measures, deep-synthesis rules, MOFCOM export controls — see [[concepts/china-mofcom-announcement-48-export-controls]]). Same-briefing US note: Trump will **not sign** the House-passed China chip-export-limits bill (331-0, Dec 21) but will let it **become law without signature** — see [[events/us-export-control-bill-s6088-dec-2026]].
+^[raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md]
 
 ## Implications for Developers and Enterprises
 

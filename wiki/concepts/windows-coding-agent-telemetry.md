@@ -1,7 +1,7 @@
 ---
 title: "Windows 11 Coding-Agent Telemetry (MissionControlAggregator)"
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-12-30
 type: concept
 tags:
   - privacy
@@ -48,6 +48,10 @@ Usage is recorded in a diagnostic **ETW** (Event Tracing for Windows) report tha
 ## See also (same-week infra-trust cluster, 2026-11-18)
 
 The 2026-11-16/17 window formed a coherent software-trust cluster: Windows telemetry of coding agents, Microsoft ONNX Runtime vanishing from GitHub ([[concepts/open-source-project-sudden-disappearance]]), and the Optimizely A/B-test malware injection into top websites ([[concepts/systemic-software-breakdown]]). Read together, they shift the discussion from individual vendor misbehavior to availability/integrity of trusted-infrastructure chokepoints.
+
+## Same-week parallel: Sony PlayStation no-opt-out AI training (HN 711p)
+
+One day before the Windows MissionControlAggregator story peaked, Sony's PlayStation privacy-policy update allowing AI training on personal data **with no opt-out** hit 711 HN points ([item 51102198](https://news.ycombinator.com/item?id=51102198)) — see [[concepts/sony-playstation-ai-privacy-policy]]. The two threads cross-referenced constantly: December 2026 is shaping up as the month consumer-platform AI telemetry/data-grab fatigue went mainstream (Windows, PlayStation, Claude Desktop).
 
 ## Related
 

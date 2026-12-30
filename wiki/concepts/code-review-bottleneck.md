@@ -1,7 +1,7 @@
 ---
 title: "Code Review Bottleneck — Why More AI Code Has Not Meant More Software"
 created: 2026-10-16
-updated: 2026-11-18
+updated: 2026-12-30
 type: concept
 tags: [developer-tooling, code-quality, ai-industry, ai-economics, coding-agents]
 aliases: [AI code review bottleneck, review bottleneck, human review bottleneck]
@@ -105,6 +105,10 @@ The PostgreSQL project delayed the Postgres 19 release after AI-generated review
   without reintroducing the trust problem?
 - Does the finding hold for *agentic* workflows where a second agent reviews, or does
   that just move the bottleneck?
+
+## December 2026 HN revival (Harvard study re-post)
+
+The Harvard/Jellyfish finding re-hit HN's front page on Dec 29 ([item 50538303](https://news.ycombinator.com/item?id=50538303), 321p/444c via ComplexDiscovery), reconfirming the page's core claim (AI agents: +30% LOC / +23% PRs but no more shipped software; gains absorbed by human review). The 444-comment thread added practitioner anecdotes on review-SLA collapse at teams adopting agent fleets without reviewer capacity, and counterpoints that measured "shipping" understates small-fix velocity.
 
 ## Sources
 

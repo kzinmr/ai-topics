@@ -9,6 +9,7 @@ sources:
   - raw/articles/2026-12-28_hn_claude-desktop-trojan-thread.md
   - https://news.ycombinator.com/item?id=51080837
   - https://news.ycombinator.com/item?id=51081082
+  - raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md
 ---
 
 # Claude Desktop Trojan Telemetry Module (Dec 2026)
@@ -74,6 +75,18 @@ difference from ordinary telemetry to "the keylogger, encrypted binary, and sile
 an automatic update. Not even Google has pushed anything this malicious."
 
 See [[concepts/claude-desktop-fraud-prevention-device-test]] for the full vendor statement and analysis.
+
+## Dec 29 (late): phone apps confirmed, Osmani apology
+
+Superintelligence's Dec 29 briefing reported Anthropic's follow-up admission that the **iPhone and Android
+apps shipped code for a similar hidden test** as well; the tests are off and the company is deleting collected
+data unless the law requires retention. The desktop test's collected fields were specified further:
+**scrambled hardware serial numbers, antivirus status, and VPN usage** (no chats or documents read; purpose
+stated as bulk fake-account/resale detection). **Addy Osmani apologized** for the discovery path — outside
+developers had to crack a file before anyone learned of the test — promising more openness about tests like
+this ("I know some of you trust us less now"). CrowdStrike CEO **George Kurtz**: "Trust. Earned in drips.
+Lost in buckets."
+^[raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md]
 
 ## Related
 

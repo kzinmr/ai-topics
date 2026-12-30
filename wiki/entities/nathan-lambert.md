@@ -2,12 +2,13 @@
 title: "Nathan Lambert"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-20
+updated: 2026-12-30
 type: entity
 aliases:
   - natolambert
   - nathan-lambert
 sources:
+  - raw/articles/interconnects.ai--2026-dec-29-2026-year-in-review--7c52d8f4.md
   - raw/newsletters/2026-12-19-anthropic-s-guardrails-against-open-science-will-rapidly-increase-ai-risk.md
   - raw/articles/2026-12-16_interconnects.ai_can-you-trust-hugging-face-downloads--342ef404.md
   - raw/articles/2026-12-11_interconnects_advice-for-new-people-in-ml.md
@@ -464,6 +465,18 @@ Interconnects essay responding to Anthropic's Dec 18 "Expanding our safeguards o
 - **Open-science counter-program**: the path for open models is to show the open platform diffuses safety/security progress faster than any trusted-access program; as an ALI non-profit builder around open LLM science, "I don't even think we will bother to make a Claude account." Any safety posture relying on explicit control of information "is bound to fail."
 
 Raw: `raw/newsletters/2026-12-19-anthropic-s-guardrails-against-open-science-will-rapidly-increase-ai-risk.md` (post: interconnects.ai/p/anthropics-guardrails-against-open; 39-paragraph body, free).
+
+## "2026 Interconnects year in review" (Dec 29, 2026) — Trillium transition & self-positioning
+
+Lambert's annual review, his first full accounting of the Ai2 → **Trillium Labs** transition. Facts recorded here that the entity page previously lacked:
+
+- **Startup timeline**: knew he would leave Ai2 (~March 2026) → **Trillium launched in October — almost 7 months**, "much longer than I expected... how much hard work it takes to get momentum on new impactful things." He frames 2026 as "an unexpected transition year," partly "a story of stagnation, taking a while to find a new path to impact."
+- **Newsletter stats**: 73 posts (down from 80), 3.8M page views (only +300K; deflated by a Substack email-open measurement change). Breakdown: 9 model-release posts, 10 open-model roundups, 9 podcasts/talks, 45 general analysis (open models, policy, RSI/AI progress recurring). YouTube push: his post-training course reached a few hundred thousand views. His view on vanity metrics: "Not all readers are equally important, if your goal is to meaningfully shift the trajectory of AI"; the audience trickles numerically but grows fast "in terms of getting read by the right people." "It feels like the number of independent voices in AI continues to go down with each passing year."
+- **Self-positioning statement**: "I feel responsible for holding a very specific position in open models, as the trusted, less biased, technical voice" — with the caveat that "repetition in the same circles makes changing your mind harder."
+- **Two recorded mind changes in 2026** (both toward *more* expected progress): **doubting the Chinese labs less** (putting more weight in the value of top talent) and **explaining why RSI is going to be so impactful on reducing model size/price** (cf. [[concepts/recursive-self-improvement]]).
+- **2027 directions**: ramping up engagement with **policymakers** ("an entirely new language... translate what's happening in AI to general audiences without removing the depth"); essays in the works predicting 2027 themes — **"control of AI power (in the political sense, not electric)"** and **"who will lead open models"**; wants to broaden into bio/robotics and draw AI-safety readers into his coalition; more physical-world products (year-in-review anthology, post-training textbook, merch, events).
+
+Raw: `raw/articles/interconnects.ai--2026-dec-29-2026-year-in-review--7c52d8f4.md` (post: interconnects.ai/p/2026-interconnects-year-in-review; 61-paragraph body, free).
 
 ## Related
 
