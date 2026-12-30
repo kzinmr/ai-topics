@@ -18,7 +18,7 @@ sources:
   - https://fireworks.ai/blog/constrained-generation-with-reasoning
 related:
   - concepts/structured-outputs
-  - concepts/sglang-structured-generation-language
+  - concepts/inference/sglang
 ---
 
 # Constrained Decoding
@@ -27,7 +27,7 @@ related:
 
 Constrained decoding (constrained generation) is a technique in natural language processing where a language model's token generation is **restricted to only tokens that do not violate a predefined output structure** (JSON schema, grammar, regex, BNF). Instead of generating free-form text and validating afterward, constraints are enforced **during generation**, guaranteeing schema-valid output on the first pass.
 
-The technique is the inference-side counterpart to the broader [[concepts/structured-outputs]] paradigm (which also includes validate-and-retry approaches). It is also closely related to grammar-constrained generation as implemented in engines such as [[concepts/sglang-structured-generation-language]].
+The technique is the inference-side counterpart to the broader [[concepts/structured-outputs]] paradigm (which also includes validate-and-retry approaches). It is also closely related to grammar-constrained generation as implemented in engines such as [[concepts/inference/sglang]].
 
 ## How It Works
 
@@ -87,12 +87,12 @@ Fireworks demonstrated three structured-extraction use cases with DeepSeek R1 in
 [this-concept] ──implemented-by──→ [entity: fireworks-ai]
 ```
 
-This section informs graph queries: constrained decoding is one of the two approaches under [[concepts/structured-outputs]] (the other being validation/coercion), implemented in production by [[entities/fireworks-ai]] for reasoning-model JSON mode, and by grammar-constrained engines such as [[concepts/sglang-structured-generation-language]].
+This section informs graph queries: constrained decoding is one of the two approaches under [[concepts/structured-outputs]] (the other being validation/coercion), implemented in production by [[entities/fireworks-ai]] for reasoning-model JSON mode, and by grammar-constrained engines such as [[concepts/inference/sglang]].
 
 ## Related Concepts
 
 - [[concepts/structured-outputs]] — parent paradigm (validation vs constrained decoding)
-- [[concepts/sglang-structured-generation-language]] — grammar-constrained generation engine
+- [[concepts/inference/sglang]] — grammar-constrained generation engine
 - [[concepts/serialization-llm-structured-output-ai-engineering]] — serialization angle on structured output
 
 ## Sources

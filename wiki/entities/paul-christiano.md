@@ -17,6 +17,17 @@ sources:
 
 He is a central figure in the debate over how quickly [[concepts/superintelligence|superintelligence]] will arrive and whether [[concepts/ai-alignment|alignment]] can keep pace.
 
+## Career arc
+
+| Phase | Role | Notes |
+|-------|------|-------|
+| OpenAI (2017–2021) | Alignment research lead | Credited with inventing **RLHF** — the technique (human-preference reward modeling + policy optimization) behind InstructGPT/ChatGPT-style instruction following. Also originated **CRISPI / "debate"** (AI safety via adversarial argumentation between models) and the recursive-reward-modeling line. |
+| Independent (2021–2022) | Founded the **Alignment Research Center (ARC)** | Nonprofit focused on empirical alignment — famously the "Deceptive Alignment on GPT-4"-era red-team work and, per his own framing in the Dwarkesh interview, the *mathematical/structural-analysis-of-weights* version of interpretability (as opposed to the mechanistic-circuits version). |
+| US AI Safety Institute (2023–2025) | Head of AI safety | Led the safety-research program at the US AISI (NIST-adjacent) during the early frontier-model evaluation regime. |
+| 2026– | OpenAI board member + ARC director | Joined OpenAI's board; speaks publicly explicitly **as a private citizen** (he stresses this at length in the Nov 2026 Dwarkesh interview). |
+
+His intellectual through-line across all three arenas: alignment must be solved by **automation of alignment research** (the "automated alignment researcher" program, building on debate/recursive reward modeling) because human researchers won't scale to superhuman models.
+
 ## Dwarkesh interview (Nov 2026) — "12 months away from AIs that can overthrow the government"
 
 In a second Dwarkesh Patel interview ([transcript](https://www.dwarkesh.com/p/paul-christiano-2), Nov 2026), Christiano laid out unusually concrete near-term risk claims:

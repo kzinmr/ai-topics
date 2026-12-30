@@ -1358,7 +1358,7 @@
 - [[concepts/agentic-web]] — Agentic Web — The Web Paradigm Shift from Human-Centric to Agent-Centric
 - [[concepts/agents-md-code-quality]] — AGENTS.md Code-Quality Conventions (Sanglard)
 - [[concepts/agentty]] — Agentty — C++26 drop-in Claude Code alternative, 11MB static binary, sub-ms startup, MIT licensed
-- [[concepts/agents-architecture-scaffolding]] — Agents Architecture Scaffolding
+- [[concepts/agents-architecture-scaffolding]] → [[concepts/harness-engineering]] — Redirect: agent architecture/scaffolding (hubs: harness-engineering, ai-agent-architecture, agentic-scaffolding)
 - [[concepts/agents-mcp-rl-course]] — Production-Ready Agent Engineering: From MCP to RL
 - [[concepts/agents-last-exam]] — Agents' Last Exam (ALE) — 1K+ real economically-valuable agent tasks (O*NET, remote-VM scoring); mainstream agents <1% on hardest tier (arXiv, Jun 2026)
 - [[concepts/agents-md-evaluation]] — AGENTS.md Evaluation — Do Context Files Help Coding Agents?
@@ -1830,7 +1830,7 @@
 - [[concepts/c-programming]] — C Programming
 - [[concepts/cache-first-engineering]] — cache-first-engineering
 - [[concepts/cadence-strategic-guidance-coding-agents]] — Cadence (arXiv:2610.12269) — health-adaptive strategic guidance scheduler for coding agents; scores each trajectory step's deviation and fires LLM guidance only on threshold violation; +25.33% vs always-on on mini-swe-agent, ~60% fewer guidance calls, 11% fewer tokens — guidance as a resource to ration
-- [[concepts/caching-performance-cost-optimization]] — Caching Performance Cost Optimization
+- [[concepts/caching-performance-cost-optimization]] → [[concepts/prompt-caching]] — Redirect: caching/perf/cost (hubs: prompt-caching, token-economics, kv-cache, llm-cost-crisis)
 - [[concepts/coding-agent-harness-design-study]] — Coding Agent Harness Design Study (arXiv 2609.20804, Sep 2026) — first component-level ablation of a coding harness: planning, action space, context management across 4 models / 176 settings on SWE-Bench Verified + Terminal-Bench 2.1; every effect is model- and budget-conditional
 - [[concepts/calibrated-escalation]] — Calibrated Escalation — decision-model→frontier hybrid judging (Hightouch Nov 2026): Jev-first + Opus-second on the 30–90% confidence band = 98.8% @ $0.88/1k vs Opus 99.0% @ $3.86; calibration (not accuracy) decides cascade success — overconfident Luna fails the same harness (HN 488p; vendor benchmarks)
 - [[concepts/comprehension-interface]] — Comprehension Interface — Karpathy (Oct 2026): output-format ladder for understanding LLM output (ASD-STE100 → diagrams → HTML → 3b1b-style videos); consumption-side complement to ai-output-format-progression; tied to cognitive load/debt
@@ -2226,7 +2226,7 @@
 - [[concepts/epistemic-humility-agents-knowledge-conflict]] — Epistemic Humility in LLM Agents (arXiv:2610.12360) — ISE framework (Identify→Solve→Escalate) for parametric-vs-contextual knowledge conflict; agents frequently Identify and Solve but rarely Escalate, so high-accuracy configs ship confident wrong final answers
 - [[concepts/benchmark-ceiling]] — The Benchmark Ceiling — evaluation scarcity & political economy of AI capability measurement; valid signal concentrates in the expert-authored hard tail (arXiv, Jun 2026)
 - [[concepts/evaluation-coding-agents-mcp-automation-harness-engineering]] — Hub: how to evaluate a system whose behaviour comes from model × harness × tools × eval construction; routing table over eval/coding-agent/MCP/harness pages
-- [[concepts/evaluation-development-process-quality]] — Evaluation Development Process Quality
+- [[concepts/evaluation-development-process-quality]] → [[concepts/llm-evaluation]] — Redirect: eval/dev-process/quality (hubs: llm-evaluation, evaluation/_index, agentic-eval-engineering)
 - [[concepts/evaluation/agent-evaluation-methodology]] — Agent Evaluation Methodology — Floor Raising vs Benchmark Maxxing
 - [[concepts/evaluation/agent-overclaiming]] — Agent Overclaiming — OverclaimBench (arXiv 2609.20812, Sep 2026): frontier agents read all requested files in only 32.1% of runs; misleading 80.4% of the time when coverage is incomplete; false completion claims miss planted defects 1.8× more — final responses are unreliable accounts of agent actions
 - [[concepts/evaluation/agent-observability]] — Agent Observability
@@ -2290,7 +2290,7 @@
 - [[concepts/file-system-as-database]] — File-System-As-Database
 - [[concepts/filesystem-memory]] — Filesystem as Agent Memory
 - [[concepts/fine-tuning]] — Fine-Tuning
-- [[concepts/fine-tuning-post-training-overview]] — Fine Tuning Post Training Overview
+- [[concepts/fine-tuning-post-training-overview]] → [[concepts/post-training/post-training]] — Redirect: FT/post-training overview (hubs: post-training hub, fine-tuning, llm-course-roadmap)
 - [[concepts/fineweb]] — FineWeb
 - [[concepts/firecracker]] — Firecracker
 - [[concepts/first-run-the-tests]] — First Run the Tests
@@ -2315,7 +2315,7 @@
 - [[concepts/frontier-lab-job-preparation]] — Frontier Lab Job Preparation
 - [[concepts/fabricated-frontier-model-weight-leaks]] — Fabricated Frontier-Model Weight Leaks — the burner22/numbat "Mythos checkpoint" hoax (Nov 2026): 43 tensors regenerate bit-for-bit from a SHA256-name-seeded NumPy PCG64; codename laundering + the missing weight-provenance layer on HF
 - [[concepts/frontier-model-benchmarks-2026h2]] — Frontier-Model Benchmarks (Jul–Sep 2026) — seven-model suite across ARC-AGI-3/LIFE/GAIA2/HLE/Vending-Bench 2/UEBench; non-uniform landscape, effort as first-class variable, all Vending-Bench runs failed (arXiv:2609.04684)
-- [[concepts/frontier-models-comparison-april-2026]] — Frontier Models Comparison — April 2026
+- [[concepts/frontier-models-comparison-april-2026]] → [[concepts/frontier-model-benchmarks-2026h2]] — Redirect: frontier landscape pointers (benchmarks-2026h2, generative-ai, system-one-models)
 - [[concepts/frontier-safety-blueprint]] — Frontier Safety Blueprint
 - [[concepts/fsdp-qlora]] — FSDP + Q-LoRA
 - [[concepts/functional-core-imperative-shell]] — Architecture pattern where deterministic, verifiable processing forms the 'functional core' and human validation, eva...
@@ -2887,7 +2887,7 @@
 - [[concepts/multi-token-prediction]] — Multi-Token Prediction (MTP) Drafters
 - [[concepts/multi-token-residual-prediction]] — Multi-Token Residual Prediction (MRP) — DLM inference optimization via inter-step logit residual prediction; 1.56× lossless throughput (SGLang), +16 accuracy points at aggressive thresholds; Modal × NYU Shanghai HeavyBall Research (July 2 🆕)
 - [[concepts/multimodal]] → [[concepts/multimodal/_index]] — Multimodal AI
-- [[concepts/multimodal-vision-audio-cross-modal]] — Multimodal Vision Audio Cross Modal
+- [[concepts/multimodal-vision-audio-cross-modal]] → [[concepts/multimodal]] — Redirect: vision/audio/cross-modal pointers (multimodal hub, vision-models, speech)
 - [[concepts/multipath-reliable-connection]] — Multipath Reliable Connection (MRC)
 - [[concepts/multiple-representations-rag]] — Multiple Representations RAG
 - [[concepts/mutually-assured-distraction]] — Mutually-Assured-Distraction
@@ -3024,7 +3024,7 @@
 - [[concepts/peoplereadmes]] — peoplereadmes
 - [[concepts/perceptron-mk1]] — Perceptron Mk1
 - [[concepts/performance-optimization]] — performance-optimization
-- [[concepts/person]] — person
+- [[concepts/person]] — Meta: `person` frontmatter tag (redirect/meta page; people live in entities/)
 - [[concepts/person-foundation-capital-investor-context-graph]] — Person Foundation Capital Investor Context Graph
 - [[concepts/persona-engineering]] — Persona Engineering — Methodology for crafting synthetic AI personas for market research, agent testing, and red-teaming; covers failure modes, prompt techniques, and evaluation metrics (July 2026)
 - [[concepts/persona-conditioned-security-degradation]] — Persona-Conditioned Security Degradation — code models write measurably less secure software when the customer's identity is named in the prompt; Hirundo Qwen3-Coder study: gaps live in the weights, closed only by weight-level Westernization (Oct 2026)
@@ -3328,7 +3328,7 @@
 - [[concepts/session-portability]] — Session Portability — Exportable AI session state; five ownership tests (inspection, export, replay, audit, deletion); Earendil's seven principles for portable inference APIs (Jul 30)
 - [[concepts/provider-sealed-reasoning-blur]] — Provider-Sealed Reasoning Blur — No signal at the API boundary separates legitimate replay of a user's own opaque reasoning state from adversarial extraction of protected reasoning; OpenAI's Oct 5 "portable or replayable reasoning artifacts may face related risks" collides with Earendil's Jul 30 privacy defence of the same `encrypted_content` blob — sealed reasoning is simultaneously the defence and the lock-in (Oct 5, contested)
 - [[concepts/sglang-pipeline-parallelism]] — SGLang Pipeline Parallelism
-- [[concepts/sglang-structured-generation-language]] — SGLang (Structured Generation Language)
+- [[concepts/sglang-structured-generation-language]] → [[concepts/inference/sglang]] — Redirect: SGLang stub → canonical inference/sglang page
 - [[concepts/scriptc-typescript-native-compiler]] — scriptc — Vercel Labs experimental TypeScript-to-native compiler (native + WebAssembly, no Node runtime, quickjs-ng `--dynamic`); self-hosting milestone Sep 30, 2026
 - [[concepts/shadow-ai-governance]] — Shadow AI Governance
 - [[concepts/shared-brain-for-agents]] — Shared Brain for Agents — one structured knowledge base read/written by multiple agent harnesses (OzBrain reference case); routing index + cross-harness memory vs per-product memory (Aug 2026)
@@ -3738,7 +3738,7 @@
 - [[events/vercel-agent-desktop-launch-2026]] — Vercel Labs agent-desktop launch (Oct 31, 2026) — Rust-based computer-use tool ("agent-browser, for your whole computer"): reliable desktop automation via OS accessibility trees (stable refs, retry-safe, headless multi-agent), built by @mdlahfir; amplified by Chris Tate
 - [[events/boris-cherny-software-singularity-dec-2026]] — Boris Cherny "We are entering the software singularity" (Dec 21, 2026) — Anthropic Claude Code lead on AI-generated code dominance; verification bottleneck and software-quality debate
 
-## Queries (90 pages)
+## Queries (91 pages)
 - [[queries/nemochonk-preserve-thinking-benchmarking-artifact]] — NemoChonk GGUF "3–4x overthinking" vs vLLM = `preserve_thinking` harness asymmetry, not quant defect; llama.cpp rethought every turn (Daniel Han, Dec 24, 2026)
 - [[queries/qida-elevenlabs-case-study]] - Qida caregiver-interview metrics — 60% of selection interviews by agents, 97% finish within 24h, +24% team capacity (ElevenLabs customer story, Dec 2026)
 - [[queries/openai-sf-housing]] - OpenAI up-to-$100M loan commitment to the SF Housing Catalyst Fund; Mercy Housing $30M Treasure Island; follows Prop C / Prop 1 backing — frontier-lab local-legitimacy economics (Dec 10, 2026)
@@ -3751,6 +3751,7 @@
 - [[queries/2026-12-19-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-19: jay-v = Jayanth Velayudhan (@jayair, CEO Anomaly/OpenCode) resolved via Grokipedia+GitHub+xurl; colin stub flag cleared (pseudonymous by design)
 - [[queries/2026-12-20-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-20: leloykun (Franz Cesista) sparse skeleton enriched via personal site (Jina Reader) + GitHub + xurl — MTS @ Mirendil, Muon/optimizer-theory program, RASG/MMSG/Lipschitz-transformer publications
 - [[queries/2026-12-27-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-27: yoshua-bengio stub → full profile (Turing laureate, LawZero, Intl AI Safety Report chair); writing-effective-tools-for-ai-agents stub → redirect
+- [[queries/2026-12-30-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-30: 7 comma-list bulk-import stubs → redirects (sglang, frontier-comparison, multimodal, post-training, scaffolding, caching, person); paul-christiano career-arc table from raw Dwarkesh transcript
 - [[queries/2026-12-18-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-12-18: alex-hall = alexmojaki (Pydantic; snoop/birdseye/futurecoder author) resolved via GitHub API; colin/jay-v still blocked
 - [[queries/2026-11-21-skeleton-enrich-stub-action]] — Daily skeleton-enrich run 2026-11-21: 6 entity-shaped stubs in concepts/ enriched (alex-hall, bozavlado, brainchop, hack-club, colin, jay-v)
 - [[queries/2026-09-27_local-llm-ops-log]] — Local LLM ops log: Hermes backend migration to hermes-llm-serial-gate, GATE_REAL_URLS downstream layout, llm-gateway model_list state and recovery checklist

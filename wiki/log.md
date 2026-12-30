@@ -1,3 +1,9 @@
+## [2026-12-30] skeleton-enrich-daily: 7 bulk-import stubs → redirects + paul-christiano career arc
+
+Converted 7 vague comma-list stubs (2026-04-25 bulk-import tag-soup) to type:redirect pointer pages: sglang-structured-generation-language → concepts/inference/sglang (6 inbound links repointed), frontier-models-comparison-april-2026, multimodal-vision-audio-cross-modal, fine-tuning-post-training-overview, agents-architecture-scaffolding, caching-performance-cost-optimization, person (meta). Enriched entities/paul-christiano with sourced career-arc table (raw Dwarkesh transcript). Action log: [[queries/2026-12-30-skeleton-enrich-stub-action]].
+
+---
+
 ## [2026-12-30] health-fix | auto-fix scan — all structural checks clean, no changes
 
 ### Verification (live)

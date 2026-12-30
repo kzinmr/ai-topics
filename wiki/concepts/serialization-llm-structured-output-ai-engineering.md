@@ -19,4 +19,4 @@ status: redirect
 >
 > - [[concepts/structured-outputs]] — canonical structured-output concept
 > - [[concepts/pydantic]] — de-facto schema layer for LLM structured outputs
-> - [[concepts/sglang-structured-generation-language]] — constrained decoding side
+> - [[concepts/inference/sglang]] — constrained decoding side
