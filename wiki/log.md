@@ -1,3 +1,14 @@
+## [2026-12-30] health-fix | auto-fix scan — all structural checks clean, no changes
+
+### Verification (live)
+- index.md: pipe/line-number/triple-bracket/space-prefix corruption = 0 (validate_index.py pass, 3836 lines)
+- Orphans (top-level, >=300B, not indexed): 0; ghost entries: 0
+- Empty wikilinks: 0; L2 pipe-prefix bullets: 0; pages missing frontmatter: 0
+- wiki_health.py --json: 0 errors, 3 slug-length warnings (cosmetic)
+- Stale pages (3140) and unprocessed raw backlog (8160) are pipeline-throughput metrics, not structural defects
+
+---
+
 ## [2026-12-30] watchdog | auto-fix scan — wiki clean, blog pipeline 503 cascade flagged
 
 ### Wiki structural health (live-verified, no fixes needed)
