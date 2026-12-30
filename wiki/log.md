@@ -1,3 +1,21 @@
+## [2026-12-30] watchdog | auto-fix scan — wiki clean, blog pipeline 503 cascade flagged
+
+### Wiki structural health (live-verified, no fixes needed)
+- index.md: 0 pipe-prefix, 0 double-pipe, 0 triple-bracket, 0 line-number corruption (validate_index.py exit 0, 3836 lines) ✓
+- No auto-fixable index/log corruption found this run.
+
+### Pipeline alert: `blog chain broken: ingest_ok_but_triage_failed` — GENUINE (needs human attention)
+- blog-ingest 20261230T100016Z OK: 19 raws saved to wiki/raw/articles/.
+- blog-triage (10:31) FAILED: `RuntimeError: HTTP 503: Local LLM server is busy; Hermes should fall back to the external provider.` → triage_latest.json still Dec 29 (stale).
+- blog-wiki-ingest (10:51) FAILED: `RuntimeError: Response truncated due to output length limit`.
+- Verified: 0 of 19 today's raws referenced by any wiki/entities|concepts|comparisons page → **genuine chain break, not a self-recovery false positive**.
+- Newsletter 07:10 chain hit the SAME 503 this morning and self-recovered (rebuilt triage, wiki-ingest OK) — so 503 is a local-LLM transient, but the blog chain did not retry and left today's blog knowledge un-ingested.
+- Classification (watchdog-session-2026-11-13): one-off terminal 503 = report-only; triage+ingest both errored today only → not chronic. No config change applied.
+- Residual: today's 19 blog raws await wiki ingestion. Recovery = force `blog-triage` then `blog-wiki-ingest` once local LLM server recovers (or verify external-provider fallback). Recommend human confirm before forcing.
+
+### Action taken
+- No wiki content changes. Log entry only.
+
 # Wiki Log
 
 ## [2026-12-30] trending-topics 2026-12-30 (12:00 UTC)
