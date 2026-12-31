@@ -1005,7 +1005,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2624 pages)
+## Concepts (2626 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/ai-artist-listener-collapse]] — soullessmusic.com audit: top Spotify AI artists lost ~68% of monthly listeners June→Dec 2026; first-wave AI-music bubble deflation candidate (HN 99p; confidence low, single-site)
 - [[concepts/ansible-galaxy-registry-compromise]] — Ansible Galaxy registry compromised via zero-day (Dec 26, 2026); Galaxy offline; verify anything pulled since Dec 7; Lava infers AI-assisted attack speed (HN 593p, confidence medium)
@@ -1134,6 +1134,7 @@
 - [[concepts/knuth-and-claude]] - Knuth Claude/TAOCP late-career lecture, HN mortality-framing debate
 - [[concepts/language-model-weight-self-rewriting]] — arXiv 2611.21885 self-rewriting: a 27B model edits its own weights without gradients; +6.6 pts on unseen problems, self-repair, scale-emergent; alignment-silence controversy
 - [[concepts/latency-fingerprint-model-provenance]] — Inferring a model's open-weight base from latency behaviour and prompt-variant self-identification (Modaic's Jev-is-probably-Qwen3.5-35B-A3B teardown)
+- [[concepts/local-agent-vm-isolation-macos]] — Local agent VM isolation on macOS: OrbStack pitfalls for sandboxing coding agents (rakhim.exotext.com, Dec 2026)
 - [[concepts/loss-based-pacing]] — Pachocki-Kaplan loss-curve exchange (Nov-Dec 2026): OpenAI publishes pretraining loss trend, Kaplan replies with Anthropic's curve; loss informative but not sufficient for pacing (RL-blind, Goodhart-gameable, RL-substitution); AECI ~10pts apart; <1e26 FLOPs Claude models; multi-metric + embedded evaluators recommendation
 - [[concepts/meta-universal-brain-model]] — Meta Universal Brain Model (facebookresearch, Dec 10 2026) — one foundation model for EEG/MEG/iEEG/fMRI/fNIRS via per-device input layers, pretrained on 113k hours of brain recordings (masked signal reconstruction + stimulus prediction); first on all 5 devices of NeuralBench (74 tasks/60 models), scales with size/compute; MIT open weights; HN 253
 - [[concepts/minimax-m4]] — MiniMax-M4 open-weight multimodal MoE (2.74T/66B active, 1M ctx): MSA2 + SSD KV offload, MOPD RL consolidation; Ascend-950DT serving efficiency claims
@@ -1150,6 +1151,7 @@
 - [[concepts/agent-credential-leasing]] — Agent Credential Leasing (lend); remote coding agents borrow time-limited, operator-approved access to credential-holding tools via socket forwarding — secrets never resident on the agent VM (HN 116p, Nov 2026)
 - [[concepts/agent-model-drift]] — Agent/model drift: silent server-side model changes and harness churn destabilizing agent workflows; Opus 5.5 "nerfed" allegations (HN 236p, Nov 9 2026), Claude Code 244-release instability, Goldman Claude Code restriction, OpenTelemetry-for-agent-memory proposal
 - [[concepts/agentic-representation-gatekeeping]] — Agentic Representation Gatekeeping — platforms banning *user-side* personal AI agents while tolerating platform-side automation and traditional aggregators; United Airlines' Nov 11 2026 flight-booking ban (HN 569p) as canonical case: stated security grounds vs intermediary control, GDS per-query costs, and defense of dynamic pricing; Southwest's ChatGPT inventory the defection
+- [[concepts/ai-agent-infrastructure-layers]] — AI agent infrastructure layers (Merge.dev 6-layer model): the stack from model to deployment for production agents (merge.dev, Dec 2026)
 - [[concepts/agweb-browser-for-agents]] — Agweb: WebKit-based macOS browser for coding agents (never-steals-focus window, per-agent workspaces, shared login profiles, secret-safe fill, HN 100pts Nov 14 2026)
 - [[concepts/ai-engineering-dekilling]] — AI engineering de-skilling — the erosion of code comprehension and debugging skill from 100% AI-mandate orgs and 'brain fry': r/ClaudeCode one-year retrospective (HN 129pts), Kuhne's manual-coding regimen (HN 306pts), Goldman's engineer-only Claude Code restriction; distinct from cognitive-deskilling (knowledge work) and agent model drift (infra)
 - [[concepts/agent-selected-hardware]] — Agent-Selected Hardware (Geoff Stearns, HN 75): when agents install device firmware, hackability/open firmware become competitive product features; M-Vave FM-1 GPLv3 case; recoverable installs as agent-safety infra
