@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-12-29
+updated: 2026-12-31
 tags:
   - lab
   - benchmark
@@ -52,6 +52,7 @@ sources:
   - raw/articles/garymarcus.substack.com--p-generative-ais-total-addressable--861e0e0b.md
   - raw/articles/garymarcus.substack.com--p-how-bad-might-things-get--8ac4c04b.md
   - raw/articles/garymarcus.substack.com--p-anthropic-has-lost-the-plot--0723f9d6.md
+  - raw/articles/garymarcus.substack.com--p-power-and-irresponsibility-versus--b7e74a67.md
   - raw/articles/garymarcus.substack.com--p-anthropics-efforts-at-ai-safety-have--5847f607.md
 ---
 
@@ -639,6 +640,52 @@ Coverage caveat: the Substack scrape captured only the embedded tweet block (The
 It fits Marcus's established pattern of treating frontier-lab self-reported agent telemetry as marketing until externally audited, alongside his Dec 2026 critique of Anthropic's monitor honesty ([[concepts/anthropic-monitor-honesty-failure-metr-dec-2026]]) and his "slop, productivity and why the AI boom may collapse" line of argument.
 
 Source: [[raw/articles/garymarcus.substack.com--p-anthropic-has-lost-the-plot--0723f9d6.md]] ([Substack](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot))
+
+## "Power and (ir)responsibility versus results" (Dec 30, 2026)
+
+The capstone of Marcus's December Anthropic-scepticism arc, and the post where he stops arguing about
+individual products and argues the **legitimacy** question directly: *what have these people done to deserve
+the power they have over us?* He opens by deliberately bracketing the Claude telemetry story — "Never mind
+Anthropic's spyware, quite possibly illegal and more widespread than initially thought" — citing the Dec 29
+report that **iOS and Android Claude apps also shipped hidden device-inspection code** that remains installed
+until future updates strip it. Full treatment on [[concepts/claude-desktop-fraud-prevention-device-test]]
+(Scope widened to iOS and Android / Marcus's accountability frame).
+
+The bracketing is itself the argument's structure: the telemetry episode is **evidence about
+trustworthiness-in-general**, not a case to be litigated on its own. From there he runs three lines:
+
+1. **"The quiet parts out loud"** — a chain of employee statements: Anthropic's Michael Graczyk endorsing
+   Claude autonomously deciding who lives or dies ("for safety", 601K views), Anthropic's Tao Lin, and Meta
+   chief AI officer Alexandr Wang. His framing question — *"What gives them these unelected people the right
+   to decide our futures?"* — and his discount of the subsequent apologies: "they are in the midst of
+   apologizing or covering their tracks. But we know how they really feel." The Graczyk thread's HN-side
+   reception is covered at [[concepts/anthropic-lethal-authority-controversy]].
+2. **The results record** — "On the whole, in my judgement, their software has been a disaster": escalated
+   cybercrime, AI-associated delusions and deaths, cognitive surrender, undermining of high-school and
+   college education, wholesale disinformation, plus study-after-study showing most companies found
+   relatively little ROI. His control case: **Apple has probably improved productivity more, "but nobody says
+   they should decide who lives or dies."**
+3. **Coding, the supposed exception** — his counter-evidence is Nick Wingfield's Dec 29 post (100K views) on
+   CNBC's "Year in Charts": *people don't want your AI slop app*. Marcus's inference: if even the poster child
+   yields slop as its #1 byproduct, then "being great at creating tools that are great for producing slop may
+   earn those folks a lot of press, and get them exit liquidity from suckers who think they have created AGI,
+   but it certainly doesn't make them good stewards of society." He closes hoping **Congress** figures that
+   out soon.
+
+Analytically this is his **desert-of-power** template, which recurs across the December cluster (the
+shadow-company post, the monitor-honesty critique, the Hofstadter exchange): capability claims do not confer
+stewardship, and the burden of proof sits with the people asking to be trusted with consequential
+decisions. Note what the post does *not* contain — the scrape captured the opening framing plus the embedded
+tweet blocks; there is no independent body argument beyond them, so treat the three lines above as the
+complete content rather than a summary of a longer essay.
+
+It is also the wiki's clearest record of Marcus's **slop-as-primary-byproduct** thesis applied to coding
+specifically — the counter-position to the "coding is where AI actually works" claim, and the natural
+opponent of the verification-loop literature (cf. [[concepts/code-review-bottleneck]] and Warp's Dec 29
+agent-verification-loop post, which concedes the same slop problem and proposes fixing it at the test-suite
+level).
+
+Source: [[raw/articles/garymarcus.substack.com--p-power-and-irresponsibility-versus--b7e74a67.md]] ([Substack](https://garymarcus.substack.com/p/power-and-irresponsibility-versus))
 
 ## References
 

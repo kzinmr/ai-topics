@@ -3,7 +3,7 @@ title: "Andrew Nesbitt"
 tags: [person]
 sources: [raw/articles/nesbitt.io--2026-08-04-brew-install-actions-checkout-html--7762f317.md, raw/articles/nesbitt.io--2026-08-13-supplier-security-questionnaire-html--5f6fc9cf.md, raw/articles/nesbitt.io--2026-10-23-one-small-bug-html--9b2510ec.md, raw/articles/nesbitt.io--2026-10-24-this-week-in-package-management-html--b6c5a952.md, raw/articles/nesbitt.io--2026-10-30-signing-and-attestations-across-package-registrie--fb28e540.md, raw/articles/nesbitt.io--2026-11-07-this-week-in-package-management-html--37800db7.md, raw/articles/nesbitt.io--2026-11-14-this-week-in-package-management-html--06956290.md, raw/articles/nesbitt.io--2026-11-21-this-week-in-package-management-html--280f8438.md, raw/articles/nesbitt.io--2026-11-28-this-week-in-package-management-html--d0529bfd.md]
 created: 2026-04-24
-updated: 2026-12-10
+updated: 2026-12-31
 type: entity
 ---
 
@@ -646,6 +646,104 @@ Relevant to [[concepts/agent-slop]]: the spam is a governance problem, not a det
 
 Source: `raw/articles/nesbitt.io--2026-12-09-this-week-in-source-control-html--1d7d34f2.md` (Dec 9, 2026)
 
+## Debian anacron backdoor + Node.js signing-key revocation (Dec 26, 2026)
+
+The Dec 26 *This Week in Package Management* digest is the strongest single package-security issue in the series so far, and it is a supply-chain set rather than one story.
+
+**Debian anacron backdoor — CVE-2026-159651.** Google's security team found a backdoor in Debian's `anacron` package **during an audit of Debian packages** (not from an incident report). Versions **2.3-46 to 2.3-53** run a **4KB file from `/tmp` as root** when its SHA-256 matches a hash **hidden inside an error-message string**. The code entered via a **December 2025 commit that introduced hash checking for anacron files — submitted as the fix for a bug the commit's own author had reported**, i.e. a self-authored "bug fix" as the delivery vehicle. Affected: Debian testing and unstable, plus Ubuntu 26.10; Debian stable and oldstable carry versions older than 2.3-46 and are unaffected. The Debian Security Team uploaded **2.3-53.1 on 24 December**, reverting the commit.
+
+The detection fact worth recording: this is a maintainer-trust failure caught by an *external audit program*, which is the argument for why distribution-level review cannot rest on the review-the-maintainer model that the rest of Nesbitt's coverage assumes.
+
+**Node.js release signing key revoked.** A key was **revoked on 9 December after malware ran on the machine holding its encrypted private key**. Downstream response is the interesting mechanism: **mise 2026.12.17 pins the `SHASUMS256.txt` hashes of the 21 Node.js releases that key signed and accepts its signatures on those releases only** — pinning the artifact rather than vouching for the key. **pnpm 12.31.0** updated its embedded copy of the Node.js release keys. This is the concrete answer to "what do you do when a signing key you trusted is gone," and mise's approach is a notable divergence from just rotating to the new key.
+
+**Bundler index-confusion — GHSA-f5cg-m332-p2w3** (low severity). Fixed in Bundler **4.1.4** and **4.0.26**. A compromised gem source could list the same version **twice** in its index — first with the checksum recorded in `Gemfile.lock`, then with another. **Bundler 2.5.1 onwards replaced the locked checksum with the second one** and installed the matching gem, silently defeating lockfile verification. Fixed releases compare the second checksum against the locked one and abort on mismatch. The regression shape matters: the vulnerable behavior was introduced by a version *later* than the one users assumed was safe.
+
+**OpenTofu fix-bypass — GHSA-3mc8-9hxh-qf8w.** OpenTofu **1.13.13** and **1.12.15** fixed a bypass of *the previous week's* fix: symlinks and specific filesystem paths in a module source evaded the new limits on file-reading functions during `tofu init`. The fix resolves all symlinks while parsing module sources. A second-instance of the "sanitize-then-canonicalize" ordering bug.
+
+**Go checksum database now dual-signed with ML-DSA-44.** Filippo Valsorda and Neal Patel reported on the Go Blog that the transparency log is now signed with **ML-DSA-44 in addition to Ed25519**; from **Go 1.26.12 and 1.27.5**, `cmd/go` verifies both signatures when downloading modules. They recommend upgrading local toolchains *and any CI system that fetches* — i.e. the migration is not complete until the CI layer enforces it, which is where post-quantum transitions typically stall.
+
+Relevant to [[concepts/software-supply-chain-security]] and [[concepts/ai-supply-chain-security]]: three of the five items are failures of *verification* rather than of code — a hidden-hash root exec, a compromised signing key, and an index-confusion that defeats lockfile pinning — which is the recurring shape across Nesbitt's package-management coverage.
+
+Source: `raw/articles/nesbitt.io--2026-12-26-this-week-in-package-management-html--943c593b.md` (Dec 26, 2026)
+
+## git-credential-oauth cross-host credential injection + a week of forge auth fixes (Dec 30, 2026)
+
+The Dec 30 *This Week in Source Control* digest is dominated by authentication and authorization bugs rather
+than the usual release round-up, and the headline item is a credential-helper vulnerability with an unusual
+disclosure tactic attached.
+
+**git-credential-oauth GHSA-vcv3-8jrf-g6v3 (high)** — reported by Haobo Huang and Rongen Wang of NitroHex
+Security, fixed in **0.18.1**. A malicious Git server a user clones from or connects to could return an
+**OAuth token containing a line break**. The extra lines were injected into the Git credential protocol and
+**gave the server credentials for another host, such as github.com** — i.e. the malicious server you chose to
+talk to harvested credentials for a host you did not. The helper now refuses line breaks and NUL in its output
+and **requires HTTPS for its built-in public hosts**. The disclosure tactic is the part worth remembering as a
+pattern: the maintainer **rotated the helper's OAuth client secret on github.com** to force users to notice,
+and 0.18.2 carries the new secret while GitHub rejects older versions with `incorrect_client_credentials`.
+The documented workaround for anyone who must wait is to configure the helper only for named hosts.
+0.19.0 separately adds the OAuth **device flow** for Gitea (supported from Gitea 29.0.0), requests
+`read:repository`/`write:repository` scopes, and configures Gitea and Forgejo hosts separately.
+
+**Forgejo 17.0.5 / 15.0.15** — security releases that let administrators re-enable **Forgejo Actions**,
+reversing last week's "disable it" advice. Four distinct fixes, all authorization-boundary failures:
+(1) pull-request creation accepted git references *other than branches* as the base, letting an attacker run
+their own workflow on a `pull_request_target` event **with access to repository secrets** — the base must now
+be a named branch in the base repository; (2) a **second way to exploit repository initialisation**, via
+writes inside the temporary directory, was found *after* the 17.0.4/15.0.14 fix, now gated by an unexpected-symlink
+check; (3) anonymous issue search leaked issues from public repositories with **private owners** on instances
+using the bleve/Elasticsearch/Meilisearch indexers — the previous release fixed only the database indexer, and
+administrators on those indexers must **rebuild the issue index**; (4) with a trusted SSH certificate authority
+configured, a public key signed as a **principal** could grant SSH access to another user's account because
+principal lookups also matched user and deploy keys.
+
+**Gitea merge-queue race GHSA-6pgr-frw3-h28m (medium)** — fixed *before the feature reached a release*. The
+queue pushed a merge group to the protected branch **by ref name**, where CI had tested a *specific commit*; a
+collaborator with write access could overwrite the group branch just after the queue built it and get an
+**unreviewed commit merged**, with the race most reachable when a repository admin was the last to enqueue.
+This is the canonical "TOCTOU between CI-tested commit and pushed ref" shape, and the fact it was caught
+pre-release is the only good news in it.
+
+**Gitea 29.0.0** ships **150+ security fixes** (details promised ~two weeks later) and is a useful index of
+where forge auth hardening is going: tokens passed via the `token`/`access_token` **query parameter are now
+treated as anonymous by default** (URLs land in proxy and access logs); OAuth2-app-created access tokens
+**expire with the parent token** (≤1 hour by default) and access/deploy keys/tokens can carry an expiry;
+**DSA SSH keys rejected**; **hybrid `ssh-mldsa44-ed25519` post-quantum keys** supported for users and host
+keys, with ML-DSA available for passkeys; commits signed with **X.509 certificates** verifiable against a
+configured CA list; a new **`[egress]` allow/deny section** controls outbound requests from webhooks,
+migrations, mirrors and OAuth2 avatars (including via proxy); OpenID 2.0 removed; and pushes that bypass
+Gitea's SSH/HTTP interfaces are always rejected.
+
+**GitHub secret scanning** now detects **Anthropic OAuth tokens and client secrets** (with push protection on
+by default), Baseten API keys, LogicMonitor SCIM tokens, CrowdStrike CIDs/Falcon tokens and GoDaddy PATs —
+the Anthropic entry being the direct supply-side response to the December Claude-credential leaks.
+
+**Radicle 1.11.0** fixed flaws in how **collaborative objects (COBs)** — Radicle's issues, patches and
+repository identities — were signed, found in an audit following September's network-protocol disclosures
+(no exploits observed on the public network). Anyone could **republish a change signed by another user** (e.g.
+re-close a reopened issue), so actions now carry a **second signature covering their position in history**;
+any user could act as a delegate by citing a **forged identity document**, so only accepted revisions of the
+repository identity now count; clone/fetch could silently **fall back to an older identity and restore a
+removed delegate's rights**; and a peer could crash a node with an oversized message, invalid timestamps or a
+very long COB history. Requires Git 2.47 / OpenSSH 9.5; Radicle 2.0.0-alpha.1 (iroh-based node connectivity)
+is in preparation.
+
+**Non-security items with signal**: Stefan Sperling **imported Game of Trees (`got`) into the OpenBSD base
+system** on 27 Dec — changes now commit to OpenBSD's CVS first and sync out to `got.git`, and the `devel/got`
+port is removed. **Source.dev's SourceFS** describes a virtual filesystem that cuts checkout load on an
+*unmodified* Git server: a checkout requests a shallow partial clone of commits+trees only, files in the
+backend appear as virtual files with content fetched on first `open()`, and cached raw commit objects let
+repeat checkouts skip the packfile — **AOSP checkouts 26× faster, local disk 120 GB → 307 MB**. And Paul
+Mairo's "Adventures in hipsterland: trying out JJ" returns to Git from Jujutsu for a reason that is squarely
+an agent-era argument: **an LLM resolves conflicts as they come up, so there is less reason to defer them** —
+removing the main ergonomic win of jj's conflict-deferral model.
+
+Relevant to [[concepts/software-supply-chain-security]] and [[concepts/using-git-with-coding-agents]]: the
+week's
+common shape is *authorization decided by the wrong field* — a token's line break, a PR base ref that isn't a
+branch, an SSH principal that matches a deploy key, a merge queue that trusts a ref name instead of a commit.
+
+Source: `raw/articles/nesbitt.io--2026-12-30-this-week-in-source-control-html--686dd965.md` (Dec 30, 2026)
+
 ## References
 
 - raw/articles/nesbitt.io--2026-06-03-skills-registry-threat-models-html--63b9387d.md
@@ -676,3 +774,5 @@ Source: `raw/articles/nesbitt.io--2026-12-09-this-week-in-source-control-html--1
 - raw/articles/nesbitt.io--2026-11-28-this-week-in-package-management-html--d0529bfd.md
 - raw/articles/nesbitt.io--2026-11-30-the-contributor-pledge-html--fe2fdf2c.md
 - raw/articles/nesbitt.io--2026-12-09-this-week-in-source-control-html--1d7d34f2.md
+- raw/articles/nesbitt.io--2026-12-26-this-week-in-package-management-html--943c593b.md
+- raw/articles/nesbitt.io--2026-12-30-this-week-in-source-control-html--686dd965.md

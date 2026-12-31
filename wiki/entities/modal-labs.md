@@ -1,7 +1,7 @@
 ---
 title: "Modal Labs"
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-30
 type: entity
 tags:
   - company
@@ -23,6 +23,8 @@ sources:
   - raw/newsletters/2026-05-22-ainews-new-ai-infra-unicorns-exa.md
   - raw/articles/modal.com--blog-unpacking-sandbox-startup-latency--b8f065a9.md
   - raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md
+  - raw/articles/modal.com--customers-runway-chooses-modal-to-power-real-time-inference---06976a16.md
+  - raw/articles/modal.com--customers-physical-intelligence-runs-real-time-remote-infere--32153e3f.md
   - raw/articles/modal.com--blog-achieve-sota-specdec--da236272.md
   - raw/newsletters/2026-07-08-why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto.md
   - raw/articles/modal.com--blog-nvidia-vera-sandboxes--1cb9000c.md
@@ -337,3 +339,89 @@ Modal extended its Sandbox API to **Windows Server 2025 microVMs** — fully lic
 The economics are the notable wrinkle for the agent-cloud pricing model: memory is priced identically to Linux, but **CPU carries a 1.5× list-price multiplier to absorb per-CPU Windows licensing**, and **memory bursting is not yet supported on Windows** — so the "burst, don't reserve" model described in [[concepts/modal-sandboxes]] only half-applies. Full table, pricing and image-snapshot workflow: [[concepts/modal-sandboxes#Windows Sandboxes — serverless Windows for computer-use agents (Dec 15, 2026, public beta)]].
 
 Source: raw/articles/modal.com--blog-windows-sandboxes-available-beta--9294aee3.md
+
+## Real-time inference customer cases — Runway Characters and Physical Intelligence (Dec 2026)
+
+Two case studies published in the Dec 2026 batch extend the customer list beyond the existing Decagon / Sakana / Kepler entries, and both are about the same hard problem from opposite ends: **latency sustained across a session**, not latency on a single request. Neither is a batch-generation story, which is the distinction both posts make explicitly.
+
+**Runway Characters — multi-node GPU as one line of code.** Runway partnered with Modal to power real-time inference for **Runway Characters**, a real-time video agent API built on the general world model **GWM-1** that generates conversational digital personas from a single image with no fine-tuning. Kamil Sindi (CTO) frames the engineering problem: *"Real-time video inference is a fundamentally different engineering challenge than batch generation... Runway Characters requires sustained low latency across the full duration of a conversation—expressions, lip-sync, gestures—without degradation."* The architectural specifics:
+
+- Adding **one line of code** on Modal turns containers into **multi-node GPU clusters with RDMA networking**, available instantly in every region.
+- Modal deploys these as a **single unified global pool**, routing close to users and scaling on demand, so Runway ships to every global region without pre-provisioning or managing regional infrastructure.
+- **Proof of concept to production in under 30 days.** Customers named: Fortune 10 technology companies, major Hollywood studios, global ad agencies, gaming companies.
+
+Erik Bernhardsson's framing positions this as the world-model tier of the agent-cloud thesis: *"Runway is pushing the frontier for what's possible with world models, which requires running complex models at large scale with very low latency."*
+
+**Physical Intelligence — why TCP was the wrong primitive for a robot control loop.** Pi's Visual-Language-Action model takes visual observations, language instructions, and proprioceptive state and emits motor commands for the next fraction of a second; every arm movement runs through that closed loop, with thousands of inference cycles 24/7 across a growing robot fleet, and every model revision validated on **real robots doing real tasks** rather than simulation alone. The architecture decision is the interesting part:
+
+- The standard answer for latency-sensitive Modal workloads is **Modal Tunnels** (`modal.forward(port)`) — live TCP ports exposed with automatic TLS and a random URL, reachable within a minute of container start. But because Pi's robots sit in a **continuous control loop**, jitter and **head-of-line blocking** degrade physical behavior, so *the nature of TCP itself* was the wrong choice.
+- Instead Pi and Modal built a specialized transport: a **QUIC-based portal over UDP with automatic NAT traversal**, using built-in **STUN discovery and UDP hole punching**, coordinated for rendezvous via **Modal Dict**. Robots connect directly to Modal containers even when *both* sides are behind NAT, with no custom relay infrastructure on Pi's side. The path is persistent and bidirectional — the robot connects once and streams observations while receiving actions on the same channel, rather than issuing independent requests. The QUIC implementation is in **Rust**.
+- Net cost of moving inference off-robot to the cloud: **~10–15 ms of network overhead**.
+- Capability upside: data-center-class GPUs per deployment let Pi run **models that could not physically fit on the robot's onboard GPU** — experiment with ambitious architectures first, optimize later.
+- **Modal Volumes** hold checkpoints mounted directly into GPU containers, cutting checkpoint load to **under 30 seconds**; model state lives beside the compute that consumes it.
+- Deployment is **region-pinned** near the robots to keep the round-trip short and predictable — "even the best protocols can't overcome the speed of light." Adding a site stops being an infrastructure build-out: same container, same Volumes, same transport, no GPU towers shipped or local clusters stood up.
+
+**Why these two sit together.** Both are the counter-case to the "serverless is for batch" objection, and they pin down two different requirements that the same platform has to satisfy: Runway needs **inter-GPU bandwidth and topology** (RDMA multi-node clusters on demand), Pi needs **transport semantics and jitter control** (a stateful UDP channel instead of request/response). Pi in particular is the clearest evidence yet on this page that Modal's sandbox/endpoint model is being used for **physical-world closed-loop control**, not just for web agents — which broadens the "Agent Cloud" thesis above beyond software actors.
+
+Sources: raw/articles/modal.com--customers-runway-chooses-modal-to-power-real-time-inference---06976a16.md, raw/articles/modal.com--customers-physical-intelligence-runs-real-time-remote-infere--32153e3f.md
+
+## Agent-ready audit logs: agent-as-detector on the platform's own telemetry (Dec 30, 2026)
+
+The third pillar of Modal's December "Agent Cloud" push: after sandboxes (execution) and real-time inference
+(workloads), **agent-ready audit logs** make the platform's own security telemetry consumable *by* agents.
+The framing premise is that a fixed rule set cannot work: when Modal partners with customers to define
+suspicious behavior, *the baseline is different every time* — for some, deploying thousands of Sandboxes and
+Volumes at once "is just another Tuesday"; for others, a single call to list Secrets would be extraordinarily
+rare. Hence AI in the detection pipeline: an agent continuously compares behavior against its baseline and
+decides between notification, containment, or nothing.
+
+**The access layer.** Before Dec 1 there were two paths to audit logs — the workspace console, or a stream to
+Datadog / an OpenTelemetry endpoint. Both remain, but Modal found customers' preferred access route is
+**agents in their harness of choice (Codex, Claude Code, etc.)**, so **Modal 1.7.0** added programmatic access
+via the **`Workspace.audit_logs` SDK namespace** and the **`modal workspace audit-logs`** CLI command. On top
+of raw access: built-in filtering (to cut through "millions and millions of lines") and a **Lucene-like
+expressive query syntax** — UI-only since October, now in CLI and SDK — so an agent can compose and iterate
+on a single statement like *"all app deploys and referenced secrets from this IP within the last 24 hours in
+my main environment using the SDK."*
+
+**The three-signal compromised-token pattern.** Individual events are signals; combinations are patterns. The
+three worth starting with — and the case where all three being out of character indicates the top enterprise
+concern, **data leakage through a compromised token**:
+
+1. **Unknown IP** (the driving signal). Every action from an API token or service user carries its source IP,
+   so a 30-day IP inventory is the baseline. New IP alone is *not* actionable — static IPs change, production
+   services redeploy, and "a Modal Function deploying other Functions or Sandboxes" is normal. The agent's
+   value is precisely in suppressing that false positive: *"IP 203.0.113.7 is new, but it's the same service
+   user running its usual deploy, with no Secret or Volume list calls. This looks like a CI runner change. No
+   action needed."*
+2. **Recon via `list` on Volumes and Secrets.** A bad actor holding a token usually cannot *see* a workspace,
+   so their first move is a `list` call to get the lay of the land. New IP + immediate Volume/Secret listing
+   escalates to a **human page**, phrased as an approval request: *"…This is a strong indicator of compromise.
+   The affected service user runs in production, so I need your approval to remove its permissions and revoke
+   its tokens. Approve?"*
+3. **Containment before App deployment.** Once malicious behavior is strongly indicated, response has to move
+   *at the speed an AI-driven attack escalates*: for a **non-production** service user the agent contains
+   immediately; for **production** a human approves first. Containment removes permissions and revokes tokens
+   **without deleting the service user**, preserving the audit trail. If confirmed malicious: rotate reachable
+   Secrets and check for Apps/Sandboxes the actor left running.
+
+**Standing recommendations.** Establish baseline (start with IP, layer in use case), monitor continuously
+(the common customer pattern is streaming audit logs with agents continually reviewing them for patterns
+manual rules miss), act quickly ("usually easier to fix a broken pipeline than to recover from a breach"),
+**set expiry dates on all API tokens** (they have seen tokens committed to GitHub and discovered months later),
+and segment workloads with **Restricted Environments** so an exfiltration attempt can reach only a subset.
+
+**Why this matters for the Agent Cloud thesis.** Two things distinguish it from ordinary "AI for
+security-ops" marketing. First, the actor is explicitly *the customer's own coding agent* reaching the
+platform through a documented SDK/CLI surface — Modal is shipping agent-facing interfaces for
+**non-inference** control-plane functions, which is the concrete shape of "agent-ready" beyond sandbox
+launching. Second, the escalation design is an **autonomy dial with an explicit blast-radius rule**:
+auto-contain where disruption risk is low, human-approve where production is at stake, and containment that
+revokes without deleting so the evidence survives. That is a rare public, vendor-side specification of how
+much authority an agent should hold over infrastructure remediation — adjacent to
+[[concepts/runtime-oversight-knobs]] and the agent-egress/monitorability literature. It also mirrors the
+defense side of the credential-theft class Nesbitt's Dec 30 digest documents (`git-credential-oauth`
+cross-host injection, [[entities/andrew-nesbitt]]), and relates to [[concepts/github-actions-secrets-exfiltration]]
+and [[concepts/agent-credential-leasing]].
+
+Source: raw/articles/modal.com--blog-agent-ready-audit-logs-detecting-suspicious-activity-on--3c025ecd.md

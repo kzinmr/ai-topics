@@ -36,6 +36,49 @@ On December 29, 2026 Google disclosed (blog post by Heather Adkins, VP Security 
 
 From the 849-comment thread ([item 51104011](https://news.ycombinator.com/item?id=51104011)): discussion centered on (a) how little "two widely available models" theft threatens Google if weights/training data are intact, (b) the unusual admission of an **employee credential** vector in an isolated environment, and (c) reading the disclosure as deterrence signaling ahead of 2027 policy fights over model distillation and export controls. (See raw file for full quoted comments.)
 
+## Helen Toner's challenge (Dec 30)
+
+Helen Toner (Georgetown CSET; former board member of the UK AI Safety Institute
+and the US Center for AI Standards and Innovation) responded to the disclosure with the question the
+announcement does not answer:
+
+> If Google's model weights were not stolen, they should make that crystal clear immediately. The current
+> announcement makes it sound like the weights might indeed have been taken, which would be the first known
+> case of this happening to a leading AI company.
+> — [Willison's quote-post](https://simonwillison.net/2026/Dec/30/helen-toner/)
+
+Her target is the announcement's specific vagueness, and the point is precise once laid out. What Google
+ruled out explicitly was *model tampering*, *insider involvement*, and *unauthorized access to
+customer/user/training data* — and what it affirmed was that the attacker obtained *copies of code* from two
+released models. **Model weights are absent from both lists.** The disclosure neither asserts nor denies
+their exfiltration, while the sentence describing the breach ("to access, distill, or exfiltrate code of AI
+models") places distillation — which requires weights or output access, not source — in the same breath as
+the theft.
+
+That ambiguity is the load-bearing part, because the two readings have very different consequences:
+
+- **Code only** (what Google stated): a serious but survivable incident. Gemini 4 Hydrogen and Carbon are
+  "widely available," so their inference code is partially public anyway; the loss is primarily an
+  attacker-side head start on supply-chain and evasion work.
+- **Weights taken** (what the announcement leaves open): *"the first known case of this happening to a
+  leading AI company"* — her phrasing, and the reason the omission is not a drafting nit. A confirmed
+  frontier-weight theft would be a step change for the whole threat model in
+  [[concepts/frontier-training-environment-security]], since it would mean an adversary can fine-tune and
+  redistribute a frontier model rather than distill it through an API, defeating rate-limiting,
+  anti-distillation sampling and account enforcement simultaneously.
+
+Her prescriptive claim — "they should make that crystal clear immediately" — is also a governance claim: for
+an incident of this class, the set of things *not* ruled out is itself information the public and
+downstream deployers need, and silence is not neutral. It also complicates the "deterrence signaling"
+reading above, where the disclosure's vagueness was interpreted as deliberate.
+
+Relatedly: Toner's framing sits alongside the same-week SpaceX/Grok Claude-distillation story
+([[concepts/industrial-scale-distillation-attacks-accusation]]) as the two halves of the December
+model-IP dispute — the API-side accusation and the environment-side breach, with the unresolved question in
+both being *what exactly was taken*.
+
+Source: [[raw/articles/simonwillison.net--2026-dec-30-helen-toner--05f2e87f.md]]
+
 ## Related
 
 - [[concepts/frontier-training-environment-security]] — prior cluster on hardening training/serving environments
