@@ -1,3 +1,18 @@
+# Wiki Log
+
+_Log of all wiki changes. Newest entries at top._
+
+
+
+## [2026-12-31] watchdog | wiki-health-fix — all clean + log H1 re-burial repair
+
+### Changes
+- Pre-run digest flagged orphan pages=0, index corruption classes (pipe/line-number/triple-bracket/space-prefix) all verified 0 live; validate_index.py pass (3846 lines); L2 pipe scan 0; ghost candidates 0 (recursive scan); real orphans 0 (top-level, redirects/skeletons/stubs filtered); tag taxonomy violations 0 (entities+concepts, incl. _index inline format).
+- FIXED: log.md H1 buried at line 10 by upstream watchdog prepend (header-burial class) — ran fix_log_header_burial.py, restored to line 1, 358 entries preserved, single H1.
+- No index.md or page-content edits required. Uncommitted sibling wiki changes (michael-stapelberg, warp-terminal, metr assessment) left untouched.
+
+---
+
 ## [2026-12-31] watchdog | auto-fix — 2 orphan concepts registered in index
 
 ### Changes
@@ -6,8 +21,6 @@
 - Pipeline alert `triage_ok_but_wiki_ingest_failed` (blog chain, run 20261231T100055Z): self-recovered — blog-wiki-ingest commit 9cabd650a (10:12 UTC) landed 16 raws + 6 page updates; triage_latest.json (10:30) rebuilt with 2 takes/4 refs/14 skips. False positive per known self-recovery class.
 
 ---
-
-# Wiki Log
 
 ## [2026-12-31] trending-topics run (12:00 UTC)
 
@@ -251,7 +264,6 @@ Watchdog run 17:35 UTC. Pipeline alert from `2026-12-28_12-00-13.md` (age 5.6h):
 - Raw saved: 6 files (joshstrange ladder, FT debt-insurance HN reconstruction, epoch EUV, superintelligence-1 README, trojan HN thread, kill-authority HN thread). SCHEMA minted: euv-lithography, lethal-autonomy.
 
 
-_Log of all wiki changes. Newest entries at top._
 
 ## [2026-12-27] skeleton-enrich-daily | yoshua-bengio stub → full profile; writing-effective-tools-for-ai-agents → redirect
 
