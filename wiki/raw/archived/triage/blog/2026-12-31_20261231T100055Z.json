@@ -107,10 +107,10 @@
       "title": "A metaverse for the rest of us",
       "url": "https://www.gilesthomas.com/2026/12/the-world-wide-wad",
       "raw_path": "/opt/data/ai-topics/wiki/raw/articles/gilesthomas.com--2026-12-the-world-wide-wad--a779695b.md",
-      "recommended_action": "skip",
-      "reason_ja": "** 非AI。World Wide Wad = セカンドライフ系のユーザー運営 3D 空間についての所感で、生成AI・エージェントとの接続なし。 concepts/ に simulacra / metaverse 系の該当ページも無く、251行の raw はあるが AI 任務範囲外。",
-      "candidate_wiki_path": null,
-      "body_excerpt": "# A metaverse for the rest of us\nSource: https://www.gilesthomas.com/2026/12/the-world-wide-wad\nWriting the post that I wished I'd found when I started learning whatever it was...\nArchives\nCategories\nBlogroll\nWay back in the early 90s, when\nDoom\ncame out\nand we'd all recently read\nSnow Crash\n, some "
+      "recommended_action": "reference",
+      "reason_ja": "★☆☆☆☆ に格上げ (初回判定は誤り)。本文を実読したところ non-AI ではなく、コーディングエージェントによる WebGL 仮想世界群 (World Wide WAD / WWWAD) の実作レポートだった。固有の論点が4つ: (1) 単一プロンプトの限界 = Palazzo Lariano の失敗。通常のチャット画面で in-browser walkable model of a palace overlooking a lake と頼んだだけで HTML を1枚出させたら見た目は綺麗だが刺激的でない — All Claude had to work with was what I asked for, and so that was all it could provide. LLMs can be really creative, but simple requests will get simple results。 (2) slop 回避の収束手法 = 新サイトを作る前に実装エージェントと長い対話を開始する (見た目は? 着想元は? 公開してよい自分の体験に接続されているか?)、 (3) art direction としてエージェントに mood board (画像セット) を渡す — photorealistic にならない WebGL では平坦な色と照明になりがちだが、能動フィードバックを与えれば画像のアイデアを riff するのが得意、 (4) load-bearing just — マルチプレイと音声チャットは bandwidth テスト・マイク挙動・セキュリティ判断が絡み trivial ではないので core/walk ライブラリに事前焼きし、巨大な AGENTS.md を CLAUDE.md から参照させて PythonAnywhere への無料デプロイまでエージェントに_walk-through_させる。 既存 concepts/agentic-engineering-patterns.md (97行) に mood board / simple-request-gets-simple-result は未収録 (grep mood board は concepts/gpt/chatgpt-app-design-patterns.md のみ)。著者エンティティ entities/gilesthomas.md (250行) は ML 内部解説・訓練系セクションのみで agentic-coding プロジェクト記述が皆無なので、ここに2026年12月セクションとして追記するのが最適。 ※ entities/giles-thomas.md (11行) は重複スタブなので下流では gilesthomas.md の方を使うこと。",
+      "candidate_wiki_path": "entities/gilesthomas.md",
+      "body_excerpt": "But now we're in 2026, and coding agents are super-capable and easy to use (for programmer values of easy). I decided to give it a go. I'd get Claude and Codex to build some worlds to my spec, interlink them through portals, and add in multiplayer. ... Let's start with what I think is the most important question for anything like this that leans heavily on AI -- how do you stop it from turning into more of the pointless slop we're getting inundated with these days? ... All Claude had to work with was what I asked for, and so that was all it could provide. LLMs can be really creative, but simple requests will get simple results."
     },
     {
       "item_id": "blog-7",
