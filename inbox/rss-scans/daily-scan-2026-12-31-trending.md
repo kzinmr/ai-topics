@@ -17,14 +17,14 @@ Umber Finch 隠しテレメトリの謝罪・削除から4日、コミュニテ�
 
 ### 2. SpaceX が Claude を蒸留して Grok を訓練 — NYT 報道 (★5) — HN 531p
 
-NYT が12/30報道:**SpaceX が1年以上かけて Claude から約10万件のコーディング例を生成させ Grok の訓練に使用**。Anthropic は SpaceX/Tesla のアクセスを遮断、Musk は「microscopic」と否定。これまで「西側が中国を告発」という構図だった蒸留戦争が、**米国ラボ同士の泥仕合**に反転した瞬間で、xAI の告発者としての信頼性に直撃。HN では「 labs は互いのモデルを car teardown するように使う」(t1234s) という正常化論と、DeepMind(MS AI の clean data 原則と並ぶ公.clean data 表明)との対比論が分裂。
+NYT が12/30報道:**SpaceX が1年以上かけて Claude から約10万件のコーディング例を生成させ Grok の訓練に使用**。Anthropic は SpaceX/Tesla のアクセスを遮断、Musk は「microscopic」と否定。これまで「西側が中国を告発」という構図だった蒸留戦争が、**米国ラボ同士の泥仕合**に反転した瞬間で、xAI の告発者としての信頼性に直撃。HN では「 labs は互いのモデルを car teardown するように使う」(t1234s) という正常化論と、DeepMind(MS AI の clean data 原則と並ぶ公のclean data表明)との対比論が分裂。
 - 新規: concepts/spacex-claude-grok-distillation / 追記: agent-distillation, entities/xai
 - 出典: https://www.nytimes.com/2026-12-30/technology/ai-elon-musk-spacex-anthropic-openai.html / HN: https://news.ycombinator.com/item?id=51121955
 - 注記: 朝の blog-triage (commit 3e6e28eea) が同じギャップを指摘済み → 当回でページ化を完了
 
 ### 3. California が AI 消費者保護の2本立てを同時法制化 (★4) — HN 576p + 112p
 
-same週で California が2本の AI 消費者法を。(a) **「人間に話しかける権利」**: AI専用カスタマーサポートからの法的脱出口 (WaPo, HN 576p)。「AIサポートが人間を不要にするほど良くなるか、低品質の偽りがバレるかの二択になる」(lucasyvas)。(b) **AI画像生成の来歴タグ付け義務化**: タグを付けない無料AI画像ツールを違法化。HN は「クロップで消えるメタデータよりハードウェア由来の検証チェーンを」と有効性批判 + Zauderer 基準での強制表現論 + 「全部に synthID を振れば AI が AI でなくなる」(welferkj) という敵対的帰結論で賑わう。
+same週、California が2本の AI 消費者法を。(a) **「人間に話しかける権利」**: AI専用カスタマーサポートからの法的脱出口 (WaPo, HN 576p)。「AIサポートが人間を不要にするほど良くなるか、低品質の偽りがバレるかの二択になる」(lucasyvas)。(b) **AI画像生成の来歴タグ付け義務化**: タグを付けない無料AI画像ツールを違法化。HN は「クロップで消えるメタデータよりハードウェア由来の検証チェーンを」と有効性批判 + Zauderer 基準での強制表現論 + 「全部に synthID を振れば AI が AI でなくなる」(welferkj) という敵対的帰結論で賑わう。
 - 新規: concepts/california-right-to-speak-to-human, concepts/california-ai-image-tagging-mandate
 - 出典: HN https://news.ycombinator.com/item?id=51119124 / https://news.ycombinator.com/item?id=51129875
 
