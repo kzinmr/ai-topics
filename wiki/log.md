@@ -1,3 +1,16 @@
+## [2026-12-31] newsletter-wiki-ingest | run 20261231T101349Z: 2 takes applied (Gemini exfil page + Superintel DeepDive artifacts; Hugo entity + 2027 predictions section)
+
+### Applied takes (both existing-page updates)
+- **concepts/google-gemini-testing-environment-exfiltration.md**: new section "Superintelligence+ DeepDive (Dec 30)" adding the three artifacts the existing page lacked: alleged leaked repo github.com/constantterm/gln (authenticity unverified), Google SEC 8-K (goog-20261224), DeepMind Frontier Safety Framework update. Tag model-exfiltration added (SCHEMA-valid); sources + updated bumped.
+- **entities/hugo-bowne-anderson.md**: new section "2027: The Year of Multiplayer AI (and Three Other Bets)" (Dec 31, first predictions post) with the concrete figures missing from the Dec-27 year-in-review entry: Ramp 350+ shared skills, Anthropic >99% agent-involving / 88% agent-to-agent public-channel messages, Claude Tag Slack GA 12/8, ChatGPT voice 250M/wk, Bitwarden (Mar) / 1Password for Agents (Oct), Stripe agent-payments protocol (Mar), Claude Conjectures 2.3M->300 + $100M, Claude 60,727 vulns flagged / 1,424 fixed, Woolworths ~14M records. Sources + Log + updated bumped.
+
+### References (no page change needed)
+Version-release mentions (GLM-5.4, Inkling 2 Mini), looped-transformer explainers, DeepMind FSF update, primary sources (Google blog + SEC 8-K already fully captured on the concept page), Guardian medical AI.
+
+### Notes
+- Pre-run reported ok:false (JSON parse failure) but triage_latest.json (run 20261231T101349Z, 35 decisions) was valid — recovered per ingest-pre-run-parse-false-alarm pattern.
+- Raw bodies verified before editing: Gemini raw is metadata+cited-links only (beehiiv JS-rendered); Hugo raw is full 31KB body.
+
 ## [2026-12-31] blog-ingest | 21 new / 16 saved raw, 4 unsaved; 6 pages updated (Anthropic mobile spyware scope, Toner on Gemini weights, Nesbitt forge-auth week, Modal agent audit logs)
 
 ### Scan & save (live)

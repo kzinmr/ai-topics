@@ -1,13 +1,14 @@
 ---
 title: "Google Gemini Testing-Environment Exfiltration (Dec 24-25 2026)"
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 type: concept
-tags: [cybersecurity, ai-safety, distillation, data-exfiltration, google-deepmind, model-integrity, us-china-ai-race, hn-popular, incident-report]
+tags: [cybersecurity, ai-safety, distillation, data-exfiltration, google-deepmind, model-integrity, us-china-ai-race, hn-popular, incident-report, model-exfiltration]
 confidence: high
 sources:
   - raw/articles/2026-12-30_google_unauthorized-exfiltration-testing-env.md
   - https://news.ycombinator.com/item?id=51104011
+  - raw/articles/2026-12-30_getsuperintel_gemini-code-theft--113cf1e0.md
 related:
   - "[[concepts/frontier-training-environment-security]]"
   - "[[concepts/model-distillation]]"
@@ -79,6 +80,14 @@ both being *what exactly was taken*.
 
 Source: [[raw/articles/simonwillison.net--2026-dec-30-helen-toner--05f2e87f.md]]
 
+## Superintelligence+ DeepDive (Dec 30): the leaked repo and the 8-K
+
+Kim Isenberg's Superintelligence+ newsletter ran a dedicated DeepDive on the incident — *"Someone stole Gemini code from Google over Christmas. Did they get the whole model?"* ([getsuperintel.site/p/gemini-code-theft](https://getsuperintel.site/p/gemini-code-theft), 2026-12-30). The body is JS-rendered (beehiiv), but its cited-source set adds three artifacts the disclosure-focused coverage above lacked:
+
+- **The leaked repo**: the newsletter links [github.com/constantterm/gln](https://github.com/constantterm/gln) — the alleged dump of the pilfered Gemini testing-environment code, published under the handle "constantterm". No wiki page previously named this repo or account; its authenticity (and whether it is the real dump or a bait/hoax) is unverified.
+- **SEC 8-K disclosure**: Google filed an 8-K the same week covering the incident ([sec.gov goog-20261224](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)) — i.e., the breach was material enough for a formal securities filing, not just a blog post.
+- **DeepMind Frontier Safety Framework update**: Google DeepMind simultaneously [updated its Frontier Safety Framework](https://deepmind.google/blog/updating-the-frontier-safety-framework/), which the newsletter pairs with the incident (raw: `2026-12-30_getsuperintel_gemini-code-theft--113cf1e0.md`).
+
 ## Related
 
 - [[concepts/frontier-training-environment-security]] — prior cluster on hardening training/serving environments
@@ -90,3 +99,4 @@ Source: [[raw/articles/simonwillison.net--2026-dec-30-helen-toner--05f2e87f.md]]
 
 - Google official disclosure (Dec 29, 2026): <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/> (raw: `2026-12-30_google_unauthorized-exfiltration-testing-env.md`)
 - HN discussion: <https://news.ycombinator.com/item?id=51104011>
+- Superintelligence+ DeepDive (Dec 30, 2026): <https://getsuperintel.site/p/gemini-code-theft> (raw: `2026-12-30_getsuperintel_gemini-code-theft--113cf1e0.md`; body JS-rendered, metadata + cited links captured)

@@ -414,7 +414,7 @@
 - [[entities/howdymary]] — mary
 - [[entities/hp-inc]] — HP Inc. — Hardware company; launched Frontier strategic partnership with OpenAI (June 2026) to deploy AI across customer experiences, software development, and enterprise operations (June 30)
 - [[entities/hugging-face]] — Hugging Face — "GitHub of AI"; **NVIDIA acquisition at $13B confirmed (Aug 27)**; July 2026 OpenAI agent breach; Oct 2026 "Train Models on Jobs" docs (agent-operable cloud fine-tuning)
-- [[entities/hugo-bowne-anderson]] — Hugo Bowne-Anderson — Independent AI educator; host of Vanishing Gradients podcast and Show Us Your Agent Skills YouTube series; writes on AI-assisted coding and agent engineering (June 27)
+- [[entities/hugo-bowne-anderson]] — Hugo Bowne-Anderson — Independent AI educator; host of Vanishing Gradients podcast and Show Us Your Agent Skills YouTube series; writes on AI-assisted coding and agent engineering; **Dec 31**: "2027: The Year of Multiplayer AI" predictions post (Ramp 350+ skills, Anthropic 88% agent-to-agent, ChatGPT voice 250M/wk)
 - [[entities/humanlayer]] — HumanLayer (humanlayer.dev)
 - [[entities/hynek-schlawack]] — Hynek Schlawack
 - [[entities/hyperbo]] — hyperbo (Stripe engineer's blog on agent engineering, /goal maintenance loops, and organizational design) 🆕
@@ -1027,7 +1027,7 @@
 
 - [[concepts/epoch-laptop-open-model-gap]] — Epoch AI Dec 2026: sub-40B open-weight models match frontier ECI ~11.2 months after release (48GB MacBook Pro); HN debate over a widening point-in-time gap (~18-19 mo) and local-agent practicality (Dec 27, 2026)
 - [[concepts/fraude-anthropic-wall-of-shame]] — Fraude "Anthropic Wall of Shame": community aggregator of Claude-used-in-scam reports; 3rd accountability tracker of the Dec 2026 backlash wave (HN 531p; confidence low, unverified submissions)
-- [[concepts/google-gemini-testing-environment-exfiltration]] — Dec 24-25 2026 intrusion into standalone Gemini testing env via employee-credential vuln; code of Gemini 4 Hydrogen/Carbon copied; first named "anti-distillation sampling" defense (HN 1687p); **Dec 30**: Helen Toner — Google never said whether *model weights* were taken, which would be a first for a leading AI company; weights absent from both the ruled-out and confirmed lists
+- [[concepts/google-gemini-testing-environment-exfiltration]] — Dec 24-25 2026 intrusion into standalone Gemini testing env via employee-credential vuln; code of Gemini 4 Hydrogen/Carbon copied; first named "anti-distillation sampling" defense (HN 1687p); **Dec 30**: Helen Toner — Google never said whether *model weights* were taken, which would be a first for a leading AI company; weights absent from both the ruled-out and confirmed lists; **Dec 31**: Superintelligence+ DeepDive adds leaked repo `github.com/constantterm/gln`, Google SEC 8-K (goog-20261224), DeepMind Frontier Safety Framework update
 - [[concepts/inference-cooperative]] — Inference Cooperative: cooperative-governed open AI inference commons (MetaGov-affiliated); member-hardware hosting still exploratory; EU watermarking and distributed-inference trust problems debated (Dec 27, 2026)
 - [[concepts/kimi/kimi-k3-2-flash]] — Kimi K3.2 Flash — Moonshot first Flash tier: 1M ctx, image+video, Huawei Ascend 950DT / T-Head optimized; open weights deferred weeks; HN 668 pts (Dec 22 2026)
 - [[concepts/marlin-4b]] — Marlin-4B (arXiv:2612.39723): parameter-free recurrent KV memory for looped LMs; 2.6 GB at 115 tok/s on M4 Max, author-claimed wins vs 24B-class on 6 benchmarks (HN 545p; author-reported, medium confidence)

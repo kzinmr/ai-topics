@@ -4,7 +4,7 @@ type: entity
 aliases: [hugobowne, Hugo Bowne Anderson]
 status: complete
 created: 2026-04-14
-updated: 2026-12-27
+updated: 2026-12-31
 depth_tracking: {'current': 'L3', 'target': 'L3', 'last_reviewed': datetime.date(2026, 7, 25), 'notes': "Added Privacy Engineering + Agent Harness Engineering + Production AI Agents: Maven Assistant sections from 2026 content"}
 tags:
   - person
@@ -26,6 +26,7 @@ sources:
   - raw/newsletters/2026-08-03-if-developers-build-on-chinese-open-weight-models-who-leads-ai.md
   - raw/articles/hugobowne.substack.com--p-the-rise-of-the-ai-scientist--de93df34.md
   - raw/articles/2026-12-09_hugobowne_we-built-the-smallest-possible-multiplayer-ai-organisation.md
+  - raw/articles/2026-12-31_hugobowne_2027-the-year-of-multiplayer-ai--1f7c005b.md
   - raw/newsletters/2026-12-18-we-gave-27-people-and-23-ai-agents-an-organisation-to-run-body.md
 ---
 
@@ -474,6 +475,16 @@ Co-authored with Eleanor Berger; the thesis page is now [[concepts/attention-sur
 
 Raw: `raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md` (64-paragraph body via curl `<article>` extraction).
 
+## "2027: The Year of Multiplayer AI (and Three Other Bets)" (Dec 31, 2026)
+
+His first-ever AI predictions post, seven days after the Dec-27 year-in-review — that entry recorded the prediction *headlines*; this is the full argument with the concrete numbers. Framing: predictions as "forcing functions", O'Reilly/Loukides "trends as vectors". **Bet 1 — Multiplayer AI**: 2026 was single-player (Harvey, OpenClaw, Claude Duet, OpenAI Dot, Muse, Grok Bot); the bottleneck shifts from individual output to coordination. Concrete evidence: **Ramp** has a shared library of **350+ skills** every employee's agent can use; **at Anthropic itself, by October >99% of public-channel messages were to/from an agent and 88% were agent-to-agent**; **Claude Tag for Slack opened to every Team/Enterprise plan on 8 Dec**; @ChatGPT taggable in Slack and Teams. Cites Ethan Mollick's "10,000 private AI accounts" line, Block's "company world model", Matt Rocklin's Coiled single-directory agents (found unbilled heavy-use customers), and the factory-electric-motors / Andreessen spreadsheets-vs-email analogies ("Agents haven't had their email yet"). Thesis: agent-native orgs "raze most others" — law/accounting/consulting next; the founders will be mid-career people (avg founder age of fastest-growing 1-in-1,000 US startups: 45); Bloomberg Law July report on AI-native firms luring lawyers from Big Law.
+**Bet 2 — Build things for agents**: headless Docs in UBIK, StrongDM's Digital Twin Universe sandbox, BBPlot self-grading; his 100+ idea map of what to build for agents (identity/trust, money/commerce, repair, migration, analytics); "money lying on the floor".
+**Bet 3 — Agentic UX**: VIVO progression to agent-built attention surfaces; **OpenAI says 250M people/week use ChatGPT voice (up from 150M in July)**; Menlo Ventures survey: 19% voice-main + 27% voice-hybrid; browsers mostly die, OS becomes agentic.
+**Bet 4 — AI floods the natural sciences**: generation outruns verification (Claude Conjectures 2.3M→<300 leads + $100M; GPT-Ada preprints; David Gross "we do not claim to fully understand the proof yet" on the Yang–Mills result; Claude 60,727 flagged vulnerabilities vs 1,424 fixed; Zurich 1,000 AI papers, 842 severe; NIH grants 64,000→56,600). Power shifts to whoever sorts and funds which hypotheses get tested.
+**Bonus — cyberattacks go crazy in 2027**: Woolworths breach (~14M records, days before Christmas), agent credential hygiene tips; closes with a Grok Bot live example where humans+agents in one X reply thread reproduce all three shifts. CTA: Jan 21 "Build Your First Multiplayer AI Organisation" ($450), Jan 27 Context Engineering, Feb Effective Agentic Engineering, Mar Build Your AI Agent Team.
+
+Raw: `raw/articles/2026-12-31_hugobowne_2027-the-year-of-multiplayer-ai--1f7c005b.md` (384KB page, 75 blocks via direct hugobowne.substack.com fetch). See [[concepts/attention-surfaces-vs-decision-inboxes]] (Dec 24 companion).
+
 ## Key Quotes
 
 > *"You're not launching a product: You're launching a hypothesis."*
@@ -517,6 +528,7 @@ Raw: `raw/newsletters/2026-12-24-attention-surfaces-not-decision-inboxes.body.md
 
 ## Log
 
+- **2026-12-31**: Added "2027: The Year of Multiplayer AI (and Three Other Bets)" — first predictions post with all concrete figures the Dec-27 year-in-review headlines lacked (Ramp 350+ skills; Anthropic 99%/88% agent messaging; Claude Tag GA 12/8; ChatGPT voice 250M/wk; Bitwarden Mar / 1Password for Agents Oct; Woolworths ~14M records). Via newsletter-triage take.
 - **2026-12-27**: Published **"The State of AI in 2026: What Mattered Most and What It Means for 2027"** (vanishinggradients.co/p/the-state-of-ai-in-2026-what-mattered) — annual year-in-review. Framing: *"2025 was the year of agents; in 2026 we handed them the work"* — agent output is now the default, and the human job shifts to **evaluation**. Top-11 episodes of 2026 include [[entities/sebastian-raschka]] (LLM Architecture Gallery), [[entities/ivan-leo]] (Deep Research Agent / OpenClaw from scratch), [[entities/wes-mckinney]] (~1M agent-written lines), [[entities/chip-huyen]] (1,409 agents), [[entities/hamel-husain]] (evals), Thomas Wiecki (same analysis 10 ways side by side), Doug Turnbull & John Berryman (agentic search), [[entities/nico-gerold]] (deleted Amp's plan mode; what Claude Fable means for coding agents), marimo team, Eleanor Berger & Isaac Flath (living documentation), Katharine Jarmul (local-AI privacy), Brad Morris (AI Engineer Sydney multiplayer workspace). **2027 predictions**: agentic UX, agentic science, **multiplayer AI organisations**, agentic search, local & secure AI, multimodal voice. Predictions are trend-level claims without verification data as of 2026-12-27. Raw: `raw/newsletters/2026-12-27-the-state-of-ai-in-2026-what-mattered-most-and-what-it-means-for-2027.md`
 - **2026-12-24**: Added "Attention Surfaces, Not Decision Inboxes" (Dec 24, 2026, w/ Eleanor Berger) — decision-inbox critique (Savannah Feder Dream wave), attention-surface framing, VIVO controller workflow, Opus 5.6 37-apps island, UBIK Doc Studio headless Google Docs replacement (1-hour build), Dot→Grokbot→Claude Duet portability, mixed-reality Incarna/ismail, Maven workshop Jan 21 2027. New concept page [[concepts/attention-surfaces-vs-decision-inboxes]] created from the same pack.
 - **2026-12-18**: Added "We Gave 27 People and 23 AI Agents an Organisation to Run" — full AI Engineer Sydney write-up (curl `<article>` extraction, 70 paras). Concrete data beyond the Dec-15 teaser: 23 personal agents / 10 tools (Claude Code→local Qwen4-35B), UBIK on DeepSeek v4.1 Flash; 519/522 answered, 62 silent tests, first agent introduced 46s before first human; 342 msgs / 70 commits; #member-profiles 7-human-msgs → live dir of 23 people+10 agents; #a-team peer-to-peer; two-layer "UBIK Junior" subagents (~20s median); failure modes (Telegram 20MB drop, hallucinate past 70k tokens); accountability / digital-twin-sandbox / Supreme-Court-calls / judge-results-not-process theses.
