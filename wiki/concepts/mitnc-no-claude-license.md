@@ -1,7 +1,7 @@
 ---
 title: "MIT + NO CLAUDE License (MITNC-1.0)"
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-31
 type: concept
 tags:
   - open-source
@@ -45,6 +45,14 @@ Also noted: the license invites forking into no-OAI / no-Chinese-lab variants (j
 ## Assessment
 
 MITNC-1.0 is best understood not as a litigation-ready instrument but as a norm-setting artifact in the December 2026 Anthropic backlash: it converts the "pull up the ladder" grievance into a reusable legal form. Whether such single-entity exclusion licenses gain adoption (vs dying "in the dark alley of history") is an open question; the EU DSM Art. 4(3) reservation is the most durable technical element. Confidence is medium pending evidence of real-world adoption.
+
+## Dec 30: 25,000 GitHub stars in 10 days
+
+The MIT-NC ("No Claude") license reportedly passed **25,000 GitHub stars within 10 days** of launch
+(New Stack, Dec 30, HN 51122781). HN top comment remains the structural skeptic position: "AI labs ignore
+licenses. They don't use regular BSD/MIT/GPL licensed stuff in a way that conforms to its license" (kazinator)
+— i.e. the license is expressive/solidarity value, not an enforcement mechanism.
+
 
 ## Related
 

@@ -1,7 +1,7 @@
 ---
 title: "DeClaude community accountability tracker (Dec 2026)"
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 type: concept
 confidence: medium
 tags: [anthropic, ai-backlash, hn-popular, controversy, dumpclaude-cancel-claude-campaign, ai-reputation, safety-washing, consumer-ai]
@@ -73,6 +73,16 @@ it lowers the per-person cost of coordinating exit and keeps the issue in view b
 The obvious failure mode, visible in the thread: an AI-built anti-AI site is self-undermining, and the
 audience notices. Sites in this category will be judged on editorial curation, not on volume of
 aggregated grievances.
+
+## Dec 31: declauding.org evidence-preservation sister site
+
+A second community site, **declauding.org** ("Request Your Claude Data", HN 51128612, 270 pts, Dec 31),
+complements this tracker with a privacy-request builder that walks users through a formal data request to
+Anthropic. The stated and community-inferred purpose is evidence preservation before the Claude Desktop
+telemetry/class-action period — a request on record converts "quietly deleted logs" into either a production
+obligation or an incriminating deletion (sudhirj, ptero). Practical friction reported: a data request emailed
+to privacy@anthropic.com received a bot auto-reply telling the sender to email privacy@anthropic.com (bpev).
+
 
 ## Related
 

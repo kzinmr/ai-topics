@@ -1,7 +1,7 @@
 ---
 title: "Agent Distillation"
 created: 2026-05-23
-updated: 2026-05-23
+updated: 2026-12-31
 type: concept
 tags:
   - concept
@@ -48,6 +48,16 @@ Research (May 2026) demonstrates:
 - Companies that master agent distillation can offer agent-quality output at commodity inference prices
 - Reduces the advantage of runtime-heavy agent architectures (complex loop orchestration)
 - May accelerate commoditization of certain agentic tasks
+
+## Dec 30: SpaceX caught distilling Claude into Grok (NYT)
+
+NYT reported (Dec 30, HN 51121955, 531 pts) that **SpaceX used Anthropic's Claude to generate roughly
+100,000 coding examples over more than a year to train xAI's Grok**, after which Anthropic cut off SpaceX and
+Tesla access; Musk dismissed the claim as "microscopic". HN reaction split between "labs all tear down each
+other's models like car companies" (t1234s) and the view that clean-data labs (GDM publicly denying Gemini 4
+distillation, MAI's "clean data" publication principle) are right to be touchy because they paid for curated
+datasets (mattnewton, reasonableklout). Full page: [[concepts/spacex-claude-grok-distillation]].
+
 
 ## Related Concepts
 

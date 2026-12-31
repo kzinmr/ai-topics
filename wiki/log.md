@@ -1,3 +1,13 @@
+# Wiki Log
+
+## [2026-12-31] trending-topics run (12:00 UTC)
+
+- 6 new concept pages: claude-sift-science-beacon, shrooms-md-psychedelic-agent-skill, california-ai-image-tagging-mandate, california-right-to-speak-to-human, spacex-claude-grok-distillation, heuristic-learning-heuristic-agi
+- 7 existing pages appended: claude-desktop-telemetry-module (Sift beacon + Glistening Summit + declauding.org), declaude-community-tracker, dumpclaude-cancel-claude-campaign, agent-distillation (SpaceX/Grok), entities/xai, ai-artist-listener-collapse (source refresh), mitnc-no-claude-license (25k stars), marlin-4b (author HN responses)
+- 15 raw articles saved under raw/articles/ (HN-thread reconstructions for paywalled/bot-gated primaries: NYT SpaceX-Grok, WaPo right-to-human, Reddit Glistening Summit; full fetches: Sift README, SHROOMS README, Marlin README+thread, Beating Neural Nets, How LLMs work, Nate Silver, Soulless Music, Tamil Guardian, Reclaim The Net, declauding.org, New Stack)
+- SCHEMA.md: minted third-party-tracking, ai-education, heuristic-learning (AI Agents line); image-provenance, ai-hate-speech, adversarial-examples (Domain Concepts line)
+- Report: inbox/rss-scans/daily-scan-2026-12-31-trending.md
+
 ## [2026-12-31] newsletter-wiki-ingest | run 20261231T101349Z: 2 takes applied (Gemini exfil page + Superintel DeepDive artifacts; Hugo entity + 2027 predictions section)
 
 ### Applied takes (both existing-page updates)
@@ -68,7 +78,6 @@ Converted 7 vague comma-list stubs (2026-04-25 bulk-import tag-soup) to type:red
 ### Action taken
 - No wiki content changes. Log entry only.
 
-# Wiki Log
 
 ## [2026-12-30] trending-topics 2026-12-30 (12:00 UTC)
 

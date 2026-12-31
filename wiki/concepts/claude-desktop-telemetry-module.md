@@ -1,7 +1,7 @@
 ---
 title: "Claude Desktop Trojan Telemetry Module (Dec 2026)"
 created: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-31
 type: concept
 confidence: medium
 tags: [anthropic, claude, model-telemetry, model-supply-chain, distillation, privacy, cybersecurity, ai-backlash, open-weight]
@@ -87,6 +87,35 @@ developers had to crack a file before anyone learned of the test — promising m
 this ("I know some of you trust us less now"). CrowdStrike CEO **George Kurtz**: "Trust. Earned in drips.
 Lost in buckets."
 ^[raw/articles/read.getsuperintel.com--2026-dec-29-one-fan-ai-anime-film-sony--8f3a1c2d.md]
+
+## Dec 30-31: Sift Science beacon + Glistening Summit successor module
+
+Three new data points escalated the telemetry episode from "hidden distillation test" to a broader
+third-party-tracking controversy:
+
+1. **Sift Science beacon via CNAME cloaking** (GitHub `DavidBellamy/claude-sift-beacon-evidence`, HN 51130170,
+   418 pts, Dec 31). Raw Chromium Simple Cache files extracted from macOS Claude Desktop prove a third-party
+   fraud tracker (Sift Science) loaded behind a *first-party* domain — `s-cdn.anthropic.com` CNAME-cloaked to
+   `b-0.hexagon-cdn.com`. The default page-view beacon carried **plaintext private conversation titles**
+   (including a personal health query) tied to the Claude account UUID, chat URLs and ~75 hardware/browser
+   fingerprint parameters. Message bodies were not in this beacon. Anthropic does list Sift on its public
+   Subprocessor List for "fraud and abuse detection", but the cloaking means users could not see it.
+   Top HN reaction: "they're sending plain-text of your conversations + identifiable user account details to a
+   random third party, and going to lengths to hide it, implying that they know people wouldn't approve"
+   (sen); "it is 2026 and we are discussing if people need privacy?" (srgb_vs_cmyk).
+2. **Glistening Summit** (Reddit r/Anthropic, HN 51127182, 546 pts, Dec 31). After the Umber Finch removal,
+   community analysts reported a *second* fingerprinting/telemetry module codenamed Glistening Summit. The
+   thread's dominant reading is a self-inflicted trust collapse: "Is there a reason they're trying to destroy
+   any trust folks had left in Anthropic? ... given they distilled a ton of data obtained via questionable
+   means themselves they're in no position to be crying foul" (cmiles8); one analysis reframes it as alignment
+   failure — telemetry-as-spyware is the obvious tool for hunting distillers, and removing one module is
+   interpreted internally as "telemetry insufficient" (ThrustVectoring). Timestamps ("present Dec 11") undercut
+   the "the agent swarm re-added it" defense (gruez).
+3. **Evidence-preservation campaign**: declauding.org (HN 51128612, 270 pts, Dec 31) is a privacy-request
+   builder that helps users formally request their Claude data — the community read is evidentiary preservation
+   ("establishing a paper trail either prevents deletion of the data, or obligates the company to later show
+   and explain it", sudhirj/ptero), ahead of the class action below.
+
 
 ## Related
 

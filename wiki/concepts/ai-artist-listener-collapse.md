@@ -1,7 +1,7 @@
 ---
 title: "AI Artist Listener Collapse (Spotify, Dec 2026)"
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 type: concept
 tags: [ai-music, music, public-perception, ai-backlash, hn-popular, disinformation, economics]
 confidence: low
@@ -37,6 +37,15 @@ related:
 - **confidence: low** — single-site compilation, no methodology disclosed, "AI artist" labels are the site's own judgments, and Spotify monthly-listener counts are noisy (playlist placement, viral cycles). Directionally consistent, though, with the late-2026 backlash cluster: the Velvet Sundown controversy, somebodygpt's "counterfeit human" debate ([[concepts/somebodygpt-nisemono-human-ai]]), and rising AI-content fatigue.
 - HN thread offered counter-interpretations: audience churn rather than disgust (novelty audiences leave), possible Spotify-side demotion/deduplication of suspected AI acts, and selection bias in picking the June leaders (mean reversion). The +30% outlier suggests not a uniform collapse.
 - Useful as one data point in the 2026 "AI slop fatigue" record alongside [[concepts/ai-video-generation-2026]] (where the Ezjie anime-film/Sony takedown story shows the opposite dynamic: quality-up AI content still going viral).
+
+## Dec 30 data refresh (Soulless Music article raw saved)
+
+Same-day primary source now archived: Soulless Music's tracker article ("Spotify's biggest AI acts lost
+66-68% of their listeners in six months", HN 51113632) at
+`raw/articles/2026-12-30_soullessmusic_ai-artist-listener-collapse.md`. The -68% headline figure and the
+substantive-artist -20% control comparison come from this tracker; treat the source as an AI-music critic site
+(advocacy-adjacent, methodology not independently verified).
+
 
 ## Related
 

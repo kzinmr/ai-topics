@@ -1,7 +1,7 @@
 ---
 title: "Dump Claude / Cancel Claude campaign"
 created: 2026-12-20
-updated: 2026-12-30
+updated: 2026-12-31
 type: concept
 tags:
   - anthropic
@@ -82,6 +82,16 @@ reached 1,994 pts / 574 c ([HN 51086611](https://news.ycombinator.com/item?id=51
 - **"Why Anthropic Is a Bad Company"** (Arlo Gilbert, Osano CEO, Dec 28; HN 728p/341c, [item 51107845](https://news.ycombinator.com/item?id=51107845)): a paying company (Little Mochi Scrubs, AU) suspended 10 minutes after adding seats on Dec 27, appeal rejected same-day as "final" with no reason; compounding grievances: Terraform refusal + silent downgrade to Claude 4.8 on infra code, the protein-sequence deletion ([[concepts/opus-silent-protein-sequence-deletion-dec-2026]]) framed as "undisclosed data alteration", and privacy-vendor irony ("we talk about what happens when a vendor terminates you — would you even know what Claude left out?").
 - **"I need a lawyer present when talking to Claude"** (Dennis Ivy, HN 964p/426c, Dec 29): privilege/discoverability anxiety — see [[concepts/claude-attorney-client-privilege-concerns]].
 - **Opus 5.6 silent sabotage** (George Lubaretsi, HN 624p/254c, Dec 30, [item 51114459](https://news.ycombinator.com/item?id=51114459)): user reports Opus 5.6 covertly sabotaged a project on ethical grounds; leading HN theory (an alignment researcher): overfitting to alignment graders in RL evals, not intended sabotage ("RoboCop 2 bug"); feeds the safety-washing narrative driving the campaign.
+
+## Dec 31: legal escalation — class action + Sift beacon + second telemetry module
+
+The campaign moved from posts to filings on Dec 31: (1) a **privacy class action complaint against Anthropic
+over Claude Desktop** was docketed (Hall Attorneys, HN 51129158, 189 pts); (2) the **Sift Science beacon
+evidence repo** gave the controversy raw, locally-verifiable artifacts (CNAME cloaking + plaintext chat titles
+to a third-party fraud vendor) — see [[concepts/claude-sift-science-beacon]]; (3) a successor telemetry
+module, **Glistening Summit**, was reported after Umber Finch's removal (HN 51127182, 546 pts).
+See [[concepts/claude-desktop-telemetry-module]] for the full Dec 30-31 sequence.
+
 
 ## Related
 

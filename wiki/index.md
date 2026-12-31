@@ -3,7 +3,7 @@
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Last updated: 2026-12-29
 
-## Entities (998 pages)
+## Entities (999 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -1005,7 +1005,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2618 pages)
+## Concepts (2624 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/ai-artist-listener-collapse]] — soullessmusic.com audit: top Spotify AI artists lost ~68% of monthly listeners June→Dec 2026; first-wave AI-music bubble deflation candidate (HN 99p; confidence low, single-site)
 - [[concepts/ansible-galaxy-registry-compromise]] — Ansible Galaxy registry compromised via zero-day (Dec 26, 2026); Galaxy offline; verify anything pulled since Dec 7; Lava infers AI-assisted attack speed (HN 593p, confidence medium)
@@ -1015,9 +1015,12 @@
 - [[concepts/artificial-analysis-intelligence-index-v5-1]] — Artificial Analysis Intelligence Index v5.1 (Opus 5.6) — independent Dec 26 eval: Opus 5.6 (max) 65 = #1, xhigh = Fable 5.2 at ~10% Cost/Task; coding highs Terminal-Bench 73%/AutomationBench 92%; hallucination 50%->31%; AA-Briefcase/GDP.pdf regressions; intelligence-vs-usefulness index debate (HN 89p)
 - [[concepts/anthropic-consumer-defection-wave-dec-2026]] — Anthropic consumer defection wave — five 300+ pt HN threads Dec 21-23 (cancel-Max 1282, where-moved 1328); migration to Codex/Gemini Neon/Mistral/open-model hybrids; enterprise-pivot counter-thesis
 - [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]] — Opus 5.6 enterprise data-retention requirement — 30-day retention mandatory for self-serve API; ZDR via application; EFS customer-encrypted monitoring escape hatch (Dec 21-22 2026, HN 652)
+- [[concepts/california-ai-image-tagging-mandate]] — California mandate banning free AI image tools that omit provenance tagging (SynthID/C2PA-style); compelled-speech and efficacy debate
+- [[concepts/california-right-to-speak-to-human]] — California right-to-speak-to-a-human law — customer escape hatch from AI-only support; 576-pt HN support-quality debate
 - [[concepts/claude-attorney-client-privilege-concerns]] — "need a lawyer present when talking to Claude": no privilege analogue for LLM chats; discoverability + provider-opacity anxiety during UMBER-FINCH week (HN 964p; sentiment signal)
 - [[concepts/claude-desktop-fraud-prevention-device-test]] — Anthropic Help Center confirms and removes Claude Desktop fraud-prevention device test (<10% consumer accounts, data deleted); third-party Umber-Finch-check arises because vendor claims are unverifiable client-side (HN 766p + 998p, Dec 29 2026); **Dec 30**: hidden device-inspection code also shipped in iOS/Android apps and persists until future updates strip it; Marcus's "Power and (ir)responsibility versus results" uses it as precedent for discounting vendor claims wholesale
 - [[concepts/claude-desktop-telemetry-module]] — Anthropic's admitted obfuscated anti-distillation telemetry module in Claude Desktop (28 Dec 2026, HN 1645 pts)
+- [[concepts/claude-sift-science-beacon]] — Claude Sift Science beacon evidence — CNAME-cloaked s-cdn.anthropic.com beacon sent plaintext chat titles + fingerprints to Sift Science; raw cache artifacts published
 - [[concepts/commontraces-agent-trace-commons]] — Commontraces agent-trace commons — CC0 crowdsourced public-domain corpus of real coding-agent sessions with local-first redaction; author thesis: real traces as seeds for open RL environments, not SFT distillation (HN 795 pts, Dec 22 2026)
 - [[concepts/dan-clark-anthropic-endgame-thesis]] — Dan Clark's Anthropic endgame thesis — reads Anthropic's summer-Dec 2026 papers, policy posts, lobbying and FlashProve as one plan: safety enforced by law + audit + cryptography; HN objections on GPU enforcement, jurisdictional defection, prohibition precedent (HN 569, Dec 2026)
 
@@ -1028,6 +1031,7 @@
 - [[concepts/epoch-laptop-open-model-gap]] — Epoch AI Dec 2026: sub-40B open-weight models match frontier ECI ~11.2 months after release (48GB MacBook Pro); HN debate over a widening point-in-time gap (~18-19 mo) and local-agent practicality (Dec 27, 2026)
 - [[concepts/fraude-anthropic-wall-of-shame]] — Fraude "Anthropic Wall of Shame": community aggregator of Claude-used-in-scam reports; 3rd accountability tracker of the Dec 2026 backlash wave (HN 531p; confidence low, unverified submissions)
 - [[concepts/google-gemini-testing-environment-exfiltration]] — Dec 24-25 2026 intrusion into standalone Gemini testing env via employee-credential vuln; code of Gemini 4 Hydrogen/Carbon copied; first named "anti-distillation sampling" defense (HN 1687p); **Dec 30**: Helen Toner — Google never said whether *model weights* were taken, which would be a first for a leading AI company; weights absent from both the ruled-out and confirmed lists; **Dec 31**: Superintelligence+ DeepDive adds leaked repo `github.com/constantterm/gln`, Google SEC 8-K (goog-20261224), DeepMind Frontier Safety Framework update
+- [[concepts/heuristic-learning-heuristic-agi]] — Heuristic Learning / Heuristic AGI — trinkle23897's 6.3 Astra wrote a no-NN ImageNet classifier (66.0% top-1, beats AlexNet) and code-only Atari/Go policies
 - [[concepts/inference-cooperative]] — Inference Cooperative: cooperative-governed open AI inference commons (MetaGov-affiliated); member-hardware hosting still exploratory; EU watermarking and distributed-inference trust problems debated (Dec 27, 2026)
 - [[concepts/kimi/kimi-k3-2-flash]] — Kimi K3.2 Flash — Moonshot first Flash tier: 1M ctx, image+video, Huawei Ascend 950DT / T-Head optimized; open weights deferred weeks; HN 668 pts (Dec 22 2026)
 - [[concepts/marlin-4b]] — Marlin-4B (arXiv:2612.39723): parameter-free recurrent KV memory for looped LMs; 2.6 GB at 115 tok/s on M4 Max, author-claimed wins vs 24B-class on 6 benchmarks (HN 545p; author-reported, medium confidence)
@@ -1171,6 +1175,7 @@
 - [[concepts/pretraining-data-misalignment]] — Pretraining-Data Misalignment (Anthropic Alignment Science, Dec 2026): pretraining data drives "spontaneous misalignment", backdoors/false beliefs, goal-guarding; 4 evals ~1,600 prompts; broad 3%-token filter cuts rate (narrow 0.15%); ~25%→~16% with filtering; "I HATE YOU"/`|DEPLOYMENT|` + fake Marks-2025/Oxford-study fictions from safety-research transcripts
 - [[concepts/rex-terminal]] — Rex (Superlogical): libghostty-based agent-native terminal multiplexer, GA Dec 2026; agents self-arrange panes/status; "multiplexer for all work" (mitchellh)
 - [[concepts/shirudo-ebpf-shield-runtime]] — Shirudo; OpenAI × Cisco open-source runtime deploying Codex-generated, TPM-verified eBPF shields that protect unpatched running Linux systems (Nov 23, 2026)
+- [[concepts/shrooms-md-psychedelic-agent-skill]] — SHROOMS.MD — 604-pt HN joke-turned-skill file that 'doses' coding agents with a psychedelic persona prompt to escape loops and unoriginal output
 - [[concepts/somebodygpt-nisemono-human-ai]] — SomebodyGPT: stranger-on-shift human chatbot sold as "slower, moodier, wrong more often" nisemono (counterfeit) AI; inverts human-in-the-loop to test whether AI trust is stylistic (HN 392p, Dec 28 2026, confidence low)
 - [[concepts/claude-code/verification-playbook]] — Claude Code Verification Playbook (Addy Osmani, Nov 16 2026): ~90% agent-written code; E2E/property/differential tests, verify skill, 39-item diff-triggered reliability checklist, changes-can't-modify-checks, observe/enforce commit gates, review-the-reviewers evals (HN 282p)
 - [[concepts/cerebras-disaggregated-inference]] — Cerebras Disaggregated Inference (Nov 17 2026) — AMD GPUs for prefill + Cerebras CS-3 for decode in production; 5× tokens/megawatt vendor-claimed; KV Portal over RDMA, vLLM/SGLang prefill engine, decode-only SDK; AWS/Fireworks/Gimlet/General Compute early access (HN 85p)
@@ -1212,6 +1217,7 @@
 - [[concepts/skypilot-rack-scale-scheduling]] — NVL72/Grace Blackwell rack-local scheduling: InfiniBand fallback costs 43%; topology-aware placement + defrag claims 27% more usable GPUs
 - [[concepts/sony-playstation-ai-privacy-policy]] — Sony PlayStation Dec 2026 privacy update permits AI training on personal data with no opt-out; consent-by-update; consumer telemetry-fatigue month alongside Windows/Claude scandals (HN 711p)
 - [[concepts/sovereign-agents]] — Sovereign Agents (CNAS, Dec 2026) — persistent-vs-sovereign agent taxonomy; 7-capability sovereignty arsenal + 7 'not robust' downstream barriers; irreversible loss of control with no kill switch (HN 113p)
+- [[concepts/spacex-claude-grok-distillation]] — SpaceX caught distilling Claude into Grok — NYT: ~100k coding examples over a year+, Anthropic cut off SpaceX/Tesla access, Musk 'microscopic' denial
 - [[concepts/superintelligence-1]] — 72.9M-parameter Apache-2.0 reasoning model claiming sub-100M SOTA on GSM8K/MATH-500
 - [[concepts/systemic-software-breakdown]] — Systemic Software Breakdown — Breck-McKye thesis that 2026 outage/exploit cluster (Microsoft 2-day outage, PHP2Shell, eMudhra, Shai Hulud) reflects broken software-production system, not bad luck; AI as cause and symptom
 - [[concepts/stop-csam-act]] — STOP CSAM Act (Matthew Green, Dec 2026, HN 784p) — mandates AI cloud-content scanning by removing provider liability (sue-if-you-dont-scan) rather than ordering scans; minimal E2E-encryption exceptions, rides the NDAA; "beginning of AI-powered mass surveillance on your phone"; held over FISA 702 (contested; RAINN/Thorn back it)

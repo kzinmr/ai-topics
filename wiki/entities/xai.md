@@ -1,7 +1,7 @@
 ---
 title: xAI
 created: 2026-05-02
-updated: 2026-08-14
+updated: 2026-12-31
 type: entity
 tags:
   - company
@@ -162,6 +162,15 @@ xAI positions Grok as "value leader" with aggressive API pricing:
 - **SuperGrok**: $30/month
 - **SuperGrok Heavy**: $300/month (access to Grok 4.3 beta)
 - **Enterprise**: Custom pricing with SOC 2, HIPAA, GDPR compliance
+
+## Dec 30: NYT — SpaceX used Claude to train Grok (distillation scandal)
+
+On 2026-12-30 the New York Times reported that SpaceX used Anthropic's Claude to produce ~100k coding
+examples over more than a year, used to train Grok programming tasks; Anthropic responded by revoking
+SpaceX/Tesla's Claude access, and Musk called the reporting "microscopic" (HN 51121955, 531 pts). This is the
+consumer-side mirror of xAI's distillation accusations against Chinese labs — see
+[[concepts/spacex-claude-grok-distillation]] and [[concepts/agent-distillation]].
+
 
 ## Related Pages
 - [[entities/grok-4-3]] — Latest Grok model release
