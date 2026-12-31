@@ -2,7 +2,18 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2026-12-31] dreaming wiki-ingest | Pattern E saturation — Takes=0, 4 refs verified covered, 51 never-triaged raws archived
 
+- Checkpoint `20261231T180040Z` (range 12/24–12/31): total_articles=0 → Pattern E filesystem scan over recent raw/articles/.
+- Ran both probes: `check_archive_index_absence.py` (28 recent never-archived) + triage-JSON URL-absence sweep (51 never-triaged raws). Both pools fully verified.
+- Verification gate results — 4 reference candidates all **already covered** (no edits made):
+  - Warp "Fix your agent verification loop" → `entities/warp-terminal.md` lines 339-364 (source registered, full section)
+  - Marlin-4B HN launch thread → `concepts/marlin-4b.md` L20, L34-36 (HN 51105330 author-response section)
+  - Jim Nielsen "LLM vs. MP3 Player" → `concepts/ai-sycophancy.md` L108-113
+  - matklad History-of-Human-Condition-HTML → `concepts/hypencoder.md` L226-232
+- Already covered by same-day trending-topics (commit `95e6804ea`): Claude Sift beacon, SHROOMS.MD, CA AI image-tagging mandate, CA right-to-speak-to-human, SpaceX/Grok distillation, Heuristic Learning. Claude desktop telemetry/spyware cluster covered by `concepts/claude-desktop-telemetry-module.md` (5 duplicate raws batch-skipped).
+- Skips: non-AI cluster (dfarq retro ×3, LWN ×2, Apple Support, life.com, shkspr ×2, johndcook, mbbischoff, Krebs birthday, LinkedIn stub), OpenAI Cookbook guide stubs ×5, low-novelty AI essays (Nate Silver, Gary Marcus ×2, jonathanlhuang, Merge.dev marketing, soullessmusic, susam, exotext VM, entropicthoughts, bernstein proof checker, Daring Fireball quote-comment).
+- Triage JSON: 26 decisions (0 takes, 4 references, 22 skips) saved to `cron/data/dreaming/triage_latest.json`; archive: 21 newly archived, 5 dedup-skipped, total_archive_urls 4,184.
 
 ## [2026-12-31] watchdog | wiki-health-fix — all clean + log H1 re-burial repair
 
