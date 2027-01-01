@@ -1006,7 +1006,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2630 pages)
+## Concepts (2631 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/ai-artist-listener-collapse]] — soullessmusic.com audit: top Spotify AI artists lost ~68% of monthly listeners June→Dec 2026; first-wave AI-music bubble deflation candidate (HN 99p; confidence low, single-site)
 - [[concepts/ansible-galaxy-registry-compromise]] — Ansible Galaxy registry compromised via zero-day (Dec 26, 2026); Galaxy offline; verify anything pulled since Dec 7; Lava infers AI-assisted attack speed (HN 593p, confidence medium)
@@ -1842,6 +1842,7 @@
 - [[concepts/canary-release-acceptance]] — Canary Release Acceptance — candidate/control populations, SLI/SLO example, representative exposure and state-aware recovery
 - [[concepts/cancer-capital]] — Cancer Capital (Anil Dash, Sep 2026) — VC as surplus money chasing returns "without giving anything back"; 2021 was the peak not a bubble; OpenAI wealth transfer as paradigm case
 - [[concepts/c-programming]] — C Programming
+- [[concepts/cache-aware-compaction]] — Cache-Aware Compaction (mitsuhiko/pi-compaction) — cache-aware context compaction for Pi Roam: preserves prompt-cache hit rate while compressing conversation history; tied to prompt-caching, token-economics, agent-harnesses
 - [[concepts/cache-first-engineering]] — cache-first-engineering
 - [[concepts/cadence-strategic-guidance-coding-agents]] — Cadence (arXiv:2610.12269) — health-adaptive strategic guidance scheduler for coding agents; scores each trajectory step's deviation and fires LLM guidance only on threshold violation; +25.33% vs always-on on mini-swe-agent, ~60% fewer guidance calls, 11% fewer tokens — guidance as a resource to ration
 - [[concepts/caching-performance-cost-optimization]] → [[concepts/prompt-caching]] — Redirect: caching/perf/cost (hubs: prompt-caching, token-economics, kv-cache, llm-cost-crisis)

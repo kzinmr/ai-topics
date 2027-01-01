@@ -1,3 +1,12 @@
+## [2027-01-01] wiki-health-fix | Auto-fix: 1 orphan registered
+
+### Changes
+- Registered `concepts/cache-aware-compaction` in index.md Concepts section (alphabetical, after c-programming); header count 2630 → 2631
+- Verified 0 index corruption (pipe/line-number/triple-bracket/space-prefix), 0 L2 pipe-prefix, 0 missing-frontmatter pages
+- Skipped (deferred per weekly adjudication queue): 6-page creation queue (swyx/sourcegraph/paraform/autonomous-agents/mythos-agent/training-efficiency), alias-redirect queue — see queries/wiki-graph-analysis-weekly-2027-01-01-annotations
+
+---
+
 ## [2027-01-01] watchdog | daily auto-fix — 1 frontmatter repair, pipeline alert triaged
 
 - **Auto-fixed**: `queries/2026-12-30-skeleton-enrich-stub-action.md` was missing YAML frontmatter (SCHEMA.md rule violation, created by skeleton-enrich-daily 2026-12-30 without it). Prepended `type: query`, `tags: [ai, research]`, `sources: []`, dates from creation commit 57c3d18a2.
