@@ -3,7 +3,7 @@ title: "Ian Nuttall"
 tags: [person]
 sources: []
 created: 2026-04-24
-updated: 2026-12-25
+updated: 2027-01-01
 type: entity
 ---
 
@@ -214,6 +214,39 @@ revenue/impression figures are Nuttall's own claims, not independently verified.
 Raw: [[raw/articles/seoskill.dev--reverse-engineer-seo-tool--c9d4a1e7]]
 
 ## X Activity Log (December 2026)
+
+### SEO Skill × Amp guide — Spaces, role threads, scheduled orbs (Dec 31)
+
+Published the official **SEO Skill guide for running SEO inside Amp (ampcode)** — the
+concrete "how I do it" he'd been teasing: *"@tibjnt This is the gist of how I do it in
+@AmpCode but I am working on proper content to show you exactly how to use it and learn SEO
+intuition with it too"* [tweet](https://x.com/iannuttall/status/2138654554484805671) ·
+https://seoskill.dev/guides/ampcode-seo ·
+Raw: [[raw/articles/seoskill.dev--guides-ampcode-seo--a1b2c3d4]]
+
+The guide is the clearest public articulation yet of his agent-ops architecture, and it maps
+one-to-one onto the read/write-separation pattern already logged on this page (Shopify MCP
+above, *Go Slower with AI Agents*):
+
+- **One Space per site**, goal + repo bound to it; a **standing role thread per role**
+  (Analyst / Marketer / Developer / Designer / Team-lead), each with a short handbook saying
+  what it may change and when it must ask.
+- **Schedules live on the role thread** ("set in plain words"); each scheduled run starts a
+  *fresh* thread so "last week's context never crowds this week's job", calls `seo_next` to
+  pick the due job, and **ships every change as a pull request from the orb's checkout**.
+  Orbs run in Amp's cloud, so the human's machine isn't required.
+- **Approval boundaries are explicit in the agent prompt**: a scheduled run *never* picks or
+  changes the plan, buys a top-up, or adds a site to the weekly audit — it puts the question
+  in its summary for the human. Reads (research, keyword/competitor/AI-answer) are free of a
+  user key; the mutation path to Google (`seo_submit`) is metered at **$0.10/URL** and only
+  fires after a shown quote + human yes. (Prices are author-reported.)
+- **Event wake-ups, not just timers**: CI failures and PR review comments re-wake the owning
+  thread; a plugin webhook can start a job from a form submit or deploy. Failure/feedback
+  reports point first at a **read-only** thread that only reports.
+
+Worth reading alongside [[entities/amp]] (Amp itself) — this is a third-party power user
+using Amp's Space/orb/schedule primitives as the substrate for a scheduled, PR-gated agent
+workflow, i.e. exactly the "agentic-ops" surface Amp is competing on.
 
 ### Simple Analytics AI-answer teardown — "how I'd grow it" (Dec 23)
 

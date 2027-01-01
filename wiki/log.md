@@ -1,3 +1,13 @@
+## [2027-01-01] x-accounts-scan | 3 new posts, 1 substantive ingested
+
+- Scanned 10/83 tracked accounts (cursor 44→55, budget 12); 3 new posts, 2 substantive.
+- **Hynek Schlawack (@hynek)** — attrs 26.2.0 NYE release logged on `entities/hynek-schlawack` (X Activity Log Dec 2026). GitHub release page cited as primary source, no raw scrape.
+- **Ian Nuttall (@iannuttall)** — SEO Skill × Amp official guide (seoskill.dev/guides/ampcode-seo): scraped to `raw/articles/seoskill.dev--guides-ampcode-seo--a1b2c3d4.md`; added activity subsection to `entities/ian-nuttall`; new `## Third-party agentic-ops usage` section on `entities/amp`; new section on `entities/seo-skill`. Amp-as-agentic-ops-substrate is the notable signal.
+- Skipped: @iannuttall Amp status-page reply (transient TestFlight outage, no durable value).
+- Error: `koylanai` — could not resolve user_id.
+
+---
+
 ## [2027-01-01] wiki-health-fix | Auto-fix: 1 orphan registered
 
 ### Changes

@@ -2,7 +2,7 @@
 title: Amp
 type: entity
 created: 2026-05-09
-updated: 2026-05-09
+updated: 2027-01-01
 tags:
   - entity
   - product
@@ -76,6 +76,21 @@ In February 2026, Amp announced "The Coding Agent Is Dead" — arguing that fron
 - **"The Coding Agent Is Dead"** (February 2026) — Argued that [[concepts/harness-commoditization|model capability has commoditized agent harnesses]]; announced editor extension shutdown
 - **"Amp, Rebuilt"** (May 2026) — Neo launch: remote control, auto-compaction, Plugin API, performance overhaul
 - **"Software After Software"** (May 2026) — [[concepts/software-after-software|Amp Labs manifesto]]: 12 theses on how AI transforms the software industry. Code is no longer scarce; software shifts to agent-facing; value moves to data/permissions/trust; winners reorganize around models; institutions need frontier teams.
+
+## Third-party agentic-ops usage
+
+- **SEO Skill × Amp guide** (Dec 31, 2026, Ian Nuttall / @iannuttall) —
+  https://seoskill.dev/guides/ampcode-seo · Raw:
+  [[raw/articles/seoskill.dev--guides-ampcode-seo--a1b2c3d4]].
+  The most concrete public example yet of building a **scheduled, PR-gated agent workflow** on
+  Amp's primitives: one **Space** per site, a **standing role thread** per role (Analyst /
+  Marketer / Developer / Designer / Team-lead) each governed by a short handbook, and
+  **schedules on orbs** (Amp's cloud, no local machine) that start a fresh thread per run and
+  ship every change as a pull request. Approval boundaries are hard-coded into the agent
+  prompt — a scheduled run never touches billing or adds a site to the audit, only surfacing
+  the question for a human — and CI failures / PR review comments re-wake the owning thread.
+  See [[entities/ian-nuttall]] for the analysis. Signals Amp is being adopted as an
+  agentic-ops substrate, not just an interactive coding agent.
 
 ## Related Tools
 

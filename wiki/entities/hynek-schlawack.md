@@ -2,7 +2,7 @@
 title: Hynek Schlawack
 type: entity
 created: 2026-04-10
-updated: 2026-12-24
+updated: 2027-01-01
 tags:
   - person
   - developer-tooling
@@ -197,6 +197,14 @@ Hynek's blog at [hynek.me/articles](https://hynek.me/articles) covers Python dev
 - [[entities/andrew-nesbitt]] — Ruby developer with similar open-source maintenance philosophy
 
 ## X Activity Log (Dec 2026)
+
+- **2026-12-31 — attrs 26.2.0 (the traditional NYE release)**: Closed out 2026 with his
+  annual "panicked NYE release": [*attrs 26.2.0*](https://github.com/python-attrs/attrs/releases/tag/26.2.0),
+  nine months in the making and — in his words — *"a thicc one bringing features, optimizations,
+  bug fixes, and typing fixes,"* with thanks to his sponsors. attrs is his flagship
+  classes-without-boilerplate library (the ancestor of `dataclasses`, see
+  [[#The attrs Philosophy: Classes Without Boilerplate]]); the release page is the primary
+  source for the changelog. [tweet](https://x.com/hynek/status/2138668120122491212)
 
 - **2026-12-15 — endorsement of "Go Contributions in the LLM Era"**: Hynek (also a Go developer)
   enthusiastically signed off on the Go team's policy post: *"I don't say it often, but the Gophers

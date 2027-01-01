@@ -2,7 +2,7 @@
 title: "SEO Skill"
 type: entity
 created: 2026-11-05
-updated: 2026-12-17
+updated: 2027-01-01
 tags: [tool, mcp, agent-native, developer-tooling]
 aliases:
   - seoskill
@@ -95,6 +95,21 @@ This is the **reference-example stage** added to the agent loop: reverse-enginee
 The **SEO Skill crawler now looks for patterns of prompt injection used for SEO**, and Nuttall published findings at `https://seoskill.dev/blog/hidden-prompt-injection` — *"Some sites now tell AI assistants to recommend them, in hidden text or in `llms.txt`. What the tests show, what Google's rules say, and how to check your site."* ([tweet](https://x.com/iannuttall/status/2133585752902554110), Dec 17)
 
 This is a notable **category-blurring** moment: a *promotional* SEO tool adding a *security* detector. It treats "instructions embedded in content that target AI crawlers/assistants" as both an SEO tactic to offer and an adversarial signal to audit — directly relevant to [[concepts/prompt-injection]]. The `llms.txt`-as-attack-surface angle is the emerging governance question as sites start speaking directly to AI assistants.
+
+## Official Amp guide — scheduled, PR-gated SEO runs (December 31, 2026)
+
+Published the **official guide for running SEO Skill inside Amp (ampcode)** — the concrete
+"how I do it" playbook: https://seoskill.dev/guides/ampcode-seo ·
+Raw: [[raw/articles/seoskill.dev--guides-ampcode-seo--a1b2c3d4]]. The architecture it
+prescribes is SEO Skill's MCP feeding **role threads** (Analyst / Marketer / Developer /
+Designer / Team-lead, each with a handbook) inside **one Space per site**, driven by
+**schedules on Amp orbs** (Amp's cloud) that open **a pull request per change** and surface
+only decisions to the human. Read/write separation is made explicit: research tools need no
+user key; the mutation path to Google (`seo_submit`) is metered at **$0.10/URL** (author-reported)
+and gated behind a shown quote + human yes, and a scheduled run can never touch billing.
+Event wake-ups (CI failures, PR comments, plugin webhooks) complement timers, with failures
+routed to a read-only thread first. Deep analysis on [[entities/ian-nuttall]]; the Amp-side
+framing on [[entities/amp#Third-party agentic-ops usage]].
 
 ## Related
 
