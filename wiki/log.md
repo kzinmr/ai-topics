@@ -4910,3 +4910,15 @@ Index lines updated for all 4 pages; Last updated → 2026-12-29.
 - UPDATED `entities/denseon-lateon.md` — added Competitors line pointing at pplx-embed (dense + ColBERT lanes).
 - Perplexity blog post ("Multimodal embeddings beyond a single vector") is JS-gated → not scraped; arXiv:2610.29523 cited from card.
 - @ryancarson chess.com anecdote — off-topic, no wiki change.
+
+## 2027-01-01 15:00 UTC — wiki-graph-analysis (weekly cron)
+
+- Generated report `queries/wiki-graph-analysis-weekly-2027-01-01.md` via `scripts/_weekly_graph_report.py` (3,812 pages scanned).
+- Independent recursive resolver adjudication (`/tmp/wga_20270101.py`): **1 genuine orphan** (raw 519 → basename-collision refs + redirect stubs + hub/log/schema). The lone real orphan `concepts/cache-aware-compaction` (100L) is an untracked sibling-pipeline WIP file → **deferred** to owning newsletter pipeline.
+- **0 genuine duplicate forks** — 86 stem-normalized groups all benign: redirect stubs (eugene-yan→eugeneyan, giles-thomas→gilesthomas, lilian-weng→lilianweng, martin-fowler→martinfowler, samuelcolvin→samuel-colvin, anthropic/openai concepts→entities, dspyrlm→dspy-rlm), entity↔concept namespace splits (cline/omnara/qwen), concept↔comparison splits (agent-harnesses/llm-integration-patterns), topic-tree relocations (~50). Person trap reconfirmed: `deliberate-coder`=Ben Ilegbodu vs `deliberatecoder`=Steve Shogren — DO NOT MERGE.
+- Broken links: 3,217 real refs / 2,230 unique (raw 3,518 minus 348 basename-nested-resolvable + `[[wikilinks]]`/`[[:space:]]` template artifacts). Genuine creation queue (≥8 refs, no target): entities/swyx(11), concepts/autonomous-agents(11), entities/sourcegraph(9), entities/paraform(8), concepts/mythos-agent(7), concepts/training-efficiency(5). Alias-redirect queue: reasoning→reasoning-models, reward-models→process-reward-models-agent-eval, agi→agi-economics, video-generation→ai-video-generation-2026, github-copilot→github-copilot-agent-platform, lora→peft-lora-and-qlora. 3 link-form bugs = mechanical ~16% clear.
+- Cross-reference check: only `concepts/agentic-engineering`(388L) ↔ `harness-engineering/agentic-engineering`(237L) lack a cross-link (0/0) — LOW-priority See-Also candidate. All other rich relocation twins already cross-link.
+- Index: stale entries 29→0 actionable (2 resolver misses: gpt/_archive + _meta, both out-of-scope); not-indexed 18→1 real (cache-aware-compaction, deferred). Fixed index gap: 2026-12-25 report+annotations were present; added today's report + annotations.
+- Tag audit (authoritative `tag_audit.py`): 1 violation = `agent-harnesses` (plural) on sibling WIP `cache-aware-compaction.md`, canonical `agent-harness` → **deferred**.
+- Restored 11 rotation-deleted prior weekly reports via `git checkout -- wiki/queries/`. Wrote annotations companion. WoW: pages 3,768→3,833 (+65); genuine orphans 1→1(sibling WIP); dup forks 0→0; broken refs 3,282→3,217 (−65); stale 2,534→2,542 (+8, flat); tag violations 0→1(sibling WIP).
+- **No destructive actions** — 0 merges, 0 index deletions, 0 page removals.

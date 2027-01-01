@@ -3845,6 +3845,8 @@
 - [[queries/wiki-graph-analysis-weekly-2026-12-18-annotations]] — Adjudicated verdicts for the 2026-12-18 graph report: full dup verdict table, alias-redirect queue (~120 refs), 16-item missing-page queue, WoW trend table
 - [[queries/wiki-graph-analysis-weekly-2026-12-25]] — Weekly Wiki Graph Analysis (2026-12-25) — 3,756 pages; 512 raw orphans, 3,450 broken links, 19 dup groups, 2,534 stale, 0 tag violations
 - [[queries/wiki-graph-analysis-weekly-2026-12-25-annotations]] — Adjudicated verdicts for the 2026-12-25 graph report: **1 genuine orphan** (runwayml, fixed via elevenlabs backlink), 0 genuine dup forks (all redirect stubs / namespace splits / topic-tree relocations), genuine creation queue (swyx/sourcegraph/paraform/mythos-agent), WoW trend table
+- [[queries/wiki-graph-analysis-weekly-2027-01-01]] — Weekly Wiki Graph Analysis (2027-01-01) — 3,812 pages; 519 raw orphans, 3,518 broken links, 19 dup groups, 2,543 stale, 1 tag violation
+- [[queries/wiki-graph-analysis-weekly-2027-01-01-annotations]] — Adjudicated verdicts: **1 genuine orphan** (cache-aware-compaction, sibling WIP → deferred), 0 genuine dup forks (86 stem-groups = redirect stubs / namespace splits / topic-tree relocations; deliberatecoder=Steve Shogren vs deliberate-coder=Ben Ilegbodu person trap reconfirmed), 6-page creation queue (swyx/sourcegraph/paraform/autonomous-agents/mythos-agent/training-efficiency), alias-redirect queue, WoW trend table
 
 ## RSS Scans
 
