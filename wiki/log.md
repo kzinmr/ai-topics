@@ -2,6 +2,17 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2027-01-01] crawl | active-crawl — 5 topics (4 new pages, 3 enrichments, 1 SCHEMA mint)
+
+- **Niels Provos** (new: `entities/niels-provos`) — GitHub Head of Security interview (bcrypt/HoneyD co-creator); honeypot→AI-agent-security lineage, the security "forge" for adversarial agent evaluation. Raw: `raw/articles/2027-01-01_github-blog_niels-provos-bcrypt-honeypots-ai-agents.md`.
+- **Suleyman 15 Predictions for 2027** (enrich: `entities/mustafa-suleyman`) — Jan 1 X article "alien intelligence by end of 2027"; compute 100x gap, RSI take-off, open-weight falls behind (contested), SSA ban, Napster-style rogue-agent fleets, token tax. Raw: HN-thread reconstruction (X primary 403 direct+jina), `raw/articles/2027-01-01_hn_microsoft-ai-chief-15-predictions-2027.md`.
+- **Open-weight regulatory capture** (enrich: `concepts/open-weight-ai-regulation`) — Burnap (Yale) Fortune op-ed HN 101p: TRACE/SAFE AI Act as closed-lab regulatory capture; 85% enterprise open-weight adoption, 10-100x cost gap, asymmetric-moat argument. Raw: `raw/articles/2026-12-26_fortune_open-weight-regulatory-capture.md` (Fortune paywall partial + HN).
+- **Glyphs diffusion-in-font** (new: `concepts/diffusion-model-in-font-file`) — image diffusion model smuggled in TrueType glyph coordinate tables; censorship-evasion/distribution angle. Raw: direct scrape. NEW TAG minted in SCHEMA: `steganography`.
+- **"Good Enough" local inference on Mac** (new: `concepts/good-enough-local-inference-on-mac`, registered in `concepts/local-llm/_index` See-also) — Nightwatch HN 271p field report: M4 + Splash+Pi + Qwen3.6-35B-A3B Q2, 70-80 tok/s; connects to open-weight economics. Raw: jina fallback (origin 403).
+- **Raxis** (new: `concepts/raxis-pytorch-core-reimplementation`) — C++20 clean-room ATen/autograd reimplementation for education, HN 51p. Cross-linked to pytorch-reference-language / flashattention-pytorch-educational / kernel-evolve.
+
+Pre-commit checks: combined tag+wikilink validator pass (tags OK, links OK); index 4 insertions + counter bumps verified via neighborhood dump.
+
 ## [2027-01-01] newsletter-wiki-ingest | run 20270101T101100Z (3 takes, 3 references applied)
 
 - Recovered triage from checkpoint (pre-run wrapper reported JSON parse failure; `triage_latest.json` was valid). Re-fetched bodies per BODY-READING MANDATE: Dean Ball essay via `hyperdimensional.substack.com` (46 blocks); Superintel+ year-in-review via `getsuperintel.site/p/ai-breakthroughs-2026` homepage escape hatch + full-text flattening (78 lines, verbatim verification of all numeric claims); Irrational Analysis via `irrationalanalysis.substack.com` (562 blocks, AI-keyword grep).

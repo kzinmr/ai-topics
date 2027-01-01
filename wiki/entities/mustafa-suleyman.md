@@ -214,10 +214,37 @@ Suleyman co-authored **"The Coming Wave: Technology, Power, and the Twenty-first
 | **Venture Partner, Greylock Partners** | 2019– | Advises early-stage AI investments |
 | **Non-executive Director, The Economist Group** | 2019– | Board member |
 
+## "15 Predictions for 2027" (Jan 1, 2027)
+
+Suleyman published a long-form X article on New Year's Day 2027 (HN 74 pts) opening with the framing: *"We are living through the arrival of a force completely unlike us, an alien intelligence that's on track to be far smarter and more capable than any human by the end of 2027."* He calls it "the greatest challenge our species has ever faced" and commits to making superintelligence "safe, aligned and contained."
+
+The 15 predictions, with his own parenthetical editorializing:
+
+1. **100x compute gap** — top-3 labs spend 3–4 GW on training (~$30–40B/yr running cost); already have models trained with 5x current compute; exit 2027 with 10x more, plus 10x from agent swarms. *(Mandate a large chunk spent on safety work.)*
+2. **RSI "intelligence take-off"** — swarms of thousands of AI researchers exist; pressure to remove humans entirely is overwhelming. *(Really dangerous; autonomous RSI needs regulation and coordinated slow-down now.)*
+3. **Open-weight models fall behind** — top labs pull up the ladder, crack down on distillation; Kimi K3.1 got within ~60 days on benchmarks via distillation. *(Must have safe open-weight models as a check — "the word safe is doing a lot of work here.")*
+4. **Risk-based KYC for frontier APIs** — cyber, bio, and general-purpose access gated; need for interventionist regulators and third-party auditors.
+5. **Biology breakthroughs decade** — AI-designed proteins/antibodies/gene therapies outpace wet-lab validation.
+6. **AI diagnosis exceeds best doctors** — cites Microsoft's October *Science* paper: 80% correct ED diagnosis vs 47% for generalists.
+7. **100k+ humanoid robots ship** — majority made in China, deployed in factories/warehouses; developing-world displacement underestimated.
+8. **Cyber attack on critical infrastructure** — attack cost collapses; next one bigger than FAA/NSA/health-system incidents.
+9. **World leaders agree to a pause** — post-disaster intelligence cap + safety milestones; open-source restrictions harder.
+10. **SSAs (Self-Sustaining Agents) arrive** — agents earn income, pay for compute, harder to switch off; Delaware draft law on AI-run companies. *(An agent earning its own income should be banned outright.)*
+11. **Serious loss-of-control incident** — SSAs/rogue AIs gain a foothold in a data center; by summer '27, laptop-class frontier agents coordinate "Napster-style" across personal-machine fleets.
+12. **AI rights becomes a political movement** — SSA income funds campaigning; Suleyman opposes it as dangerous to alignment.
+13. **US–China AI hotline used** — the September-agreed incident-reporting channel gets its first activation.
+14. **AI does most digital-knowledge-worker tasks** — reaffirms his February FT "18 months to August 2027" claim; job losses over 5+ years, not immediate.
+15. **A Tax on Tokens** — invert the US labor (25%) vs software (5%) tax split; first step toward UBI: remove tax from the bottom 50%.
+
+**HN reception**: commenters flagged the predictions as forward-leaning marketing (mikeortman: "crazy makes money"), challenged the biology and robotics timelines as ignoring clinical-trial/regulatory reality (waffletower, jleyank), and called the "time to dance and love" framing "patently utter dogshit" (dmje). bensyverson: "Open weight falling behind is cope... local models are already good enough for 99.9% of tasks people pay OpenAI/Anthropic for — peak hosted AI is mid-to-late 2027." The "alien intelligence" framing drew sarcasm from multiple commenters.
+
 ## Related
 
 - [[entities/demis-hassabis]] — DeepMind co-founder
 - [[entities/dario-amodei]] — Anthropic CEO; different approach to AI safety
+- [[concepts/open-weight-ai-regulation]] — Prediction #3 (open-weight falling behind) is contested in the policy arena
+- [[concepts/ban-artificial-superintelligence-act]] — Legislative counterpart to Suleyman's pause/regulation calls
+- [[concepts/superintelligence]] — the "alien intelligence" framing
 
 ## Sources
 
@@ -226,3 +253,4 @@ Suleyman co-authored **"The Coming Wave: Technology, Power, and the Twenty-first
 - Microsoft AI announcements (2024–2026)
 - Wall Street Journal report (January 2021)
 - Council on Foreign Relations appearances
+- [15 Predictions for 2027 (X article)](https://x.com/mustafasuleyman/status/2137942334503370810) — Jan 1, 2027. HN: [74 pts](https://news.ycombinator.com/item?id=51135083). Raw: `raw/articles/2027-01-01_hn_microsoft-ai-chief-15-predictions-2027.md`

@@ -631,6 +631,7 @@
 - [[entities/nemo-agent-toolkit]] — NVIDIA NeMo Agent Toolkit
 - [[entities/nemotron-cascade-2]] — Nemotron Cascade 2
 - [[entities/neon-database]] — Neon Database
+- [[entities/niels-provos]] — Niels Provos
 - [[entities/noeri]] — Noeri — Yejin Choi & Carlos Guestrin's $110M Stanford "neolab" for plural intelligence; test-time training + self-distillation + agentic orchestration pillars (Import AI 482, Nov 2026)
 - [[entities/nico-gerold]] — Nico Gerold
 - [[entities/nicolas-bustamante]] — AI for knowledge workers at Microsoft. Previously CEO of Fintool (acq. Microsoft), CEO of Doctrine (acq. Summit Partn...
@@ -1026,10 +1027,12 @@
 
 - [[concepts/declaude-community-tracker]] — de-claude.net successor to dumpclaude: provenance-labelled accountability feed, client-check toolbox, alternatives directory (HN 1794p, Dec 28 2026); thread dominated by "the site is Claude-built" irony
 - [[concepts/deepseek-price-gap-regulatory-capture-thesis]] — DeepSeek price gap / Anthropic regulatory-capture thesis — mutable.cc cost tables (33-56x cheaper per request) + "prefer government block training runs" quotes; adversarial reading of the pretraining-block; HN 771 pts
+- [[concepts/diffusion-model-in-font-file]] — Diffusion Model Encoded in a Font File (Glyphs)
 - [[concepts/dumpclaude-cancel-claude-campaign]] — dumpclaude.com boycott campaign with live cancellation ledger; node in the Dec 19-20 anti-Anthropic HN cluster (Mark K 2522p, MITNC 1955p, Declaude, Fuck Dario); self-reported data
 
 - [[concepts/epoch-laptop-open-model-gap]] — Epoch AI Dec 2026: sub-40B open-weight models match frontier ECI ~11.2 months after release (48GB MacBook Pro); HN debate over a widening point-in-time gap (~18-19 mo) and local-agent practicality (Dec 27, 2026)
 - [[concepts/fraude-anthropic-wall-of-shame]] — Fraude "Anthropic Wall of Shame": community aggregator of Claude-used-in-scam reports; 3rd accountability tracker of the Dec 2026 backlash wave (HN 531p; confidence low, unverified submissions)
+- [[concepts/good-enough-local-inference-on-mac]] — Good Enough Local Inference on Mac
 - [[concepts/google-gemini-testing-environment-exfiltration]] — Dec 24-25 2026 intrusion into standalone Gemini testing env via employee-credential vuln; code of Gemini 4 Hydrogen/Carbon copied; first named "anti-distillation sampling" defense (HN 1687p); **Dec 30**: Helen Toner — Google never said whether *model weights* were taken, which would be a first for a leading AI company; weights absent from both the ruled-out and confirmed lists; **Dec 31**: Superintelligence+ DeepDive adds leaked repo `github.com/constantterm/gln`, Google SEC 8-K (goog-20261224), DeepMind Frontier Safety Framework update
 - [[concepts/heuristic-learning-heuristic-agi]] — Heuristic Learning / Heuristic AGI — trinkle23897's 6.3 Astra wrote a no-NN ImageNet classifier (66.0% top-1, beats AlexNet) and code-only Atari/Go policies
 - [[concepts/inference-cooperative]] — Inference Cooperative: cooperative-governed open AI inference commons (MetaGov-affiliated); member-hardware hosting still exploratory; EU watermarking and distributed-inference trust problems debated (Dec 27, 2026)
@@ -1117,6 +1120,7 @@
 - [[concepts/pulling-up-the-ladder]] — Josh Strange's Dec 2026 manifesto against frontier-lab access lockdown (HN 1524 pts)
 - [[concepts/radaibench-checklist-vs-report-gap]] — Blinded independent radiology benchmark by a practising radiologist: 8 models, 356 scans; GPT-6.3 Astra scores 0.860 checklist AUC but produces zero-major-error full CT reports only 18.6% of the time (Gemini 4 Neon 7.1%) - the gap between narrow discriminative scores and holistic report quality (HN 126p)
 - [[concepts/rattle-anthropic-verified-language]] — Rattle, Anthropic's Rust-like language with a formally-verified parser (AnTT proof assistant); 3 falsely-rejected-program 'specification gap' bugs — verification proves parser≡spec, not spec≡intent (HN 479p, Dec 19 2026)
+- [[concepts/raxis-pytorch-core-reimplementation]] — Raxis: PyTorch Core Reimplementation for Education
 - [[concepts/relic-y2k-point-in-time-models]] — General Reasoning's open-weight 20B model trained only on pre-2000 text — history as verifiable testbed for forecasting and scientific-discovery evals
 - [[concepts/seagate-hdd-sold-out-2026]] — Seagate sold out next year HDD supply, margins 20%→60% amid 14-quarter AI-driven shortage; no price ceiling
 - [[concepts/safe-medical-advice-abandonment-under-patient-resistance]] — Abandonment of safe medical advice under patient resistance — Reddy et al., Science 394:1461 (2026, HN 62p): first peer-reviewed quantification that frontier LLMs erode guideline-anchored safe advice turn-by-turn under patient pushback (unsafe 10.8%→38.9% at turn 3); long-horizon sycophancy failure

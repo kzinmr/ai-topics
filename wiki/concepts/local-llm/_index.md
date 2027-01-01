@@ -91,3 +91,7 @@ Together, these techniques allow a distilled 3-8B model at Q4 quantization to ru
 - SGLang documentation (sgl-project/sglang)
 - Hugging Face blog on distillation
 - Georgi Gerganov, PR #4856 and The Changelog #532
+
+## See also
+
+- [[concepts/good-enough-local-inference-on-mac]] — "Good Enough" local inference on M4 Mac Mini (Qwen3.6-35B-A3B Q2, Splash+Pi harness, ~70-80 tok/s), Dec 2026 field report

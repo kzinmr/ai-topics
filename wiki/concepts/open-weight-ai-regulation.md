@@ -1,7 +1,7 @@
 ---
 title: "Open-Weight AI Regulation — The Kubernetes Moment Policy Debate"
 created: 2026-07-27
-updated: 2026-12-16
+updated: 2027-01-01
 type: concept
 tags:
   - open-weight
@@ -14,6 +14,7 @@ sources:
   - raw/articles/2026-07-25_tobiknaup-open-weight-kubernetes-moment.md
   - raw/newsletters/2026-07-28-opus-5-fable-5.md
   - raw/newsletters/2026-08-07-ainews-amd-buys-taalas.md
+  - raw/articles/2026-12-26_fortune_open-weight-regulatory-capture.md
 aliases: [open-weight-regulation, kubernetes-moment-ai]
 ---
 
@@ -138,6 +139,19 @@ The July 2026 "Kubernetes Moment" debate hardened into statute in December 2026:
 The Open Intelligence Foundation's open letter (870 HN pts, item 50913048) is the first prominent attempt to argue open-weight defence on **speech grounds** rather than competition or enforceability grounds — weights as "computational architectures and learned mathematical parameters that encode knowledge," downloads as reading. Its precedent stack (Lamont / Bernstein / Junger / Sorrell / McIntyre) is aimed specifically at TRACE's platform record-keeping duty. See [[concepts/open-weights-free-speech-coalition]].
 
 Source: `raw/articles/2026-12-16_openintelligence-foundation_protect-open-models.md`
+
+## The regulatory-capture thesis (Dec 26, 2026)
+
+Alex Burnap (Yale School of Management) published a Fortune commentary (HN 101 pts) reframing the TRACE Act and SAFE AI Act as **regulatory capture by closed-weight labs** rather than genuine safety measures. The economic argument:
+
+- **The commoditization squeeze**: Free downloadable open-weight models now match the performance of Anthropic's flagship from six months ago — at **10–100× lower cost**. 85% of 200 enterprises surveyed by Enterprise Technology Research use open-weight AI in production or pilots. Corporate switching costs are near zero; enterprise teams move traffic to another model in days.
+- **Asymmetric moat problem**: Anthropic joined the Nasdaq-100 at a $1.6T valuation despite filings showing slowed revenue growth; OpenAI missed its enterprise revenue target by 42%. Unlike Google/Meta/Amazon — whose open-weight releases "commoditize their complement" and drive adoption elsewhere in the AI stack — Anthropic and OpenAI compete **only at the model layer**, so open weights are an existential threat, not a complement strategy.
+- **The capture mechanism**: TRACE Act fines of $50,000-per-violation on American hosting sites that distribute open-weight models "linked to foreign adversaries" push risk-averse companies (and their counsel) to avoid open-weight AI entirely rather than trace every model's provenance — because open-weight models are constantly built on top of one another. The SAFE AI Act (still a House discussion draft) would impose KYC on weight downloads above a capability threshold.
+- **Burnap's conclusion**: *"Congress can get guardrails without a cartel."* The credible harm of these bills is domestic suppression of *use*, not a global ban (the archival-cheapness and GigaChat-parity rebuttals from the Dec 2026 bill-push thread apply here too).
+
+This is a direct economic companion to the constitutional/speech framing in [[concepts/open-weights-free-speech-coalition]] and the statute-level escalation in [[concepts/open-weight-bill-push-dec-2026]]. Suleyman's own "open weight models fall behind" prediction (#3, Jan 2027) — which concedes "we must have safe open weight models as a check on centralized control" — is the incumbent-side articulation of the tension Burnap describes.
+
+Source: `raw/articles/2026-12-26_fortune_open-weight-regulatory-capture.md`
 
 ## Sources
 
