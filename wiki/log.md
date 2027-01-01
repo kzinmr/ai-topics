@@ -2,6 +2,14 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2027-01-01] blog-ingest | 19 raw saved, 1 skip (evanhahn off-domain); committed uncommitted sitemap/x-accounts raws
+
+- Checkpoint `20270101T100021Z`: scan total_new=25, article stage 20 items → 19 saved, 1 unsaved.
+- Unsaved: evanhahn.com "Notes from December 2026" — direct fetch 200 OK but zero AI-domain terms (grep claude|gpt|openai|anthropic|llm = 0) → personal monthly notes, off-domain. Left to blog-triage archival.
+- High-signal saves: Simon Willison "Grok 5 and River-1-Base" (SpaceX SI Grok 5: 1.8T looped transformer, 100T tokens, 220k GPUs/11 days, C++ stack; River-1-Base 2.66T open-weight by Igor Babuschkin, $7.5M run), jeffgeerling "Windfall: AMD/Nvidia GPU driver for Apple Silicon", lcamtuf "The rest is noise", berthub "How software development lost its way", garymarcus "2026 ending with a fizzle".
+- Also committed 9 previously-uncommitted raws from sibling pipelines (sitemap: ElevenLabs/Warp/Fireworks Kimi K3.2 Flash; x-accounts-scan: mitsuhiko pi-compaction, vercel-labs tui; trending: interconnects year-in-review, nytimes SpaceX/Grok distillation, superintel AI-anime, simonw-substack Datasette advent calendar).
+- No wiki entity/concept pages created this run — page creation is blog-triage/blog-wiki-ingest downstream responsibility.
+
 ## [2026-12-31] dreaming wiki-ingest | Pattern E saturation — Takes=0, 4 refs verified covered, 51 never-triaged raws archived
 
 - Checkpoint `20261231T180040Z` (range 12/24–12/31): total_articles=0 → Pattern E filesystem scan over recent raw/articles/.
