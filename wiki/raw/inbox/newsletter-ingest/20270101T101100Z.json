@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "job": "newsletter-triage",
+  "run_id": "20270101T101100Z",
+  "triaged_at": "2027-01-01T10:11:00+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/newsletter_20270101T101100Z.json",
+  "processed_count": 4,
+  "verdict_summary": {
+    "relevant": 1,
+    "not_relevant": 3,
+    "critical": 0,
+    "high": 1,
+    "low": 3
+  },
+  "notes": [
+    "All four digests contain only opaque redirect URLs (substack.com/redirect/..., substack.com/app-link/post?..., link.mail.beehiiv.com/v2/c/...) with generic 'Link N' titles — no resolvable article metadata was extracted by newsletter-ingest.",
+    "Classification below is therefore based on subject line + publication identity inferred from redirect URLs (publication_id / @handle), not on article content.",
+    "Recommendation for newsletter-wiki-ingest stage: resolve redirects (follow substack redirect + beehiiv v2 links) before deciding whether to scrape, since content-level relevance cannot be assessed from this checkpoint alone."
+  ],
+  "classifications": [
+    {
+      "message_id": "<20261231.190926.eca5ba7a@mta5>",
+      "subject": "The year AI started making discoveries: 2026's wildest breakthroughs",
+      "date": "2026-12-31",
+      "source_label": "uid=1045",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-31-the-year-ai-started-making-discoveries-2026-s-wildest-breakthroughs.md",
+      "publisher": "beehiiv-hosted newsletter (link.mail.beehiiv.com redirects; publisher name unresolved)",
+      "relevant": true,
+      "importance": "high",
+      "relevance_tags": ["ai-research", "ai-discovery", "2026-year-in-review", "frontier-models"],
+      "rationale": "Subject line indicates a 2026 year-in-review roundup of AI-driven scientific discoveries — directly aligned with the wiki's LLM/AI Agent scope (autonomous discovery, agentic science, frontier capability claims). Worth scraping once beehiiv redirects are resolved to real URLs.",
+      "suggested_wiki_targets": [
+        "concepts/ai-scientific-discovery (create or update)",
+        "events/2026-ai-year-in-review (create)",
+        "concepts/ai-agents (update if agent-driven discovery covered)"
+      ],
+      "downstream_action": "scrape_after_redirect_resolution"
+    },
+    {
+      "message_id": "<20261231211640.3.dd2c09699955bb95@mg-d0.substack.com>",
+      "subject": "2026 Year-End Portfolio and Performance Update",
+      "date": "2026-12-31",
+      "source_label": "uid=1046",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-31-2026-year-end-portfolio-and-performance-update.md",
+      "publisher": "Irrational Analysis (irrationalanalysis — Andy Kessler)",
+      "relevant": false,
+      "importance": "low",
+      "relevance_tags": ["finance", "portfolio", "not-ai-primary"],
+      "rationale": "Portfolio/performance letter. Subject is investment-focused, not LLM/AI Agent technology. Skip unless a follow-up section on AI infrastructure investments emerges after redirect resolution — low expected value.",
+      "suggested_wiki_targets": [],
+      "downstream_action": "skip"
+    },
+    {
+      "message_id": "<20261231212229.3.7f86f46468827631@mg2.substack.com>",
+      "subject": "2027 Irrational Ideas",
+      "date": "2026-12-31",
+      "source_label": "uid=1047",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-31-2027-irrational-ideas.md",
+      "publisher": "Irrational Analysis (irrationalanalysis — Andy Kessler)",
+      "relevant": false,
+      "importance": "low",
+      "relevance_tags": ["speculation", "tech-outlook", "not-ai-primary"],
+      "rationale": "Year-ahead speculation column. May contain 1-2 AI-related predictions but not a primary AI/LLM source. Low priority; only worth a skim if downstream stage is already fetching Irrational Analysis pages for another reason.",
+      "suggested_wiki_targets": [],
+      "downstream_action": "skip_unless_ai_section_found"
+    },
+    {
+      "message_id": "<20261231133151.3.24045dd094452fe0@mg2.substack.com>",
+      "subject": "The Time You Didn't Hear",
+      "date": "2026-12-31",
+      "source_label": "uid=1044",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2026-12-31-the-time-you-didn-t-hear.md",
+      "publisher": "Hyperdimensional (deanwball / Dean Ball, publication_id=2244049)",
+      "relevant": false,
+      "importance": "low",
+      "relevance_tags": ["unclear-scope", "needs-redirect-resolution"],
+      "rationale": "Dean Ball's Hyperdimensional covers AI policy/geopolitics but the title 'The Time You Didn't Hear' does not signal an AI/LLM topic. Cannot confirm without resolving the substack redirect. Triage as low; downstream may promote to 'high' if the resolved page turns out to be an AI-policy essay.",
+      "suggested_wiki_targets": [],
+      "downstream_action": "conditional_scrape"
+    }
+  ]
+}
