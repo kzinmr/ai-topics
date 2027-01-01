@@ -1,3 +1,12 @@
+---
+title: "Skeleton-enrich daily: stub action log (2026-12-30)"
+created: 2026-12-30
+updated: 2026-12-30
+type: query
+tags: [ai, research]
+sources: []
+---
+
 # Skeleton-enrich daily: stub action log (2026-12-30)
 
 > Snapshot note from the `skeleton-enrich-daily` cron run (2026-12-30).

@@ -1,3 +1,13 @@
+## [2027-01-01] watchdog | daily auto-fix — 1 frontmatter repair, pipeline alert triaged
+
+- **Auto-fixed**: `queries/2026-12-30-skeleton-enrich-stub-action.md` was missing YAML frontmatter (SCHEMA.md rule violation, created by skeleton-enrich-daily 2026-12-30 without it). Prepended `type: query`, `tags: [ai, research]`, `sources: []`, dates from creation commit 57c3d18a2.
+- **Verified clean (live)**: index.md 0 pipe/line-number/triple-bracket corruption (validate_index.py exit 0, 3853 lines); L2 pipe-prefix scan 0 hits; log.md single `# Wiki Log` header, 0 orphan `###` lines; no-FM scan now 0 across entities/concepts/comparisons/events/queries.
+- **Pipeline alert triaged**: `blog chain broken: ingest_ok_but_triage_failed` — blog-ingest 2027-01-01 succeeded (25 new, run 20270101T100021Z) but blog-triage died with `RuntimeError: Connection error` at 10:32, cascading to blog-wiki-ingest (`failed to parse JSON response from blog-triage output`). One-off transient LLM connection failure, not systemic (triage ran fine 12-30/12-31). Next scheduled run 2027-01-02 10:20 UTC will pick up both checkpoints. No manual replay.
+- **Deferred (sibling-pipeline WIP, per 2027-01-01 graph analysis)**: untracked `concepts/cache-aware-compaction.md` (orphan, `agent-harnesses` non-SCHEMA tag) — owned by newsletter pipeline, not committed.
+- **Needs-human**: 6-page creation queue (entities/swyx 11-ref, concepts/autonomous-agents 11-ref, entities/sourcegraph 9-ref, entities/paraform 8-ref, concepts/mythos-agent 7-ref, concepts/training-efficiency 5-ref) — page creation out of watchdog scope; alias-redirect queue (reasoning, reward-models, agi, video-generation, github-copilot, lora); agentic-engineering twin cross-link (LOW).
+
+---
+
 # Wiki Log
 
 ## [2027-01-01] trending | daily RSS/trending triage — 1 new page, 5 appends
