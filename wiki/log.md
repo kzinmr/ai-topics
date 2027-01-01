@@ -2,6 +2,16 @@
 
 _Log of all wiki changes. Newest entries at top._
 
+## [2027-01-01] newsletter-wiki-ingest | run 20270101T101100Z (3 takes, 3 references applied)
+
+- Recovered triage from checkpoint (pre-run wrapper reported JSON parse failure; `triage_latest.json` was valid). Re-fetched bodies per BODY-READING MANDATE: Dean Ball essay via `hyperdimensional.substack.com` (46 blocks); Superintel+ year-in-review via `getsuperintel.site/p/ai-breakthroughs-2026` homepage escape hatch + full-text flattening (78 lines, verbatim verification of all numeric claims); Irrational Analysis via `irrationalanalysis.substack.com` (562 blocks, AI-keyword grep).
+- Saved 3 `--body.md` raws to `raw/newsletters/` (Dean Ball full 27KB, Superintel full 15KB, Irrational Analysis AI-excerpt 10KB).
+- Take 1: `entities/dean-ball.md` — new section "The Time You Didn't Hear — 2026 Year-End Essay": IVO 18-month consensus, one-way ratchet critique, executive-branch pacing thesis, baby superintelligences/swarms, overdetermined progress.
+- Take 2: `events/2026-11-20-alpoge-riemann-hypothesis-claude.md` — verification update (Lean/Mathlib "full confidence", 17M -> ~76K-line reduction, no human-readable full proof, Science Breakthrough of the Year) + adjacent roundup facts (intismeran phase 3 82.2% vs 70.0% RFS, FDA 2027-06-28; Kavukcuoglu/Pachocki AI-building-AI quotes).
+- Take 3: `entities/kim-isenberg.md` — year-in-review worldview section (discovery-instrument framing, longevity escape velocity skepticism).
+- Ref 1: `concepts/mathocalypse-tracker.md` — Dec 2026 media citation cluster (Quanta avalanche, WaPo, Hexagon 2612.11685). Ref 2: `entities/openai-astra.md` — Ball p.19 citation of GPT-6 protein-biology report. Ref 3: `entities/openai.md` — Kessler misalignment-report citation.
+- Skips (9) already archived by triage run. index.md: no new pages created (all updates to existing pages).
+
 ## [2027-01-01] blog-ingest | 19 raw saved, 1 skip (evanhahn off-domain); committed uncommitted sitemap/x-accounts raws
 
 - Checkpoint `20270101T100021Z`: scan total_new=25, article stage 20 items → 19 saved, 1 unsaved.

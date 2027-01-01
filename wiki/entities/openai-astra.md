@@ -2,7 +2,7 @@
 title: "OpenAI Astra"
 type: entity
 created: 2026-08-03
-updated: 2026-12-13
+updated: 2027-01-01
 tags:
   - model
   - openai
@@ -244,6 +244,8 @@ trilogic, pointing to a free open-weights biology model claiming parity
 Note this is a **preprint with lab validation on five targets**, not a validated therapeutic
 result. Source:
 raw/articles/2026-11-25_openai_gpt6-protein-design.md (HN 50634658).
+
+Additional citation: Dean W. Ball cites this report (p. 19) in his Dec 31, 2026 year-end essay "The Time You Didn't Hear" as part of his "AI started making discoveries" narrative → `raw/newsletters/2026-12-31-the-time-you-didn-t-hear--body.md`.
 
 
 ## CryoAnalysisBench: cryo-EM structure reconstruction (Dec 10, 2026)

@@ -1,10 +1,10 @@
 ---
 title: "Dean W. Ball"
 created: 2026-05-05
-updated: 2026-12-15
+updated: 2027-01-01
 type: entity
 tags: [person, governance, safety, policy, blogger, superintelligence, philosophy]
-sources: [raw/articles/2026-05-04_aviate-navigate-communicate-dean-ball.md, raw/newsletters/2026-05-28-a-cascade-of-conscientiousness.md, raw/articles/2026-06-16_dean-ball_leviathan-waking.md, raw/newsletters/2026-06-18-that-untravell-d-world.md, raw/newsletters/2026-06-26-what-should-be-done.md, raw/newsletters/2026-11-18-the-silent-consensus.md]
+sources: [raw/articles/2026-05-04_aviate-navigate-communicate-dean-ball.md, raw/newsletters/2026-05-28-a-cascade-of-conscientiousness.md, raw/articles/2026-06-16_dean-ball_leviathan-waking.md, raw/newsletters/2026-06-18-that-untravell-d-world.md, raw/newsletters/2026-06-26-what-should-be-done.md, raw/newsletters/2026-11-18-the-silent-consensus.md, raw/newsletters/2026-12-31-the-time-you-didn-t-hear--body.md]
 ---
 
 # Dean W. Ball
@@ -150,6 +150,27 @@ Source: [Hyperdimensional — The Silent Consensus](https://open.substack.com/pu
 Ball proposes **liability insurance against loss-of-control events** as the missing mechanism between FDA-style approval (innovation-throttling) and purely advisory assessment (toothless): insurers impose a **"discipline of prices"**, and **assessors would be picked for industry by the insurer** rather than self-selected by developers. Loss of control is attractive as the insurable event because it is a **binary condition**, letting the market financially engineer around the catastrophic-tail problem, and because **internal deployments** (not just released models) are where novel risks first appear — the OpenAI–Hugging Face incident as proof. Underwriting would require insight into testing practices, internal-infra security, alignment properties, and CoT-monitoring tooling, plus a risk document with paired confidence ratings from developer and assessor. Obstacle: no such product exists yet. Full treatment: [[concepts/ai-insurance-loss-of-control]].
 
 Source: `raw/articles/2026-12-14_hyperdimensional_is-insurance-the-answer.md` (Dec 14, 2026; opinions his own, not OpenAI's)
+
+## "The Time You Didn't Hear" — 2026 Year-End Essay (December 31, 2026)
+
+Ball's 2026 closing essay (title from a Faulkner quote in *The Sound and the Fury* about the "long diminishing parade of time you didn't hear") is his first-person account of how AI policy moved faster than anyone, and what that means for 2027. Key claims, all from the full body:
+
+### IVO consensus as a success story — that took 18 months
+Ball counts the mainstreaming of **independent verification organizations (IVOs)** as his core 2026 win: ideas he had championed for "well over a year of steady consensus-building, political strategery, and intellectual refinement" became the default policy position of frontier labs and policy authorities almost overnight — "it went about as well—and took about as long—as I had hoped." He stresses the **implementation period will be at least as long as the consensus-building phase**, and consensus-building is *not* finished.
+
+### The "one-way ratchet" critique of the AI-safety policy community
+Ball's central warning: within an ideological bubble, policy positions escalate in months instead of years. Year-start default = transparency and independent auditing → by late fall, the safety community had decided "RSI is happening any day now" and demanded transparency **+ auditing + IVOs + braking-capable pacing devices**. He compares this to the climate-activist pattern (broad consensus on the problem, activist overreach producing short-lived victories) and argues the safety world is "moving too quickly to assemble a policy regime whose details no one has truly thought about and for which there will not be enough time to build broad consent."
+
+### Pacing in 2027 will come from the executive branch and firms, not legislatures
+Ball believes the frontier **will** be paced in 2027 — but "by virtue of actions taken by the federal executive branch and by corporate actors," not Congress: legislatures are designed to be slow when creating new regulatory regimes from scratch. He spends 2026 documenting the chaos of executive-branch-led AI policy but concludes it is nonetheless the only institution moving on the frontier's clock.
+
+### "Baby superintelligences" and swarms
+His 2027 forecast: the first glimpses of **broadly superintelligent machines** — "baby superintelligences" that can imagine 3-D biomolecular structure, and that will be especially good at **AI R&D itself** (substantial recursive self-improvement capability). Their feats will mostly be accomplished in groups — "swarms" — whose members read information and coordinate in parallel. He notes the debate is "stunningly" concentrated on AI-improving-AI's *downsides* rather than its "pretty-easy-to-reason-about benefits," while conceding halting frontier progress is conceivable "and I may even agree with it when it happens."
+
+### Progress becomes "over-determined"
+Drawing on a friend's (@bayeslord) phrase, Ball argues we are entering a world where **progress is overdetermined** — the same discovery is made by multiple actors regardless of who tries first — which creates the 2027 paradox: the binding constraint becomes *diffusing* discoveries through the economy and science quickly enough, not producing them. AI skepticism, he notes, "diminished as a political position" during 2026. By end-2027 he expects far more people to hold strong views on whether to keep building superintelligence — the "magma" under AI politics.
+
+Source: [Hyperdimensional — The Time You Didn't Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Dec 31, 2026). Full body: `raw/newsletters/2026-12-31-the-time-you-didn-t-hear--body.md`
 
 ## Related
 

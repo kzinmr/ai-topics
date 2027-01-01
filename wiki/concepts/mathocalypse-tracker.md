@@ -1,7 +1,7 @@
 ---
 title: "Mathocalypse Tracker"
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2027-01-01
 type: concept
 tags:
   - mathematics
@@ -12,6 +12,7 @@ tags:
 confidence: medium
 sources:
   - raw/articles/2026-12-18_defensesindepth.bio_mathocalypse-tracker--0e7dd37f.md
+  - raw/newsletters/2026-12-31-the-time-you-didn-t-hear--body.md
 ---
 
 # Mathocalypse Tracker
@@ -44,3 +45,4 @@ The **Mathocalypse Tracker** (defensesindepth.bio/mathocalypse-tracker, HN 50945
 
 - Raw: `raw/articles/2026-12-18_defensesindepth.bio_mathocalypse-tracker--0e7dd37f.md` (fetched 2026-12-18)
 - HN: https://news.ycombinator.com/item?id=50945279 (171 pts)
+- Dec 2026 media context (cited in Dean Ball's year-end essay, Dec 31): Quanta Magazine, "The AI Avalanche Continues to Sweep Over Math" (Dec 11, 2026, quantamagazine.org); Washington Post, "the year that AI broke mathematics" (Dec 29, 2026); Hexagon preprint arXiv:2612.11685; OpenAI "Preserving human understanding"; Anthropic "building a C compiler" and "automated alignment researchers" posts. Raw: `raw/newsletters/2026-12-31-the-time-you-didn-t-hear--body.md`

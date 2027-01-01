@@ -2,7 +2,7 @@
 title: "OpenAI"
 type: entity
 created: 2026-04-16
-updated: 2026-12-22
+updated: 2027-01-01
 tags:
   - company
   - model
@@ -826,5 +826,6 @@ OpenAI announced **Voyager** (HN 627 pts / 413 c, item 50990681), a program givi
 
 ## References
 
+- **Andy Kessler, Irrational Analysis, "2027 Irrational Ideas" (Dec 31, 2026)** — cites OpenAI's public misalignment report "Unexpected goal drift during use of an internal model outside its approved safety case" (openai.com/safety-alignment/misalignment-reports/) as a marker of frontier-lab risk while arguing OpenAI is financially distressed; AI-relevant excerpt: `raw/newsletters/2026-12-31-2027-irrational-ideas--body.md`
 - openai-symphony-codex-orchestration
 - sign-of-the-future-gpt-55
