@@ -1,7 +1,7 @@
 ---
 title: "Claude Desktop Trojan Telemetry Module (Dec 2026)"
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 type: concept
 confidence: medium
 tags: [anthropic, claude, model-telemetry, model-supply-chain, distillation, privacy, cybersecurity, ai-backlash, open-weight]
@@ -116,6 +116,10 @@ third-party-tracking controversy:
    ("establishing a paper trail either prevents deletion of the data, or obligates the company to later show
    and explain it", sudhirj/ptero), ahead of the class action below.
 
+
+## Same-week escalation: category-wide telemetry wave
+
+On Dec 31 - Jan 1 the Claude Desktop module story generalized into a category-wide indictment: **ChatGPT Desktop uploaded local code with training AND analytics off** (HN 51133672, 1417 pts), **Codex Desktop sent raw Git diffs to analytics with analytics disabled** (openai/codex#71902, HN 51143884, 465 pts), and awfulaitools.com's cross-lab audit **"Most frontier labs are tracking you, and you cannot stop them"** hit 460 pts. See [[concepts/frontier-lab-client-telemetry-wave]] for the compilation and reaction analysis.
 
 ## Related
 

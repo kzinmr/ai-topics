@@ -15,7 +15,7 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2026-12-23
+updated: 2027-01-01
 sources:
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
@@ -1013,6 +1013,10 @@ Reported by [[entities/the-signal|The Signal]] (2026-11-08). Neither appears els
 ## Dec 21-23: retention requirement + consumer defection wave
 
 Two coupled developments Dec 21-23: (1) Opus 5.6 self-serve API **requires 30-day data retention** (HN 652, item 51009951), with ZDR demoted to an applied-for status and the new **Enterprise Frontier Safeguards** (customer-encrypted data, automated abuse monitoring) as the escape hatch — [[concepts/anthropic-opus-5-6-enterprise-data-retention-efs]]; (2) a multi-thread **defection wave** across five 300+ pt HN threads (cancel-Max 1282, where-moved-from-CC 1328, stop-using-at-work 509, speedrunning-trust 325, Claude-stopping-everything 393) with documented migration to Codex, Gemini Neon, Mistral and open-model hybrids — [[concepts/anthropic-consumer-defection-wave-dec-2026]]. Commentators split between "Anthropic is sabotaging itself" and "deliberate pivot to government/enterprise revenue atop an $80B warchest."
+
+## Jan 1 2027: trust-flashpoint cluster
+
+New Year's HN cluster deepened the Anthropic trust narrative: **Tell HN: Opus 5.5 aggressively checking licenses** (HN 677 pts, license-veto refusals incl. MIT-no-Claude repos), **Opus 5.6 refusing jokes about Anthropic/Dario** (HN 395 pts), **"Unrequested safety changes by Claude"** audit site (HN 125 pts), **Claude refusing math tasks** (The Verge, HN 97 pts), **Ask HN: what explains the recent string of unpopular decisions?** (HN 138 pts - no-central-coordination vs. strategy debate), **Ask HN: Good alternatives to Claude?** (HN 396 pts - switching barometer: DeepSeek Flash / Gemini Neon / Mistral), plus the Claude Desktop privacy **class-action complaint** (Hall Attorneys) and **declauding.org** data-export campaign. In the cross-lab telemetry wave Anthropic is a co-subject, not the only one. See [[concepts/frontier-lab-client-telemetry-wave]].
 
 ## Related
 - [[entities/anthropic]] — The model family

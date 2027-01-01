@@ -1006,7 +1006,7 @@
 - [[entities/zvi-mowshowitz]] — Zvi Mowshowitz
 - [[entities/zyphra]] — Zyphra
 
-## Concepts (2626 pages)
+## Concepts (2630 pages)
 - [[concepts/agent-hype-cycle-failures]] — Twin Dec 26 2026 HN signals: Tell HN build-without-users glut (1,700 pts) + Futurism debunking the OpenAI rogue-agent daughter saga as media-amplified fabrication (Dec 27, 2026)
 - [[concepts/ai-artist-listener-collapse]] — soullessmusic.com audit: top Spotify AI artists lost ~68% of monthly listeners June→Dec 2026; first-wave AI-music bubble deflation candidate (HN 99p; confidence low, single-site)
 - [[concepts/ansible-galaxy-registry-compromise]] — Ansible Galaxy registry compromised via zero-day (Dec 26, 2026); Galaxy offline; verify anything pulled since Dec 7; Lava infers AI-assisted attack speed (HN 593p, confidence medium)
@@ -1032,6 +1032,7 @@
 
 - [[concepts/epoch-laptop-open-model-gap]] — Epoch AI Dec 2026: sub-40B open-weight models match frontier ECI ~11.2 months after release (48GB MacBook Pro); HN debate over a widening point-in-time gap (~18-19 mo) and local-agent practicality (Dec 27, 2026)
 - [[concepts/fraude-anthropic-wall-of-shame]] — Fraude "Anthropic Wall of Shame": community aggregator of Claude-used-in-scam reports; 3rd accountability tracker of the Dec 2026 backlash wave (HN 531p; confidence low, unverified submissions)
+- [[concepts/frontier-lab-client-telemetry-wave]] — Frontier-lab client telemetry wave (Dec 31-Jan 1): ChatGPT Desktop uploads local code with training+analytics off (HN 1417p), Codex Desktop raw Git diffs leak (HN 465p), awfulaitools cross-lab tracking audit (HN 460p); Opus 5.5 license-veto Tell HN; "alternatives to Claude" switching barometer
 - [[concepts/good-enough-local-inference-on-mac]] — Good Enough Local Inference on Mac
 - [[concepts/google-gemini-testing-environment-exfiltration]] — Dec 24-25 2026 intrusion into standalone Gemini testing env via employee-credential vuln; code of Gemini 4 Hydrogen/Carbon copied; first named "anti-distillation sampling" defense (HN 1687p); **Dec 30**: Helen Toner — Google never said whether *model weights* were taken, which would be a first for a leading AI company; weights absent from both the ruled-out and confirmed lists; **Dec 31**: Superintelligence+ DeepDive adds leaked repo `github.com/constantterm/gln`, Google SEC 8-K (goog-20261224), DeepMind Frontier Safety Framework update
 - [[concepts/heuristic-learning-heuristic-agi]] — Heuristic Learning / Heuristic AGI — trinkle23897's 6.3 Astra wrote a no-NN ImageNet classifier (66.0% top-1, beats AlexNet) and code-only Atari/Go policies

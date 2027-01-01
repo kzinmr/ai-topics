@@ -1,7 +1,7 @@
 ---
 title: "Windows 11 Coding-Agent Telemetry (MissionControlAggregator)"
 created: 2026-11-17
-updated: 2026-12-30
+updated: 2027-01-01
 type: concept
 tags:
   - privacy
@@ -52,6 +52,10 @@ The 2026-11-16/17 window formed a coherent software-trust cluster: Windows telem
 ## Same-week parallel: Sony PlayStation no-opt-out AI training (HN 711p)
 
 One day before the Windows MissionControlAggregator story peaked, Sony's PlayStation privacy-policy update allowing AI training on personal data **with no opt-out** hit 711 HN points ([item 51102198](https://news.ycombinator.com/item?id=51102198)) — see [[concepts/sony-playstation-ai-privacy-policy]]. The two threads cross-referenced constantly: December 2026 is shaping up as the month consumer-platform AI telemetry/data-grab fatigue went mainstream (Windows, PlayStation, Claude Desktop).
+
+## New Year 2027 escalation: the client-telemetry wave
+
+The Nov 2026 Windows MissionControlAggregator finding was OS-level; over New Year's the same trust problem reproduced at the *vendor-client* level: ChatGPT Desktop's switch bypass (HN 1417 pts), Codex Desktop's six-month raw Git-diff leak (HN 465 pts), and the awfulaitools cross-lab tracking audit (HN 460 pts). The developer-sandboxing response (Docker, disposable SSH machines, local models) echoed here became the thread consensus there. See [[concepts/frontier-lab-client-telemetry-wave]].
 
 ## Related
 

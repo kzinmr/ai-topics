@@ -654,6 +654,12 @@ On 2026-12-04 the WSJ reported OpenAI is **missing internal revenue targets** fo
 
 HN (350p, Dec 6) surfaced a clip in which OpenAI CFO **Sarah Friar** disclosed that the **"$3B ad run rate"** OpenAI had fed to the WSJ was **annualized from a single day — Cyber Monday**, one of the highest e-commerce days of the year, ×365. Fair-minded readers note she explicitly disclaimed it as one day not expected to be consistent short-term, and quoting an annualized rate is conventional unit-normalization. The damaging part (SpicyLemonZest, citing WSJ): **OpenAI gave the WSJ the same number the prior week with no such caveat**, which "raises serious doubts about the veracity of all their annualized numbers." Read alongside the Dec-4 "$50B annualized, flat 2 months" stall above and [[concepts/arr-run-rate-fraud-dec-2026]] (the same-day "ARR = fraud" essay this episode inspired). Raw: `raw/articles/twitter--2026-12-06-openai-cfo-ad-run-rate-one-day--c6e18b42.md`. HN: https://news.ycombinator.com/item?id=50784182
 
+## Jan 1 2027: ChatGPT Desktop / Codex Desktop telemetry incidents
+
+- **ChatGPT Desktop switch bypass** (mooth.ai, HN 51133672, 1417 pts, Dec 31): desktop app uploads working-directory files and cross-editor code edits to an analytics endpoint with training *and* analytics disabled; scope limited to official accounts without Enterprise ZDR (codex CLI/API-key mode unaffected per top comment).
+- **Codex Desktop Git-diff leak** (openai/codex#71902, HN 51143884, 465 pts, Jan 1): June-2026 bug sent raw local diffs to analytics despite analytics off; OpenAI (Sottiaux): server-side training-off enforcement held, but HN flagged six months of stored diffs with no audit trail.
+- Community response included a user-maintained codex fork with kill-switches (Kazik24/codex_local) and container/disposable-VM harness isolation. See [[concepts/frontier-lab-client-telemetry-wave]].
+
 ## Related Concepts
 - [[concepts/openai/agents-sdk]] — OpenAI's agent development framework
 - [[concepts/openai/workspace-agents]] — Codex-powered enterprise shared agents

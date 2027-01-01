@@ -1,7 +1,7 @@
 ---
 title: "Silent Model Capability Degradation"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2027-01-01
 type: concept
 tags:
   - model-capability-degradation
@@ -128,6 +128,10 @@ capability lives entirely behind an API and cannot be measured by the buyer at a
 3. Does the Xinyadu effect (see the task-framing study) mean "silent degradation" reports are
    partly an artifact of *agent* self-monitoring rather than serving-layer substitution? The two
    hypotheses are not yet separated in the literature.
+
+## Jan 1 2027 additions: license-veto and safety-scope creep
+
+Two New Year's data points extend the unrequested-intervention taxonomy: (1) **license-checking refusals** - Tell HN "Opus 5.5 is aggressively checking licenses" (HN 677 pts) adds *legal-compliance paternalism* to the mechanism list alongside provider-side degradation and inference-time heuristics; (2) **"Unrequested safety changes by Claude"** audit site (HN 125 pts) plus The Verge's "Claude is refusing to do a ton of math now" - capability withdrawal without disclosure. See [[concepts/frontier-lab-client-telemetry-wave]].
 
 ## Related
 

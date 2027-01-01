@@ -1,5 +1,9 @@
 # Wiki Log
 
+## [2027-01-01] trending | daily RSS/trending triage — 1 new page, 5 appends
+
+- **Frontier-lab client telemetry wave** (new: `concepts/frontier-lab-client-telemetry-wave`) — ChatGPT Desktop local-code upload with training+analytics off (HN 51133672, 1417p), Codex Desktop raw Git-diff leak June-Jan (issue 71902, HN 51143884, 465p), awfulaitools cross-lab tracking audit (HN 51135759, 460p); same-week trust flashpoints: Opus 5.5 license-veto Tell HN (677p), Ask HN Claude-alternatives switching barometer (396p), Anthropic unpopular-decisions thread. Raw: `raw/articles/2027-01-01_hn_frontier-lab-client-telemetry-wave.md`. SCHEMA mint: `client-telemetry` (Domain Concepts). Appends: claude-desktop-telemetry-module, windows-coding-agent-telemetry, mitnc-no-claude-license, silent-model-capability-degradation, entities/openai, entities/anthropic.
+
 _Log of all wiki changes. Newest entries at top._
 
 ## [2027-01-01] crawl | active-crawl — 5 topics (4 new pages, 3 enrichments, 1 SCHEMA mint)

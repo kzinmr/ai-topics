@@ -1,7 +1,7 @@
 ---
 title: "MIT + NO CLAUDE License (MITNC-1.0)"
 created: 2026-12-20
-updated: 2026-12-31
+updated: 2027-01-01
 type: concept
 tags:
   - open-source
@@ -53,6 +53,10 @@ The MIT-NC ("No Claude") license reportedly passed **25,000 GitHub stars within 
 licenses. They don't use regular BSD/MIT/GPL licensed stuff in a way that conforms to its license" (kazinator)
 — i.e. the license is expressive/solidarity value, not an enforcement mechanism.
 
+
+## Jan 1 2027: license-checking behavior backlash
+
+"Tell HN: Opus 5.5 is aggressively checking licenses" (HN 51139671, 677 pts): users report the model refusing to touch code whose files carry license terms - including MIT-no-Claude clauses ("I was using Claude and asked it about a repo that had something like MIT no Claude and it stopped answering"). Consensus: warn, don't veto; the human decides. One user began scrubbing license/anti-AI markdown from *local clones* because the agent silently altered behavior around them - behavioral enforcement spreading beyond the license's own intent. See [[concepts/frontier-lab-client-telemetry-wave]] (same-week trust flashpoints).
 
 ## Related
 
