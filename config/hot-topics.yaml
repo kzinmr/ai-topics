@@ -203,7 +203,7 @@ topics:
   - concepts/ai-autonomy-debate
   notes: 関心はあるが積極的に取り込むほどではない
   added: 2026-04-14
-  last_crawled: '2026-08-19'
+  last_crawled: '2027-01-01'
 - slug: autoresearch
   title: Autoresearch（自律的最適化ループ）
   crawl_policy: deepdive
