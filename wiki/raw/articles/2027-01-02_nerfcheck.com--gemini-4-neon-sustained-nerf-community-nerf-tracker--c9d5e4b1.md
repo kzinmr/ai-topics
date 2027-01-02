@@ -1,4 +1,14 @@
-------
+---
+title: "Gemini 4 Neon is in a sustained nerf (NerfCheck community nerf tracker)"
+url: "https://www.nerfcheck.com"
+fetched_at: "2027-01-02T12:05:00+00:00"
+source: "NerfCheck (community nerf tracker) + HN discussion"
+type: article
+date: 2027-01-02
+sha256: c021015da54c79bc879bd25eb9c8f67852b41b00f4e5c002e7fa51ee2c80ef98
+tags: [raw, article]
+---
+
 # Gemini 4 Neon is in a sustained nerf (NerfCheck, HN 51155017, 51 pts / 18 comments, 2027-01-02)
 
 Source: https://www.nerfcheck.com — "Community-Based AI Nerf Tracker. Real-time anomaly telemetry for live AI subscriptions & coding harnesses (28-day baseline, non-exhaustive)."

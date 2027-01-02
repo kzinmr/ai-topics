@@ -1,4 +1,14 @@
-------
+---
+title: "TRELLIS.3: A Unified 3D Generation Model for the Agent Era"
+url: "https://microsoft.github.io/TRELLIS.3/"
+fetched_at: "2027-01-02T12:05:00+00:00"
+source: "Microsoft Research (github.io project page)"
+type: article
+date: 2027-01-02
+sha256: 5cafce835f6e827257d9f7eceabfa7b0b4babec997b637ba0a10c68898b65baf
+tags: [raw, article]
+---
+
 # TRELLIS.3: A Unified 3D Generation Model for the Agent Era
 
 Source: https://microsoft.github.io/TRELLIS.3/ (HN 51148915, 818 pts / 253 comments, 2027-01-01)
