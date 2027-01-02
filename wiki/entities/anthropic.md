@@ -15,8 +15,9 @@ tags:
 status: complete
 description: "AI safety-focused company behind Claude. Launched Claude Managed Agents for enterprise deployment. Also released Claude Code CLI agent and Promptfoo for prompt testing."
 created: 2026-04-27
-updated: 2027-01-01
+updated: 2027-01-02
 sources:
+  - "raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md"
   - "raw/newsletters/2026-12-11-ai-debates-debunked.md"
   - "raw/newsletters/2026-12-05-claude-meetings.md"
   - "raw/articles/felixrieseberg.com--the-slop-machine-is-a-great-editor.md"
@@ -1127,3 +1128,14 @@ Source: [[raw/articles/2026-12-14_claude-pricing_claude-ultra-plan-repriced-from
 Anthropic released [[concepts/claude/opus-5-6|Claude Opus 5.6]] and [[concepts/claude/sonnet-5-6|Claude Sonnet 5.6]] on December 21, 2026 — priced the same as predecessors but major capability upgrades, accompanied by a **2× usage limit** and a holiday free reset for subscribers. Sonnet 5.6 became the **free-tier model** of the consumer Claude app (per Simon Willison, "likely the new best free model"). The release was overshadowed by the same-week announcement that the *next* Opus will block outside LLM-pretraining research ([[concepts/anthropic-ai-rd-safeguards-pretraining-blocks]], Sam McCandlish's "compute multiplier" rationale) and the MITNC-1.0 "MIT + NO CLAUDE" license backlash (~11,000 repos). On release eve claude.ai was unstable while Anthropic fixed the service — Willison advised testing via claude.ai during the window. The How I AI practitioner review ("Great code, terrible taste") combined the two stories, arguing the usage tightening "overshadowed" the release; its capability findings and the multi-model workflow split are recorded on the model pages and [[concepts/verifiability-asymmetry-coding-vs-taste]].
 
 Sources: [[raw/articles/simonwillison.net--2026-dec-21-claude-5-6--43fee926.md]]; [[raw/newsletters/2026-12-21-how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste.md]]
+
+## Claude chat titles leaked to fraud-detection vendor Sift (disclosed Jan 1, 2027)
+
+On New Year's Day Anthropic disclosed a **third-party data-exposure incident**: from **June 2024 through December 2026**, Claude **chat titles** — sometimes including phone-derived location data — were mistakenly sent to **Sift**, a fraud-detection vendor. Full conversation contents were **not** shared. **Head of Engineering Rahul Patil** publicly apologized, acknowledging the slow communication, and committed to a **third-party audit of vendors**. The disclosure came as the **second privacy incident Anthropic disclosed within a week**, alongside the December trust-strain cluster above (Claude Desktop telemetry class action, [[concepts/claude-desktop-telemetry-module]]).
+
+Epistemic notes:
+- The two-year exposure window (Jun 2024–Dec 2026) makes this a **data-retention/third-party-risk** case more than an acute breach — titles are metadata, but title-plus-location is enough to be sensitive (cf. [[concepts/pii-detection]]).
+- It extends the **vendor-side** dimension of the page's privacy narrative, which had centered on first-party telemetry and the export-campaign ([[concepts/dumpclaude-cancel-claude-campaign]]) rather than subprocessor data flows.
+- Confidence: **high on the disclosure itself** (attributed apology from a named executive), **medium on scope** (what fraction of chats had location-bearing titles is not stated).
+
+Source: Superintel (Kim Isenberg), "Grok 5 puts Musk back in the race" (2027-01-01) — raw: `raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md`.

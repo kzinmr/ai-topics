@@ -2,7 +2,7 @@
 title: Muse Glimmer
 type: entity
 created: 2026-08-10
-updated: 2026-12-27
+updated: 2027-01-02
 tags:
   - model
   - ai-agents
@@ -17,6 +17,7 @@ aliases:
   - Meta Muse Glimmer
   - Muse Glimmer 30B
 sources:
+  - raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md
   - raw/articles/2026-08-10_research-meta-ai_introducing-muse-glimmer.md
   - raw/newsletters/2026-08-11-meta-s-big-open-source-comeback.md
   - raw/articles/2026-08-12_fireworks-ai_meta-muse-glimmer.md
@@ -197,3 +198,7 @@ Opus 4.8), **5.0 months** on FrontierCode 2.0 (matched GPT-5.6 Terra); as of Dec
 35B-A3B on CritPt v2 (62.0%) with no comparable frontier score to anchor. Epoch ran coding-agent tasks with
 it (plus Inkling 2 Mini and Qwen4 35B-A3B) on a 48GB MacBook Pro at ≥256K-token context to confirm practical
 usability. See [[concepts/epoch-laptop-open-model-gap]].
+
+### Parity with the Nov 2025 frontier (Superintel, Jan 1, 2027)
+
+Superintel's New Year's Graph of the Day reads the same ECI number as a crossover: **156.3 vs 152.7 for Gemini 3 Pro (best world model, Nov 2025)** — laptop-class open models have caught the year-ago frontier, with Epoch projecting a laptop Claude-Fable-5-level model by mid-2027. Caveats: 48GB MacBook Pro reference rig; ~28-month lag on offline factual recall persists. See [[concepts/epoch-laptop-open-model-gap]] for the full analysis.

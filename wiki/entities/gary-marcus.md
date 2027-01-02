@@ -2,7 +2,7 @@
 title: "Gary Marcus"
 type: entity
 created: 2026-05-11
-updated: 2026-12-31
+updated: 2027-01-02
 tags:
   - lab
   - benchmark
@@ -692,6 +692,8 @@ Source: [[raw/articles/garymarcus.substack.com--p-power-and-irresponsibility-ver
 New Year's audit of Musk's prediction ledger, in Marcus's "trustworthiness-in-general" idiom from the December cluster above. Tally as Marcus lists it: no Mars landing or even launch by end-2026 (an earlier promise said 2022); AGI missed its 2025 date, moved to end-2027; "a million cybercabs by 2020" vs "a few thousand" at end-2026, teleoperator-ready, geofenced to select cities and weather — with Marques Brownlee's Cybercab review reading "much more a demo than a full service substitute," and a NYE fleet-wide signal failure in Miami/Austin/Fort Worth causing traffic chaos. On xAI: **Grok 5**, promised for 2025, was still in beta at the end of 2026 (consistent with Willison's Dec 31 "announced but not generally available" note in [[entities/simon-willison]]). The historical exhibit is the **2016 FSD video** — a cut-together demo "to give an illusion of autonomy that he couldn't then deliver" — paired with a viral Dec 31 clip of an FSD v15.2 parking maneuver smashing into a cement pole with no Sentry-mode recording. Marcus's verdict on Musk's "my track record isn't so bad" X post: he sees "mostly unrealistic claims… proven untrue, often said with utter confidence." Notable as the same-day counterpoint to the optimism posts circulating that week (Goedecke's ten reasons, Willison's year-in-review): Marcus's target is not AI capability discourse but **promise inflation as a governance problem** — the same desert-of-power frame, applied to the person rather than the model.
 
 Source: [[raw/articles/garymarcus.substack.com--p-is-elon-musk-a-con-artist--fd6276dd.md]] ([Substack](https://garymarcus.substack.com/p/is-elon-musk-a-con-artist))
+
+Follow-up (Jan 2, 2027): Grok 5's beta shipped the very day Marcus published, with the concrete benchmark/compute record now on [[events/2027-01-01-grok-5-release]] — Marcus's "still in beta at the end of 2026" line remains accurate (release Dec 31, access by application), and the launch does not yet adjudicate his promise-inflation thesis, since the promised date (2025) was missed by a full year.
 
 ## References
 

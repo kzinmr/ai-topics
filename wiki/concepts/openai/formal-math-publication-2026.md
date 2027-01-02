@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Formal Mathematics Publication Program (722 Papers)"
 created: 2026-10-08
-updated: 2026-11-30
+updated: 2027-01-02
 type: concept
 tags:
   - openai
@@ -13,6 +13,7 @@ tags:
 confidence: high
 sources:
   - raw/newsletters/2026-10-07-openai-revolutionizes-math-with-ai.md
+  - raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md
   - raw/newsletters/2026-10-07-41-experiments-while-the-team-slept-what-do-we-trust.md
   - raw/articles/2026-10-08_arxiv_deepmind_math-paper-withdrawals.md
   - raw/articles/2026-10-08_openai_openai-math-repo-history-withdrawals.md
@@ -106,6 +107,16 @@ The credit-attribution caveat is the load-bearing nuance: **Pachocki said most o
 from years of research and computing power**, with the part where *"AI helped AI"* being relatively
 small — a useful counterweight to recursive-self-improvement readings of the same acceleration
 curve (cf. [[concepts/recursive-self-improvement]]). ^[raw/newsletters/2026-11-29-jensen-huang-returns-elon-musk-goes-orbital-dario-amodei-speaks-up.md]
+
+## January 2027: 55 papers, Penrose's cosmic censorship challenged (Superintel, 2027-01-01)
+
+OpenAI published **55 additional math papers written by an internal AI model**, of which **6 directly address Roger Penrose's cosmic censorship conjecture** — the claim (from general relativity) that singularities formed by gravitational collapse are always hidden behind event horizons. The AI produced a proof that **in Einstein's equations a black hole need not always hide the singularity**: it constructs a case in which no black hole forms and light from the extreme region escapes, i.e., a counterexample regime to naive cosmic censorship. Critically for this page's epistemology thread, the **main proof step is machine-verified**, placing it on the stronger side of the "AI generates plausible math" vs "AI generates checked math" divide that runs through the 722-paper program's history (cf. the October 24-hour withdrawal cascade above).
+
+**James Maynard** (Oxford, Fields medalist) assessed that AI models **"are starting to do proper theory-building"** — notable as a mainstream endorsement distinct from the AHM/Karagila backlash recorded on [[concepts/academic-reception-of-ai-math]], and a direct counterpoint to the "power, not scholarship" reaction from the program's first week.
+
+This continues the November preprint-race trajectory (omega = 9/4, VP != VNP) and extends the program's targets from complexity theory into **mathematical physics** — a domain where conjectures are older, more famous, and more scrutinized, which raises both the stakes and the peer-review risk.
+
+Sources: Superintel (Kim Isenberg), "Grok 5 puts Musk back in the race" (2027-01-01) — raw: `raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md`. ^[raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md]
 
 ## Related
 

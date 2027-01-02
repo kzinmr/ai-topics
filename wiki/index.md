@@ -1,9 +1,9 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-29
+> Last updated: 2027-01-02
 
-## Entities (1000 pages)
+## Entities (1002 pages)
 - [[entities/_index]] — Directory hub / overview for entities pages
 - [[entities/0xjeff]] — 0xJeff
 - [[entities/0xmovez-ai]] — 0xMovez AI — Pseudonymous AI educator; "Graph Engineering with Claude" 14-step course (July 2026); Substack writer on agent architecture and Claude Code workflows
@@ -429,6 +429,7 @@
 - [[entities/ido-pesok]] — AI infrastructure engineer focused on real-time verification of agentic code generation. Built multi-layered verifica...
 - [[entities/iii-platform]] — iii Platform
 - [[entities/ilya-sutskever]] — Ilya Sutskever — Co-founder and former Chief Scientist of OpenAI; key architect of GPT series; Safe Superintelligence Inc.
+- [[entities/igor-babuschkin]] — Igor Babuschkin — ex-xAI co-founder, now CEO of River; co-author of Scaling Laws for Neural Language Models (2020) and AlphaStar; shipped River-1-Base (Dec 2026)
 - [[entities/inclusionai]] — InclusionAI
 - [[entities/inspect]] — Inspect (Ramp)
 - [[entities/inspect-ai]] — Inspect AI
@@ -778,6 +779,7 @@
 - [[entities/roocode]] — RooCode
 - [[entities/rowboat]] — Rowboat — open-source, local-first AI coworker desktop alternative to Claude Desktop
 - [[entities/runwayml]] — Runway (RunwayML) — Gen-3/4.5 video models, GWM-1 real-time video agents (Runway Characters on Modal: RDMA multi-node, global GPU pool) (Dec 2026)
+- [[entities/river-1-base]] — River-1-Base — 2.66T-param open-weight MoE (52.8B active, 1M ctx) by 4-person ex-xAI-co-founder startup River; ~$7.5M / 1.38M GB300 GPU-hours; name-attribution license (Dec 31, 2026)
 - [[entities/russ-cox]] — Russ Cox — Go tech lead 2012-2023; research.swtch.com essays (code search trigram index, Zip Files All The Way Down, Running the Reflections on Trusting Trust compiler — Ken Thompson's actual nih.a backdoor code)
 - [[entities/ryan-carson]] — Ryan Carson
 - [[entities/ryan-dahl]] — Ryan Dahl
@@ -3682,7 +3684,9 @@
 - [[comparisons/palantir-vs-competitors]] — Palantir vs. Competitors
 - [[comparisons/self-scaffolding-approaches]] — Self-Scaffolding Approaches — RLM vs Dynamic Workflows vs Ornith-1.0
 
-## Events (64 pages)
+## Events (65 pages)
+
+- [[events/2027-01-01-grok-5-release]] — Grok 5 beta release (SpaceX Super Intelligence, Dec 31, 2026) — 1.8T-param looped transformer, 100T tokens, 220k GB300 GPUs / 11 days / C++ stack; AA composite 60 (from 34), HLE-Diamond 60.2%, rocket-control 94.8%, $2/$6 per M; 29k-sub-agent demo; same-day River-1-Base
 
 - [[events/us-export-control-bill-s6088-dec-2026]] — S.6088 Export Control Bill (Dec 20-21, 2026) — after NDAA failed Senate cloture (56-42), MATCH/BLADE/Super RASA/AI OVERWATCH/Chip Security/4x ECRA penalties passed as standalone bill: Senate unanimous consent ~4:15 AM, House 331-0 (101 of 435 members did not vote); bans 7 categories of DUVi+WFE tools incl. servicing licenses for China's 343 DUVi scanners, 150-day ally ultimatum, BIS 54+47 entity designations (Aolani/ZData/Aperia/Novagate/Megaspeed), BLADE distillation-account crackdown (36k accounts/200M exchanges, 7 labs named), GDPx China 1.2% vs Opus 5.6 61.0% chip-design gap; SemiAnalysis "sleepwalking" thesis + Opium War analogy (SemiAnalysis, Dec 23 2026)
 
