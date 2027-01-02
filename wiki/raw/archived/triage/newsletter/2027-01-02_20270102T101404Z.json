@@ -1,0 +1,83 @@
+{
+  "archived_at": "2027-01-02T10:35:24.762423+00:00",
+  "triage_run_id": "20270102T101404Z",
+  "source": "newsletter",
+  "summary_ja": "Superintel（beehiiv, Kim Isenberg, uid=1048）2027-01-01号「Grok 5 puts Musk back in the race」1件の判定。beehiivクリック計装URLは全て403（Cloudflare）だが、inbox pre-triageがIMAP再取得で本文全文を復元済み（paywallなし）のため本文読解に基づく判定が可能。take 5件：(1) Grok 5 betaリリース（AA composite 60, HLE-Diamond 60.2%, 29,000サブエージェント/4.5M LOCデモ, SpaceX制御eval 94.8%, $2/$6/M）— wiki全体にgrok-5ページ不在のグリーンフィールド、(2) River-1-Base（2.66Tパラメータを4人/$7.5Mで構築）— 同名ページゼロ、(3) OpenAI自動数学発見の続報（55論文・宇宙検閲官仮説への反証6本・機械検証済み）— 既存formal-math-publication-2026.mdに該当記載ゼロ、(4) Epoch laptop パラリティ（Muse Glimmer 1.5 = 156.3 > 2025年11月世界最強152.7）— 既存epoch-laptop-open-model-gap.mdは11.2か月遅れのみでパラリティ未収録、(5) AnthropicのSift漏えい開示（2024/6〜2026/12, Rahul Patil謝罪）— 対応ページ不在。reference 1件（Grok-Next 3.6T噂→entities/xai.md追記）、skipは低AI価値の自動車禁止法案・EU銀行サイバー攻撃・Schneierポッドキャストと、リンク10-20の計装ラッパー。同日 blog-ingest（10:00 UTC）はGary MarcusのMusk批判記事のみGrok 5に触れておりリリース自体は未収録＝重複なし。",
+  "decisions": [
+    {
+      "item_id": "<20270101.200512.5a933480@mta32>-6",
+      "source": "newsletter",
+      "source_name": "Superintel (beehiiv, Kim Isenberg)",
+      "subject": "Grok 5 puts Musk back in the race",
+      "title": "Rumours: Grok-Next, 3.6T params, 35% trained",
+      "url": "https://link.mail.beehiiv.com/v2/c/3b7524b059621d5466fce741d291dd97268d776b6b4deb1ad77a9bacdac4d0acf3f104651c60bb42adc6777885d33046a17b5a4bdb393d330926512bf5232cb532d4aa0a84f56be2ec6cd9ee4e195726eaff2f4b448447c22ac93c44c90861a891d2f2179ba65e693d9961d9f0382a9be036062d7ccb01e186df6227c9c5aaae191d9584b82570968f9493d24d85e6194fc4e7c721ad13c04831a1ccf1d58e86/0769ed88956de4b0",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "recommended_action": "reference",
+      "stars": 3,
+      "reason_ja": "***  entities/xai.md のロードマップ節に追記する程度の内容。3.6Tパラメータ（Grok 5の2倍）が既に学習中で35%完了、Muskは主要学習フェーズを約18日で見通すと発言。確定情報ではない噂段階だが、Grok 5リリースtakeと同じページ系列（entities/xai.md）に載せる価値がある。単独ページは不要。",
+      "candidate_wiki_path": "entities/xai.md",
+      "body_excerpt": "# Newsletter Digest - 2027-01-01\n**Subject:** Grok 5 puts Musk back in the race\n**Collected:** 2027-01-02T10:14:02.583700+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/163a7f8f6a77a4dbf34c4b6c715e00c8642cbe2099288766ced9d2c1f884f3237d43754d7838b07498303cd72be"
+    },
+    {
+      "item_id": "<20270101.200512.5a933480@mta32>-7",
+      "source": "newsletter",
+      "source_name": "Superintel (beehiiv, Kim Isenberg)",
+      "subject": "Grok 5 puts Musk back in the race",
+      "title": "America bans Chinese cars for 15 years (Connected Vehicle Security Act)",
+      "url": "https://link.mail.beehiiv.com/v2/c/493d399b0d0f6cee205630b142cb063acc8e6210d64eff1e1f8dc6082a68597418a96c5668fb7427b8bf172d2fa54928ba6e5febe598b46fa777088030ffceb0784a346aab0f308dd9b35b8fd1104f7259aed4c8a938b6d975dd44f3c7fa020215cfdec45b327371d7c36a92da4297bdbaf41c5239264d22bb993082a574b51a84f4291d83c49eb1445d0d9f337cc18e8148adb90ce568862c753486b92d9543/854567dfc603b8a1",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "recommended_action": "skip",
+      "stars": 2,
+      "reason_ja": "** AI関連性は薄い。中国製コネクテッドカーと中国製自動運転AIの15年輸入禁止（下院405-7、ロシア/イラン/北朝鮮も対象）は地政学・産業政策ニュースが主軸で、LLM/エージェント技術の知識としては薄く、concepts/open-weight-ai-regulation.md等の既存政策ページへの一行注記に留まる程度。本文読解済み（inbox summary経由、IMAP復元本文）。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2027-01-01\n**Subject:** Grok 5 puts Musk back in the race\n**Collected:** 2027-01-02T10:14:02.583700+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/163a7f8f6a77a4dbf34c4b6c715e00c8642cbe2099288766ced9d2c1f884f3237d43754d7838b07498303cd72be"
+    },
+    {
+      "item_id": "<20270101.200512.5a933480@mta32>-8",
+      "source": "newsletter",
+      "source_name": "Superintel (beehiiv, Kim Isenberg)",
+      "subject": "Grok 5 puts Musk back in the race",
+      "title": "European banks switch off their apps (AI-driven cyberattacks)",
+      "url": "https://link.mail.beehiiv.com/v2/c/2c69dd089e4986288498e4628d0e319568bddb7a28f5d4d3620033dc5ee9aed4be938afcc3440310e2d15de3fc5b94cf93bb237176affa6f830182c683a8ac5ebd98cbc17b49462a774b6fe099eccc1fdce075823b3bdd9598431ec07d757859cfa35211e6ea57d1a2d4716d2484a351c48ee5c04286b8aab3dfdedc4d304f802a451f865a1832bb7abcf31856a9861c10a080a2f9b9bd9f9dadb532820605f9/074537151e3027e0",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "recommended_action": "skip",
+      "stars": 2,
+      "reason_ja": "** EU 6カ国18行超のオンラインバンキング制限は、攻撃主体が「AI経由」と経営者が主張している点のみAI関連。具体的技術裏付け（どのモデル/ツールで脆弱性発見したか）が本文になく、 concepts/ai-and-cybersecurity 系の一般論として既に類似事例が多次収録済み。単独ページ化には材料不足。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2027-01-01\n**Subject:** Grok 5 puts Musk back in the race\n**Collected:** 2027-01-02T10:14:02.583700+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/163a7f8f6a77a4dbf34c4b6c715e00c8642cbe2099288766ced9d2c1f884f3237d43754d7838b07498303cd72be"
+    },
+    {
+      "item_id": "<20270101.200512.5a933480@mta32>-9",
+      "source": "newsletter",
+      "source_name": "Superintel (beehiiv, Kim Isenberg)",
+      "subject": "Grok 5 puts Musk back in the race",
+      "title": "Lex Fridman #508 - Bruce Schneier on AI breaking encryption/security",
+      "url": "https://link.mail.beehiiv.com/v2/c/08eb973e92e391d5d986522eef1a4ef8eccb748942a051c8d13e3c196ab142640aa59ee7d1bdfc0b7ac31f75aa2851a716989a812283c8316cbacdfbf80bcfcfc66c9e553e8083eef506110b110f966492e7a5a81a1ba278588aa562d15a5a598fa73685a2cb735717dc702c44ca8d42df296ea2cdd85483b10fdcfa2985b1ca8dab3a1624480307a86318d1a3aa9c9f61cf693314b90ce51ac1123a1399bb50/8ff9c5c0b1a0522d",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "recommended_action": "skip",
+      "stars": 1,
+      "reason_ja": "* 純粋なポッドキャスト回で一次情報源として弱い。SchneierのAIによるセキュリティホール発見加速と銀行/FAA障害へのコメントは参考引用止まり。skillsの pure-podcast-substack-patterns により単独take対象外。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2027-01-01\n**Subject:** Grok 5 puts Musk back in the race\n**Collected:** 2027-01-02T10:14:02.583700+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/163a7f8f6a77a4dbf34c4b6c715e00c8642cbe2099288766ced9d2c1f884f3237d43754d7838b07498303cd72be"
+    },
+    {
+      "item_id": "<20270101.200512.5a933480@mta32>-10",
+      "source": "newsletter",
+      "source_name": "Superintel (beehiiv, Kim Isenberg)",
+      "subject": "Grok 5 puts Musk back in the race",
+      "title": "Links 10-20 (beehiiv click-tracking wrappers, footer/share/subscribe chrome)",
+      "url": "https://link.mail.beehiiv.com/v2/c/2dfb34bb19833cb4b013953bf51cab7dd475c9d7314a67f356eae030b377d9deddca26f831e020a32cb430c579fa37ad2346ab4e29068a835e4471cce68c3eea37d0cf589da5f11fe9d562e4260ef456bb9add6973c7c2ae5f41fdd82194e27a1959b19aea0a97470cb91ab40be65dc25418a73eeeb7327e8999a155a874a9a946e308a7c0f5ec9da7c00fa74f28ff164d2047ee56eec36b9585b3d3e2040a0e/ef4b62605c6a94e2",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "recommended_action": "skip",
+      "stars": 1,
+      "reason_ja": "* 全beehiivクリック計装URL（Link 10〜20）のまとめskip。復元済み本文は記事9本（内訳は上記take/reference/skip判定に対応）で構成され、残りは同一記事への共有/参照リンク、購読誘導、フッターchrome。実体のある新規記事は含まれないため単独判定不要。",
+      "candidate_wiki_path": null,
+      "body_excerpt": "# Newsletter Digest - 2027-01-01\n**Subject:** Grok 5 puts Musk back in the race\n**Collected:** 2027-01-02T10:14:02.583700+00:00\n**Articles linked:** 20\n## 1. Link\n- **URL:** https://link.mail.beehiiv.com/v2/c/163a7f8f6a77a4dbf34c4b6c715e00c8642cbe2099288766ced9d2c1f884f3237d43754d7838b07498303cd72be"
+    }
+  ]
+}
