@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "job": "newsletter-triage",
+  "run_id": "20270102T101404Z",
+  "triaged_at": "2027-01-02T10:14:04+00:00",
+  "source_checkpoint": "/opt/data/.hermes/cron/data/newsletter/newsletter_20270102T101404Z.json",
+  "processed_count": 1,
+  "triage_status": "resolved",
+  "verdict_summary": {
+    "relevant": 1,
+    "not_relevant": 0,
+    "critical": 1,
+    "high": 0,
+    "low": 0
+  },
+  "notes": [
+    "The raw .md contained only opaque link.mail.beehiiv.com/v2/c/<hex> URLs with generic 'Link N' titles. curl on those URLs returns 403 (Cloudflare challenge), so per references/newsletter-triage-url-resolution.md Sec 0 the original message was re-fetched via IMAP and its HTML parsed with anchor text recovered inline.",
+    "Publisher identified: Superintel (beehiiv, author Kim Isenberg), 'AI & POLITICS' digest, Fri Jan 1 2027. Same Superintel single-essay digest pattern as 2026-11-29.",
+    "Full visible body recovered (intro + sections 01-05 + Graph of the Day + DeepDive teaser); classification is content-based, not subject-line-only.",
+    "The 20 checkpoint URLs are beehiiv click-tracking wrappers around the article links identified by anchor text; downstream ingest should resolve targets via og:url/canonical on rendered pages, or reuse the recovered anchor-text->target mapping by re-fetching from IMAP."
+  ],
+  "classifications": [
+    {
+      "message_id": "<20270101.200512.5a933480@mta32>",
+      "subject": "Grok 5 puts Musk back in the race",
+      "date": "2027-01-01",
+      "source_label": "uid=1048",
+      "raw_path": "/opt/data/ai-topics/wiki/raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md",
+      "publisher": "Superintel (beehiiv, Kim Isenberg)",
+      "paywalled": false,
+      "relevant": true,
+      "importance": "critical",
+      "relevance_tags": ["llm", "frontier-models", "model-release", "ai-agents", "coding-agents", "open-weights", "ai-evaluation", "ai-safety", "ai-policy", "xai", "openai", "anthropic"],
+      "rationale": "Lead story is the Grok 5 beta release by SpaceX Super Intelligence (xAI/Musk): a frontier model that jumps the Artificial Analysis composite index from 34 (Grok 4.7) to 60, behind only Anthropic and OpenAI. Concrete benchmark data (Artificial Analysis composite; HLE-Diamond 60.2% vs Claude Opus 5.6 75.9%; hallucination 6%; rocket-control eval 94.8%), pricing ($2/M in, $6/M out; beta half), and an agentic demo (29,000 sub-agents, 4.5M LOC, 45,000 Manhattan buildings + SF racing game). Two other high-value items: a 2.66T-param free open model built by 4 people (River-1-Base, ~$7.5M compute, ~half DeepSeek's compute) and OpenAI's autonomous AI-mathematics output (55 papers, 6 on Penrose cosmic censorship, machine-verified, James Maynard 'proper theory-building'). Anthropic privacy incident (Claude chat titles leaked to Sift June 2024-Dec 2026) is an AI-safety/accountability data point.",
+      "articles": [
+        {
+          "title": "Grok 5 is suddenly among the best (LEAD STORY, SpaceX Super Intelligence beta release)",
+          "importance": "critical",
+          "summary": "Grok 5 beta released New Year's Eve by SpaceX Super Intelligence (Musk); trained on 220,000 Nvidia chips. Artificial Analysis composite 60 pts (up from 34 for Grok 4.7), behind Claude Opus 5.6 (65), Claude Fable 5.2 (62), GPT-6.3 Astra (61); Gemini 4 Neon one point behind. #1 on long-office-task eval; hallucination rate 6%; HLE-Diamond 60.2% (vs Opus 5.6 75.9%). Agentic demo: 29,000 AI sub-agents, 4.5M LOC, 45,000 Manhattan buildings rebuilt + SF racing game. SpaceX rocket-control eval 94.8% (Grok 4.7: 33.1%). $4.27/task vs $15.62 Claude Opus 5.6 on a coding benchmark. Pricing $2/M in, $6/M out; beta half; apply for access.",
+          "target_wiki_pages": [
+            "events/2027-01-01-grok-5-release (create) or entities/grok-5",
+            "entities/xai / entities/spacex-super-intelligence (update)",
+            "entities/elon-musk (update)",
+            "concepts/ai-benchmarks/artificial-analysis-index (update leaderboard snapshot)",
+            "concepts/ai-benchmarks/hle-diamond (update if exists)",
+            "comparisons/frontier-model-2027-01 (update/create leaderboard)"
+          ]
+        },
+        {
+          "title": "Four people build a giant free AI model (River-1-Base)",
+          "importance": "critical",
+          "summary": "US startup River released River-1-Base: 2.66 trillion parameters, free/open (name-attribution license: 'River' must stay in name), built by 4 people in ~60 days, ~$7.5M estimated compute, ~half the compute DeepSeek used for a comparable model, better on held-out code/scientific-text prediction in River's own tests. Base model (not chat-tuned) — developers fine-tune for tasks.",
+          "target_wiki_pages": [
+            "entities/river / entities/river-1-base (create)",
+            "concepts/open-weights-models (update)",
+            "concepts/llm-training-efficiency (update, DeepSeek compute comparison)"
+          ]
+        },
+        {
+          "title": "OpenAI's AI questions a famous idea about black holes",
+          "importance": "high",
+          "summary": "OpenAI published 55 new math papers written by an internal AI model; 6 address Penrose's cosmic censorship conjecture. AI produced a proof that in Einstein's equations a black hole need not always hide the singularity (a case with no black hole where light from the extreme region escapes). Main proof step machine-verified. Oxford mathematician James Maynard: AI models 'are starting to do proper theory-building.'",
+          "target_wiki_pages": [
+            "concepts/ai-scientific-discovery (update)",
+            "concepts/ai-mathematics / automated-theorem-proving (update/create)",
+            "entities/openai (update)"
+          ]
+        },
+        {
+          "title": "Graph of the Day — Epoch AI laptop-model parity",
+          "importance": "high",
+          "summary": "Epoch AI index: best laptop (free/local) model today 156.3 (Meta Muse Glimmer 1.5) vs best world model Nov 2025 at 152.7 (Gemini 3 Pro) — laptop models now at parity, ~11 months behind on average. Epoch projects a laptop Claude-Fable-5-level model by mid-2027. Caveat: 48GB MacBook Pro ($3,299); local small models ~28 months behind on offline factual recall.",
+          "target_wiki_pages": [
+            "concepts/local-llm / on-device-inference (update)",
+            "concepts/ai-benchmarks/epoch-index (create/update)",
+            "entities/meta-ai (update, Muse Glimmer 1.5)"
+          ]
+        },
+        {
+          "title": "Anthropic discloses two privacy incidents (Claude chat titles leaked to Sift)",
+          "importance": "high",
+          "summary": "Anthropic Head of Engineering Rahul Patil apologized: Anthropic mistakenly sent Claude chat titles (sometimes with phone locations) to fraud-detection vendor Sift from June 2024 to Dec 2026; full conversations not shared. Two privacy incidents disclosed in a week; slow comms acknowledged; promises third-party vendor audit.",
+          "target_wiki_pages": [
+            "entities/anthropic (update)",
+            "concepts/ai-privacy / ai-safety (update, incident log)",
+            "events/2026-12-anthropic-sift-privacy-incident (create)"
+          ]
+        },
+        {
+          "title": "Rumours: Grok-Next, 3.6T params, 35% trained",
+          "importance": "medium",
+          "summary": "Musk says an even bigger Grok (3.6T params, 2x Grok 5) is already training, 35% complete, expects main training phase in ~18 days total.",
+          "target_wiki_pages": [
+            "entities/xai (update, roadmap rumor)"
+          ]
+        },
+        {
+          "title": "America bans Chinese cars for 15 years (Connected Vehicle Security Act)",
+          "importance": "low",
+          "summary": "Trump signed Connected Vehicle Security Act: 15-year ban on Chinese-designed/built connected cars and Chinese AI that drives a car (also Russia/Iran/North Korea); House 405-7. AI-relevant only insofar as it bans Chinese autonomous-driving AI models; geopolitical/industrial-policy context for AI sovereignty.",
+          "target_wiki_pages": [
+            "concepts/ai-policy / ai-geopolitics (update if exists)",
+            "events/2027-01-connected-vehicle-security-act (low priority)"
+          ]
+        },
+        {
+          "title": "European banks switch off their apps (AI-driven cyberattacks)",
+          "importance": "low",
+          "summary": "18+ banks in 6 EU countries limited online services after attacks/precaution; Italy's CSE switched off online banking; exec attributes attack 'via AI from sites in Singapore and the Far East'; Italy logged 1,422 cyber incidents Oct-Dec vs 137 a year earlier; AI finds vulns in seconds.",
+          "target_wiki_pages": [
+            "concepts/ai-and-cybersecurity (update if exists)"
+          ]
+        },
+        {
+          "title": "Lex Fridman #508 — Bruce Schneier on AI breaking encryption/security",
+          "importance": "low",
+          "summary": "Podcast: Schneier on AI-accelerated security-hole discovery, bank/FAA outages; 'short-term pessimistic, long-term optimistic'. Optional reference, not primary source.",
+          "target_wiki_pages": [
+            "concepts/ai-and-cybersecurity (optional citation)"
+          ]
+        }
+      ],
+      "downstream_action": "scrape_and_ingest",
+      "priority_targets": [
+        "Grok 5 model/event page + Artificial Analysis leaderboard snapshot",
+        "River-1-Base open-weights model page",
+        "OpenAI autonomous math-discovery update (ai-scientific-discovery)",
+        "Anthropic Sift privacy incident event page"
+      ]
+    }
+  ]
+}
