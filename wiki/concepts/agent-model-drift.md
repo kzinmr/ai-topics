@@ -2,7 +2,7 @@
 title: "Agent Model Drift (silent model change + harness churn)"
 type: concept
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2027-01-02
 confidence: medium
 tags:
   - agent-model-drift
@@ -100,6 +100,12 @@ Nothing here is a standard yet; these are the directions the evidence points to.
 - Do vendors publish served-model identifiers or config hashes anywhere a customer can check? If any do, that fact would settle most of these disputes and belongs here.
 - Is there a measured correlation between harness release events and eval-score regressions? The nightly local harness benches in HN 50410107 are the closest thing to a method.
 - Does "enterprise revoke access" become the default response to agent opacity, and does that advantage sandboxed managed agents over locally-run CLIs? ([theptip]'s prediction in HN 50415628.)
+
+## Community nerf-tracking instrumented (Jan 2027)
+
+On 2027-01-02 **NerfCheck** (nerfcheck.com) reached HN with a "Gemini 4 Neon is in a sustained nerf" verdict — the first public tool that operationalizes the drift question instead of litigating anecdotes. It counts problem-report velocity every 15 minutes from on-site votes, GitHub issues, HN, developer forums, provider status pages and HTTP probes, and compares it against a 30-day *same-weekday-same-UTC-hour* calm baseline (p<0.001, BH q<0.001). Its most useful design decision for this page's thesis: **models and harnesses get separate tabs with npm CLI releases plotted on the timeline**, on the explicit logic that "if a harness spikes right after a CLI update while other tools running the same model stay calm, the bug usually sits in the harness (compaction, tool loops, or prompt changes) rather than model weights" — i.e. the harness-churn half of the hypothesis becomes directly testable. It also disclaims capability measurement outright ("crowd and feed anomaly radar, not a synthetic capability benchmark") and names paired prompt-suite evals instead.
+
+The HN thread (51p) reproduced the standing objection set — never proven, commercially implausible, regression-to-the-mean, the "four-wheel-drive" effect where a better model leads you to harder failures, and the practitioners' rule of thumb that "9 times out of 10 it's the harness, not the model". The tracker's value is therefore triage, not verdict: correlated complaints raise a cheap early flag and let the calm-sibling control (Gemini 4 Carbon stayed Normal) plus the release timeline adjudicate model-vs-harness. See [[concepts/community-nerf-tracking]].
 
 ## Related
 

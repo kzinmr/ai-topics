@@ -1,3 +1,16 @@
+# Wiki Log
+
+## [2027-01-02] trending-topics (12:00 UTC) — TRELLIS.3, AI lock-in skepticism, nerf tracking
+
+- Sources: hn_algolia_supplement.py (front page + keyword, 2d) + points>120 sweep; 12-primary batch fetch (9 OK; 403 on codemanship.wordpress.com and lesswrong.com, gnu.org unreachable); Algolia comment tree for 15 stories.
+- **New pages (3)**: `concepts/trellis-3-agent-era-3d-generation` (Microsoft Research unified 3D geometry generator — target-domain Omega formulation, VAE-free S3 displacement field + flow matching, 3.88B sparse Transformer, agent-inspect-and-re-edit loop; HN 818p; weights withheld, HN skeptical of "agent era" framing and slop-economics claim); `concepts/ai-lock-in-skepticism` (Ask HN 592p / 523c — practitioners reject the lock-in premise: agents make vendor switching near-free, setups converge, hybrid closed+open is the default, durable layer is portable artifact/context files; the dissent relocates lock-in to unreviewed vibe-coded codebases and harness features; refusal camp grounds the data-egress fear in the Dec 31-Jan 1 telemetry wave); `concepts/community-nerf-tracking` (NerfCheck — 15-min report-velocity vs 30-day same-weekday-hour baseline across GitHub/HN/forums/status pages, model-vs-harness tabs with CLI release timeline, explicit refusal to measure capability; Gemini 4 Neon 6.1x sustained-nerf verdict marked contested).
+- **Raw (3)**: `microsoft.github.io--trellis.3--agent-era-3d-generation--a1c3f7d2.md`, `news.ycombinator.com--ask-hn-what-tools-avoid-ai-lock-in--b48e12a9.md`, `nerfcheck.com--gemini-4-neon-sustained-nerf-community-nerf-tracker--c9d5e4b1.md` (all sha256 recomputed over body-after-frontmatter).
+- **Appends (2)**: `concepts/agent-model-drift` — "Community nerf-tracking instrumented (Jan 2027)"; `concepts/claude-sift-science-beacon` — "Escalation (Jan 1-2, 2027)" (Verge "unintentionally" chat+location disclosure, BI 2-years-of-data, second HN wave at 970p/623c, LessWrong model-added-tracking audit 17/25 runs, Anthropic-email Tell HN).
+- **SCHEMA**: minted `switching-costs` on the Meta category line.
+- **Report**: `inbox/rss-scans/daily-scan-2027-01-02-trending.md`.
+- **Already covered by morning sibling jobs (not re-created)**: Willison "2026 in LLMs: the year of tools in a loop" and "No more trivial problems" (blog-ingest -> agent-loop-orchestration, recursive-self-improvement, simon-willison), Ronacher "Agents Don't Hallucinate", Goedecke optimism, Marcus Musk audit, Grok 5 / River-1-Base / Babuschkin (newsletter-ingest), frontier-lab telemetry wave (yesterday's trending run), prediction-markets, claude-sift-science-beacon base page, local-inference-on-Mac, Good-Enough local inference.
+- **Reported only (no page)**: software-demand-bottleneck essay (primary 403, classified from HN tree), Ask HN career-switch (571p, opinion only; appended to llms-eroding-software-careers by a later run if desired), GNU "no LLM code" (gnu.org unreachable, RMS-relic debate), Show HN frustrations (405p, HN-meta), Blood language benchmarking critique (340p, Rust/Blood), 37signals Dec 30 breach post-mortem (126p; AI-written apology controversy), AI-as-religion 2024 relic, Grok TOU irrevocable-licence clause (folded into the report under Grok 5), Polymarket Iran-strike insider betting (333p), Travis CI shutdown (404p; LLM-erases-SaaS-moat reading).
+
 ## [2027-01-02] newsletter-wiki-ingest — Superintel "Grok 5 puts Musk back in the race" (5 takes, 1 reference)
 
 - 2027-01-02 10:36 UTC — newsletter-wiki-ingest processed triage run 20270102T101404Z (Superintel / beehiiv, Kim Isenberg, 2027-01-01; raw: `raw/newsletters/2027-01-01-grok-5-puts-musk-back-in-the-race.md`). Pre-run reported `ok:false` JSON parse failure on the triage output — false alarm: `triage_latest.json` checkpoint was valid and was consumed directly (per ingest-pre-run-parse-false-alarm recovery). All takes independently verified against existing wiki coverage before applying (zero grok-5 / river-1 / cosmic-censorship / Sift-leak pages found). Beehiiv tracking URLs were 403 (Cloudflare); bodies came from the IMAP-recovered inbox pre-triage summary.
@@ -41,7 +54,6 @@
 
 ---
 
-# Wiki Log
 
 ## [2027-01-01] trending | daily RSS/trending triage — 1 new page, 5 appends
 
