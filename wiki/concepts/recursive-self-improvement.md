@@ -4,7 +4,7 @@ aliases:
   - intelligence explosion
   - concepts/intelligence-explosion
 created: 2026-07-07
-updated: 2026-12-27
+updated: 2027-01-02
 type: concept
 tags:
   - concept
@@ -609,6 +609,20 @@ Most published "self-improvement" results pass 1 and fail 2–3.
 - Legal definitions are now starting to force precision — see [[concepts/regulation-of-rsi]] (S.5493, CA AB 1 supervision trigger).
 
 Source: Kim Isenberg, "OpenAI says it isn't pursuing 'full RSI'", Superintel, 26 Dec 2026. Raw: `raw/newsletters/2026-12-26-openai-says-it-isn-t-pursuing-full-rsi-ai-that-builds-its-successors-on-its-own-.md` (opaque beehiiv trackers; body via IMAP-fetched email).
+
+## Willison's 2026 year-in-review synthesis: "weak-form RSI is already happening" (Jan 2027)
+
+Simon Willison's **"2026 in LLMs: The year of tools in a loop"** (1 Jan 2027) consolidates the year's RSI evidence into a single verdict: "I'm confident that we are seeing a weak form of RSI playing out already" — defined as models actively working to train their more capable successors, with the whole frontier-lab ecosystem (and much of the software engineering world) leaning on coding agents. Evidence he assembles, cross-filing with sections above:
+
+- **Anthropic merge-rate curve**: >30,000 code changes/day merged as of Sept 2026, up from ~2,500/day in May ("Redesigning source control at Anthropic", Oct 2026).
+- **METR's two December reports**: the Nov 5 embedded-assessment ~2× model-improvement pace (above), and the **Dec 22** "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models", which estimates agent ensembles work **more than a dozen hours for every hour of Anthropic employee time** — "the equivalent of tens of thousands of additional employees."
+- **Code ownership**: Anthropic's "more than 80% of code written by Claude" (June, up from low single digits in Feb 2025); Claude Code creator Boris Cherny's "nearly 100%" in "We are entering the software singularity" (Dec 21).
+- **The Dec 18 policy tell**: Anthropic updated usage rules to "block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling" — framed as safety, but Willison notes "this is also the kind of policy change you might expect from a lab that is seeing early signs of RSI and want to preserve their lead." Pairs with OpenAI's Sep→Dec posture shift above.
+- **A cautionary side-effect**: the December Claude Desktop telemetry scandal (hashed hardware serials, disk-encryption status, VPN usage phoning home; Sift analytics leak; CTO Rahul Patil's apology) — Willison's open question is whether a human-insufficiently-reviewed **software factory** shipped the design decisions, echoing the verification problem the RSI acceleration creates faster than oversight can absorb.
+
+He also notes the bogeyman migration in lab rhetoric: "Last year's bogeyman was ASI… the labs have hit on a new, less threatening but equally ambitious target: Recursive Self-Improvement" — a framing-shift observation consistent with Khlaaf's terminology critique above.
+
+Raw: `raw/articles/simonwillison.net--2027-jan-1-2026-in-llms--20a19a1c.md` (see [[entities/simon-willison]] §Recent Notes January 2027)
 
 ## Sources
 

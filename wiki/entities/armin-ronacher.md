@@ -6,7 +6,7 @@ tags:
   - developer-tooling
   - web-framework
 created: 2026-04-24
-updated: 2026-12-28
+updated: 2027-01-02
 type: entity
 sources: [raw/articles/2026-06-10_pocoo_gaslighting-openness.md, raw/articles/lucumr.pocoo.org--2026-6-13-americans-only--3fd240e6.md, raw/articles/lucumr.pocoo.org--2026-6-23-the-coming-loop--5fc36909.md, raw/articles/lucumr.pocoo.org--2026-7-4-better-models-worse-tools--5d8627e5.md, raw/articles/lucumr.pocoo.org--2026-7-13-the-tower-keeps-rising--5c6ef777.md, raw/articles/2026-07-16_armin-ronacher_reactive-agents-are-proactive.md, raw/articles/lucumr.pocoo.org--2026-8-24-anger-anxiety-agency--be7ca2d9.md, raw/articles/lucumr.pocoo.org--2026-9-5-latent-powers--6e8dcc87.md, raw/articles/lucumr.pocoo.org--2026-9-7-astra-why--f41d7a13.md, raw/articles/lucumr.pocoo.org--2026-11-9-irontown--c49a7987.md, raw/articles/lucumr.pocoo.org--2026-11-28-bob--811cbe0c.md, raw/articles/lucumr.pocoo.org--2026-12-27-endings-and-beginnings--001e78f9.md]
 ---
@@ -325,6 +325,16 @@ Key claims worth recording:
 - **Margin Call framing + opt-in invitation**: "the music has stopped" — mourn the old ways but steer the transition; a two-futures argument (Open Source dying under low-quality-code avalanches vs. far more ambitious projects). He asks dissenting friends to spend the holidays considering "whether this technology deserves genuine engagement," warns against leaving decision-making to "private corporations domiciled in two countries," and closes on the next generation growing up with "a search engine that programs for them" — the missing voices for shaping what comes next are exactly the experienced community people opting out.
 
 Source: [[raw/articles/lucumr.pocoo.org--2026-12-27-endings-and-beginnings--001e78f9.md]] (lucumr.pocoo.org, Dec 27 2026)
+
+## Agents Don't Hallucinate: in-context learning as reverse-engineering engine (Jan 2027)
+
+Ronacher's **"Agents Don't Hallucinate"** (1 Jan 2027) is both a capability demonstration and a priors-correction manifesto. Using Mario Zechner's **pi** harness with Claude Opus 5.6 (and, reproducibly, DeepSeek V4.1 Flash), he handed a model only the **binary** of a bespoke programming language another agent had invented — unusual `let fn` callback-binding syntax, dynamically scope-injected "operations", structured concurrency (`scope`/`spawn`/`await`), positional sum types — and asked for documentation, then programs. The agent ran `--help`, dumped strings/symbols, guessed syntax, wrote probe-program batches, clustered compiler errors, and had working docs in ~5 minutes; a hardened variant with the stdlib source hidden inside the binary also succeeded.
+
+His generalizations (full analysis at [[concepts/ai-hallucination-factuality]] §Hallucination reframed as search noise): in a loop, hallucinations are "potentially wasted tokens while solving a problem, and not an issue that prevents a solution from being found"; **good error messages** (interpreters, validators, Lean-style verifiers) are what make loops converge — "what survives is what nothing pushed back on"; deliberate **under-description of tools** turns errors into free progressive disclosure; and the same loop-reverse-engineering skill is why agents crack **proprietary systems without source access**. His adopted frame for capability judgment: "LLMs are good at everything that lends itself to in-context learning" — and "LLMs can't do that" is never a default position, only something to establish by trying. The toy language and docs are on GitHub ("please don't use it for anything").
+
+This is the practitioner counterweight to his own recurring caution about autonomous looping (see State of Agentic Coding, above): he trusts loops that get fast, informative pushback from tools — consistent with his "human-crafted primitives" advocacy from the Pi side.
+
+Source: [[raw/articles/lucumr.pocoo.org--2027-1-1-agents-dont-hallucinate--6b7963b4.md]] (lucumr.pocoo.org, Jan 1 2027)
 
 ## Qwen3-TTS: voice embeddings as a manipulable medium (Oct 2026)
 

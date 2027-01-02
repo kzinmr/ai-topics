@@ -2,7 +2,7 @@
 title: "Sean Goedecke"
 tags: [person]
 created: 2026-04-24
-updated: 2026-12-08
+updated: 2027-01-02
 type: entity
 sources:
   - raw/articles/seangoedecke.com--what-requirements-dont-you-have--b9347116.md
@@ -311,6 +311,8 @@ His book is self-published at cost, with the raw PDF freely available on GitHub.
 - Regular podcast guest on engineering and AI topics
 
 ## Recent Articles
+
+- **Ten reasons to be optimistic about software engineering and AI** (2027-01-01): New Year's counterweight to engineer-obsolescence pessimism, opening with his own trajectory — "In 2018, my job was typing out code. In 2026, I don't know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all." Ten arguments, in three groups. *Career-durability*: (1) the **centaur age** precedent — superhuman chess still coexisted with human-AI partnerships for decades, so software may have decades of human+AI > AI; (2) **LLMs reward expertise** — the best drivers of AI are its expert users (AI math advances come from mathematicians; best vibe-coded games from pre-AI game developers); (3) the engineer's job is to **align code with company values**, and **software bugs are socially constructed** — knowing what counts as a bug requires human organizational context AI is still bad at; (4) capability gaps remain — AI writes great demos but lacks **taste**, and pure vibecoding is unproven as a multi-year maintenance strategy ("some of the first attempts are likely to fail catastrophically"). *Demand-side*: (5) **Jevons paradox** — even one engineer per million lines of code, times orders-of-magnitude more code, may mean the same headcount; (6) **AI cyberattacks are good for software engineers** — retailers that never invested in engineering will need standing disaster-recovery teams against "a Qwen swarm", potentially roughly doubling the tech industry. *Tail-risk of the pessimists' case being wrong*: (7) training could still hit a wall on taste-fuzzy skills; (8) **safety limits** could cap capability forever — an agent strong enough to replace him may be too dangerous to run wild; (9) regulatory/political freeze possible (public sentiment "strongly anti-AI", Democrats potentially clamping down, a "treated like nuclear power" world); (10) **base rate of prediction failure** — everyone at past inflection points (Industrial Revolution mass-unemployment/famine forecasts) got it wrong, so the confident forecaster — optimist or doomster — probably is too. Direct extension of his centaur-age, LLMs-reward-expertise, and AI-cyberattack threads; pairs with [[concepts/agentic-engineering]] and the Deep Blue framing in [[entities/simon-willison]]'s 2026 year-in-review. ^[raw/articles/seangoedecke.com--reasons-to-be-optimistic--d0c9074a.md]
 
 - **Just pick the smarter model** (2026-11-28): "in almost all cases, you should just pick the smartest model you can afford" — you pay per token not per solution, so a 5x-pricier model using 1/10 the tokens is 2x cheaper; you don't know your real problems (a signup bug hides an under-provisioned DB and accidentally-working code); intelligence is a quality not quantity difference, mirroring why tech firms hire small elite teams. Full analysis at [[#Just Pick the Smarter Model (Nov 2026)]]. ^[raw/articles/seangoedecke.com--just-pick-the-smarter-model--8798b1ad.md]
 

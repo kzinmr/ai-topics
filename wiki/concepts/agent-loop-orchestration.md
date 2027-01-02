@@ -6,7 +6,7 @@ aliases:
   - agent-loop
   - reasoning-action-loop
 created: 2026-04-25
-updated: 2026-06-21
+updated: 2027-01-02
 tags:
   - concept
   - ai-agents
@@ -83,6 +83,20 @@ Multiple agents collaborate in a single conversation thread:
 | Token consumption growth | Context compression (/compact), state checkpoints |
 | Non-deterministic behavior | Pre-planning in Plan Mode, approval gates |
 | Tool execution errors | Retry logic, fallback handlers |
+
+## Case Study: "Tools in a loop" as the defining capability of 2026 (Jan 2027)
+
+Simon Willison's annual review **"2026 in LLMs: The year of tools in a loop"** (1 Jan 2027) retroactively crowns the tool-loop pattern — "an agent runs tools in a loop to achieve a goal" — as *the* capability that separated useful agents from error-prone ones in 2026. He proposes a three-tier capability taxonomy built on loop quality:
+
+- **Agent-class models** (Nov 2025: GPT-5.1, Claude Opus 4.5) — first models reliable enough to drive Codex/Claude Code as daily drivers.
+- **Goal-class models** (Jun 2026: Claude Fable/Mythos 5; also Opus 5.5, GPT-6 Astra) — "relentlessly proactive"; given a goal and tools, achieve it by brute force.
+- **Imagination-class models** (Nov–Dec 2026: Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon) — "If you can imagine software, and it's possible to build, they can build it for you", including *deriving their own goals* from under-specified requests and making creative decisions better than the user's original mental model.
+
+Willison attributes 2026's marquee achievements — the vulnerability surge, the Navier–Stokes resolution, the cryptography weaknesses, swarm-based security research — specifically to *goal-seeking agents running tools in a loop*, not one-shot generation. See [[concepts/ai-vulnerability-detection-at-scale]], [[concepts/recursive-self-improvement]], and the follow-up micro-post **"No more trivial problems"** (2 Jan 2027): once imagination-class models can build anything buildable, the old programmer joke ("trivial" = they know how to build it) collapses because almost everything is trivial by that definition.
+
+Corroborating practitioner view from the same week: Armin Ronacher's **"Agents Don't Hallucinate"** (1 Jan 2027) argues the one-shot-vs-loop distinction is systematically undervalued — in a loop, hallucinations are "potentially wasted tokens while solving a problem, not an issue that prevents a solution from being found" (full analysis at [[concepts/ai-hallucination-factuality]] §Hallucination in agent loops).
+
+Raw: `raw/articles/simonwillison.net--2027-jan-1-2026-in-llms--20a19a1c.md`, `raw/articles/simonwillison.net--2027-jan-2-trivial--6ed8145f.md`, `raw/articles/lucumr.pocoo.org--2027-1-1-agents-dont-hallucinate--6b7963b4.md`
 
 ## Related Concepts
 

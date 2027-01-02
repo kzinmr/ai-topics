@@ -1,13 +1,14 @@
 ---
 title: "AI Hallucination and Factuality"
 created: 2026-07-29
-updated: 2026-07-29
+updated: 2027-01-02
 type: concept
 tags: [hallucinations, factuality, grounding, sycophancy, reliability, safety, evaluation, retrieval, rlhf, fine-tuning, prompting]
 sources:
   - raw/articles/2023-11-05_eugeneyan-finetuning-hallucination-detection.md
   - raw/articles/2026-04-17_alex-banks-thesignal-hallucination-sycophancy.md
   - raw/articles/2026-05-09_cohere_ai-hallucination.md
+  - raw/articles/lucumr.pocoo.org--2027-1-1-agents-dont-hallucinate--6b7963b4.md
 ---
 
 # AI Hallucination and Factuality
@@ -190,6 +191,25 @@ Base models are better calibrated than post-trained models, yet post-training is
 ### Benchmarking What Matters
 
 Existing hallucination benchmarks don't capture the half-truth problem or a model's ability to push back on false premises. New evaluation methods are needed.
+
+---
+
+## Hallucination reframed as search noise in agent loops (Armin Ronacher, Jan 2027)
+
+Ronacher's **"Agents Don't Hallucinate"** (lucumr.pocoo.org, 1 Jan 2027) is the strongest practitioner statement of a loop-relative view of fabrication: the one-shot/agent-loop distinction is routinely collapsed by critics ("LLMs are bad at X"), and once the loop is separated out, hallucinations become *reconnaissance* rather than failure.
+
+**The experiment**: hand a frontier model a compiled binary of a novel programming language (invented by another agent, mapping cleanly onto no existing language — `let fn` callback bindings, dynamically scope-injected "operations", structured concurrency via `scope`/`spawn`/`await`, positional sum types) and ask it to write the language's documentation, then programs against it. The model runs `--help`, dumps strings/symbols, guesses syntax, batch-generates tiny probe programs, groups compiler errors, and converges — ~5 minutes to preliminary docs; DeepSeek V4.1 Flash completes the same task on a different trajectory in comparable time. A variant with the stdlib source encoded out of the binary also succeeds, just slower.
+
+**Key claims**:
+- In a loop, "hallucinations are better thought of as potentially wasted tokens while solving a problem, and not an issue that prevents a solution from being found." The wrong `let x <- f();` guesses were made up — *ruling them out is how it found the right one*. Some tasks, especially unknown ones, *benefit* from the model making things up.
+- **Good error messages are the load-bearing component**: interpreters, format validators, and formal systems like Lean produce enough pushback that even weak models converge; "what survives is what nothing pushed back on" (e.g. the initial docs' false claim that `unit` had no literal — killed by one test program).
+- **Error-driven progressive disclosure**: it can be better to *under-describe* a tool and let errors from bad tool calls teach the agent capabilities, instead of spending tokens enumerating every scenario upfront.
+- Security implication: the same iterate-against-errors ingenuity is why agents are effective against **proprietary systems with no source access** — reverse engineering from the outside works.
+- Default prior to abandon: "'LLMs can't do that' is not a default position one should have" — and retest anything that failed a year ago. Ronacher's preferred frame: "LLMs are good at everything that lends itself to in-context learning."
+
+Pairs with the tool-loop framing in [[concepts/agent-loop-orchestration]] (§Case Study, Jan 2027) and Ronacher's own agent-primitive advocacy in [[entities/armin-ronacher]]; the "wasted tokens" cost framing connects to [[concepts/token-economics]].
+
+Raw: `[[raw/articles/lucumr.pocoo.org--2027-1-1-agents-dont-hallucinate--6b7963b4.md]]`
 
 ---
 

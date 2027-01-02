@@ -58,6 +58,8 @@ Anthropic's core guidance: use the **simplest pattern that works** — most prod
 3. **Sub-agent context starvation**: workers given task titles but not constraints produce plausible-but-wrong output.
 4. **Orchestration tax**: multi-agent coordination overhead can exceed its quality gains on short tasks — the "agents vs a bigger model" cost debate.
 
+5. **Interrogative plan mode as a bad decision environment** (Appleton/Neilson, Jan 2027): Maggie Appleton's description — planning with an agent means "answer[ing] 40 multiple-choice questions… you get tired somewhere around question eight and just start picking option A, the recommended option," then approving "a huge wall of Markdown" yes/no — names a structural failure the four above don't cover: plan mode has **no pacing**, no ability to pause on a question and go deeper, prototype, or research mid-stream, unlike a human conversation where unproductive-looking detours reframe the problem. Jim Nielsen's response (blog.jim-nielsen.com, Jan 2027): forgo agent "planning" as the opening move and instead open with **questions of understanding** — no stated objective or revealed intentions, just research questions — and only plan or build once the conversation has surfaced "the million little points of information" that inform any solution. Reframes pre-build dialogue as *building an understanding*, a distinct artifact from the plan. Raw: `raw/articles/blog.jim-nielsen.com--2027-building-an-understanding--21ff996f.md`
+
 ## Related Concepts
 
 - [[concepts/agent-loop-orchestration]] — the inner reasoning-action loop this builds on
